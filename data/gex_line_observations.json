@@ -608,7 +608,7 @@
   "sigma": 0.4434
  },
  "2026-12-01": {
-  "updated": "2026-12-02 05:04",
+  "updated": "2026-12-02 05:34",
   "session": "NIGHT",
   "engine": "v64.18",
   "spot": 41540.04,
@@ -616,7 +616,7 @@
   "txf_night": 42279.0,
   "zero_gamma_oi_boundary": 41439.7,
   "gex_plus_flip": 41439.7,
-  "gamma_flip_standard": 41213.7,
+  "gamma_flip_standard": 41214.2,
   "call_wall": 43000.0,
   "put_wall": 40800.0,
   "max_pain": 39500.0,
