@@ -606,5 +606,21 @@
   "max_pain": 38800.0,
   "taifex_vix": 44.34,
   "sigma": 0.4434
+ },
+ "2026-12-01": {
+  "updated": "2026-12-01 11:42",
+  "session": "DAY",
+  "engine": "v64.18",
+  "spot": 41774.62,
+  "txf_day": 41781.0,
+  "txf_night": 41130.0,
+  "zero_gamma_oi_boundary": 40942.2,
+  "gex_plus_flip": 40942.2,
+  "gamma_flip_standard": null,
+  "call_wall": 42000.0,
+  "put_wall": 41000.0,
+  "max_pain": 38800.0,
+  "taifex_vix": 44.34,
+  "sigma": 0.4434
  }
 }
