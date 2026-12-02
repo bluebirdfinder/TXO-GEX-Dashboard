@@ -5756,16 +5756,16 @@
     "mtx_total_ratio": -20.32,
     "mtx_long_oi": 21683,
     "mtx_short_oi": 28912,
-    "tmf_net_oi": 23313,
-    "tmf_ratio": 30.96,
-    "tmf_total_ratio": 30.96,
-    "tmf_long_oi": 62651,
-    "tmf_short_oi": 39338,
+    "tmf_net_oi": 19883,
+    "tmf_ratio": 26.68,
+    "tmf_total_ratio": 26.68,
+    "tmf_long_oi": 58981,
+    "tmf_short_oi": 39098,
     "foreign_tx_net": -108075,
     "foreign_call_net": 9.35,
     "foreign_put_net": 0.56,
     "foreign_mtx_net": 7733,
-    "written_at": "2026-12-02T17:21:29.914993"
+    "written_at": "2026-12-02T21:04:37.716941"
   },
   "2026-12-02_INST_DAY": {
     "top5_net": 35234,
@@ -5842,6 +5842,6 @@
     "dealer_opt_call_net": 6.11,
     "dealer_opt_put_net": 1.24,
     "pc_ratio": 57.11,
-    "written_at": "2026-12-02T16:41:54.902415"
+    "written_at": "2026-12-02T21:04:53.149768"
   }
 }
