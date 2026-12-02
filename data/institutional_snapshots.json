@@ -5744,7 +5744,7 @@
     "foreign_micro": 184,
     "dealer_tx": -77,
     "dealer_tx_amt": -6.46,
-    "written_at": "2026-12-02T17:21:56.419753"
+    "written_at": "2026-12-02T22:04:24.917539"
   },
   "MARGIN_MAINT_EST_20261202": {
     "margin_maint_market": null,
@@ -5765,7 +5765,7 @@
     "foreign_call_net": 9.35,
     "foreign_put_net": 0.56,
     "foreign_mtx_net": 7733,
-    "written_at": "2026-12-02T21:34:17.967977"
+    "written_at": "2026-12-02T22:04:00.885282"
   },
   "2026-12-02_INST_DAY": {
     "top5_net": 35234,
