@@ -2460,5 +2460,24 @@
     "margin_maint_stock": null,
     "margin_balance_billion": null,
     "written_at": "2026-12-02T13:40:59.610653+08:00"
+  },
+  "2026-12-03_NIGHT": {
+    "date": "2026-12-03",
+    "session": "NIGHT",
+    "spot_price": 41252.01,
+    "otc_price": 310.92,
+    "txf_price": 41150.0,
+    "zero_gamma_level": 40442.6,
+    "gex_plus_flip": 40442.6,
+    "call_wall_strike": 42000.0,
+    "put_wall_strike": 40000.0,
+    "max_pain_strike": 40000.0,
+    "pc_ratio": 57.11,
+    "taifex_vix": 41.99,
+    "us_vix": 19.26,
+    "margin_maint_market": null,
+    "margin_maint_stock": null,
+    "margin_balance_billion": null,
+    "written_at": "2026-12-02T15:04:37.710021+08:00"
   }
 }
