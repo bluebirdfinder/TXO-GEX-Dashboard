@@ -54,7 +54,10 @@ let activeSub4 = 'adx'; // Default to ADX Pro V3
 // 大戶散戶動能的刻度：柱（委託口差，約 ±50）和線（成交筆數差，可到 ±1000+）單位差 30 倍，放同一軸柱子會被壓扁看不見，
 // 所以柱／黃線用右軸、青線用左軸；「聚焦」模式把刻度夾在 95% 資料範圍，尖峰不再把其他都壓平（右上角可切回完整）。
 let momentumFocus = true;
-const MOMENTUM_JJ_RED = 'rgba(255, 71, 87, 0.85)';   // JJ：紅色那組固定紅色柱，不隨正負變色
+// JJ 配色（2026-12-05 依使用者的 JJ 畫面目測）：深紅柱、深綠柱、黃線，紅綠不隨正負變色
+const MOMENTUM_JJ_RED = 'rgba(150, 14, 36, 0.9)';
+const MOMENTUM_JJ_GREEN = 'rgba(16, 128, 34, 0.75)';
+const MOMENTUM_JJ_YELLOW = '#d6d63a';
 const MOMENTUM_INTRADAY_TF = { '1M': 1, '3M': 3, '5M': 5, '15M': 15, '30M': 30, '1H': 60, '4H': 240 };
 function momentumTfMinutes() {
   return MOMENTUM_INTRADAY_TF[currentTf] || 30;
@@ -1785,7 +1788,7 @@ function renderSub4Chart(data) {
     // 2. 散戶成交筆數差 (JJ 版＝綠線，時段累計外盤筆數－內盤筆數；近似版＝青線，30 分鐘 bar 內買筆數－賣筆數)
     // JJ 的綠色那組是柱狀（2026-12-05 對 JJ 畫面），近似版仍畫線
     sub4Series.retailLine = subChart4[momentumJJ ? 'addHistogramSeries' : 'addLineSeries']({
-      color: momentumJJ ? 'rgba(46, 213, 115, 0.6)' : '#00CEC9',
+      color: momentumJJ ? MOMENTUM_JJ_GREEN : '#00CEC9',
       lineWidth: 1.5,
       priceScaleId: momentumJJ ? 'right' : 'left',
       title: '',
@@ -1798,7 +1801,7 @@ function renderSub4Chart(data) {
 
     // 3. 黃線：JJ 版＝全市場委託買筆數－賣筆數；近似版＝與柱同源（舊版限制，見後端註解）
     sub4Series.marketOrderLine = subChart4.addLineSeries({
-      color: '#FFEB3B',
+      color: momentumJJ ? MOMENTUM_JJ_YELLOW : '#FFEB3B',
       lineWidth: momentumJJ ? 1.5 : 1,
       lineStyle: momentumJJ ? LightweightCharts.LineStyle.Solid : LightweightCharts.LineStyle.Dashed,
       priceScaleId: 'right',
