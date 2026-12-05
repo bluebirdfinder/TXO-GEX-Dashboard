@@ -55,8 +55,9 @@ let activeSub4 = 'adx'; // Default to ADX Pro V3
 // 所以柱／黃線用右軸、青線用左軸；「聚焦」模式把刻度夾在 95% 資料範圍，尖峰不再把其他都壓平（右上角可切回完整）。
 let momentumFocus = true;
 const MOMENTUM_JJ_RED = 'rgba(255, 71, 87, 0.85)';   // JJ：紅色那組固定紅色柱，不隨正負變色
+const MOMENTUM_INTRADAY_TF = { '1M': 1, '3M': 3, '5M': 5, '15M': 15, '30M': 30, '1H': 60, '4H': 240 };
 function momentumTfMinutes() {
-  return ({ '1M': 1, '5M': 5, '15M': 15, '30M': 30, '1H': 60, '4H': 240 })[currentTf] || 30;
+  return MOMENTUM_INTRADAY_TF[currentTf] || 30;
 }
 const momentumVals = { big: [], retail: [], jall: [] };
 // 2026-10-21：台指期改畫「真實三條線」（紅＝全市場委託口差、黃＝委託筆數差、綠＝時段累計外內盤成交筆數差；
@@ -1819,7 +1820,11 @@ function renderSub4Chart(data) {
     sub4Series.retailLine.setData(data.retailLine);
     sub4Series.marketOrderLine.setData(data.marketOrderLine);
 
-    if (isMomentumEligible) startMomentumLivePolling(symbolCode);
+    // 這個副圖只有分鐘資料（本機只存幾天）；日線以上硬畫會全擠在最右邊
+    if (isMomentumEligible && !MOMENTUM_INTRADAY_TF[currentTf]) {
+      if (badge) badge.innerText = '🐂 大戶散戶動能只有分鐘週期的資料，請把主圖切到 1 分～4 小時（對照 JJ 時兩邊用同一週期）';
+      stopMomentumLivePolling();
+    } else if (isMomentumEligible) startMomentumLivePolling(symbolCode);
   }
 }
 
