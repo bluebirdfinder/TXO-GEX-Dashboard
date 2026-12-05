@@ -1865,7 +1865,12 @@ async function fetchAndAppendMomentumBar(symbol) {
 
     // JJ 版跟著主圖週期分棒；近似版維持後端的 30 分 bar
     const step = momentumTfMinutes() * 60;
-    const t = momentumJJ ? Math.floor(bar.updated_ts / step) * step : Math.floor(bar.bar_start_ts);
+    let t = momentumJJ ? Math.floor(bar.updated_ts / step) * step : Math.floor(bar.bar_start_ts);
+    if (momentumJJ) {
+      const aligned = alignToCandles([{ t }], step);
+      if (!aligned.length) return;   // 盤間空檔：不新增主圖沒有的時間格
+      t = aligned[0].t;
+    }
     const badge = document.getElementById('pane-4-badge');
     if (momentumJJ) {
       // 真實三條線（期交所 MIS＋富邦成交頻道）；任何一條沒有資料就不畫那條，不補假值
@@ -1924,6 +1929,28 @@ async function fetchAndAppendMomentumBar(symbol) {
   }
 }
 
+// 動能紀錄的時間若主圖沒有那根 K 棒（收盤那一分鐘 05:00／13:45、盤間空檔），畫上去會讓副圖多出格子、
+// 和主圖逐根錯位（2026-12-05 實測 228 筆、整張圖偏 14 小時）。收盤那筆併回前一根（保留最後值），其餘不畫。
+function alignToCandles(bars, step) {
+  const candles = (candleSeries && candleSeries.data()) || [];
+  if (!candles.length) return bars;
+  const has = new Set(candles.map(c => c.time));
+  const lastTime = candles[candles.length - 1].time;
+  const out = new Map();
+  bars.forEach(b => {
+    let t = b.t;
+    if (!has.has(t)) {
+      if (has.has(t - step)) t -= step;
+      else if (t <= lastTime) return;
+    }
+    const merged = { ...(out.get(t) || {}) };
+    Object.keys(b).forEach(k => { if (b[k] != null) merged[k] = b[k]; });
+    merged.t = t;
+    out.set(t, merged);
+  });
+  return [...out.values()].sort((a, b) => a.t - b.t);
+}
+
 // 先讀本機服務存檔的歷史 30 分 bar（重開機不歸零），再接上即時輪詢；只畫服務真正收到過的 bar，缺的時段留白
 async function loadMomentumHistory(symbol) {
   try {
@@ -1933,7 +1960,8 @@ async function loadMomentumHistory(symbol) {
     if (!bars.length || activeSub4 !== 'momentum' || !sub4Series.momentumHist) return;
     if (momentumJJ) {
       // 只畫「真的存過」的 bar（有 jr／jy／jg 才畫；上線前的時段是空白，不補）
-      const pick = k => bars.filter(b => b[k] != null).map(b => ({ time: b.t, value: b[k] }));
+      const aligned = alignToCandles(bars, momentumTfMinutes() * 60);
+      const pick = k => aligned.filter(b => b[k] != null).map(b => ({ time: b.t, value: b[k] }));
       const red = pick('jr');
       momentumVals.jall = bars.flatMap(b => [b.jr, b.jy, b.jg].filter(v => v != null));
       sub4Series.momentumHist.setData(red.map(p => ({ ...p, color: MOMENTUM_JJ_RED })));
