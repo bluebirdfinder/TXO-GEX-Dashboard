@@ -1690,6 +1690,7 @@ function renderSub4Chart(data) {
   const badge = document.getElementById('pane-4-badge');
 
   if (activeSub4 === 'adx') {
+    addTimeSkeleton(data);   // 指標根數比主圖少時，時間軸仍要和主圖逐根對齊
     if (badge) badge.innerText = '🔥 ADX Pro V3 讀取中...';
     updateAdxMtfBadge(); // async — fills in real 15M/1H/4H/1D values once the API responds
 
@@ -1724,6 +1725,7 @@ function renderSub4Chart(data) {
     setAdxData(data);
   } else if (activeSub4 === 'ao') {
     // 真公式已搬去Cloudflare Worker（見 fetchMomentumFromWorker()），非同步抵達
+    addTimeSkeleton(data);   // 指標根數比主圖少時，時間軸仍要和主圖逐根對齊
     if (badge) badge.innerText = '⚡ AO 震盪指標 (Awesome Oscillator，讀取中...)';
     sub4Series.ao = subChart4.addHistogramSeries({ priceScaleId: 'right' });
     const aoSeriesRef = sub4Series.ao;
