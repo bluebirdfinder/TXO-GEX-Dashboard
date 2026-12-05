@@ -1598,21 +1598,32 @@ async function updateMomentumSeries(symbol, tf, data) {
   const result = await fetchMomentumFromWorker(symbol, tf);
   // 使用者可能在API回應之前就切換了商品或時框，這時候這批數字已經過期，不能覆蓋畫面
   if ((currentActiveSymbol?.symbol || 'TXF') !== symbol || currentTf !== tf) return;
+  // 五張圖用「第幾根」同步捲動；Worker 只回最近約 2500 根，主圖可能有 8000 根（5 分 K），
+  // 不補齊的話索引對不上，一同步整個畫面就被拖回一個月前、副圖看起來是空的（2026-12-05 實測）。
+  // 沒有指標值的 K 棒只登記時間（不畫任何數值）。
+  const times = (data && data.candles) || [];
+  const align = (points) => {
+    if (!times.length) return points;
+    const byTime = new Map(points.map(p => [p.time, p]));
+    return times.map(c => byTime.get(c.time) || { time: c.time });
+  };
   if (result && result.macd && result.cci) {
-    macdHistSeries.setData(result.macd.hist);
-    macdDifSeries.setData(result.macd.dif);
-    macdDeaSeries.setData(result.macd.dea);
-    cciLineSeries.setData(result.cci.line);
+    macdHistSeries.setData(align(result.macd.hist));
+    macdDifSeries.setData(align(result.macd.dif));
+    macdDeaSeries.setData(align(result.macd.dea));
+    cciLineSeries.setData(align(result.cci.line));
     cciLineSeries.setMarkers(result.cci.signals.map(s => ({ time: s.time, position: 'inBar', color: s.color, shape: 'circle', text: s.text })));
 
     // 主圖🚀/🐦/🛸/💰箭頭與神奇九轉由 Worker 的 indicator=chart 一併回傳（見 fetchChartBundle()）。
   } else {
-    macdHistSeries.setData([]);
-    macdDifSeries.setData([]);
-    macdDeaSeries.setData([]);
-    cciLineSeries.setData([]);
+    macdHistSeries.setData(align([]));
+    macdDifSeries.setData(align([]));
+    macdDeaSeries.setData(align([]));
+    cciLineSeries.setData(align([]));
     cciLineSeries.setMarkers([]);
   }
+  // setData 之後各圖可能已互相拉扯，補套一次預設可視範圍（使用者自己捲動過就不動）
+  if (!_rangeUserTouched) applyDefaultVisibleRange(true);
 }
 
 async function updateAdxMtfBadge() {
