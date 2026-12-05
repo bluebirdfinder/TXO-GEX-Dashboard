@@ -54,6 +54,10 @@ let activeSub4 = 'adx'; // Default to ADX Pro V3
 // 大戶散戶動能的刻度：柱（委託口差，約 ±50）和線（成交筆數差，可到 ±1000+）單位差 30 倍，放同一軸柱子會被壓扁看不見，
 // 所以柱／黃線用右軸、青線用左軸；「聚焦」模式把刻度夾在 95% 資料範圍，尖峰不再把其他都壓平（右上角可切回完整）。
 let momentumFocus = true;
+const MOMENTUM_JJ_RED = 'rgba(255, 71, 87, 0.85)';   // JJ：紅色那組固定紅色柱，不隨正負變色
+function momentumTfMinutes() {
+  return ({ '1M': 1, '5M': 5, '15M': 15, '30M': 30, '1H': 60, '4H': 240 })[currentTf] || 30;
+}
 const momentumVals = { big: [], retail: [], jall: [] };
 // 2026-10-21：台指期改畫「真實三條線」（紅＝全市場委託口差、黃＝委託筆數差、綠＝時段累計外內盤成交筆數差；
 // 資料來自本機閘道 /api/momentum 的 bar.jj，由期交所 MIS＋富邦成交頻道算出）。三條線量級接近、像 JJ 一樣共用右軸。
@@ -1764,8 +1768,8 @@ function renderSub4Chart(data) {
     if (badge) {
       badge.innerText = momentumJJ
         ? (MOMENTUM_JJ_SYMBOLS.includes(symbolCode)
-            ? `🐂 大戶散戶動能 (${symbolCode})：紅柱＝全市場委託口差｜黃線＝委託筆數差｜綠線＝時段累計外內盤成交筆數差（期交所 MIS＋富邦成交，與 JJ 同定義）`
-            : `🐂 大戶散戶動能 (${symbolCode})【待驗證】：紅柱＝全市場委託口差｜黃線＝委託筆數差｜綠線＝時段累計外內盤成交筆數差（算法同台指期，但此商品尚未逐根對 JJ 驗證，數值僅供參考）`)
+            ? `🐂 大戶散戶動能 (${symbolCode})：紅柱＝全市場委託口差｜黃線＝委託筆數差｜綠柱＝時段累計外內盤成交筆數差（期交所 MIS＋富邦成交，與 JJ 同定義）`
+            : `🐂 大戶散戶動能 (${symbolCode})【待驗證】：紅柱＝全市場委託口差｜黃線＝委託筆數差｜綠柱＝時段累計外內盤成交筆數差（算法同台指期，但此商品尚未逐根對 JJ 驗證，數值僅供參考）`)
         : '🐂 大戶散戶動能 (只有台指期／小台／微台與有個股期貨的股票才有委託簿數據，此商品沒有)';
     }
 
@@ -1778,8 +1782,9 @@ function renderSub4Chart(data) {
     });
 
     // 2. 散戶成交筆數差 (JJ 版＝綠線，時段累計外盤筆數－內盤筆數；近似版＝青線，30 分鐘 bar 內買筆數－賣筆數)
-    sub4Series.retailLine = subChart4.addLineSeries({
-      color: momentumJJ ? '#2ED573' : '#00CEC9',
+    // JJ 的綠色那組是柱狀（2026-12-05 對 JJ 畫面），近似版仍畫線
+    sub4Series.retailLine = subChart4[momentumJJ ? 'addHistogramSeries' : 'addLineSeries']({
+      color: momentumJJ ? 'rgba(46, 213, 115, 0.6)' : '#00CEC9',
       lineWidth: 1.5,
       priceScaleId: momentumJJ ? 'right' : 'left',
       title: '',
@@ -1837,7 +1842,9 @@ async function fetchAndAppendMomentumBar(symbol) {
     const bar = payload && payload.bar;
     if (!bar || activeSub4 !== 'momentum') return;
 
-    const t = Math.floor(bar.bar_start_ts);
+    // JJ 版跟著主圖週期分棒；近似版維持後端的 30 分 bar
+    const step = momentumTfMinutes() * 60;
+    const t = momentumJJ ? Math.floor(bar.updated_ts / step) * step : Math.floor(bar.bar_start_ts);
     const badge = document.getElementById('pane-4-badge');
     if (momentumJJ) {
       // 真實三條線（期交所 MIS＋富邦成交頻道）；任何一條沒有資料就不畫那條，不補假值
@@ -1847,15 +1854,21 @@ async function fetchAndAppendMomentumBar(symbol) {
         return;
       }
       if (badge && jj.verified === false && !String(badge.innerText).includes('待驗證')) {
-        badge.innerText = `🐂 大戶散戶動能【待驗證】：算法同台指期，但此商品尚未逐根對 JJ 驗證，數值僅供參考（紅柱＝全市場委託口差｜黃線＝委託筆數差｜綠線＝外內盤成交筆數差）`;
+        badge.innerText = `🐂 大戶散戶動能【待驗證】：算法同台指期，但此商品尚未逐根對 JJ 驗證，數值僅供參考（紅柱＝全市場委託口差｜黃線＝委託筆數差｜綠柱＝外內盤成交筆數差）`;
       }
       [jj.red, jj.yellow, jj.green].forEach(v => { if (v != null) momentumVals.jall.push(v); });
       if (momentumVals.jall.length > 4500) momentumVals.jall.splice(0, momentumVals.jall.length - 4500);
       if (jj.red != null && sub4Series.momentumHist) {
-        sub4Series.momentumHist.update({ time: t, value: jj.red, color: jj.red >= 0 ? 'rgba(255, 71, 87, 0.85)' : 'rgba(46, 213, 115, 0.85)' });
+        sub4Series.momentumHist.update({ time: t, value: jj.red, color: MOMENTUM_JJ_RED });
       }
       if (jj.green != null && sub4Series.retailLine) sub4Series.retailLine.update({ time: t, value: jj.green });
       if (jj.yellow != null && sub4Series.marketOrderLine) sub4Series.marketOrderLine.update({ time: t, value: jj.yellow });
+      // 富邦資料中斷時要講明（2026-11-28～12/04 成交中斷一週、畫面沒有任何提示）
+      if (badge && isTaifexSessionOpenNow() && (bar.books_stale || jj.green == null)) {
+        badge.innerText = '⚠️ 富邦委託簿／成交沒有即時資料：綠柱停止更新（紅柱、黃線來自期交所，若仍在跳動即為即時）';
+      } else if (badge && badge.innerText.startsWith('⚠️')) {
+        badge.innerText = '🐂 大戶散戶動能：資料已恢復（紅柱＝全市場委託口差｜黃線＝委託筆數差｜綠柱＝外內盤成交筆數差）';
+      }
       return;
     }
     const isBull = bar.big_order_diff >= 0;
@@ -1893,7 +1906,7 @@ async function fetchAndAppendMomentumBar(symbol) {
 // 先讀本機服務存檔的歷史 30 分 bar（重開機不歸零），再接上即時輪詢；只畫服務真正收到過的 bar，缺的時段留白
 async function loadMomentumHistory(symbol) {
   try {
-    const res = await fetch(`${GATEWAY_BASE}/api/momentum_history?symbol=${encodeURIComponent(symbol)}&days=5`, { cache: 'no-store' });
+    const res = await fetch(`${GATEWAY_BASE}/api/momentum_history?symbol=${encodeURIComponent(symbol)}&days=5&tf=${momentumJJ ? momentumTfMinutes() : 30}`, { cache: 'no-store' });
     if (!res.ok) return;
     const bars = ((await res.json()) || {}).bars || [];
     if (!bars.length || activeSub4 !== 'momentum' || !sub4Series.momentumHist) return;
@@ -1902,7 +1915,7 @@ async function loadMomentumHistory(symbol) {
       const pick = k => bars.filter(b => b[k] != null).map(b => ({ time: b.t, value: b[k] }));
       const red = pick('jr');
       momentumVals.jall = bars.flatMap(b => [b.jr, b.jy, b.jg].filter(v => v != null));
-      sub4Series.momentumHist.setData(red.map(p => ({ ...p, color: p.value >= 0 ? 'rgba(255, 71, 87, 0.85)' : 'rgba(46, 213, 115, 0.85)' })));
+      sub4Series.momentumHist.setData(red.map(p => ({ ...p, color: MOMENTUM_JJ_RED })));
       if (sub4Series.retailLine) sub4Series.retailLine.setData(pick('jg'));
       if (sub4Series.marketOrderLine) sub4Series.marketOrderLine.setData(pick('jy'));
       return;

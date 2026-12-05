@@ -155,6 +155,9 @@ class FubonAPIProvider:
         self._books_logged_raw = set()    # aliases whose first raw books frame was logged (to see every field Fubon sends)
         self._trade_frames = deque(maxlen=300000)   # every raw trades frame of the _RAW_LOG_ALIASES, flushed to trades_YYYYMMDD.jsonl by the recorder thread
 
+        self._ever_active = False         # a login has succeeded at least once (then a later failure is retried)
+        self._last_login_retry = 0.0
+
         # Real Cumulative Volume Delta (CVD) — signed-volume running total built tick-by-tick
         # from the same confirmed tick-rule 'side' used for trades_log, kept as its own
         # incrementally-updated counter (not re-summed from trades_log, which is bounded and
@@ -209,6 +212,7 @@ class FubonAPIProvider:
                         if token:
                             self.marketdata = MarketData(token, Mode.Normal)
                             self.is_active = True
+                            self._ever_active = True
                             logging.info(f"SUCCESS: Fubon API Provider Authenticated & MarketData Active! Target Front-Month: {self.txf_symbol}")
                         else:
                             logging.warning("Fubon API: Failed to obtain exchange_realtime_token.")
@@ -418,7 +422,8 @@ class FubonAPIProvider:
 
             futopt_ws.on('message', self._handle_futopt_message)
             futopt_ws.on('error', lambda err: logging.warning(f"Fubon futopt WebSocket error: {err}"))
-            futopt_ws.on('disconnect', lambda code, msg: self._on_futopt_disconnect(code, msg))
+            # the SDK emits 'disconnect' with 2 or 3 arguments (a third 'reason' after a health-check close)
+            futopt_ws.on('disconnect', lambda code=None, msg=None, *_: self._on_futopt_disconnect(code, msg))
             try:
                 if _call_with_timeout(futopt_ws.connect, 20) == "timeout":
                     logging.warning("_ensure_futopt_connected: connect() did not return within 20s; abandoning this attempt")
@@ -440,6 +445,25 @@ class FubonAPIProvider:
             threading.Thread(target=self._on_futopt_disconnect, args=("relogin", "watchdog / pre-session refresh"),
                              daemon=True, name="futopt-relogin-reconnect").start()
         return self.is_active
+
+    def retry_login_if_lost(self, cooldown=300):
+        """A re-login that fails (network blip) leaves is_active False, and every watchdog skips an inactive provider,
+        so the books/trades feed stayed dead for a week (2026-11-28 00:11 to 12/05). Retry until it comes back.
+        Only after a login has worked once, so wrong credentials at start-up are not hammered. Returns True if a retry started."""
+        if self.is_active or not getattr(self, '_ever_active', False):
+            return False
+        now = time.time()
+        if now - getattr(self, '_last_login_retry', 0.0) < cooldown:
+            return False
+        self._last_login_retry = now
+        logging.warning("Fubon: login was lost, retrying")
+        threading.Thread(target=self.relogin, daemon=True, name="fubon-login-retry").start()
+        return True
+
+    def books_stale(self, max_age=120):
+        """True when no order-book message for any symbol arrived within max_age seconds, or the provider is logged out."""
+        last = max((b.get('updated_ts') or 0 for b in list(self.books_cache.values())), default=0)
+        return not self.is_active or time.time() - last > max_age
 
     def _on_futopt_disconnect(self, code, msg):
         """ Auto-reconnect + re-subscribe both channels on disconnect, per Fubon's documented reconnect pattern. """
@@ -873,6 +897,7 @@ class FubonAPIProvider:
             'trade_count_in_bar': len(recent),
             'is_trial': bool(book.get('is_trial', False)),
             'updated_ts': now,
+            'books_stale': self.books_stale(),
             'jj': self._jj_lines(symbol)   # {'red','yellow','green'}；不支援的商品或沒資料＝None
         }
 
@@ -905,6 +930,7 @@ class FubonAPIProvider:
         """
         now = time.time()
         cur = int(now - now % 60)
+        stale = self.books_stale()   # a frozen book must not be saved as if it were live
         with self._mom_hist_lock:
             for alias in list(self._books_subscribed):
                 book = self.books_cache.get(alias)
@@ -929,6 +955,8 @@ class FubonAPIProvider:
                     elif rec is None:
                         continue   # 上一分鐘沒有任何快照（服務當時沒在跑）就不補
                     rec['big'] = rec['bid'] - rec['ask']
+                    if stale:
+                        rec['stale'] = 1   # bid/ask/big of this minute are not live (jr/jy come from TAIFEX and still are)
                     rec['buy_n'] = sum(1 for x in trades if x['side'] == 'buy')
                     rec['sell_n'] = sum(1 for x in trades if x['side'] == 'sell')
                     rec['buy_v'] = sum(x['size'] for x in trades if x['side'] == 'buy')
@@ -942,7 +970,7 @@ class FubonAPIProvider:
                                     rec[k] = jj[f]
                     hist[t] = rec
                 self._mom_hist_dirty.add(alias)
-                if alias in self._RAW_LOG_ALIASES:
+                if alias in self._RAW_LOG_ALIASES and not stale:
                     self._append_raw_snapshot(alias, now, book)
 
     # 還原 JJ（rStock）指標定義用：只對少數商品把每 15 秒的原始五檔＋該 15 秒成交寫成 jsonl（每天一個檔，不進 git）
@@ -1151,6 +1179,7 @@ class FubonAPIProvider:
                     self.record_momentum_bars()
                     self.flush_trade_frames()
                     self.futopt_watchdog()
+                    self.retry_login_if_lost()
                     if time.time() - last_save >= 60:
                         self.save_momentum_history()
                         last_save = time.time()
