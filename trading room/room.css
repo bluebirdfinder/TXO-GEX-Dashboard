@@ -2176,6 +2176,10 @@ body.right-collapsed .dock-right { display: flex !important; }
     flex: 0 0 auto; padding: 6px 10px; font-size: 0.78rem; font-weight: 700; border-radius: 6px; cursor: pointer;
     background: rgba(0, 210, 255, 0.12); border: 1px solid var(--primary-accent); color: var(--primary-accent);
   }
+  #mobile-bottom-bar a#mb-dash {
+    flex: 0 0 auto; padding: 5px 9px; font-size: 0.9rem; border-radius: 6px; text-decoration: none;
+    background: rgba(0, 210, 255, 0.12); border: 1px solid var(--primary-accent); color: var(--primary-accent);
+  }
   #mb-price { flex: 1 1 auto; min-width: 0; text-align: center; font-size: 0.8rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   #mb-price b { font-size: 1rem; }
   body { padding-bottom: 44px; }

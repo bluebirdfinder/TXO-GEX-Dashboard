@@ -3061,6 +3061,8 @@ function setupEventListeners() {
   if (btnDockLeft) btnDockLeft.addEventListener('click', toggleLeftPanel);
 
   if (btnToggleRight) btnToggleRight.addEventListener('click', toggleRightPanel);
+  // 2026-12-07：1025～1280px 兩側面板同時展開時圖表只剩約三分之一寬，預設先收合右側幕僚鳥（按「幕僚鳥」或 Alt+2 可隨時展開）。
+  if (window.innerWidth > 1024 && window.innerWidth <= 1280 && !rightPanelCollapsed) toggleRightPanel();
   if (btnCollapseRight) btnCollapseRight.addEventListener('click', toggleRightPanel);
   if (btnDockRight) btnDockRight.addEventListener('click', toggleRightPanel);
 
