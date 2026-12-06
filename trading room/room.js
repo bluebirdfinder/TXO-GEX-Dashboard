@@ -1163,12 +1163,14 @@ function localBarsFor(symbol, tf, max) {
   if (!Array.isArray(arr) || arr.length < 2) return null;
   return arr.slice(-(max || 2500)).map(c => ({ time: c.time, open: c.open, high: c.high, low: c.low, close: c.close, volume: c.volume || 0 }));
 }
+let _workerFailWhy = '';   // 最近一次指標服務失敗原因：'origin'（來源不被允許）／'down'（連不上）／'http:狀態碼'
+function _noteWorkerFail(status) { _workerFailWhy = (status === 403) ? 'origin' : (status ? 'http:' + status : 'down'); }
 async function workerPost(body) {
   try {
     const resp = await fetch(ADX_MTF_API, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
-    if (!resp.ok) return null;
+    if (!resp.ok) { _noteWorkerFail(resp.status); return null; }
     return await resp.json();
-  } catch (e) { return null; }
+  } catch (e) { _noteWorkerFail(0); return null; }
 }
 async function fetchChartBundle(symbol, tf) {
   const q = new URLSearchParams({
@@ -1188,12 +1190,13 @@ async function fetchChartBundle(symbol, tf) {
         if (valid(posted)) return posted;
       }
       const resp = await fetch(`${ADX_MTF_API}?${q.toString()}`);
-      if (!resp.ok) throw new Error('HTTP ' + resp.status);
+      if (!resp.ok) { _noteWorkerFail(resp.status); throw new Error('HTTP ' + resp.status); }
       const b = await resp.json();
       // 舊版 Worker 不認得 indicator=chart，會當成 ADX 回 200；用欄位確認拿到的真的是運算結果
       if (!valid(b)) throw new Error('Worker 尚未更新（沒有 chart 端點）');
       return b;
     } catch (e) {
+      if (!_workerFailWhy) _noteWorkerFail(0);
       console.warn('⚠️ 主圖指標 Worker fetch failed:', e);
       delete _chartBundleCache[key];   // 失敗不快取，下次重試
       return null;
@@ -1357,7 +1360,9 @@ function renderChartData() {
     fetchChartBundle(_bSym, _bTf).then(b => {
       if ((currentActiveSymbol?.symbol || 'TXF') !== _bSym || currentTf !== _bTf) return;   // 使用者已切換商品／週期
       if (!b) {
-        setChartBundleNotice('⚪ 指標線（均線彩帶／ADX／VWAP／VRVP…）需由 Worker 計算，目前取不到');
+        const why = _workerFailWhy === 'origin' ? '這個網址沒有被指標服務允許（請改用官方網頁，或由本機 8001 入口開啟）'
+          : (_workerFailWhy.startsWith('http:') ? '指標服務回應異常（' + _workerFailWhy.slice(5) + '）' : '連不上指標服務（網路或服務暫停）');
+        setChartBundleNotice('⚪ 指標線（均線彩帶／ADX／VWAP／VRVP…）取不到：' + why);
         return;
       }
       setChartBundleNotice('');

@@ -2184,3 +2184,26 @@ body.right-collapsed .dock-right { display: flex !important; }
 @media (max-width: 768px) {
   #live-bar-notice { font-size: 0.58rem; max-width: 72%; bottom: 34px; line-height: 1.3; }
 }
+
+/* 2026-12-07 中等寬度（約 769～1280px：小筆電、平板、瀏覽器放大）頂部列擠不下，右側導覽被擠出畫面。
+   做法：商品分頁區可橫向捲動並讓出空間、搜尋框縮窄、面板開關只留圖示、手機抽屜按鈕交給底部列。 */
+@media (min-width: 769px) and (max-width: 1280px) {
+  .header-left { flex: 1 1 auto; min-width: 0; }
+  .header-left .contract-tabs { flex: 1 1 0; min-width: 0; overflow-x: auto; scrollbar-width: thin; }
+  .header-left .contract-tab { flex-shrink: 0; white-space: nowrap; }
+  .symbol-search-container { flex: 0 0 150px; min-width: 0; }
+  .symbol-search-box .search-badge { display: none; }
+  .btn-panel-toggle .btn-label { display: none; }
+  .header-right { flex-shrink: 0; margin-left: 6px; gap: 6px; }
+  .header-right .btn-nav-switch { padding: 4px 8px; font-size: 0.72rem; white-space: nowrap; }
+  .btn-screener-trigger { padding: 5px 8px; }
+}
+@media (min-width: 769px) and (max-width: 1024px) {
+  .header-right .mobile-drawer-triggers { display: none; }   /* 底部固定列已有行情／軍師抽屜 */
+}
+@media (min-width: 769px) and (max-width: 1100px) {
+  .room-logo > span, .room-logo .badge-version { display: none; }   /* 只留頭像，把空間讓給商品分頁 */
+  .btn-screener-trigger .screener-text { display: none; }
+  .header-left .contract-tabs { min-width: 150px; }
+  .symbol-search-container { flex-basis: 130px; }
+}
