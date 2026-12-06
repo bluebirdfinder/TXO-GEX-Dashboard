@@ -1442,6 +1442,7 @@ def calculate_true_gex_profile(spot_price, option_chain, days_wed, days_fri, day
 
     # Zero Gamma Level
     zero_gamma_level = round(spot_price - 150.0, 1)
+    zero_gamma_is_estimate = True   # 2026-12-07：找不到轉折時上面是「現價−150」退算值，不是真轉折；前端看到此旗標不得當真實 Zero Gamma
     for i in range(len(total_gex) - 1):
         g1 = total_gex[i]['net_gex']
         g2 = total_gex[i+1]['net_gex']
@@ -1449,10 +1450,12 @@ def calculate_true_gex_profile(spot_price, option_chain, days_wed, days_fri, day
             k1 = total_gex[i]['strike']
             k2 = total_gex[i+1]['strike']
             zero_gamma_level = round(k1 + (0 - g1) * (k2 - k1) / (g2 - g1), 1)
+            zero_gamma_is_estimate = False
             break
 
     # GEX+ Flip Level
     gex_plus_flip = round(spot_price - 100.0, 1)
+    gex_plus_flip_is_estimate = True   # 同上：找不到翻轉點時的「現價−100」退算值
     for i in range(len(total_gex) - 1):
         gp1 = total_gex[i]['gex_plus']
         gp2 = total_gex[i+1]['gex_plus']
@@ -1460,6 +1463,7 @@ def calculate_true_gex_profile(spot_price, option_chain, days_wed, days_fri, day
             k1 = total_gex[i]['strike']
             k2 = total_gex[i+1]['strike']
             gex_plus_flip = round(k1 + (0 - gp1) * (k2 - k1) / (gp2 - gp1), 1)
+            gex_plus_flip_is_estimate = False
             break
 
     total_gex_plus_sum = total_gex_sum + (1.0 * total_vex_sum)
@@ -1474,7 +1478,9 @@ def calculate_true_gex_profile(spot_price, option_chain, days_wed, days_fri, day
         "friday_gex": friday_gex,
         "monthly_gex": monthly_gex,
         "zero_gamma_level": zero_gamma_level,
+        "zero_gamma_is_estimate": zero_gamma_is_estimate,
         "gex_plus_flip": gex_plus_flip,
+        "gex_plus_flip_is_estimate": gex_plus_flip_is_estimate,
         "gamma_flip_standard": gamma_flip_standard,
         "total_vex": round(total_vex_sum, 2),
         "total_gex_val": round(total_gex_sum, 2),
@@ -5027,7 +5033,9 @@ def generate_gex_payload():
         "night_vs_day_close": (round(night_txf_price - day_txf_price, 1) if (night_txf_price and day_txf_price) else None),   # 夜盤期貨 − 日盤期貨收盤（不是基差：基差是同一時段期貨 − 現貨）
         "txf_price": txf_price,
         "zero_gamma_level": gex_profile['zero_gamma_level'],
+        "zero_gamma_is_estimate": bool(gex_profile.get('zero_gamma_is_estimate')),
         "gex_plus_flip": gex_profile['gex_plus_flip'],
+        "gex_plus_flip_is_estimate": bool(gex_profile.get('gex_plus_flip_is_estimate')),
         "gamma_flip_standard": gex_profile.get('gamma_flip_standard'),
         "gamma_flip_standard_close": gamma_flip_standard_close,
         "gamma_flip_standard_close_date": gamma_flip_standard_close_date,

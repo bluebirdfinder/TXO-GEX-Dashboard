@@ -2310,6 +2310,8 @@ function drawGexHorizontalRays(candles) {
   // "VEX Early (45558.700000000004)".
   const vex = Math.round(((gexData.zero_gamma_level || ROOM_CHART_DEFAULTS.zero_gamma_level) - 0.1) * 10) / 10;
   const zg = gexData.zero_gamma_level || ROOM_CHART_DEFAULTS.zero_gamma_level;
+  // 2026-12-07：引擎找不到 Zero Gamma 轉折時給的是「現價−150」退算值（zero_gamma_is_estimate），不畫線也不貼標籤，避免把假數字當防線
+  const zgEst = !!gexData.zero_gamma_is_estimate;
   const pw = gexData.put_wall_strike || ROOM_CHART_DEFAULTS.put_wall_strike;
   const mp = gexData.max_pain_strike || ROOM_CHART_DEFAULTS.max_pain_strike;
 
@@ -2323,7 +2325,7 @@ function drawGexHorizontalRays(candles) {
   });
 
   // 2. VEX Early Flip (VEX 早鳥轉折線) - 亮橘虛線 1.5px
-  priceLines.vex = candleSeries.createPriceLine({
+  if (!zgEst) priceLines.vex = candleSeries.createPriceLine({
     price: vex,
     color: '#FFA726',
     lineWidth: 1.5,
@@ -2332,7 +2334,7 @@ function drawGexHorizontalRays(candles) {
   });
 
   // 3. Zero Gamma (基準多空變盤點) - 亮黃實線 2px
-  priceLines.zg = candleSeries.createPriceLine({
+  if (!zgEst) priceLines.zg = candleSeries.createPriceLine({
     price: zg,
     color: '#FFEB3B',
     lineWidth: 2,
@@ -2365,12 +2367,12 @@ function drawGexHorizontalRays(candles) {
   gexLabelDefs = [
     { price: mp, color: '#42A5F5', text: `Max Pain: ${mp}` },
     { price: cw, color: '#FF76AC', text: `Call Wall: ${cw}` },
-    zgVexClose
-      ? { price: zg, color: '#FFEB3B', text: `⚡ ZG / 🟠 VEX: ${zg}` }
-      : { price: zg, color: '#FFEB3B', text: `⚡ ZG: ${zg}` },
     { price: pw, color: '#26A69A', text: `Put Wall: ${pw}` }
   ];
-  if (!zgVexClose) gexLabelDefs.push({ price: vex, color: '#FFA726', text: `🟠 VEX: ${vex}` });
+  if (!zgEst) gexLabelDefs.push(zgVexClose
+    ? { price: zg, color: '#FFEB3B', text: `⚡ ZG / 🟠 VEX: ${zg}` }
+    : { price: zg, color: '#FFEB3B', text: `⚡ ZG: ${zg}` });
+  if (!zgEst && !zgVexClose) gexLabelDefs.push({ price: vex, color: '#FFA726', text: `🟠 VEX: ${vex}` });
   renderGexLabels();
 
   // 6. TV 級即時穿透偵測與標籤 (On-Chart Touch Visual Signals)
@@ -3211,7 +3213,7 @@ function gexAdviceInputs() {
   const num = v => (typeof v === 'number' && isFinite(v) && v > 0) ? v : null;
   const vi = g.vix_info || {};
   const o = {
-    txf: liveTxfPrice() ?? num(g.txf_price), zg: num(g.zero_gamma_level), cw: num(g.call_wall_strike),
+    txf: liveTxfPrice() ?? num(g.txf_price), zg: g.zero_gamma_is_estimate ? null : num(g.zero_gamma_level), cw: num(g.call_wall_strike),
     pw: num(g.put_wall_strike), mp: num(g.max_pain_strike),
     vvix: num(vi.us_vvix) ?? num(vi.vvix), vix: num(vi.taifex_vix)
   };
@@ -3734,9 +3736,7 @@ function appendAdvisorMessage(type, contentHtml) {
   feed.scrollTop = feed.scrollHeight;
 }
 
-function escapeHtml(str) {
-  return str.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
-}
+// （escapeHtml 只在上方定義一次：2026-12-07 刪掉這裡較弱、少跳脫引號的重複版本——它因函式提升會蓋掉完整版，屬性值內的引號沒被跳脫）
 
 /**
  * GEX 關鍵價名稱標籤：獨立 canvas，文字靠右對齊在 VRVP 最大延伸寬度的左邊，避免與籌碼分布重疊。
