@@ -14,7 +14,9 @@
 - **訊息**：指標取不到時分類顯示「來源不被允許／連不上／回應異常」。
 - **自查**：`TXO-Tailnet-Gate` 排程曾停止（Tailscale 位址沒人監聽），手動啟動後三個入口回 200，停止原因未明；煙霧測試 XSS 項因函式改名過期，改用 `formatAdvisorMarkdown`（實測輸出已跳脫）。
 - **排版收尾**：1025～1280px 兩側面板同時展開時圖表只剩約三分之一寬，預設先收合右側幕僚鳥（1200px 實測圖表 580→919px，按鈕可展開）；手機底部列新增 🏠 回宏觀儀表板（原本頂部導覽在畫面外點不到，375px 實測不橫向溢出）。
-- **Zero Gamma 假數字（AGENTS 紅線 6）**：引擎找不到轉折時退回「現價−150」（GEX+ 翻轉點是「現價−100」）。數字本身不改（避免牽動下游格式與比較），改成輸出 `zero_gamma_is_estimate`／`gex_plus_flip_is_estimate` 旗標（`fetch_and_calc_vision.py`，新測試 `scripts/test_gex_zero_gamma_flag.py`）。戰情室看到旗標時：不畫 ZG／VEX 線與標籤、幕僚鳥拒絕診斷（`room.js`，瀏覽器實測）。旗標在下一次引擎執行（排程）才進資料檔，舊資料沒旗標時行為與以前相同。**宏觀主頁 `app.js` 還沒讀這個旗標，仍會畫退算值**。未升版號。
+- **Zero Gamma 假數字（AGENTS 紅線 6）**：引擎找不到轉折時退回「現價−150」（GEX+ 翻轉點是「現價−100」）。數字本身不改（避免牽動下游格式與比較），改成輸出 `zero_gamma_is_estimate`／`gex_plus_flip_is_estimate` 旗標（`fetch_and_calc_vision.py`，新測試 `scripts/test_gex_zero_gamma_flag.py`）。戰情室看到旗標時：不畫 ZG／VEX 線與標籤、幕僚鳥拒絕診斷（`room.js`，瀏覽器實測）。旗標在下一次引擎執行（排程）才進資料檔，舊資料沒旗標時行為與以前相同。未升版號。
+- **宏觀主頁 `app.js` 也讀估算旗標**：夜盤／日盤 Zero Gamma 統計格、日夜盤校正橫幅、歷史表格列（Zero Gamma 與 GEX+）、GEX 主圖的 Zero Gamma 線與標註、AI 摘要預設文字、日夜盤摘要、微結構快訊（正／負 Gamma 徽章與距離）都改成顯示「—／找不到轉折／無法判斷」；盤中即時重算也不再把估算值隨價格平移。原因：退算值是「現價−150」，永遠低於現價，會一律誤判成「正 Gamma 護盤區」。
+- **引擎文字層**：`fetch_and_calc_vision.py` 的 regime_label／理由／距離／結算展望／摘要條列在估算時改成「Gamma 區域無法判斷」並改指向 Call／Put Wall 與 Max Pain；場次快照（`t0_day`／`t0_night`／`session_shift.day_zero_gamma_is_estimate`）也帶旗標。驗證：在隔離工作區完整跑過引擎（真實資料，旗標 False）；再暫時強制成估算情境重跑，確認文字與旗標正確後已還原（工作區資料檔已丟棄）。瀏覽器以假旗標實測主頁各處，真值情境不變。
 - **重複的 `escapeHtml`**：`room.js` 有兩個，後者（因函式提升生效）沒跳脫引號，而 `data-text="${escapeHtml(...)}"` 在屬性裡有注入風險；已刪弱版。
 
 ---

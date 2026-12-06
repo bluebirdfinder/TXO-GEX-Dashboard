@@ -654,16 +654,19 @@ function renderDashboard() {
   // 2. Zero Gamma (日盤 vs 夜盤)
   const zgDay = shift.day_zero_gamma || CHART_DEFAULTS.zero_gamma_level;
   const zgNight = gexData.zero_gamma_level || zgDay;
+  // 2026-12-07：引擎找不到 Zero Gamma 轉折時給的是「現價−150」退算值（zero_gamma_is_estimate），不當真實數字顯示
+  const zgNightEst = !!gexData.zero_gamma_is_estimate;
+  const zgDayEst = !!shift.day_zero_gamma_is_estimate;
   const zgShift = zgNight - zgDay;
 
   const elZgDay = document.getElementById('stat-zg-day');
-  if (elZgDay) elZgDay.innerText = zgDay.toLocaleString();
+  if (elZgDay) elZgDay.innerText = zgDayEst ? '—（無轉折）' : zgDay.toLocaleString();
   const elZgNight = document.getElementById('stat-zg-night');
-  if (elZgNight) elZgNight.innerText = zgNight.toLocaleString();
+  if (elZgNight) elZgNight.innerText = zgNightEst ? '—（無轉折）' : zgNight.toLocaleString();
   const elZgShift = document.getElementById('stat-zg-shift');
   if (elZgShift) {
     const zgSign = zgShift >= 0 ? '+' : '';
-    elZgShift.innerText = `(${zgSign}${zgShift.toFixed(1)} 點)`;
+    elZgShift.innerText = (zgNightEst || zgDayEst) ? '' : `(${zgSign}${zgShift.toFixed(1)} 點)`;
   }
 
   // 標準 Gamma Flip（價格軸）並排顯示；VEX 早鳥線與 Zero Gamma 幾乎重疊時註明
@@ -933,7 +936,7 @@ function renderDashboard() {
   if (bannerEl) {
     const shiftVal = shift.txf_shift !== undefined ? shift.txf_shift : (txf - dayTxf);
     const signStr = shiftVal >= 0 ? '+' : '';
-    bannerEl.innerHTML = `📌 <strong>日夜盤動態校正</strong>：夜盤台指期結算收於 <code>${txf.toLocaleString()}</code> (${signStr}${shiftVal} 點)。Zero Gamma 轉折防守價為 <code>${zgNight.toLocaleString()}</code>。`;
+    bannerEl.innerHTML = `📌 <strong>日夜盤動態校正</strong>：夜盤台指期結算收於 <code>${txf.toLocaleString()}</code> (${signStr}${shiftVal} 點)。${zgNightEst ? '目前找不到 Zero Gamma 轉折點。' : `Zero Gamma 轉折防守價為 <code>${zgNight.toLocaleString()}</code>。`}`;
   }
 
   // Microstructure Express Summary Content
@@ -1050,17 +1053,19 @@ function populateKeyMetrics5Day() {
     const vixSub = `<div style="font-size: 0.70rem; color: var(--text-muted); margin-top: 1px;">^VIX ${uv ? uv.toFixed(2) : '-'}</div>`;
 
     // 4. Zero Gamma Level
-    const zgMain = (s.zero_gamma_level || 0).toLocaleString(undefined, {minimumFractionDigits: 1, maximumFractionDigits: 1});
+    const zgEst = !!s.zero_gamma_is_estimate;   // 引擎找不到轉折時的退算值：不顯示數字
+    const zgMain = zgEst ? '—' : (s.zero_gamma_level || 0).toLocaleString(undefined, {minimumFractionDigits: 1, maximumFractionDigits: 1});
     let zgSub = '';
-    if (prevSession && prevSession.zero_gamma_level !== undefined) {
+    if (!zgEst && prevSession && prevSession.zero_gamma_level !== undefined && !prevSession.zero_gamma_is_estimate) {
       zgSub = formatSubDelta(s.zero_gamma_level - prevSession.zero_gamma_level, false, 1);
     }
 
     // 4.5. GEX+ Flip Level (早鳥轉折)
     const gpVal = s.gex_plus_flip !== undefined ? s.gex_plus_flip : (gexData ? (gexData.gex_plus_flip || (s.zero_gamma_level ? s.zero_gamma_level + 200 : CHART_DEFAULTS.gex_plus_flip)) : CHART_DEFAULTS.gex_plus_flip);
-    const gpMain = (gpVal || 0).toLocaleString(undefined, {minimumFractionDigits: 1, maximumFractionDigits: 1});
+    const gpEst = !!s.gex_plus_flip_is_estimate;
+    const gpMain = gpEst ? '—' : (gpVal || 0).toLocaleString(undefined, {minimumFractionDigits: 1, maximumFractionDigits: 1});
     let gpSub = '';
-    if (prevSession) {
+    if (!gpEst && prevSession && !prevSession.gex_plus_flip_is_estimate) {
       const prevGp = prevSession.gex_plus_flip !== undefined ? prevSession.gex_plus_flip : (prevSession.zero_gamma_level ? prevSession.zero_gamma_level + 200 : 45016.5);
       gpSub = formatSubDelta(gpVal - prevGp, false, 1);
     }
@@ -1428,7 +1433,8 @@ function renderGEXChart() {
   const strikes = dataset.map(d => d.strike);
 
   const spot = activeSession ? (activeSession.spot_price || gexData.spot_price) : (gexData.spot_price || CHART_DEFAULTS.spot_price);
-  const zeroGamma = activeSession ? (activeSession.zero_gamma_level || gexData.zero_gamma_level) : (gexData.zero_gamma_level || CHART_DEFAULTS.zero_gamma_level);
+  const _zgSrcEst = (activeSession && activeSession.zero_gamma_level) ? !!activeSession.zero_gamma_is_estimate : !!gexData.zero_gamma_is_estimate;
+  const zeroGamma = _zgSrcEst ? null : (activeSession ? (activeSession.zero_gamma_level || gexData.zero_gamma_level) : (gexData.zero_gamma_level || CHART_DEFAULTS.zero_gamma_level));   // 估算值不畫線（下方畫線都有 zeroGamma && 判斷）
   const callWall = activeSession ? (activeSession.call_wall_strike || gexData.call_wall_strike) : (gexData.call_wall_strike || CHART_DEFAULTS.call_wall_strike);
   const putWall = activeSession ? (activeSession.put_wall_strike || gexData.put_wall_strike) : (gexData.put_wall_strike || CHART_DEFAULTS.put_wall_strike);
 
@@ -2021,13 +2027,14 @@ function populateInstitutionalMatrix() {
     const pwP = gexData.put_wall_strike || CHART_DEFAULTS.put_wall_strike;
     const zgP = gexData.zero_gamma_level || CHART_DEFAULTS.zero_gamma_level;
     const pcP = gexData.pc_ratio || CHART_DEFAULTS.pc_ratio;
-    const regStr = spotP >= zgP ? '正 Gamma 波動度抑制區' : '負 Gamma 避險助跌警示區';
+    const zgPEst = !!gexData.zero_gamma_is_estimate;
+    const regStr = zgPEst ? '' : (spotP >= zgP ? '正 Gamma 波動度抑制區' : '負 Gamma 避險助跌警示區');
 
     const defaultFSum = `📈 <strong>期貨籌碼動向 (Futures Audit)</strong>：外資台指期未平倉空單 <code>-85,380 口</code>（單日回補 <code>+1,705 口</code>，約合 <code>+15.6 億 TWD</code> 契約金額），空頭避險賣壓呈現階段性收斂。`;
     const defaultCSum = `💰 <strong>現貨買賣超動向 (Cash Market Audit)</strong>：三大法人現貨合計買賣超 <code>-39.24 億 TWD</code>！其中外資 <code>+0.00 億</code>、投信 <code>-39.84 億</code>、自營商 <code>+0.60 億</code>。`;
     const defaultOSum = `🎯 <strong>選擇權莊家結構 (Options Matrix)</strong>：外資 Call 買權 <code>-2.15 億</code> (-2,744口) 與 Put 賣權 <code>+0.35 億</code> (+946口)。全場 <strong>Call Wall 天花板</strong> 鎖在 <code>${cwP.toLocaleString()} 點</code>，<strong>Put Wall 地板</strong> 固守於 <code>${pwP.toLocaleString()} 點</code>。`;
     const defaultSSum = `📊 <strong>籌碼體質與散戶比率 (Sentiment Audit)</strong>：小台散戶多空比為 <code>+19.97%</code> (淨多單 7,116口)，微台散戶多空比降至 <code>+9.63%</code> (淨多單 7,481口)。全市場 P/C Ratio 站在 <code>${pcP.toFixed(1)}%</code> (🔴 偏多看撐)，莊家下檔支撐鐵板紮實。`;
-    const defaultTSum = `🔮 <strong>結算展望與操作指南 (Trading Guide)</strong>：現價 (<code>${spotP.toLocaleString()}</code>) 處於 Zero Gamma (<code>${zgP.toLocaleString()} 點</code>) 上方之「${regStr}」。若指數守穩 <code>${pwP.toLocaleString()} 點</code> Put Wall，做市商對沖買盤護盤持續，拉回尋求支撐；衝高接近 <code>${cwP.toLocaleString()} 點</code> Call Wall 壓力區宜逢高分批停利。`;
+    const defaultTSum = `🔮 <strong>結算展望與操作指南 (Trading Guide)</strong>：現價 (<code>${spotP.toLocaleString()}</code>) ${zgPEst ? '目前找不到 Zero Gamma 轉折點，不判斷 Gamma 區域' : `處於 Zero Gamma (<code>${zgP.toLocaleString()} 點</code>) 上方之「${regStr}」`}。若指數守穩 <code>${pwP.toLocaleString()} 點</code> Put Wall，做市商對沖買盤護盤持續，拉回尋求支撐；衝高接近 <code>${cwP.toLocaleString()} 點</code> Call Wall 壓力區宜逢高分批停利。`;
 
     const fSum = highlightDigestText(digest.futures_summary || defaultFSum);
     const cSum = highlightDigestText(digest.cash_summary || defaultCSum);
@@ -2195,13 +2202,14 @@ function populateAiQuantDigest() {
     : (sessions.length > 0 ? sessions[sessions.length - 1] : gexData);
 
   const curPrice = activeSess.txf_price || activeSess.spot_price || gexData.night_txf_price || gexData.spot_price || 0;
-  const curZg = activeSess.zero_gamma_level || gexData.zero_gamma_level || 0;
+  const _curZgEst = activeSess.zero_gamma_level ? !!activeSess.zero_gamma_is_estimate : !!gexData.zero_gamma_is_estimate;
+  const curZg = _curZgEst ? 0 : (activeSess.zero_gamma_level || gexData.zero_gamma_level || 0);   // 估算值視為沒有（下方 curZg > 0 判斷會略過）
   const curCw = activeSess.call_wall_strike || gexData.call_wall_strike || 0;
   const curPw = activeSess.put_wall_strike || gexData.put_wall_strike || 0;
   const curMp = activeSess.max_pain_strike || gexData.max_pain_strike || 0;
 
-  const gexRegime = (curPrice >= curZg) ? "正 GEX 護盤區" : "負 GEX 追殺賣盤區";
-  const gexColor = (curPrice >= curZg) ? "var(--call-color)" : "var(--put-color)";
+  const gexRegime = curZg <= 0 ? "GEX 區域無法判斷（找不到 Zero Gamma 轉折）" : ((curPrice >= curZg) ? "正 GEX 護盤區" : "負 GEX 追殺賣盤區");
+  const gexColor = curZg <= 0 ? "var(--text-muted)" : ((curPrice >= curZg) ? "var(--call-color)" : "var(--put-color)");
 
   let wallDefenseText = '';
   let wallOutlookText = '';
@@ -3170,14 +3178,16 @@ function handleLiveTick(data) {
         const liveGp = Math.round((baseGp + priceDelta * 0.62) * 10) / 10;
         
         gexData.spot_price = data.price;
-        gexData.zero_gamma_level = liveZg;
-        gexData.gex_plus_flip = liveGp;
+        // 2026-12-07：引擎找不到轉折時的退算值（*_is_estimate）不隨價格平移、不顯示
+        const liveZgEst = !!gexData.zero_gamma_is_estimate;
+        if (!liveZgEst) gexData.zero_gamma_level = liveZg;
+        if (!gexData.gex_plus_flip_is_estimate) gexData.gex_plus_flip = liveGp;
         
         const elZgNight = document.getElementById('stat-zg-night');
-        if (elZgNight) elZgNight.innerText = liveZg.toLocaleString(undefined, {minimumFractionDigits: 1, maximumFractionDigits: 1});
+        if (elZgNight && !liveZgEst) elZgNight.innerText = liveZg.toLocaleString(undefined, {minimumFractionDigits: 1, maximumFractionDigits: 1});
         
         const elZgShift = document.getElementById('stat-zg-shift');
-        if (elZgShift) {
+        if (elZgShift && !liveZgEst) {
           const shiftVal = liveZg - dayZg;
           const sign = shiftVal >= 0 ? '+' : '';
           elZgShift.innerText = `(${sign}${shiftVal.toFixed(1)} 點)`;
@@ -3196,8 +3206,8 @@ function handleLiveTick(data) {
             if (data.is_futures !== false) {
               latestSess.txf_price = data.price;
             }
-            latestSess.zero_gamma_level = liveZg;
-            latestSess.gex_plus_flip = liveGp;
+            if (!latestSess.zero_gamma_is_estimate) latestSess.zero_gamma_level = liveZg;
+            if (!latestSess.gex_plus_flip_is_estimate) latestSess.gex_plus_flip = liveGp;
           }
         }
 
@@ -3260,9 +3270,16 @@ function updateMicrostructureExpress(livePrice = null) {
 
   const isPosGamma = currentP >= zg;
   const flipDist = (Math.abs(currentP - zg)).toFixed(1);
+  // 引擎找不到 Zero Gamma 轉折時 zg 是「現價−150」退算值（永遠低於現價 → 會誤判成正 Gamma），改成不判斷
+  const zgEstMicro = (activeSession && activeSession.zero_gamma_level !== undefined) ? !!activeSession.zero_gamma_is_estimate : !!gexData.zero_gamma_is_estimate;
 
   if (badgeEl) {
-    if (isPosGamma) {
+    if (zgEstMicro) {
+      badgeEl.innerText = '⚪ Gamma 區域無法判斷';
+      badgeEl.style.background = 'rgba(139, 149, 165, 0.15)';
+      badgeEl.style.color = 'var(--text-muted)';
+      badgeEl.style.border = '1px solid rgba(139, 149, 165, 0.3)';
+    } else if (isPosGamma) {
       badgeEl.innerText = '🔴 正 Gamma 區 (護盤中)';
       badgeEl.style.background = 'rgba(255, 82, 82, 0.15)';
       badgeEl.style.color = 'var(--call-color)';
@@ -3276,14 +3293,18 @@ function updateMicrostructureExpress(livePrice = null) {
   }
 
   let regimeHtml = '';
-  if (isPosGamma) {
+  if (zgEstMicro) {
+    regimeHtml = '⚪ <strong>Gamma 區域無法判斷</strong> — 目前選擇權結構找不到 Zero Gamma 轉折點，請改看 Call Wall、Put Wall 與 Max Pain。';
+  } else if (isPosGamma) {
     regimeHtml = `🔴 <strong>正 Gamma 波動度抑制區 (平穩護盤)</strong> — <span style="color: var(--call-color); font-weight: 600;">🛡️ 標的物價格 (${currentP.toLocaleString()}) 高於 Zero Gamma 轉折點 (${zg.toLocaleString()})</span>，做市商採逆風低買高賣對沖，盤勢傾向區域震盪與回測看撐。`;
   } else {
     regimeHtml = `🟢 <strong>負 Gamma 波動度放大區 (避險引爆)</strong> — <span style="color: var(--put-color); font-weight: 700;">⚠️ 警告！標的物價格 (${currentP.toLocaleString()}) 已跌破 Zero Gamma 轉折點 (${zg.toLocaleString()})</span>，做市商順風追跌殺跌，盤中波動度恐劇烈飆升！`;
   }
 
   let proximityHtml = '';
-  if (flipDist < 100) {
+  if (zgEstMicro) {
+    proximityHtml = '📏 <strong>轉折距離位移</strong>：目前找不到 Gamma 轉折點，不計算距離。';
+  } else if (flipDist < 100) {
     proximityHtml = `⚡ <strong>轉折臨界告急</strong>：價格距離 Gamma 轉折點 (<span style="color: var(--primary-accent); font-weight:700;">${zg.toLocaleString()} 點</span>) 僅 <span style="color: var(--gold-accent); font-weight:700;">${flipDist} 點</span>，處於變盤臨界邊緣。`;
   } else {
     proximityHtml = `📏 <strong>轉折距離位移</strong>：價格距 Gamma 轉折點 (<span style="color: var(--primary-accent); font-weight:700;">${zg.toLocaleString()} 點</span>) 相差 <span style="color: var(--gold-accent); font-weight:700;">${flipDist} 點</span>。`;

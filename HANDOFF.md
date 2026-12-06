@@ -27,7 +27,7 @@
 | 退回方式 | `git revert` 對應 commit；`static_front.py.bak_20261207` 覆蓋回去後殺 pythonw 讓排程重啟 |
 | 排版收尾（1025～1280px 預設收合右側幕僚鳥；手機底部列加 🏠 回宏觀儀表板） | 已做並在 1200px、375px 實測；見 HISTORY 12/07 |
 | `escapeHtml` 重複、Zero Gamma 估算旗標 | 已做（見 HISTORY 12/07）；引擎旗標要等排程下一次執行才進資料檔 |
-| 剩餘候選 | ① 宏觀主頁 `app.js` 讀 `zero_gamma_is_estimate`（現在仍畫「現價−150」）② 手機沒有「交易室」入口（`127.0.0.1:8770` 只有本機開得起來，Tailnet-Gate 沒轉發 8770，要動使用者私有 Gate）③ 引擎下一輪跑完後確認 `data/gex_data.json` 有 `zero_gamma_is_estimate` 欄位 |
+| 剩餘候選 | ① 手機沒有「交易室」入口（`127.0.0.1:8770` 只有本機開得起來，Tailnet-Gate 沒轉發 8770，要動使用者私有 Gate）② 引擎下一輪排程跑完後，確認線上 `data/gex_data.json` 有 `zero_gamma_is_estimate`／`gex_plus_flip_is_estimate` 欄位，且主頁、戰情室行為正常（本機完整跑過一次，旗標為 False）③ 引擎文字層以外的輸出（Telegram 推播、社群圖卡 `social_card_*`）是否引用 Zero Gamma 數字，尚未逐一檢查 |
 | **待使用者確認：背景工作之後放 Dell 還是 Mac** | 目前（12/07）TXO 的 8000 報價、8001 前台、Tailnet-Gate、Desk 等排程**全在 Dell（主機名 Alex_Dell）**。依 `docs/MIGRATION_ALL_PLAN_20261109.md`：Lumi 的 TV／KBar／Option-Archiver 已搬 Mac，TXO 富邦服務計畫搬但**未確認是否已切換**；群益留 Dell。若搬 Mac：Tailscale 位址會變、`static_front.py`／`/ind/` 轉發與 Tailnet-Gate 要在 Mac 重做一份，且同一時間只能一台跑同一排程 |
 
 ## 1. 系統地圖（長期有效）

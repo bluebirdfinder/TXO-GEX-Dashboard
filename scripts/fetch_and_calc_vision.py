@@ -3371,6 +3371,7 @@ def generate_gex_payload():
     if not _gex_chain_ok:
         day_profile = dict(gex_profile)  # 沒有未平倉就無從分日夜：位移量歸零，不用全 0 剖面
     day_zero_gamma = day_profile['zero_gamma_level']
+    day_zero_gamma_is_estimate = bool(day_profile.get('zero_gamma_is_estimate'))
     day_call_wall = day_profile['call_wall_strike']
     day_put_wall = day_profile['put_wall_strike']
     day_max_pain = day_profile['max_pain_strike']
@@ -3395,6 +3396,7 @@ def generate_gex_payload():
         "day_call_wall": day_call_wall,
         "day_put_wall": day_put_wall,
         "day_zero_gamma": day_zero_gamma,
+        "day_zero_gamma_is_estimate": day_zero_gamma_is_estimate,
         "day_max_pain": day_max_pain,
         "day_gex_plus_flip": day_gex_plus_flip,
         "day_total_vex": day_total_vex
@@ -3449,10 +3451,17 @@ def generate_gex_payload():
         pw = gex_profile['put_wall_strike']
         mp = gex_profile['max_pain_strike']
 
+    # 2026-12-07：找不到 Zero Gamma 轉折時 zg 是「現價−150」退算值（永遠低於現價 → 會誤判成正 Gamma），不可用來判斷區域或距離
+    zg_est = day_zero_gamma_is_estimate if session_phase in ("DAY_LIVE", "DAY_SETTLED") else bool(gex_profile.get('zero_gamma_is_estimate'))
+    zg_pt = "無（找不到轉折點）" if zg_est else f"{zg:,} 點"
     is_pos_gamma = active_price >= zg
     flip_dist = round(abs(active_price - zg), 1)
 
-    if is_pos_gamma:
+    if zg_est:
+        regime_label = "⚪ Gamma 區域無法判斷（找不到 Zero Gamma 轉折點）"
+        regime_desc = "<span style=\"color: var(--text-muted); font-weight: 600;\">⚪ 目前選擇權結構找不到 Zero Gamma 轉折點，不判斷正／負 Gamma 區域。</span>請改看 Call Wall、Put Wall 與 Max Pain。"
+        theme_color = "neutral"
+    elif is_pos_gamma:
         regime_label = "🔴 正 Gamma 波動度抑制區 (平穩護盤)"
         regime_desc = f"<span style=\"color: var(--call-color); font-weight: 600;\">🛡️ 標的物價格 ({active_price:,.1f}) 高於 Zero Gamma 轉折點 ({zg:,.1f})</span>，做市商採逆風低買高賣對沖，盤勢傾向區域震盪與回測看撐。"
         theme_color = "bull"
@@ -3461,10 +3470,12 @@ def generate_gex_payload():
         regime_desc = f"<span style=\"color: var(--put-color); font-weight: 700;\">⚠️ 警告！標的物價格 ({active_price:,.1f}) 已跌破 Zero Gamma 轉折點 ({zg:,.1f})</span>，做市商順風追跌殺跌，盤中波動度恐劇烈飆升！"
         theme_color = "bear"
 
-    if flip_dist < 100:
-        proximity_text = f"⚡ <strong>轉折臨界告急</strong>：價格距離 Gamma 轉折點 (<span style=\"color: var(--primary-accent); font-weight:700;\">{zg:,.1f} 點</span>) 僅 <span style=\"color: var(--gold-accent); font-weight:700;\">{flip_dist} 點</span>，處於變盤臨界邊緣。"
+    if zg_est:
+        proximity_text = "📏 <strong>轉折距離位移</strong>：目前找不到 Gamma 轉折點，不計算距離。"
+    elif flip_dist < 100:
+        proximity_text = f"⚡ <strong>轉折臨界告急</strong>：價格距離 Gamma 轉折點 (<span style=\"color: var(--primary-accent); font-weight:700;\">{zg_pt}</span>) 僅 <span style=\"color: var(--gold-accent); font-weight:700;\">{flip_dist} 點</span>，處於變盤臨界邊緣。"
     else:
-        proximity_text = f"📏 <strong>轉折距離位移</strong>：價格距 Gamma 轉折點 (<span style=\"color: var(--primary-accent); font-weight:700;\">{zg:,.1f} 點</span>) 相差 <span style=\"color: var(--gold-accent); font-weight:700;\">{flip_dist} 點</span>。"
+        proximity_text = f"📏 <strong>轉折距離位移</strong>：價格距 Gamma 轉折點 (<span style=\"color: var(--primary-accent); font-weight:700;\">{zg_pt}</span>) 相差 <span style=\"color: var(--gold-accent); font-weight:700;\">{flip_dist} 點</span>。"
 
     if active_price >= cw:
         cw_desc = f"🚀 <strong>Call Wall 已突破</strong>：現價 (<span style=\"color: var(--call-color); font-weight:700;\">{active_price:,.1f}</span>) 已突破天花板 <span style=\"color: var(--gold-accent); font-weight:700;\">{cw:,} 點</span>，引爆伽瑪擠壓 (Gamma Squeeze) 強勢軋空！"
@@ -3841,7 +3852,13 @@ def generate_gex_payload():
         f"小台與微台散戶指標維繫避險運作。全市場 P/C Ratio 站在 <code>{gex_profile['pc_ratio']:.1f}%</code> ({pc_badge})，莊家下檔防守支撐力道尚存。"
     )
 
-    if active_price <= pw:
+    if zg_est:
+        settlement_outlook = (
+            f"🔮 <strong>結算展望與操作指南 (Trading Guide)</strong>："
+            f"現價 (<code>{active_price:,.1f}</code>)，目前找不到 Zero Gamma 轉折點，不判斷 Gamma 區域。"
+            f"請參考 <code>{pw:,} 點</code> Put Wall 支撐、<code>{cw:,} 點</code> Call Wall 壓力與 <code>{mp:,} 點</code> Max Pain；失守支撐時嚴禁盲目承接。"
+        )
+    elif active_price <= pw:
         settlement_outlook = (
             f"🔮 <strong>結算展望與操作指南 (Trading Guide)</strong>："
             f"最新行情 (<code>{active_price:,.1f}</code>) 已跌破 Zero Gamma (<code>{gex_profile['zero_gamma_level']:,} 點</code>) 與 Put Wall 支撐牆 (<code>{pw:,} 點</code>)。"
@@ -4284,6 +4301,8 @@ def generate_gex_payload():
         "full_name": day_full_name,
         "spot_price": spot_price, "two_price": otc_price, "txf_price": day_txf_price,
         "zero_gamma_level": day_zero_gamma, "gex_plus_flip": day_gex_plus_flip, "call_wall_strike": day_call_wall,
+        "zero_gamma_is_estimate": day_zero_gamma_is_estimate,
+        "gex_plus_flip_is_estimate": bool(day_profile.get('gex_plus_flip_is_estimate')),
         "put_wall_strike": day_put_wall, "max_pain_strike": day_max_pain, "shift_vs_prev": t0_day_shift,
         "pc_ratio": gex_profile['pc_ratio'],
         "margin_maint_market": margin_info["margin_maint_market"],
@@ -4303,6 +4322,8 @@ def generate_gex_payload():
         "full_name": night_full_name,
         "spot_price": active_night_spot, "two_price": otc_price, "txf_price": night_txf_price,
         "zero_gamma_level": gex_profile['zero_gamma_level'], "gex_plus_flip": gex_profile['gex_plus_flip'],
+        "zero_gamma_is_estimate": bool(gex_profile.get('zero_gamma_is_estimate')),
+        "gex_plus_flip_is_estimate": bool(gex_profile.get('gex_plus_flip_is_estimate')),
         "call_wall_strike": gex_profile['call_wall_strike'],
         "put_wall_strike": gex_profile['put_wall_strike'], "max_pain_strike": gex_profile['max_pain_strike'],
         "shift_vs_prev": txf_shift,
@@ -4420,20 +4441,20 @@ def generate_gex_payload():
     top_stk2_name = stock_futures[1]['name'] if len(stock_futures) > 1 else "群創"
     top_stk2_code = stock_futures[1]['code'] if len(stock_futures) > 1 else "3481"
 
-    gex_regime_name = "正 GEX 護盤區" if active_price >= zg else "負 GEX 追殺賣盤區"
-    gex_regime_color = "var(--call-color)" if active_price >= zg else "var(--put-color)"
+    gex_regime_name = "GEX 區域無法判斷（找不到 Zero Gamma 轉折）" if zg_est else ("正 GEX 護盤區" if active_price >= zg else "負 GEX 追殺賣盤區")
+    gex_regime_color = "var(--text-muted)" if zg_est else ("var(--call-color)" if active_price >= zg else "var(--put-color)")
 
     if active_price < pw:
         wall_defense_text = f"⚠️ 現價已跌破 <span style=\"color: var(--primary-accent); font-weight:700;\">{pw:,} 點 Put Wall 支撐牆</span>，防線失守恐向下回測逼近 Max Pain 大痛點 (<span style=\"color: #a855f7; font-weight:700;\">{mp:,} 點</span>) 防守，做市商負 Gamma 順風避險追殺加劇。"
-        wall_outlook_text = f"原波段防守鐵板 <span style=\"color: var(--primary-accent); font-weight:700;\">{pw:,} 點 Put Wall</span> 已失守；結算前夕宜嚴防磁吸尋求 <span style=\"color: #a855f7; font-weight:700;\">{mp:,} 點 Max Pain</span> 或反彈回測 Zero Gamma (<span style=\"color: var(--gold-accent); font-weight:700;\">{zg:,} 點</span>) 之劇烈波動。"
+        wall_outlook_text = f"原波段防守鐵板 <span style=\"color: var(--primary-accent); font-weight:700;\">{pw:,} 點 Put Wall</span> 已失守；結算前夕宜嚴防磁吸尋求 <span style=\"color: #a855f7; font-weight:700;\">{mp:,} 點 Max Pain</span> 或反彈回測 Zero Gamma (<span style=\"color: var(--gold-accent); font-weight:700;\">{zg_pt}</span>) 之劇烈波動。"
     else:
         wall_defense_text = f"若持續守穩 <span style=\"color: var(--primary-accent); font-weight:700;\">{pw:,} 點 Put Wall 支撐</span>，莊家對沖護盤力道將維繫常態盤整。"
-        wall_outlook_text = f"波段防守鐵板位於 <span style=\"color: var(--primary-accent); font-weight:700;\">{pw:,} 點</span> (Put Wall 避險防守柱)；結算前夕宜注意轉折點 <span style=\"color: var(--gold-accent); font-weight:700;\">{zg:,} 點</span> 之磁吸震盪點位。"
+        wall_outlook_text = f"波段防守鐵板位於 <span style=\"color: var(--primary-accent); font-weight:700;\">{pw:,} 點</span> (Put Wall 避險防守柱)；結算前夕宜注意轉折點 <span style=\"color: var(--gold-accent); font-weight:700;\">{zg_pt}</span> 之磁吸震盪點位。"
 
     ai_bullet_1 = (
         f"🎯 <strong>台指大盤 GEX 位階與動態判讀 (<span style=\"color: var(--gold-accent); font-weight:700;\">{active_price:,.2f} 點</span>)</strong>："
         f"台指現價 <span style=\"color: var(--gold-accent); font-weight:700;\">{active_price:,.2f} 點</span>，"
-        f"對照 Zero Gamma 轉折點 (<span style=\"color: var(--primary-accent); font-weight:700;\">{zg:,} 點</span>)，"
+        f"對照 Zero Gamma 轉折點 (<span style=\"color: var(--primary-accent); font-weight:700;\">{zg_pt}</span>)，"
         f"總 GEX 處於 <span style=\"color: {gex_regime_color}; font-weight:700;\">{gex_regime_name}</span>。{wall_defense_text}"
     )
 
