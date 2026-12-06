@@ -14,6 +14,20 @@
 6. 要合併分支、解衝突、同步 main、push 前檢查：先載入全域 skill `branch-hygiene`（先 `git merge-tree` 試合併、不在共用資料夾動 git 狀態），細節見 §2-00b。
 7. 使用者偏好：繁體中文、白話、進度用表格、回報完成百分比、要問用選項卡片（選項寫詳細）、每次結尾明講「有沒有需要使用者回答的事」。
 
+## 0.5 2026-12-07：手機入口修復與戰情室優化（使用者驗收中）
+
+| 項目 | 狀態 |
+|---|---|
+| 8000 報價服務卡死（監聽但不回應） | 已強制結束、排程拉起，`live_tick`=FUBON；**根因仍未查**（見 #16） |
+| 8001 前台新增 `/ind/` 轉發 Worker（私有檔 `C:\Users\mingi\txo-static\static_front.py`，備份 `.bak_20261207`） | 實測 200；只在 Tailnet 內使用，Worker 公式與來源限制沒動 |
+| `room.js` 非 github.io／localhost 時改走 `/ind/` | 已推 main（d7ba68c） |
+| 頂部列中等寬度修正、指標取不到時分類顯示原因 | 已推 main（fcb2af6） |
+| 煙霧測試 XSS 項改用 `formatAdvisorMarkdown` | 本次推送（c437dd9）；舊名 `formatGeminiMarkdown` 早已不存在，測試是過期的，不是程式有洞 |
+| `TXO-Tailnet-Gate` 曾停止（Tailscale 位址沒人監聽） | 已手動啟動、三個入口回 200；**停止原因未明**，若手機又打不開先看這個排程 |
+| 退回方式 | `git revert` 對應 commit；`static_front.py.bak_20261207` 覆蓋回去後殺 pythonw 讓排程重啟 |
+| 剩餘候選 | 1280px 以下預設收合右側幕僚鳥、手機版補「交易室／宏觀儀表板」入口、重複的 `escapeHtml`、紅線項（Zero Gamma 假數字，在資料引擎、要走發版流程） |
+| **待使用者確認：背景工作之後放 Dell 還是 Mac** | 目前（12/07）TXO 的 8000 報價、8001 前台、Tailnet-Gate、Desk 等排程**全在 Dell（主機名 Alex_Dell）**。依 `docs/MIGRATION_ALL_PLAN_20261109.md`：Lumi 的 TV／KBar／Option-Archiver 已搬 Mac，TXO 富邦服務計畫搬但**未確認是否已切換**；群益留 Dell。若搬 Mac：Tailscale 位址會變、`static_front.py`／`/ind/` 轉發與 Tailnet-Gate 要在 Mac 重做一份，且同一時間只能一台跑同一排程 |
+
 ## 1. 系統地圖（長期有效）
 
 | 零件 | 位置 | 備註 |
