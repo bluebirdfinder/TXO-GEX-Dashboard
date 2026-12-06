@@ -112,8 +112,8 @@ def run_profile(p, label, base, viewport, mobile):
 
     with section(f"{label}: XSS跳脫"):
         # XSS 跳脫
-        esc = page.evaluate("() => formatGeminiMarkdown('<img src=x onerror=alert(1)><script>1</script>')")
-        check(f"{label}: Gemini 回覆 HTML 已跳脫", "<img" not in esc and "<script" not in esc, esc[:80])
+        esc = page.evaluate("() => formatAdvisorMarkdown('<img src=x onerror=alert(1)><script>1</script>')")
+        check(f"{label}: 幕僚鳥回覆 HTML 已跳脫", "<img" not in esc and "<script" not in esc, esc[:80])
 
     with section(f"{label}: 軍師不使用假設數字"):
         a1 = page.evaluate("() => generateQuantAdvisorResponse('W2 47000 SP / 46900 BP', false)")
