@@ -1501,7 +1501,9 @@ function toggleSmcOverlay() {
   renderSmcOverlay();
 }
 
-const ADX_MTF_API = 'https://bluebird-indicators.bluebird-finder-tw.workers.dev/';
+// 2026-12-07：Worker 只放行 github.io／localhost 來源。從 Tailscale 等其他網址開戰情室時，改走本頁同網域的 /ind/（8001 前台代打 Worker）。
+const _WORKER_DIRECT = (location.hostname === 'bluebirdfinder.github.io' || location.hostname === 'localhost' || location.hostname === '127.0.0.1');
+const ADX_MTF_API = _WORKER_DIRECT ? 'https://bluebird-indicators.bluebird-finder-tw.workers.dev/' : '/ind/';
 
 // 2026-09-17: 左側「🦅 動能鳥指標 即時戰情」HUD 卡片（系統模式/監控標的/趨勢乖離/量能指標/
 // 波段動能/趨勢排列/綜合戰力）從建立以來就是純靜態文字，room.js 從未寫入過這幾個欄位
