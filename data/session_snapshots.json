@@ -2521,20 +2521,20 @@
   "2026-12-07_DAY": {
     "date": "2026-12-07",
     "session": "DAY",
-    "spot_price": 39519.17,
+    "spot_price": 39664.49,
     "otc_price": 317.9,
-    "txf_price": 39802.0,
-    "zero_gamma_level": 38944.5,
-    "gex_plus_flip": 38944.5,
+    "txf_price": 39383.0,
+    "zero_gamma_level": 38552.2,
+    "gex_plus_flip": 38552.1,
     "call_wall_strike": 40700.0,
     "put_wall_strike": 39000.0,
     "max_pain_strike": 40700.0,
-    "pc_ratio": 215.82,
+    "pc_ratio": 104.65,
     "taifex_vix": 42.76,
     "us_vix": 21.67,
     "margin_maint_market": null,
     "margin_maint_stock": null,
     "margin_balance_billion": null,
-    "written_at": "2026-12-07T10:24:41.682651+08:00"
+    "written_at": "2026-12-07T10:46:21.967143+08:00"
   }
 }
