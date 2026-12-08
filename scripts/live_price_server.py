@@ -216,6 +216,9 @@ def fubon_worker():
                 if quotes and quotes.get('txf_price'):
                     state.update_index('txf', quotes['txf_price'], quotes.get('change') or 0.0, quotes.get('pct') or 0.0, provider="FUBON",
                                        extra={'open': quotes.get('open'), 'high': quotes.get('high'), 'low': quotes.get('low')})
+                for key, src in (('taiex', 'spot'), ('otc', 'otc')):
+                    if quotes and quotes.get(src + '_price') and quotes.get(src + '_change') is not None:
+                        state.update_index(key, quotes[src + '_price'], quotes[src + '_change'], quotes[src + '_pct'], provider="FUBON")
                 time.sleep(1.0)
     except Exception as e:
         print(f"[Gateway] Fubon Worker notice: {e}")
@@ -325,69 +328,85 @@ def get_session_bars(symbol, now=None):
         return {"error": f"MIS unavailable: {type(e).__name__}"}
 
 
+def fubon_fresh(*keys, max_age=10):
+    """這些報價 10 秒內是否由富邦供應。是的話就不用打交易所 MIS。"""
+    return all((state.indices.get(k) or {}).get("provider") == "FUBON" and time.time() - state.indices[k]["ts"] < max_age for k in keys)
+
+
 def mis_polling_worker():
-    """ Priority 2: Official TAIFEX / TWSE MIS API Polling Worker """
+    """ 備援：期交所／證交所 MIS。只有富邦沒在供應該報價時才查（2026-12-08 使用者指定）。"""
+    from scripts.fubon_api_provider import FubonAPIProvider
     gate = SessionGate(tw_quote_window, "期交所 MIS")
     brk = Breaker("期交所 MIS", max_fail=20, pause_sec=300)
+    spot_gate = SessionGate(FubonAPIProvider._stock_market_open, "證交所 MIS")   # 現貨用股市時段，夜盤不查
+    spot_brk = Breaker("證交所 MIS", max_fail=20, pause_sec=300)
     while True:
-        if not brk.allow() or not gate():
-            time.sleep(3.0)
-            continue
-        try:
-            # Poll TAIFEX MIS for TXF
-            # 場次判斷與富邦共用同一套規則（含週末＝週五夜盤），原本只看鐘點，週六上午會查到週五日盤收盤。2026-10-17
-            now_dt = datetime.datetime.now()
-            market_type = mis_market_type(now_dt)
-            url = "https://mis.taifex.com.tw/futures/api/getQuoteList"
-            payload = json.dumps({'MarketType': market_type, 'SymbolType': 'F'}).encode('utf-8')
-            headers = {
-                'Content-Type': 'application/json',
-                'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64)'
-            }
-            req = urllib.request.Request(url, data=payload, headers=headers)
-            with urllib.request.urlopen(req, context=SSL_CTX, timeout=5) as resp:
-                res = json.loads(resp.read().decode('utf-8'))
-                brk.ok()
-                gate.result(True)
-                q_list = res.get('RtData', {}).get('QuoteList', [])
-                # Futures contracts only (day '-F', night '-M'), nearest month first as TAIFEX lists them. The old filter
-                # startswith('TX') also matched 'TXF-S' (臺指現貨, the SPOT index), which comes first in the day list, so the
-                # spot index was published as the TXF futures price (and its previous close as the reference).
-                tx_items = [q for q in q_list
-                            if q.get('SymbolID', '').startswith('TXF') and q.get('SymbolID', '').endswith(('-F', '-M')) and q.get('CLastPrice')]
-                if tx_items:
-                    main_tx = tx_items[0]
-                    last_p = float(main_tx.get('CLastPrice', 0))
-                    ref_p = float(main_tx.get('CRefPrice', last_p) or last_p)
-                    # 開盤中報價時間太舊（例如抓到昨天收盤）就不發布；休市時發的是最近一個場次的收盤價。
-                    if last_p > 0 and not mis_quote_is_stale(now_dt, main_tx.get('CTime')):
-                        chg = round(last_p - ref_p, 2)
-                        pct = round((chg / ref_p * 100), 2) if ref_p > 0 else 0.0
-                        state.update_index('txf', last_p, chg, pct, provider="TAIFEX_MIS")
-        except Exception as e:
-            brk.fail(type(e).__name__)
-            gate.result(False)
+        want = brk.allow() and gate()
+        if want and fubon_fresh("txf"):
+            gate.result(True)
+        elif want:
+            try:
+                # Poll TAIFEX MIS for TXF
+                # 場次判斷與富邦共用同一套規則（含週末＝週五夜盤），原本只看鐘點，週六上午會查到週五日盤收盤。2026-10-17
+                now_dt = datetime.datetime.now()
+                market_type = mis_market_type(now_dt)
+                url = "https://mis.taifex.com.tw/futures/api/getQuoteList"
+                payload = json.dumps({'MarketType': market_type, 'SymbolType': 'F'}).encode('utf-8')
+                headers = {
+                    'Content-Type': 'application/json',
+                    'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64)'
+                }
+                req = urllib.request.Request(url, data=payload, headers=headers)
+                with urllib.request.urlopen(req, context=SSL_CTX, timeout=5) as resp:
+                    res = json.loads(resp.read().decode('utf-8'))
+                    brk.ok()
+                    gate.result(True)
+                    q_list = res.get('RtData', {}).get('QuoteList', [])
+                    # Futures contracts only (day '-F', night '-M'), nearest month first as TAIFEX lists them. The old filter
+                    # startswith('TX') also matched 'TXF-S' (臺指現貨, the SPOT index), which comes first in the day list, so the
+                    # spot index was published as the TXF futures price (and its previous close as the reference).
+                    tx_items = [q for q in q_list
+                                if q.get('SymbolID', '').startswith('TXF') and q.get('SymbolID', '').endswith(('-F', '-M')) and q.get('CLastPrice')]
+                    if tx_items:
+                        main_tx = tx_items[0]
+                        last_p = float(main_tx.get('CLastPrice', 0))
+                        ref_p = float(main_tx.get('CRefPrice', last_p) or last_p)
+                        # 開盤中報價時間太舊（例如抓到昨天收盤）就不發布；休市時發的是最近一個場次的收盤價。
+                        if last_p > 0 and not mis_quote_is_stale(now_dt, main_tx.get('CTime')):
+                            chg = round(last_p - ref_p, 2)
+                            pct = round((chg / ref_p * 100), 2) if ref_p > 0 else 0.0
+                            state.update_index('txf', last_p, chg, pct, provider="TAIFEX_MIS")
+            except Exception as e:
+                brk.fail(type(e).__name__)
+                gate.result(False)
 
         # TAIEX & OTC from the official TWSE MIS (z = last trade, y = previous close).
         # The old source (Yahoo ^TWII `previousClose`) returned the close of TWO days ago (47,632 instead of the official
         # 47,940.13), so the TAIEX change was overstated by ~300 points (+721 / +1.51% shown, +413 / +0.86% real). 2026-10-01.
-        try:
-            url_t = "https://mis.twse.com.tw/stock/api/getStockInfo.jsp?ex_ch=tse_t00.tw%7Cotc_o00.tw&json=1&delay=0"
-            req_t = urllib.request.Request(url_t, headers={'User-Agent': 'Mozilla/5.0', 'Referer': 'https://mis.twse.com.tw/stock/index.jsp'})
-            with urllib.request.urlopen(req_t, context=SSL_CTX, timeout=5) as resp:
-                res = json.loads(resp.read().decode('utf-8'))
-            for it in res.get('msgArray', []):
-                key = {'t00': 'taiex', 'o00': 'otc'}.get(it.get('c'))
-                try:
-                    last_p = float(it.get('z'))
-                    ref_p = float(it.get('y'))
-                except (TypeError, ValueError):
-                    continue   # z is '-' before the first trade of the day: no quote, nothing invented
-                if key and last_p > 0 and ref_p > 0:
-                    chg = round(last_p - ref_p, 2)
-                    state.update_index(key, last_p, chg, round(chg / ref_p * 100, 2), provider="TWSE_MIS")
-        except Exception:
-            pass
+        want = spot_brk.allow() and spot_gate()
+        if want and fubon_fresh("taiex", "otc"):
+            spot_gate.result(True)
+        elif want:
+            try:
+                url_t = "https://mis.twse.com.tw/stock/api/getStockInfo.jsp?ex_ch=tse_t00.tw%7Cotc_o00.tw&json=1&delay=0"
+                req_t = urllib.request.Request(url_t, headers={'User-Agent': 'Mozilla/5.0', 'Referer': 'https://mis.twse.com.tw/stock/index.jsp'})
+                with urllib.request.urlopen(req_t, context=SSL_CTX, timeout=5) as resp:
+                    res = json.loads(resp.read().decode('utf-8'))
+                spot_brk.ok()
+                spot_gate.result(True)
+                for it in res.get('msgArray', []):
+                    key = {'t00': 'taiex', 'o00': 'otc'}.get(it.get('c'))
+                    try:
+                        last_p = float(it.get('z'))
+                        ref_p = float(it.get('y'))
+                    except (TypeError, ValueError):
+                        continue   # z is '-' before the first trade of the day: no quote, nothing invented
+                    if key and last_p > 0 and ref_p > 0:
+                        chg = round(last_p - ref_p, 2)
+                        state.update_index(key, last_p, chg, round(chg / ref_p * 100, 2), provider="TWSE_MIS")
+            except Exception as e:
+                spot_brk.fail(type(e).__name__)
+                spot_gate.result(False)
 
         time.sleep(3.0)
 

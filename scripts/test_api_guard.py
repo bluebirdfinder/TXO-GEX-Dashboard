@@ -95,4 +95,44 @@ C = fp.FubonAPIProvider
 check("股市時段判斷", C._stock_market_open(ts(8, 10, 0)) and not C._stock_market_open(ts(8, 14, 0))
       and not C._stock_market_open(ts(13, 10, 0)))
 check("週一清晨的最近收盤是上週五", C._last_stock_close_ts(ts(14, 6, 0)) == ts(11, 13, 32))
+# MIS 備援：富邦有在供應就不查
+def run_mis(day, fubon_ok):
+    start = datetime.datetime(2026, 12, day, 0, 0, tzinfo=TW).timestamp()
+    clock, hits = [start], []
+
+    def sleep(s):
+        clock[0] += s
+        if fubon_ok and srv.tw_quote_window(clock[0]):   # 模擬富邦執行緒持續供應
+            srv.state.update_index("txf", 1.0, 0.0, 0.0, provider="FUBON")
+            if fp.FubonAPIProvider._stock_market_open(clock[0]):
+                for k in ("taiex", "otc"):
+                    srv.state.update_index(k, 1.0, 0.0, 0.0, provider="FUBON")
+        if clock[0] >= start + 86400:
+            raise Stop
+
+    srv.time = types.SimpleNamespace(time=lambda: clock[0], sleep=sleep)
+    real_time, fp.time.time = fp.time.time, lambda: clock[0]
+    srv.state.indices.clear()
+
+    def urlopen(req, *a, **k):
+        url = req.full_url
+        hits.append(("twse" if "twse" in url else "taifex", datetime.datetime.fromtimestamp(clock[0], TW)))
+        raise OSError("offline")
+
+    srv.urllib.request.urlopen, srv.api_notify = urlopen, lambda t: None
+    try:
+        srv.mis_polling_worker()
+    except Stop:
+        pass
+    finally:
+        fp.time.time = real_time
+    return hits
+
+
+up = run_mis(8, True)
+check(f"富邦正常：整天 MIS 只有零星幾次（期 {sum(h[0] == 'taifex' for h in up)}、現 {sum(h[0] == 'twse' for h in up)}）", len(up) <= 12)
+down = run_mis(8, False)
+check(f"富邦斷線：MIS 接手（{len(down)} 次）", sum(h[0] == "taifex" for h in down) > 100 and any(h[0] == "twse" for h in down))
+night = [h for h in down if h[0] == "twse" and (h[1].hour >= 15 or h[1].hour < 8)]
+check(f"夜盤與清晨不查證交所（只有啟動補抓 {len(night)} 次）", len(night) <= 3)
 sys.exit(0 if ok else 1)

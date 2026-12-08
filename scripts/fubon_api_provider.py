@@ -307,6 +307,7 @@ class FubonAPIProvider:
             # Query real-time spot index quotes (Day session)
             spot_price = None
             otc_price = None
+            spot_chg = {}
             if session_mode == "REGULAR":
                 try:
                     spot_q = self.marketdata.rest_client.stock.intraday.quote(symbol="IX0001")
@@ -315,6 +316,10 @@ class FubonAPIProvider:
                         spot_price = spot_q.get("closePrice") or spot_q.get("lastPrice")
                     if isinstance(otc_q, dict):
                         otc_price = otc_q.get("closePrice") or otc_q.get("lastPrice")
+                    # 漲跌欄位（2026-12-08 與證交所 MIS 對過，加權、櫃買一致）；沒回就不放，由 MIS 備援
+                    for key, q in (("spot", spot_q), ("otc", otc_q)):
+                        if isinstance(q, dict) and q.get("change") is not None and q.get("changePercent") is not None:
+                            spot_chg[key + "_change"], spot_chg[key + "_pct"] = float(q["change"]), float(q["changePercent"])
                 except Exception:
                     pass
 
@@ -330,7 +335,8 @@ class FubonAPIProvider:
                     'open': _num(txf_q, 'openPrice'),
                     'high': _num(txf_q, 'highPrice'),
                     'low': _num(txf_q, 'lowPrice'),
-                    'source': f'Fubon Neo API ({session_mode})'
+                    'source': f'Fubon Neo API ({session_mode})',
+                    **spot_chg
                 }
                 self.last_fetch_ts = now
                 return self.last_cache
