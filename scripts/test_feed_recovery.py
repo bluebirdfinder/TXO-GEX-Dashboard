@@ -21,6 +21,7 @@ def check(name, cond):
 
 
 Cls = m.FubonAPIProvider
+Cls._in_taifex_trading_window = staticmethod(lambda now_ts=None: True)   # 登入重試只在開盤中做，測試固定當作開盤
 
 
 def provider(active, ever=True):

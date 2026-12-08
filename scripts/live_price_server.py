@@ -22,6 +22,7 @@ from http.server import ThreadingHTTPServer, BaseHTTPRequestHandler
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 import re
+from scripts.api_guard import Breaker, notify as api_notify
 from scripts.mis_session import mis_market_type, mis_quote_is_stale, session_is_open, parse_mis_ticks
 
 try:
@@ -68,16 +69,16 @@ state = LivePriceState()
 MACRO_TICKERS = {"dxy": "DX-Y.NYB", "us10y": "%5ETNX", "cl": "CL=F", "gc": "GC=F", "vix": "%5EVIX", "vvix": "%5EVVIX"}
 
 
-# ---- 休市降頻（2026-12-08 富邦異常通知後）：原本富邦現價每 1 秒、期交所/證交所 MIS 每 3 秒、全天候不停 ----
-CLOSED_POLL_SEC = 60        # 休市時多久查一次台灣行情（只為了留住收盤價）
-WEEKEND_MACRO_SEC = 600     # 週末國際盤休市時多久查一次 Yahoo
+# ---- 休市不查（2026-12-08 使用者指定）：休市、收盤、假日不排程查詢也不訂閱；每個休市段只補抓一次收盤值；連續失敗就暫停並通知 ----
+CATCHUP_DELAY_SEC = 120     # 收盤後等 2 分鐘讓收盤價定案，再補抓那一次
+CATCHUP_TRIES = 3           # 補抓最多試幾次（使用者指定 3～5 次）
+CATCHUP_RETRY_SEC = 60
 
 
 def tw_quote_window(now_ts=None):
-    """台灣行情要密集查詢的時段：期交所交易時段（含假日表）前後各 2 分鐘。"""
+    """期交所交易時段（含假日表），台北時間。"""
     from scripts.fubon_api_provider import FubonAPIProvider
-    t = time.time() if now_ts is None else now_ts
-    return any(FubonAPIProvider._in_taifex_trading_window(t + off) for off in (0, 120, -120))
+    return FubonAPIProvider._in_taifex_trading_window(time.time() if now_ts is None else now_ts)
 
 
 def global_weekend(now_ts=None):
@@ -87,10 +88,46 @@ def global_weekend(now_ts=None):
     return (d.weekday() == 5 and d.hour >= 6) or d.weekday() == 6 or (d.weekday() == 0 and d.hour < 6)
 
 
+class SessionGate:
+    """開盤中一律放行。休市段只做一次性補抓：成功就停；失敗每隔 60 秒再試，最多 CATCHUP_TRIES 次，仍失敗就報錯通知。
+    呼叫端每次放行後要用 result(成功與否) 回報。"""
+
+    def __init__(self, is_open, name):
+        self.is_open, self.name = is_open, name
+        self.closed_since, self.done, self.seen_open, self.tries, self.last_try = None, False, False, 0, 0.0
+
+    def __call__(self):
+        now = time.time()
+        if self.is_open(now):
+            self.closed_since, self.done, self.seen_open, self.tries = None, False, True, 0
+            return True
+        if self.closed_since is None:   # 啟動就在休市段 → 馬上補；開盤轉休市 → 等收盤價定案
+            self.closed_since = now if self.seen_open else now - CATCHUP_DELAY_SEC
+        if self.done or now - self.closed_since < CATCHUP_DELAY_SEC or now - self.last_try < CATCHUP_RETRY_SEC:
+            return False
+        self.last_try = now
+        self.tries += 1
+        return True
+
+    def result(self, success):
+        if self.closed_since is None or self.done:
+            return
+        if success:
+            self.done = True
+        elif self.tries >= CATCHUP_TRIES:
+            self.done = True
+            api_notify(f"{self.name} 休市補抓連續失敗 {self.tries} 次，已停止到下次開盤，請查原因")
+
+
 def macro_polling_worker(interval=30):
     """Real DXY / US10Y / CL / GC / VIX / VVIX from Yahoo every `interval` seconds (Fubon Neo has TAIFEX products only). If a
     fetch fails the key is simply absent and the room keeps showing the cloud-built snapshot (fallback)."""
+    gate = SessionGate(lambda t: not global_weekend(t), "Yahoo 國際行情")
+    brk = Breaker("Yahoo 國際行情", max_fail=10)
     while True:
+        if not brk.allow() or not gate():
+            time.sleep(interval)
+            continue
         got = {}
         for key, tk in MACRO_TICKERS.items():
             try:
@@ -103,10 +140,12 @@ def macro_polling_worker(interval=30):
                     got[key] = float(price)
             except Exception as e:  # noqa: BLE001
                 print(f"[Macro] {key} fetch failed: {e}")
+        brk.ok() if got else brk.fail()
+        gate.result(bool(got))
         if got:
             state.macro = {**state.macro, **got}
             state.macro_ts = time.time()
-        time.sleep(WEEKEND_MACRO_SEC if global_weekend() else interval)
+        time.sleep(interval)
 
 
 def _tw_open_days():
@@ -138,7 +177,7 @@ def watchdog_worker():
             today, yday = now.date(), now.date() - datetime.timedelta(days=1)
             day_open = is_td(today) and (8 * 60 + 45) <= hm <= (13 * 60 + 45)
             night_open = (now.hour >= 15 and is_td(today)) or (now.hour < 5 and is_td(yday))
-            for tag, at in (("pre-day", 8 * 60 + 30), ("pre-night", 14 * 60 + 55)):
+            for tag, at in (("pre-day", 8 * 60 + 43), ("pre-night", 14 * 60 + 58)):
                 key = (today, tag)
                 if hm >= at and hm < at + 5 and key not in done_today and is_td(today):
                     done_today.add(key)
@@ -160,14 +199,18 @@ def fubon_worker():
         if fubon_provider.is_active:
             print("[Gateway] Fubon Neo API Worker Connected & Active!")
             state.active_provider = "FUBON"
-            last_closed_poll = 0.0
+            gate = SessionGate(tw_quote_window, "富邦現價")
+            brk = Breaker("富邦現價查詢", max_fail=30, pause_sec=1800)   # 每秒一次，30 次≈半分鐘
             while True:
-                if not tw_quote_window():
-                    if time.time() - last_closed_poll < CLOSED_POLL_SEC:
-                        time.sleep(1.0)
-                        continue
-                    last_closed_poll = time.time()
+                if not brk.allow() or not gate():
+                    time.sleep(1.0)
+                    continue
                 quotes = fubon_provider.get_live_quotes()
+                gate.result(bool(quotes and quotes.get('txf_price')))
+                if quotes and quotes.get('txf_price'):
+                    brk.ok()
+                elif tw_quote_window():
+                    brk.fail("開盤中拿不到台指期報價")
                 # Publish only what Fubon really returned. (This used to fall back to 47207.0 / +252 / +0.54 — a stale
                 # made-up quote presented as a live Fubon tick whenever the quote call came back empty.)
                 if quotes and quotes.get('txf_price'):
@@ -193,6 +236,9 @@ def fubon_books_worker():
         load_local_env()
         subscribed = False
         while True:
+            if not tw_quote_window():
+                time.sleep(5.0)
+                continue   # 休市不訂閱
             if fubon_provider.is_active and not subscribed:
                 symbols = sorted(set(fubon_provider.CVD_SYMBOL_ALIAS.values()))
                 ok = fubon_provider.start_books_stream(symbols)
@@ -217,6 +263,9 @@ def fubon_trades_worker():
         load_local_env()
         subscribed = False
         while True:
+            if not tw_quote_window():
+                time.sleep(5.0)
+                continue   # 休市不訂閱
             if fubon_provider.is_active and not subscribed:
                 symbols = sorted(set(fubon_provider.CVD_SYMBOL_ALIAS.values()))
                 ok = fubon_provider.start_trades_stream(symbols)
@@ -249,7 +298,7 @@ def get_session_bars(symbol, now=None):
     if sym not in _SB_SYMBOLS:
         return {"error": "unsupported symbol", "supported": list(_SB_SYMBOLS)}
     now = now or datetime.datetime.now()
-    if not session_is_open(now):
+    if not session_is_open(now) or not tw_quote_window(now.timestamp()):
         return {"symbol": sym, "session": "closed", "bars": []}
     mt = mis_market_type(now)
     suffix = 'M' if mt == '1' else 'F'
@@ -278,7 +327,12 @@ def get_session_bars(symbol, now=None):
 
 def mis_polling_worker():
     """ Priority 2: Official TAIFEX / TWSE MIS API Polling Worker """
+    gate = SessionGate(tw_quote_window, "期交所 MIS")
+    brk = Breaker("期交所 MIS", max_fail=20, pause_sec=1800)
     while True:
+        if not brk.allow() or not gate():
+            time.sleep(3.0)
+            continue
         try:
             # Poll TAIFEX MIS for TXF
             # 場次判斷與富邦共用同一套規則（含週末＝週五夜盤），原本只看鐘點，週六上午會查到週五日盤收盤。2026-10-17
@@ -293,6 +347,8 @@ def mis_polling_worker():
             req = urllib.request.Request(url, data=payload, headers=headers)
             with urllib.request.urlopen(req, context=SSL_CTX, timeout=5) as resp:
                 res = json.loads(resp.read().decode('utf-8'))
+                brk.ok()
+                gate.result(True)
                 q_list = res.get('RtData', {}).get('QuoteList', [])
                 # Futures contracts only (day '-F', night '-M'), nearest month first as TAIFEX lists them. The old filter
                 # startswith('TX') also matched 'TXF-S' (臺指現貨, the SPOT index), which comes first in the day list, so the
@@ -309,7 +365,8 @@ def mis_polling_worker():
                         pct = round((chg / ref_p * 100), 2) if ref_p > 0 else 0.0
                         state.update_index('txf', last_p, chg, pct, provider="TAIFEX_MIS")
         except Exception as e:
-            pass
+            brk.fail(type(e).__name__)
+            gate.result(False)
 
         # TAIEX & OTC from the official TWSE MIS (z = last trade, y = previous close).
         # The old source (Yahoo ^TWII `previousClose`) returned the close of TWO days ago (47,632 instead of the official
@@ -332,7 +389,7 @@ def mis_polling_worker():
         except Exception:
             pass
 
-        time.sleep(3.0 if tw_quote_window() else CLOSED_POLL_SEC)
+        time.sleep(3.0)
 
 _LOOPBACK_HOSTS = ('localhost', '127.0.0.1', '[::1]', '')
 

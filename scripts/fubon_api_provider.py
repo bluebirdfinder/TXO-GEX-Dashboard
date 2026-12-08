@@ -6,6 +6,10 @@ import time
 import threading
 from collections import deque
 from contextlib import contextmanager
+try:
+    from scripts.api_guard import notify as api_notify
+except ImportError:   # 直接以 scripts/ 為路徑執行時
+    from api_guard import notify as api_notify
 
 
 @contextmanager
@@ -352,6 +356,22 @@ class FubonAPIProvider:
             return "AFTERHOURS"
         return "REGULAR"
 
+    @classmethod
+    def _stock_market_open(cls, now_ts=None):
+        d = datetime.datetime.fromtimestamp(time.time() if now_ts is None else now_ts, tz=cls._TAIPEI_TZ)
+        m = d.hour * 60 + d.minute
+        return d.weekday() < 5 and d.date().isoformat() not in cls._tw_holidays() and 9 * 60 <= m < 13 * 60 + 32
+
+    @classmethod
+    def _last_stock_close_ts(cls, now_ts=None):
+        """最近一次股市收盤（13:32，台北時間）的時間戳。"""
+        d = datetime.datetime.fromtimestamp(time.time() if now_ts is None else now_ts, tz=cls._TAIPEI_TZ)
+        c = d.replace(hour=13, minute=32, second=0, microsecond=0)
+        hol = cls._tw_holidays()
+        while c > d or c.weekday() >= 5 or c.date().isoformat() in hol:
+            c -= datetime.timedelta(days=1)
+        return c.timestamp()
+
     def get_stock_quote(self, symbol):
         """個股／ETF 即時報價（富邦 stock.intraday.quote）。2026-10-07 新增：戰情室個股報價原本只吃一份沒排程的舊檔。
         只回富邦真的給的欄位；失敗回 None（前端改顯示資料日期，不造數字）。每檔快取 2 秒避免瀏覽器輪詢打爆 API。"""
@@ -362,14 +382,30 @@ class FubonAPIProvider:
         if cache is None:
             cache = self._stock_quote_cache = {}
         hit = cache.get(symbol)
-        if hit and time.time() - hit[0] < (2.0 if self._in_taifex_trading_window() else 60.0):   # 休市時個股報價 60 秒才重查
+        # 股市開盤中快取 2 秒；收盤、假日只在收盤後抓一次，之後一直回快取（不重查）
+        if hit and (time.time() - hit[0] < 2.0 if self._stock_market_open() else hit[0] >= self._last_stock_close_ts()):
             return hit[1]
+        # 休市補抓同一檔最多失敗 3 次，之後到下次收盤前都不再查（瀏覽器一直問也不打 API）
+        fails = self.__dict__.setdefault('_stock_quote_fails', {})
+        period = None if self._stock_market_open() else self._last_stock_close_ts()
+        if period is not None and fails.get(symbol, (None, 0)) [0] == period and fails[symbol][1] >= 3:
+            return None
+
+        def _failed():
+            if period is None:
+                return
+            n = fails[symbol][1] + 1 if fails.get(symbol, (None, 0))[0] == period else 1
+            fails[symbol] = (period, n)
+            if n == 3:
+                api_notify(f"富邦個股報價 {symbol} 休市補抓連續失敗 3 次，已停止查詢，請查原因")
         try:
             q = self.marketdata.rest_client.stock.intraday.quote(symbol=symbol)
         except Exception as e:  # noqa: BLE001
             logging.debug(f"Fubon stock quote {symbol} failed: {e}")
+            _failed()
             return None
         if not isinstance(q, dict):
+            _failed()
             return None
 
         def _f(k):
@@ -380,6 +416,7 @@ class FubonAPIProvider:
                 return None
         price = _f('lastPrice') or _f('closePrice')
         if not price:
+            _failed()
             return None
         out = {'symbol': symbol, 'price': price, 'change': _f('change'), 'pct': _f('changePercent'),
                'open': _f('openPrice'), 'high': _f('highPrice'), 'low': _f('lowPrice'),
@@ -464,7 +501,7 @@ class FubonAPIProvider:
         """A re-login that fails (network blip) leaves is_active False, and every watchdog skips an inactive provider,
         so the books/trades feed stayed dead for a week (2026-11-28 00:11 to 12/05). Retry until it comes back.
         Only after a login has worked once, so wrong credentials at start-up are not hammered. Returns True if a retry started."""
-        if self.is_active or not getattr(self, '_ever_active', False):
+        if self.is_active or not getattr(self, '_ever_active', False) or not self._in_taifex_trading_window():
             return False
         now = time.time()
         if now - getattr(self, '_last_login_retry', 0.0) < cooldown:
@@ -481,7 +518,8 @@ class FubonAPIProvider:
 
     _RECONNECT_MAX_PER_HOUR = 12
     _RECONNECT_MAX_DELAY = 300
-    _RECONNECT_LEAD = 900   # 開盤前 15 分鐘起才允許重連
+    _RECONNECT_LEAD = 120   # 開盤前 2 分鐘起才允許重連（休市不連線、不訂閱）
+    _RECONNECT_ALERT_AFTER = 6   # 連續失敗這麼多次就通知使用者並停 30 分鐘
 
     def _reconnect_allowed_now(self, now_ts=None):
         """只在交易時段（含開盤前 15 分鐘）重連；休市、假日不連。台灣時間（_in_taifex_trading_window）。"""
@@ -522,6 +560,10 @@ class FubonAPIProvider:
                 if self._reconnect_once():
                     return
                 self._reconnect_fail += 1
+                if self._reconnect_fail >= self._RECONNECT_ALERT_AFTER:
+                    if self._reconnect_fail == self._RECONNECT_ALERT_AFTER:
+                        api_notify(f"富邦行情連線連續失敗 {self._reconnect_fail} 次，改為每 30 分鐘試一次，請查原因")
+                    time.sleep(1800)
         finally:
             with self._reconnect_guard:
                 self._reconnect_running = False
