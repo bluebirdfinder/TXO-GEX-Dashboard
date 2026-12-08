@@ -3,7 +3,7 @@
 2. 休市時要補資料，只做一次性請求。
 3. 連續失敗達上限就暫停、報錯並通知使用者，不一直重試。
 
-通知：一律寫進 ALERT 檔並跳 Windows 訊息；環境變數 API_ALERT_TG_CONFIG 指到 bot 設定檔（含 token、allowed_user_id）時，
+通知：一律寫進 ALERT 檔並跳 Windows 訊息；有設定 bot 設定檔（環境變數 API_ALERT_TG_CONFIG 或 tg_alert.json；內含 token、allowed_user_id）時，
 另外私訊使用者本人。時間一律台灣時區（UTC+8）。"""
 import datetime
 import json
@@ -16,6 +16,15 @@ import urllib.request
 
 TW = datetime.timezone(datetime.timedelta(hours=8))
 ALERT_FILE = os.environ.get("API_ALERT_FILE") or os.path.join(os.path.expanduser("~"), "txo-private", "alerts", "API_ALERT.txt")
+
+
+def _tg_pointer():
+    """ALERT 檔同資料夾的 tg_alert.json：{"use": "<bot 設定檔路徑>"}，只指路、不複製 token。"""
+    try:
+        with open(os.path.join(os.path.dirname(ALERT_FILE) or ".", "tg_alert.json"), encoding="utf-8-sig") as f:
+            return json.load(f).get("use")
+    except (OSError, ValueError):
+        return None
 
 
 def notify(text):
@@ -34,7 +43,7 @@ def notify(text):
             subprocess.Popen(["msg", "*", "/TIME:0", line], creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0))
         except OSError:
             pass
-    cfg_path = os.environ.get("API_ALERT_TG_CONFIG")
+    cfg_path = os.environ.get("API_ALERT_TG_CONFIG") or _tg_pointer()
     if cfg_path:
         try:
             with open(cfg_path, encoding="utf-8-sig") as f:
