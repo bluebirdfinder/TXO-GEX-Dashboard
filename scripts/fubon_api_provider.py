@@ -178,6 +178,13 @@ class FubonAPIProvider:
         self._futopt_ws = None
         self._futopt_connected = False
         self._futopt_connect_lock = threading.Lock()
+        # 重連控制（2026-12-08：富邦主機維護斷線後無間隔重連重訂 6 萬多次，券商發異常通知）。
+        self._reconnect_guard = threading.Lock()
+        self._reconnect_running = False   # 同一時間只准一條重連流程
+        self._reconnect_fail = 0          # 連續失敗／連上就斷的次數，決定退避秒數
+        self._reconnect_times = deque()   # 最近一小時的重連嘗試時間（上限用）
+        self._connected_at = 0.0
+        self._listeners_on = []           # 已掛過事件監聽的 websocket client（SDK 回傳同一物件，重掛會越疊越多）
 
         self._initialize_sdk()
 
@@ -380,7 +387,7 @@ class FubonAPIProvider:
         cache[symbol] = (time.time(), out)
         return out
 
-    def _ensure_futopt_connected(self):
+    def _ensure_futopt_connected(self, from_reconnect=False):
         """
         Connects the shared futopt WebSocket client exactly once and wires a
         SINGLE unified message handler (_handle_futopt_message) that dispatches
@@ -401,6 +408,9 @@ class FubonAPIProvider:
         if self._futopt_connected:
             return self._futopt_ws
 
+        if self._reconnect_running and not from_reconnect:
+            return None   # 斷線重連由 _reconnect_loop 統一處理，其他執行緒不可另外硬連
+
         if not self.is_active or not self.marketdata:
             return None
 
@@ -420,10 +430,13 @@ class FubonAPIProvider:
                 logging.warning(f"_ensure_futopt_connected: websocket_client.futopt unavailable: {e}")
                 return None
 
-            futopt_ws.on('message', self._handle_futopt_message)
-            futopt_ws.on('error', lambda err: logging.warning(f"Fubon futopt WebSocket error: {err}"))
-            # the SDK emits 'disconnect' with 2 or 3 arguments (a third 'reason' after a health-check close)
-            futopt_ws.on('disconnect', lambda code=None, msg=None, *_: self._on_futopt_disconnect(code, msg))
+            if not any(w is futopt_ws for w in self._listeners_on):   # 每個 client 物件只掛一次
+                futopt_ws.on('message', self._handle_futopt_message)
+                futopt_ws.on('error', lambda err: logging.warning(f"Fubon futopt WebSocket error: {err}"))
+                # the SDK emits 'disconnect' with 2 or 3 arguments (a third 'reason' after a health-check close)
+                futopt_ws.on('disconnect', lambda code=None, msg=None, *_, ws=futopt_ws:
+                             self._on_futopt_disconnect(code, msg) if ws is self._futopt_ws else None)
+                self._listeners_on = self._listeners_on[-3:] + [futopt_ws]
             try:
                 if _call_with_timeout(futopt_ws.connect, 20) == "timeout":
                     logging.warning("_ensure_futopt_connected: connect() did not return within 20s; abandoning this attempt")
@@ -434,6 +447,7 @@ class FubonAPIProvider:
 
             self._futopt_ws = futopt_ws
             self._futopt_connected = True
+            self._connected_at = time.time()
             return futopt_ws
 
     def relogin(self):
@@ -465,23 +479,78 @@ class FubonAPIProvider:
         last = max((b.get('updated_ts') or 0 for b in list(self.books_cache.values())), default=0)
         return not self.is_active or time.time() - last > max_age
 
+    _RECONNECT_MAX_PER_HOUR = 12
+    _RECONNECT_MAX_DELAY = 300
+    _RECONNECT_LEAD = 900   # 開盤前 15 分鐘起才允許重連
+
+    def _reconnect_allowed_now(self, now_ts=None):
+        """只在交易時段（含開盤前 15 分鐘）重連；休市、假日不連。台灣時間（_in_taifex_trading_window）。"""
+        now_ts = now_ts if now_ts is not None else time.time()
+        return self._in_taifex_trading_window(now_ts) or self._in_taifex_trading_window(now_ts + self._RECONNECT_LEAD)
+
     def _on_futopt_disconnect(self, code, msg):
-        """ Auto-reconnect + re-subscribe both channels on disconnect, per Fubon's documented reconnect pattern. """
-        logging.warning(f"Fubon futopt WebSocket disconnected ({code}: {msg}). Reconnecting...")
+        """Disconnect handler. Only starts ONE reconnect loop; further disconnect events while it runs are ignored."""
         self._futopt_connected = False
-        futopt_ws = self._ensure_futopt_connected()
+        with self._reconnect_guard:
+            if self._reconnect_running:
+                return
+            self._reconnect_running = True
+        # 上一條連線撐超過 60 秒才算正常，退避歸零；連上就斷則繼續加長
+        self._reconnect_fail = 0 if time.time() - self._connected_at > 60 else self._reconnect_fail + 1
+        logging.warning(f"Fubon futopt WebSocket disconnected ({code}: {msg}). Reconnect scheduled.")
+        threading.Thread(target=self._reconnect_loop, daemon=True, name="futopt-reconnect").start()
+
+    def _reconnect_loop(self):
+        waiting_logged = False
+        try:
+            while self.is_active:
+                if not self._reconnect_allowed_now():
+                    if not waiting_logged:
+                        logging.info("Fubon futopt: market closed - no reconnect until 15 min before the next session.")
+                        waiting_logged = True
+                    time.sleep(30)
+                    continue
+                time.sleep(min(5 * (2 ** min(self._reconnect_fail, 8)), self._RECONNECT_MAX_DELAY))
+                now = time.time()
+                while self._reconnect_times and now - self._reconnect_times[0] > 3600:
+                    self._reconnect_times.popleft()
+                if len(self._reconnect_times) >= self._RECONNECT_MAX_PER_HOUR:
+                    logging.error(f"Fubon futopt: {len(self._reconnect_times)} reconnects in the last hour - pausing.")
+                    time.sleep(self._RECONNECT_MAX_DELAY)
+                    continue
+                self._reconnect_times.append(now)
+                if self._reconnect_once():
+                    return
+                self._reconnect_fail += 1
+        finally:
+            with self._reconnect_guard:
+                self._reconnect_running = False
+
+    def _reconnect_once(self):
+        """Close the old socket, connect, subscribe the CURRENT session's mode once per channel/symbol."""
+        old = self._futopt_ws
+        self._futopt_ws = None   # 舊連線之後的斷線事件一律忽略
+        self._futopt_connected = False
+        if old is not None:
+            try:
+                old.disconnect()   # 同時把 SDK 的認證狀態歸零，否則 connect() 會沒連上就返回
+            except Exception as e:
+                logging.warning(f"Fubon futopt: closing the old socket failed (ignored): {e}")
+        futopt_ws = self._ensure_futopt_connected(from_reconnect=True)
         if not futopt_ws:
             logging.warning("Fubon futopt WebSocket reconnect failed: could not re-establish connection.")
-            return
+            return False
+        self._sub_modes = set()
         try:
-            for channel, symbol, ah in list(self._sub_modes):
-                params = {'channel': channel, 'symbol': symbol}
-                if ah:
-                    params['afterHours'] = True
-                futopt_ws.subscribe(params)
-            logging.info("Fubon futopt WebSocket reconnected and re-subscribed to all channels.")
+            for channel, symbols in (('books', self._books_subscribed), ('trades', self._trades_subscribed)):
+                for symbol in list(symbols):
+                    self._subscribe_for_current_session(futopt_ws, channel, symbol)
         except Exception as e:
             logging.warning(f"Fubon futopt WebSocket re-subscribe after reconnect failed: {e}")
+            self._futopt_connected = False
+            return False
+        logging.info(f"Fubon futopt WebSocket reconnected and re-subscribed {len(self._sub_modes)} channels.")
+        return True
 
     def _handle_futopt_message(self, raw_message):
         """
