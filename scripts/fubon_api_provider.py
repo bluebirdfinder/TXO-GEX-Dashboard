@@ -362,7 +362,7 @@ class FubonAPIProvider:
         if cache is None:
             cache = self._stock_quote_cache = {}
         hit = cache.get(symbol)
-        if hit and time.time() - hit[0] < 2.0:
+        if hit and time.time() - hit[0] < (2.0 if self._in_taifex_trading_window() else 60.0):   # 休市時個股報價 60 秒才重查
             return hit[1]
         try:
             q = self.marketdata.rest_client.stock.intraday.quote(symbol=symbol)

@@ -68,6 +68,25 @@ state = LivePriceState()
 MACRO_TICKERS = {"dxy": "DX-Y.NYB", "us10y": "%5ETNX", "cl": "CL=F", "gc": "GC=F", "vix": "%5EVIX", "vvix": "%5EVVIX"}
 
 
+# ---- 休市降頻（2026-12-08 富邦異常通知後）：原本富邦現價每 1 秒、期交所/證交所 MIS 每 3 秒、全天候不停 ----
+CLOSED_POLL_SEC = 60        # 休市時多久查一次台灣行情（只為了留住收盤價）
+WEEKEND_MACRO_SEC = 600     # 週末國際盤休市時多久查一次 Yahoo
+
+
+def tw_quote_window(now_ts=None):
+    """台灣行情要密集查詢的時段：期交所交易時段（含假日表）前後各 2 分鐘。"""
+    from scripts.fubon_api_provider import FubonAPIProvider
+    t = time.time() if now_ts is None else now_ts
+    return any(FubonAPIProvider._in_taifex_trading_window(t + off) for off in (0, 120, -120))
+
+
+def global_weekend(now_ts=None):
+    """台北時間週六 06:00 到週一 06:00：美股、期貨、匯市都休市。"""
+    t = time.time() if now_ts is None else now_ts
+    d = datetime.datetime.fromtimestamp(t, tz=datetime.timezone(datetime.timedelta(hours=8)))
+    return (d.weekday() == 5 and d.hour >= 6) or d.weekday() == 6 or (d.weekday() == 0 and d.hour < 6)
+
+
 def macro_polling_worker(interval=30):
     """Real DXY / US10Y / CL / GC / VIX / VVIX from Yahoo every `interval` seconds (Fubon Neo has TAIFEX products only). If a
     fetch fails the key is simply absent and the room keeps showing the cloud-built snapshot (fallback)."""
@@ -87,7 +106,7 @@ def macro_polling_worker(interval=30):
         if got:
             state.macro = {**state.macro, **got}
             state.macro_ts = time.time()
-        time.sleep(interval)
+        time.sleep(WEEKEND_MACRO_SEC if global_weekend() else interval)
 
 
 def _tw_open_days():
@@ -141,7 +160,13 @@ def fubon_worker():
         if fubon_provider.is_active:
             print("[Gateway] Fubon Neo API Worker Connected & Active!")
             state.active_provider = "FUBON"
+            last_closed_poll = 0.0
             while True:
+                if not tw_quote_window():
+                    if time.time() - last_closed_poll < CLOSED_POLL_SEC:
+                        time.sleep(1.0)
+                        continue
+                    last_closed_poll = time.time()
                 quotes = fubon_provider.get_live_quotes()
                 # Publish only what Fubon really returned. (This used to fall back to 47207.0 / +252 / +0.54 — a stale
                 # made-up quote presented as a live Fubon tick whenever the quote call came back empty.)
@@ -307,7 +332,7 @@ def mis_polling_worker():
         except Exception:
             pass
 
-        time.sleep(3.0)
+        time.sleep(3.0 if tw_quote_window() else CLOSED_POLL_SEC)
 
 _LOOPBACK_HOSTS = ('localhost', '127.0.0.1', '[::1]', '')
 
