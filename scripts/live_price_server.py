@@ -200,7 +200,7 @@ def fubon_worker():
             print("[Gateway] Fubon Neo API Worker Connected & Active!")
             state.active_provider = "FUBON"
             gate = SessionGate(tw_quote_window, "富邦現價")
-            brk = Breaker("富邦現價查詢", max_fail=30, pause_sec=1800)   # 每秒一次，30 次≈半分鐘
+            brk = Breaker("富邦現價查詢", max_fail=30, pause_sec=300)   # 每秒一次，30 次≈半分鐘
             while True:
                 if not brk.allow() or not gate():
                     time.sleep(1.0)
@@ -328,7 +328,7 @@ def get_session_bars(symbol, now=None):
 def mis_polling_worker():
     """ Priority 2: Official TAIFEX / TWSE MIS API Polling Worker """
     gate = SessionGate(tw_quote_window, "期交所 MIS")
-    brk = Breaker("期交所 MIS", max_fail=20, pause_sec=1800)
+    brk = Breaker("期交所 MIS", max_fail=20, pause_sec=300)
     while True:
         if not brk.allow() or not gate():
             time.sleep(3.0)

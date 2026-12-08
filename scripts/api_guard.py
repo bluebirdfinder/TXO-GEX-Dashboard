@@ -22,7 +22,7 @@ def notify(text):
     line = f"{datetime.datetime.now(TW):%Y-%m-%d %H:%M:%S} {text}"
     print(f"[API 警示] {line}", flush=True)
     try:
-        os.makedirs(os.path.dirname(ALERT_FILE), exist_ok=True)
+        os.makedirs(os.path.dirname(ALERT_FILE) or ".", exist_ok=True)
         with open(ALERT_FILE, "a", encoding="utf-8") as f:
             f.write(line + "\n")
     except OSError as e:

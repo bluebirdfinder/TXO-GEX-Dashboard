@@ -562,8 +562,8 @@ class FubonAPIProvider:
                 self._reconnect_fail += 1
                 if self._reconnect_fail >= self._RECONNECT_ALERT_AFTER:
                     if self._reconnect_fail == self._RECONNECT_ALERT_AFTER:
-                        api_notify(f"富邦行情連線連續失敗 {self._reconnect_fail} 次，改為每 30 分鐘試一次，請查原因")
-                    time.sleep(1800)
+                        api_notify(f"富邦行情連線連續失敗 {self._reconnect_fail} 次，改為每 10 分鐘試一次，請查原因")
+                    time.sleep(600)
         finally:
             with self._reconnect_guard:
                 self._reconnect_running = False
