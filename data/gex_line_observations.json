@@ -688,17 +688,17 @@
   "sigma": 0.4611
  },
  "2026-12-08": {
-  "updated": "2026-12-08 21:04",
+  "updated": "2026-12-08 21:34",
   "session": "NIGHT",
   "engine": "v64.18",
   "spot": 38976.81,
   "txf_day": 39069.0,
-  "txf_night": 39043.0,
+  "txf_night": 38930.0,
   "zero_gamma_oi_boundary": 38151.3,
   "gex_plus_flip": 38151.3,
-  "gamma_flip_standard": 38009.7,
+  "gamma_flip_standard": 38012.9,
   "call_wall": 39200.0,
-  "put_wall": 39000.0,
+  "put_wall": 38000.0,
   "max_pain": 39100.0,
   "taifex_vix": 43.41,
   "sigma": 0.4341
