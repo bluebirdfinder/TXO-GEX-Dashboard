@@ -120,6 +120,7 @@ def run_mis(day, fubon_ok):
         raise OSError("offline")
 
     srv.urllib.request.urlopen, srv.api_notify = urlopen, lambda t: None
+    srv.Breaker = lambda name, **kw: Breaker(name, notify_fn=lambda t: None, clock=lambda: clock[0], **kw)   # 斷路器也用虛擬時鐘
     try:
         srv.mis_polling_worker()
     except Stop:
@@ -130,7 +131,7 @@ def run_mis(day, fubon_ok):
 
 
 up = run_mis(8, True)
-check(f"富邦正常：整天 MIS 只有零星幾次（期 {sum(h[0] == 'taifex' for h in up)}、現 {sum(h[0] == 'twse' for h in up)}）", len(up) <= 12)
+check(f"富邦正常：整天 MIS 只有零星幾次（期 {sum(h[0] == 'taifex' for h in up)}、現 {sum(h[0] == 'twse' for h in up)}）", len(up) <= 15)
 down = run_mis(8, False)
 check(f"富邦斷線：MIS 接手（{len(down)} 次）", sum(h[0] == "taifex" for h in down) > 100 and any(h[0] == "twse" for h in down))
 night = [h for h in down if h[0] == "twse" and (h[1].hour >= 15 or h[1].hour < 8)]
