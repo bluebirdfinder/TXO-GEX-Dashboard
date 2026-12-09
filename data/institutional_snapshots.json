@@ -198,29 +198,29 @@
     "written_at": "2026-09-15T22:16:02.826930"
   },
   "FUT_INST_OI_LAST_REAL": {
-    "dealer": -1790,
-    "trust": 96981,
-    "foreign": -97085,
+    "dealer": -1693,
+    "trust": 96888,
+    "foreign": -97463,
     "is_live": true
   },
   "OPT_MATRIX_LAST_REAL": {
     "dealer": {
-      "call_net_amt": 0.0,
-      "call_net_vol": 0,
-      "put_net_amt": 0.0,
-      "put_net_vol": 0
+      "call_net_amt": 5.32,
+      "call_net_vol": 15102,
+      "put_net_amt": 1.73,
+      "put_net_vol": -3621
     },
     "trust": {
-      "call_net_amt": 0.0,
-      "call_net_vol": 0,
-      "put_net_amt": 0.0,
-      "put_net_vol": 0
+      "call_net_amt": -11.66,
+      "call_net_vol": -28031,
+      "put_net_amt": 0.04,
+      "put_net_vol": 160
     },
     "foreign": {
-      "call_net_amt": 0.0,
-      "call_net_vol": 0,
-      "put_net_amt": 0.0,
-      "put_net_vol": 0
+      "call_net_amt": 6.08,
+      "call_net_vol": 13591,
+      "put_net_amt": 0.15,
+      "put_net_vol": 1437
     },
     "is_live": true
   },
@@ -6279,27 +6279,27 @@
     "foreign_micro": -2519,
     "dealer_tx": 173,
     "dealer_tx_amt": 13.44,
-    "written_at": "2026-12-09T06:34:11.244582"
+    "written_at": "2026-12-09T07:06:21.427786"
   },
   "MARGIN_MAINT_EST_20261209": {
     "margin_maint_market": null,
     "margin_maint_stock": null
   },
   "2026-12-09_INST_RETAIL": {
-    "mtx_net_oi": -4291,
-    "mtx_ratio": -9752.27,
-    "mtx_total_ratio": -9752.27,
-    "mtx_long_oi": 22076,
-    "mtx_short_oi": 26367,
-    "tmf_net_oi": 28828,
-    "tmf_ratio": 64062.22,
-    "tmf_total_ratio": 64062.22,
-    "tmf_long_oi": 70661,
-    "tmf_short_oi": 41833,
-    "foreign_tx_net": -97085,
-    "foreign_call_net": 0.0,
-    "foreign_put_net": 0.0,
-    "foreign_mtx_net": 1192,
-    "written_at": "2026-12-09T06:34:05.269989"
+    "mtx_net_oi": -5620,
+    "mtx_ratio": -15.75,
+    "mtx_total_ratio": -15.75,
+    "mtx_long_oi": 22197,
+    "mtx_short_oi": 27817,
+    "tmf_net_oi": 31521,
+    "tmf_ratio": 34.41,
+    "tmf_total_ratio": 34.41,
+    "tmf_long_oi": 72551,
+    "tmf_short_oi": 41030,
+    "foreign_tx_net": -97463,
+    "foreign_call_net": 6.08,
+    "foreign_put_net": 0.15,
+    "foreign_mtx_net": 4884,
+    "written_at": "2026-12-09T07:05:03.246321"
   }
 }
