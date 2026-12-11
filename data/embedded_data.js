@@ -1,595 +1,526 @@
 window.GEX_EMBEDDED_DATA = {
   "date": "2026-12-11",
-  "chip_base_date": "2026-12-10",
+  "chip_base_date": "2026-12-11",
   "engine_version": "v64.18",
-  "session_type": "NIGHT",
-  "session_name": "🌙 夜盤動態/收盤校正",
+  "session_type": "DAY",
+  "session_name": "☀️ 日盤即時動態/結算籌碼",
   "session_shift": {
-    "txf_shift": -1235.0,
-    "call_wall_shift": -1800.0,
-    "put_wall_shift": -1500.0,
-    "zero_gamma_shift": -191.5,
-    "gex_plus_flip_shift": -191.5,
-    "vex_shift": 118.64,
-    "day_txf_price": 38930.0,
-    "day_call_wall": 39700.0,
-    "day_put_wall": 38500.0,
-    "day_zero_gamma": 38041.8,
+    "txf_shift": 610.0,
+    "call_wall_shift": 0.0,
+    "put_wall_shift": 0.0,
+    "zero_gamma_shift": 0.0,
+    "gex_plus_flip_shift": 0.0,
+    "vex_shift": 31.76,
+    "day_txf_price": 37085.0,
+    "day_call_wall": 37900.0,
+    "day_put_wall": 37000.0,
+    "day_zero_gamma": 37850.3,
     "day_zero_gamma_is_estimate": false,
     "day_max_pain": 38350.0,
-    "day_gex_plus_flip": 38041.8,
-    "day_total_vex": 13.8
+    "day_gex_plus_flip": 37850.3,
+    "day_total_vex": 83.01
   },
-  "last_updated_time": "2026-12-11 08:31",
-  "spot_price": 38880.12,
-  "spot_change": 0.0,
-  "spot_change_pct": 0.0,
-  "two_price": 310.27,
-  "two_change": 0.0,
-  "two_change_pct": 0.0,
-  "day_txf_price": 38930.0,
+  "last_updated_time": "2026-12-11 09:26",
+  "spot_price": 37156.8,
+  "spot_change": -1723.32,
+  "spot_change_pct": -4.43,
+  "two_price": 292.05,
+  "two_change": -18.22,
+  "two_change_pct": -5.87,
+  "day_txf_price": 37085.0,
   "night_txf_price": 37695.0,
-  "gex_anchor_price": 37695.0,
+  "gex_anchor_price": 37156.8,
   "gex_chain_stale": false,
-  "night_vs_day_close": -1235.0,
-  "txf_price": 37695.0,
+  "night_vs_day_close": 610.0,
+  "txf_price": 37085.0,
   "zero_gamma_level": 37850.3,
   "zero_gamma_is_estimate": false,
   "gex_plus_flip": 37850.3,
   "gex_plus_flip_is_estimate": false,
-  "gamma_flip_standard": 37520.2,
+  "gamma_flip_standard": 37520.1,
   "gamma_flip_standard_close": 37524.0,
   "gamma_flip_standard_close_date": "2026-12-10",
   "call_wall_strike": 37900.0,
   "put_wall_strike": 37000.0,
   "call_gex_peak_strike": 37900.0,
-  "put_gex_peak_strike": 38000.0,
+  "put_gex_peak_strike": 37000.0,
   "max_pain_strike": 38350.0,
   "data_completeness": {
-    "large_trader_futures": true,
-    "large_trader_options": true,
-    "options_matrix": true
+    "large_trader_futures": false,
+    "large_trader_options": false,
+    "options_matrix": false
   },
   "opt_large_trader": {
     "call": {
-      "week": {
-        "top5_net": -18021,
-        "top10_net": -17415,
-        "top5_spec_net": -11399,
-        "top10_spec_net": -13636
-      },
-      "total": {
-        "top5_net": -20990,
-        "top10_net": -22556,
-        "top5_spec_net": -17507,
-        "top10_spec_net": -18009
-      },
-      "top5_net": -20990,
-      "top10_net": -22556,
-      "top5_spec_net": -17507,
-      "top10_spec_net": -18009
+      "week": null,
+      "total": null,
+      "top5_net": null,
+      "top10_net": null,
+      "top5_spec_net": null,
+      "top10_spec_net": null
     },
     "put": {
-      "week": {
-        "top5_net": 2058,
-        "top10_net": 3039,
-        "top5_spec_net": -376,
-        "top10_spec_net": 324
-      },
-      "total": {
-        "top5_net": 956,
-        "top10_net": 3040,
-        "top5_spec_net": -3747,
-        "top10_spec_net": -3285
-      },
-      "top5_net": 956,
-      "top10_net": 3040,
-      "top5_spec_net": -3747,
-      "top10_spec_net": -3285
+      "week": null,
+      "total": null,
+      "top5_net": null,
+      "top10_net": null,
+      "top5_spec_net": null,
+      "top10_spec_net": null
     },
-    "is_live": true
+    "is_live": false,
+    "not_published": true
   },
-  "pc_ratio": 54.83,
+  "pc_ratio": 104.05,
   "total_gex": [
     {
-      "strike": 36800.0,
-      "call_gex": 2.43,
-      "put_gex": -132.6,
-      "net_gex": -130.17,
-      "vex": 7.6,
-      "gex_plus": -122.56,
-      "w1_call": 0.0,
-      "w1_put": -0.47,
-      "w2_call": 0.0,
-      "w2_put": -0.0,
-      "mth_call": 2.43,
-      "mth_put": -36.78,
-      "fri_call": 0.0,
-      "fri_put": -95.35
-    },
-    {
-      "strike": 36900.0,
-      "call_gex": 0.98,
-      "put_gex": -60.11,
-      "net_gex": -59.13,
-      "vex": 3.08,
-      "gex_plus": -56.05,
-      "w1_call": 0.29,
-      "w1_put": -0.0,
-      "w2_call": 0.0,
-      "w2_put": -0.0,
-      "mth_call": 0.7,
-      "mth_put": -8.48,
-      "fri_call": 0.0,
-      "fri_put": -51.63
-    },
-    {
-      "strike": 37000.0,
-      "call_gex": 24.59,
-      "put_gex": -659.68,
-      "net_gex": -635.09,
-      "vex": 28.64,
-      "gex_plus": -606.45,
-      "w1_call": 0.0,
-      "w1_put": -0.97,
-      "w2_call": 0.0,
-      "w2_put": -0.0,
-      "mth_call": 21.38,
-      "mth_put": -179.41,
-      "fri_call": 3.22,
-      "fri_put": -479.3
-    },
-    {
-      "strike": 37100.0,
-      "call_gex": 2.73,
-      "put_gex": -137.57,
-      "net_gex": -134.83,
-      "vex": 5.18,
-      "gex_plus": -129.65,
+      "strike": 36300.0,
+      "call_gex": 3.91,
+      "put_gex": -46.46,
+      "net_gex": -42.55,
+      "vex": 2.41,
+      "gex_plus": -40.14,
       "w1_call": 0.0,
       "w1_put": -0.0,
       "w2_call": 0.0,
       "w2_put": -0.0,
-      "mth_call": 1.6,
-      "mth_put": -36.83,
-      "fri_call": 1.13,
-      "fri_put": -100.73
+      "mth_call": 3.91,
+      "mth_put": -14.28,
+      "fri_call": 0.0,
+      "fri_put": -32.18
     },
     {
-      "strike": 37200.0,
-      "call_gex": 2.16,
-      "put_gex": -80.22,
-      "net_gex": -78.06,
-      "vex": 2.5,
-      "gex_plus": -75.56,
+      "strike": 36400.0,
+      "call_gex": 2.96,
+      "put_gex": -68.06,
+      "net_gex": -65.1,
+      "vex": 3.24,
+      "gex_plus": -61.86,
+      "w1_call": 0.0,
+      "w1_put": -0.0,
+      "w2_call": 0.0,
+      "w2_put": -0.0,
+      "mth_call": 2.77,
+      "mth_put": -24.78,
+      "fri_call": 0.19,
+      "fri_put": -43.28
+    },
+    {
+      "strike": 36500.0,
+      "call_gex": 3.74,
+      "put_gex": -326.04,
+      "net_gex": -322.3,
+      "vex": 13.93,
+      "gex_plus": -308.37,
+      "w1_call": 0.0,
+      "w1_put": -0.38,
+      "w2_call": 0.0,
+      "w2_put": -0.0,
+      "mth_call": 3.26,
+      "mth_put": -80.56,
+      "fri_call": 0.48,
+      "fri_put": -245.1
+    },
+    {
+      "strike": 36600.0,
+      "call_gex": 1.74,
+      "put_gex": -135.99,
+      "net_gex": -134.24,
+      "vex": 4.92,
+      "gex_plus": -129.33,
       "w1_call": 0.0,
       "w1_put": -0.1,
       "w2_call": 0.0,
       "w2_put": -0.0,
-      "mth_call": 1.48,
-      "mth_put": -13.35,
-      "fri_call": 0.67,
-      "fri_put": -66.77
+      "mth_call": 1.45,
+      "mth_put": -23.17,
+      "fri_call": 0.3,
+      "fri_put": -112.72
     },
     {
-      "strike": 37300.0,
-      "call_gex": 2.07,
-      "put_gex": -100.34,
-      "net_gex": -98.27,
-      "vex": 2.5,
-      "gex_plus": -95.76,
+      "strike": 36700.0,
+      "call_gex": 1.92,
+      "put_gex": -109.72,
+      "net_gex": -107.81,
+      "vex": 3.22,
+      "gex_plus": -104.59,
       "w1_call": 0.0,
       "w1_put": -0.0,
       "w2_call": 0.0,
       "w2_put": -0.0,
-      "mth_call": 0.9,
-      "mth_put": -12.8,
-      "fri_call": 1.17,
-      "fri_put": -87.54
+      "mth_call": 1.92,
+      "mth_put": -21.08,
+      "fri_call": 0.0,
+      "fri_put": -88.64
+    },
+    {
+      "strike": 36800.0,
+      "call_gex": 2.69,
+      "put_gex": -318.63,
+      "net_gex": -315.94,
+      "vex": 7.36,
+      "gex_plus": -308.58,
+      "w1_call": 0.0,
+      "w1_put": -0.49,
+      "w2_call": 0.0,
+      "w2_put": -0.0,
+      "mth_call": 2.69,
+      "mth_put": -40.68,
+      "fri_call": 0.0,
+      "fri_put": -277.46
+    },
+    {
+      "strike": 36900.0,
+      "call_gex": 1.05,
+      "put_gex": -135.59,
+      "net_gex": -134.54,
+      "vex": 2.25,
+      "gex_plus": -132.28,
+      "w1_call": 0.3,
+      "w1_put": -0.0,
+      "w2_call": 0.0,
+      "w2_put": -0.0,
+      "mth_call": 0.76,
+      "mth_put": -9.23,
+      "fri_call": 0.0,
+      "fri_put": -126.36
+    },
+    {
+      "strike": 37000.0,
+      "call_gex": 29.5,
+      "put_gex": -1180.07,
+      "net_gex": -1150.58,
+      "vex": 11.37,
+      "gex_plus": -1139.21,
+      "w1_call": 0.0,
+      "w1_put": -1.0,
+      "w2_call": 0.0,
+      "w2_put": -0.0,
+      "mth_call": 22.87,
+      "mth_put": -191.98,
+      "fri_call": 6.62,
+      "fri_put": -987.1
+    },
+    {
+      "strike": 37100.0,
+      "call_gex": 3.65,
+      "put_gex": -213.42,
+      "net_gex": -209.77,
+      "vex": 0.66,
+      "gex_plus": -209.1,
+      "w1_call": 0.0,
+      "w1_put": -0.0,
+      "w2_call": 0.0,
+      "w2_put": -0.0,
+      "mth_call": 1.69,
+      "mth_put": -38.77,
+      "fri_call": 1.96,
+      "fri_put": -174.65
+    },
+    {
+      "strike": 37200.0,
+      "call_gex": 2.52,
+      "put_gex": -111.42,
+      "net_gex": -108.9,
+      "vex": -0.36,
+      "gex_plus": -109.26,
+      "w1_call": 0.0,
+      "w1_put": -0.1,
+      "w2_call": 0.0,
+      "w2_put": -0.0,
+      "mth_call": 1.54,
+      "mth_put": -13.82,
+      "fri_call": 0.98,
+      "fri_put": -97.5
+    },
+    {
+      "strike": 37300.0,
+      "call_gex": 2.36,
+      "put_gex": -120.75,
+      "net_gex": -118.39,
+      "vex": -1.18,
+      "gex_plus": -119.57,
+      "w1_call": 0.0,
+      "w1_put": -0.0,
+      "w2_call": 0.0,
+      "w2_put": -0.0,
+      "mth_call": 0.92,
+      "mth_put": -13.03,
+      "fri_call": 1.44,
+      "fri_put": -107.72
     },
     {
       "strike": 37400.0,
-      "call_gex": 2.42,
-      "put_gex": -173.52,
-      "net_gex": -171.11,
-      "vex": 3.25,
-      "gex_plus": -167.86,
+      "call_gex": 2.44,
+      "put_gex": -179.47,
+      "net_gex": -177.03,
+      "vex": -2.92,
+      "gex_plus": -179.95,
       "w1_call": 0.0,
       "w1_put": -0.4,
       "w2_call": 0.0,
       "w2_put": -0.0,
       "mth_call": 1.98,
-      "mth_put": -14.48,
-      "fri_call": 0.43,
-      "fri_put": -158.65
+      "mth_put": -14.5,
+      "fri_call": 0.45,
+      "fri_put": -164.56
     },
     {
       "strike": 37500.0,
-      "call_gex": 41.23,
-      "put_gex": -396.39,
-      "net_gex": -355.16,
-      "vex": 4.41,
-      "gex_plus": -350.74,
+      "call_gex": 39.59,
+      "put_gex": -352.71,
+      "net_gex": -313.12,
+      "vex": -7.21,
+      "gex_plus": -320.33,
       "w1_call": 0.0,
       "w1_put": -0.5,
       "w2_call": 0.0,
       "w2_put": -0.0,
-      "mth_call": 31.83,
-      "mth_put": -53.04,
-      "fri_call": 9.41,
-      "fri_put": -342.84
+      "mth_call": 31.36,
+      "mth_put": -52.27,
+      "fri_call": 8.23,
+      "fri_put": -299.94
     },
     {
       "strike": 37550.0,
       "call_gex": 0.0,
-      "put_gex": -8.6,
-      "net_gex": -8.6,
-      "vex": 0.07,
-      "gex_plus": -8.52,
+      "put_gex": -7.31,
+      "net_gex": -7.31,
+      "vex": -0.2,
+      "gex_plus": -7.51,
       "w1_call": 0.0,
       "w1_put": -0.0,
       "w2_call": 0.0,
       "w2_put": -0.0,
       "mth_call": 0.0,
-      "mth_put": -2.31,
+      "mth_put": -2.26,
       "fri_call": 0.0,
-      "fri_put": -6.28
+      "fri_put": -5.05
     },
     {
       "strike": 37600.0,
-      "call_gex": 4.69,
-      "put_gex": -141.25,
-      "net_gex": -136.56,
-      "vex": 0.75,
-      "gex_plus": -135.82,
+      "call_gex": 3.75,
+      "put_gex": -112.43,
+      "net_gex": -108.68,
+      "vex": -3.27,
+      "gex_plus": -111.95,
       "w1_call": 0.0,
       "w1_put": -0.0,
       "w2_call": 0.0,
       "w2_put": -0.0,
-      "mth_call": 1.24,
-      "mth_put": -35.26,
-      "fri_call": 3.45,
-      "fri_put": -105.99
+      "mth_call": 1.2,
+      "mth_put": -34.19,
+      "fri_call": 2.55,
+      "fri_put": -78.24
     },
     {
       "strike": 37650.0,
-      "call_gex": 1.5,
-      "put_gex": -18.66,
-      "net_gex": -17.17,
-      "vex": 0.04,
-      "gex_plus": -17.12,
+      "call_gex": 1.01,
+      "put_gex": -13.14,
+      "net_gex": -12.13,
+      "vex": -0.4,
+      "gex_plus": -12.53,
       "w1_call": 0.0,
       "w1_put": -0.0,
       "w2_call": 0.0,
       "w2_put": -0.0,
       "mth_call": 0.0,
-      "mth_put": -1.7,
-      "fri_call": 1.5,
-      "fri_put": -16.96
+      "mth_put": -1.64,
+      "fri_call": 1.01,
+      "fri_put": -11.5
     },
     {
       "strike": 37700.0,
-      "call_gex": 7.99,
-      "put_gex": -170.41,
-      "net_gex": -162.42,
-      "vex": -0.12,
-      "gex_plus": -162.54,
+      "call_gex": 5.8,
+      "put_gex": -111.55,
+      "net_gex": -105.75,
+      "vex": -3.84,
+      "gex_plus": -109.58,
       "w1_call": 0.0,
       "w1_put": -0.2,
       "w2_call": 0.0,
       "w2_put": -0.0,
-      "mth_call": 2.48,
-      "mth_put": -15.98,
-      "fri_call": 5.51,
-      "fri_put": -154.23
+      "mth_call": 2.37,
+      "mth_put": -15.24,
+      "fri_call": 3.43,
+      "fri_put": -96.11
     },
     {
       "strike": 37750.0,
-      "call_gex": 0.5,
-      "put_gex": -51.24,
-      "net_gex": -50.74,
-      "vex": -0.2,
-      "gex_plus": -50.94,
+      "call_gex": 0.29,
+      "put_gex": -30.04,
+      "net_gex": -29.75,
+      "vex": -1.17,
+      "gex_plus": -30.93,
       "w1_call": 0.0,
       "w1_put": -0.0,
       "w2_call": 0.0,
       "w2_put": -0.0,
       "mth_call": 0.0,
-      "mth_put": -1.86,
-      "fri_call": 0.5,
-      "fri_put": -49.38
+      "mth_put": -1.76,
+      "fri_call": 0.29,
+      "fri_put": -28.28
     },
     {
       "strike": 37800.0,
-      "call_gex": 27.32,
-      "put_gex": -245.59,
-      "net_gex": -218.27,
-      "vex": -1.58,
-      "gex_plus": -219.85,
+      "call_gex": 15.27,
+      "put_gex": -136.79,
+      "net_gex": -121.52,
+      "vex": -5.2,
+      "gex_plus": -126.72,
       "w1_call": 0.0,
       "w1_put": -0.0,
       "w2_call": 0.0,
       "w2_put": -0.0,
-      "mth_call": 2.17,
-      "mth_put": -18.3,
-      "fri_call": 25.14,
-      "fri_put": -227.28
+      "mth_call": 2.04,
+      "mth_put": -17.17,
+      "fri_call": 13.23,
+      "fri_put": -119.62
     },
     {
       "strike": 37850.0,
-      "call_gex": 25.13,
-      "put_gex": -38.8,
-      "net_gex": -13.68,
-      "vex": -0.14,
-      "gex_plus": -13.82,
+      "call_gex": 12.36,
+      "put_gex": -19.25,
+      "net_gex": -6.89,
+      "vex": -0.32,
+      "gex_plus": -7.21,
       "w1_call": 0.0,
       "w1_put": -0.0,
       "w2_call": 0.0,
       "w2_put": -0.0,
-      "mth_call": 0.46,
-      "mth_put": -1.08,
-      "fri_call": 24.66,
-      "fri_put": -37.72
+      "mth_call": 0.43,
+      "mth_put": -1.01,
+      "fri_call": 11.93,
+      "fri_put": -18.24
     },
     {
       "strike": 37900.0,
-      "call_gex": 2251.92,
-      "put_gex": -118.23,
-      "net_gex": 2133.7,
-      "vex": 30.15,
-      "gex_plus": 2163.84,
+      "call_gex": 1267.94,
+      "put_gex": -64.78,
+      "net_gex": 1203.16,
+      "vex": 60.04,
+      "gex_plus": 1263.2,
       "w1_call": 0.1,
       "w1_put": -0.0,
       "w2_call": 0.0,
       "w2_put": -0.0,
-      "mth_call": 557.14,
-      "mth_put": -25.51,
-      "fri_call": 1694.68,
-      "fri_put": -92.71
+      "mth_call": 514.26,
+      "mth_put": -23.55,
+      "fri_call": 753.58,
+      "fri_put": -41.23
     },
     {
       "strike": 37950.0,
-      "call_gex": 22.73,
-      "put_gex": -100.2,
-      "net_gex": -77.47,
-      "vex": -1.31,
-      "gex_plus": -78.78,
+      "call_gex": 9.29,
+      "put_gex": -42.45,
+      "net_gex": -33.16,
+      "vex": -1.74,
+      "gex_plus": -34.9,
       "w1_call": 0.0,
       "w1_put": -0.0,
       "w2_call": 0.0,
       "w2_put": -0.0,
       "mth_call": 0.0,
-      "mth_put": -2.93,
-      "fri_call": 22.73,
-      "fri_put": -97.27
+      "mth_put": -2.68,
+      "fri_call": 9.29,
+      "fri_put": -39.76
     },
     {
       "strike": 38000.0,
-      "call_gex": 863.88,
-      "put_gex": -852.42,
-      "net_gex": 11.46,
-      "vex": 0.85,
-      "gex_plus": 12.31,
+      "call_gex": 613.38,
+      "put_gex": -452.82,
+      "net_gex": 160.56,
+      "vex": 9.47,
+      "gex_plus": 170.04,
       "w1_call": 0.1,
-      "w1_put": -1.92,
+      "w1_put": -1.84,
       "w2_call": 0.0,
       "w2_put": -0.0,
-      "mth_call": 542.28,
-      "mth_put": -246.7,
-      "fri_call": 321.5,
-      "fri_put": -603.8
+      "mth_call": 492.44,
+      "mth_put": -224.03,
+      "fri_call": 120.85,
+      "fri_put": -226.96
     },
     {
       "strike": 38050.0,
-      "call_gex": 5.8,
-      "put_gex": -90.54,
-      "net_gex": -84.74,
-      "vex": -1.98,
-      "gex_plus": -86.72,
+      "call_gex": 2.01,
+      "put_gex": -33.25,
+      "net_gex": -31.24,
+      "vex": -1.84,
+      "gex_plus": -33.09,
       "w1_call": 0.0,
       "w1_put": -0.0,
       "w2_call": 0.0,
       "w2_put": -0.0,
       "mth_call": 0.0,
-      "mth_put": -3.52,
-      "fri_call": 5.8,
-      "fri_put": -87.02
+      "mth_put": -3.17,
+      "fri_call": 2.01,
+      "fri_put": -30.08
     },
     {
       "strike": 38100.0,
-      "call_gex": 1419.41,
-      "put_gex": -115.89,
-      "net_gex": 1303.52,
-      "vex": 34.62,
-      "gex_plus": 1338.14,
-      "w1_call": 0.2,
+      "call_gex": 456.32,
+      "put_gex": -44.55,
+      "net_gex": 411.76,
+      "vex": 25.53,
+      "gex_plus": 437.29,
+      "w1_call": 0.19,
       "w1_put": -0.0,
       "w2_call": 0.0,
       "w2_put": -0.0,
-      "mth_call": 8.68,
-      "mth_put": -13.41,
-      "fri_call": 1410.52,
-      "fri_put": -102.48
-    },
-    {
-      "strike": 38150.0,
-      "call_gex": 24.12,
-      "put_gex": -87.95,
-      "net_gex": -63.82,
-      "vex": -1.91,
-      "gex_plus": -65.74,
-      "w1_call": 0.0,
-      "w1_put": -0.0,
-      "w2_call": 0.0,
-      "w2_put": -0.0,
-      "mth_call": 0.3,
-      "mth_put": -4.39,
-      "fri_call": 23.82,
-      "fri_put": -83.56
-    },
-    {
-      "strike": 38200.0,
-      "call_gex": 1171.65,
-      "put_gex": -150.86,
-      "net_gex": 1020.79,
-      "vex": 34.1,
-      "gex_plus": 1054.89,
-      "w1_call": 0.0,
-      "w1_put": -0.1,
-      "w2_call": 0.0,
-      "w2_put": -0.0,
-      "mth_call": 197.06,
-      "mth_put": -14.45,
-      "fri_call": 974.58,
-      "fri_put": -136.31
-    },
-    {
-      "strike": 38250.0,
-      "call_gex": 21.22,
-      "put_gex": -37.25,
-      "net_gex": -16.03,
-      "vex": -0.59,
-      "gex_plus": -16.62,
-      "w1_call": 0.0,
-      "w1_put": -0.1,
-      "w2_call": 0.0,
-      "w2_put": -0.0,
-      "mth_call": 0.15,
-      "mth_put": -2.24,
-      "fri_call": 21.07,
-      "fri_put": -34.91
-    },
-    {
-      "strike": 38300.0,
-      "call_gex": 44.75,
-      "put_gex": -82.18,
-      "net_gex": -37.43,
-      "vex": -1.5,
-      "gex_plus": -38.93,
-      "w1_call": 0.0,
-      "w1_put": -0.0,
-      "w2_call": 0.0,
-      "w2_put": -0.0,
-      "mth_call": 3.26,
-      "mth_put": -12.46,
-      "fri_call": 41.48,
-      "fri_put": -69.72
-    },
-    {
-      "strike": 38350.0,
-      "call_gex": 2.65,
-      "put_gex": -36.5,
-      "net_gex": -33.85,
-      "vex": -1.45,
-      "gex_plus": -35.3,
-      "w1_call": 0.0,
-      "w1_put": -0.0,
-      "w2_call": 0.0,
-      "w2_put": -0.0,
-      "mth_call": 0.29,
-      "mth_put": -3.24,
-      "fri_call": 2.36,
-      "fri_put": -33.27
-    },
-    {
-      "strike": 38400.0,
-      "call_gex": 14.52,
-      "put_gex": -83.16,
-      "net_gex": -68.63,
-      "vex": -3.18,
-      "gex_plus": -71.81,
-      "w1_call": 0.1,
-      "w1_put": -0.0,
-      "w2_call": 0.0,
-      "w2_put": -0.0,
-      "mth_call": 1.89,
-      "mth_put": -15.3,
-      "fri_call": 12.53,
-      "fri_put": -67.85
-    },
-    {
-      "strike": 38450.0,
-      "call_gex": 6.07,
-      "put_gex": -39.56,
-      "net_gex": -33.48,
-      "vex": -1.65,
-      "gex_plus": -35.13,
-      "w1_call": 0.0,
-      "w1_put": -0.0,
-      "w2_call": 0.0,
-      "w2_put": -0.0,
-      "mth_call": 0.14,
-      "mth_put": -4.19,
-      "fri_call": 5.93,
-      "fri_put": -35.37
-    },
-    {
-      "strike": 38500.0,
-      "call_gex": 62.94,
-      "put_gex": -275.35,
-      "net_gex": -212.41,
-      "vex": -11.3,
-      "gex_plus": -223.71,
-      "w1_call": 0.59,
-      "w1_put": -0.0,
-      "w2_call": 0.0,
-      "w2_put": -0.0,
-      "mth_call": 21.85,
-      "mth_put": -114.11,
-      "fri_call": 40.5,
-      "fri_put": -161.24
-    },
-    {
-      "strike": 38550.0,
-      "call_gex": 21.78,
-      "put_gex": -14.71,
-      "net_gex": 7.06,
-      "vex": 0.39,
-      "gex_plus": 7.45,
-      "w1_call": 0.0,
-      "w1_put": -0.2,
-      "w2_call": 0.0,
-      "w2_put": -0.0,
-      "mth_call": 0.99,
-      "mth_put": -2.54,
-      "fri_call": 20.79,
-      "fri_put": -11.97
-    },
-    {
-      "strike": 38600.0,
-      "call_gex": 108.43,
-      "put_gex": -89.7,
-      "net_gex": 18.73,
-      "vex": 1.21,
-      "gex_plus": 19.94,
-      "w1_call": 0.1,
-      "w1_put": -0.1,
-      "w2_call": 0.0,
-      "w2_put": -0.0,
-      "mth_call": 71.02,
-      "mth_put": -17.02,
-      "fri_call": 37.31,
-      "fri_put": -72.58
+      "mth_call": 7.76,
+      "mth_put": -11.98,
+      "fri_call": 448.37,
+      "fri_put": -32.58
     }
   ],
   "weekly_gex": [
     {
+      "strike": 36300.0,
+      "call_gex": 0.0,
+      "put_gex": -0.0,
+      "net_gex": 0.0
+    },
+    {
+      "strike": 36400.0,
+      "call_gex": 0.0,
+      "put_gex": -0.0,
+      "net_gex": 0.0
+    },
+    {
+      "strike": 36500.0,
+      "call_gex": 0.0,
+      "put_gex": -0.38,
+      "net_gex": -0.38
+    },
+    {
+      "strike": 36600.0,
+      "call_gex": 0.0,
+      "put_gex": -0.1,
+      "net_gex": -0.1
+    },
+    {
+      "strike": 36700.0,
+      "call_gex": 0.0,
+      "put_gex": -0.0,
+      "net_gex": 0.0
+    },
+    {
       "strike": 36800.0,
       "call_gex": 0.0,
-      "put_gex": -0.47,
-      "net_gex": -0.47
+      "put_gex": -0.49,
+      "net_gex": -0.49
     },
     {
       "strike": 36900.0,
-      "call_gex": 0.29,
+      "call_gex": 0.3,
       "put_gex": -0.0,
-      "net_gex": 0.29
+      "net_gex": 0.3
     },
     {
       "strike": 37000.0,
       "call_gex": 0.0,
-      "put_gex": -0.97,
-      "net_gex": -0.97
+      "put_gex": -1.0,
+      "net_gex": -1.0
     },
     {
       "strike": 37100.0,
@@ -678,8 +609,8 @@ window.GEX_EMBEDDED_DATA = {
     {
       "strike": 38000.0,
       "call_gex": 0.1,
-      "put_gex": -1.92,
-      "net_gex": -1.82
+      "put_gex": -1.84,
+      "net_gex": -1.74
     },
     {
       "strike": 38050.0,
@@ -689,1757 +620,321 @@ window.GEX_EMBEDDED_DATA = {
     },
     {
       "strike": 38100.0,
-      "call_gex": 0.2,
+      "call_gex": 0.19,
       "put_gex": -0.0,
-      "net_gex": 0.2
-    },
-    {
-      "strike": 38150.0,
-      "call_gex": 0.0,
-      "put_gex": -0.0,
-      "net_gex": 0.0
-    },
-    {
-      "strike": 38200.0,
-      "call_gex": 0.0,
-      "put_gex": -0.1,
-      "net_gex": -0.1
-    },
-    {
-      "strike": 38250.0,
-      "call_gex": 0.0,
-      "put_gex": -0.1,
-      "net_gex": -0.1
-    },
-    {
-      "strike": 38300.0,
-      "call_gex": 0.0,
-      "put_gex": -0.0,
-      "net_gex": 0.0
-    },
-    {
-      "strike": 38350.0,
-      "call_gex": 0.0,
-      "put_gex": -0.0,
-      "net_gex": 0.0
-    },
-    {
-      "strike": 38400.0,
-      "call_gex": 0.1,
-      "put_gex": -0.0,
-      "net_gex": 0.1
-    },
-    {
-      "strike": 38450.0,
-      "call_gex": 0.0,
-      "put_gex": -0.0,
-      "net_gex": 0.0
-    },
-    {
-      "strike": 38500.0,
-      "call_gex": 0.59,
-      "put_gex": -0.0,
-      "net_gex": 0.59
-    },
-    {
-      "strike": 38550.0,
-      "call_gex": 0.0,
-      "put_gex": -0.2,
-      "net_gex": -0.2
-    },
-    {
-      "strike": 38600.0,
-      "call_gex": 0.1,
-      "put_gex": -0.1,
-      "net_gex": 0.0
+      "net_gex": 0.19
     }
   ],
   "friday_gex": [
     {
+      "strike": 36300.0,
+      "call_gex": 0.0,
+      "put_gex": -32.18,
+      "net_gex": -32.18
+    },
+    {
+      "strike": 36400.0,
+      "call_gex": 0.19,
+      "put_gex": -43.28,
+      "net_gex": -43.09
+    },
+    {
+      "strike": 36500.0,
+      "call_gex": 0.48,
+      "put_gex": -245.1,
+      "net_gex": -244.62
+    },
+    {
+      "strike": 36600.0,
+      "call_gex": 0.3,
+      "put_gex": -112.72,
+      "net_gex": -112.42
+    },
+    {
+      "strike": 36700.0,
+      "call_gex": 0.0,
+      "put_gex": -88.64,
+      "net_gex": -88.64
+    },
+    {
       "strike": 36800.0,
       "call_gex": 0.0,
-      "put_gex": -95.35,
-      "net_gex": -95.35
+      "put_gex": -277.46,
+      "net_gex": -277.46
     },
     {
       "strike": 36900.0,
       "call_gex": 0.0,
-      "put_gex": -51.63,
-      "net_gex": -51.63
+      "put_gex": -126.36,
+      "net_gex": -126.36
     },
     {
       "strike": 37000.0,
-      "call_gex": 3.22,
-      "put_gex": -479.3,
-      "net_gex": -476.08
+      "call_gex": 6.62,
+      "put_gex": -987.1,
+      "net_gex": -980.48
     },
     {
       "strike": 37100.0,
-      "call_gex": 1.13,
-      "put_gex": -100.73,
-      "net_gex": -99.6
+      "call_gex": 1.96,
+      "put_gex": -174.65,
+      "net_gex": -172.68
     },
     {
       "strike": 37200.0,
-      "call_gex": 0.67,
-      "put_gex": -66.77,
-      "net_gex": -66.1
+      "call_gex": 0.98,
+      "put_gex": -97.5,
+      "net_gex": -96.52
     },
     {
       "strike": 37300.0,
-      "call_gex": 1.17,
-      "put_gex": -87.54,
-      "net_gex": -86.37
+      "call_gex": 1.44,
+      "put_gex": -107.72,
+      "net_gex": -106.28
     },
     {
       "strike": 37400.0,
-      "call_gex": 0.43,
-      "put_gex": -158.65,
-      "net_gex": -158.21
+      "call_gex": 0.45,
+      "put_gex": -164.56,
+      "net_gex": -164.11
     },
     {
       "strike": 37500.0,
-      "call_gex": 9.41,
-      "put_gex": -342.84,
-      "net_gex": -333.43
+      "call_gex": 8.23,
+      "put_gex": -299.94,
+      "net_gex": -291.71
     },
     {
       "strike": 37550.0,
       "call_gex": 0.0,
-      "put_gex": -6.28,
-      "net_gex": -6.28
+      "put_gex": -5.05,
+      "net_gex": -5.05
     },
     {
       "strike": 37600.0,
-      "call_gex": 3.45,
-      "put_gex": -105.99,
-      "net_gex": -102.54
+      "call_gex": 2.55,
+      "put_gex": -78.24,
+      "net_gex": -75.69
     },
     {
       "strike": 37650.0,
-      "call_gex": 1.5,
-      "put_gex": -16.96,
-      "net_gex": -15.46
+      "call_gex": 1.01,
+      "put_gex": -11.5,
+      "net_gex": -10.49
     },
     {
       "strike": 37700.0,
-      "call_gex": 5.51,
-      "put_gex": -154.23,
-      "net_gex": -148.72
+      "call_gex": 3.43,
+      "put_gex": -96.11,
+      "net_gex": -92.68
     },
     {
       "strike": 37750.0,
-      "call_gex": 0.5,
-      "put_gex": -49.38,
-      "net_gex": -48.88
+      "call_gex": 0.29,
+      "put_gex": -28.28,
+      "net_gex": -27.99
     },
     {
       "strike": 37800.0,
-      "call_gex": 25.14,
-      "put_gex": -227.28,
-      "net_gex": -202.14
+      "call_gex": 13.23,
+      "put_gex": -119.62,
+      "net_gex": -106.38
     },
     {
       "strike": 37850.0,
-      "call_gex": 24.66,
-      "put_gex": -37.72,
-      "net_gex": -13.06
+      "call_gex": 11.93,
+      "put_gex": -18.24,
+      "net_gex": -6.32
     },
     {
       "strike": 37900.0,
-      "call_gex": 1694.68,
-      "put_gex": -92.71,
-      "net_gex": 1601.97
+      "call_gex": 753.58,
+      "put_gex": -41.23,
+      "net_gex": 712.36
     },
     {
       "strike": 37950.0,
-      "call_gex": 22.73,
-      "put_gex": -97.27,
-      "net_gex": -74.54
+      "call_gex": 9.29,
+      "put_gex": -39.76,
+      "net_gex": -30.47
     },
     {
       "strike": 38000.0,
-      "call_gex": 321.5,
-      "put_gex": -603.8,
-      "net_gex": -282.29
+      "call_gex": 120.85,
+      "put_gex": -226.96,
+      "net_gex": -106.11
     },
     {
       "strike": 38050.0,
-      "call_gex": 5.8,
-      "put_gex": -87.02,
-      "net_gex": -81.22
+      "call_gex": 2.01,
+      "put_gex": -30.08,
+      "net_gex": -28.07
     },
     {
       "strike": 38100.0,
-      "call_gex": 1410.52,
-      "put_gex": -102.48,
-      "net_gex": 1308.04
-    },
-    {
-      "strike": 38150.0,
-      "call_gex": 23.82,
-      "put_gex": -83.56,
-      "net_gex": -59.73
-    },
-    {
-      "strike": 38200.0,
-      "call_gex": 974.58,
-      "put_gex": -136.31,
-      "net_gex": 838.28
-    },
-    {
-      "strike": 38250.0,
-      "call_gex": 21.07,
-      "put_gex": -34.91,
-      "net_gex": -13.84
-    },
-    {
-      "strike": 38300.0,
-      "call_gex": 41.48,
-      "put_gex": -69.72,
-      "net_gex": -28.23
-    },
-    {
-      "strike": 38350.0,
-      "call_gex": 2.36,
-      "put_gex": -33.27,
-      "net_gex": -30.91
-    },
-    {
-      "strike": 38400.0,
-      "call_gex": 12.53,
-      "put_gex": -67.85,
-      "net_gex": -55.32
-    },
-    {
-      "strike": 38450.0,
-      "call_gex": 5.93,
-      "put_gex": -35.37,
-      "net_gex": -29.44
-    },
-    {
-      "strike": 38500.0,
-      "call_gex": 40.5,
-      "put_gex": -161.24,
-      "net_gex": -120.74
-    },
-    {
-      "strike": 38550.0,
-      "call_gex": 20.79,
-      "put_gex": -11.97,
-      "net_gex": 8.81
-    },
-    {
-      "strike": 38600.0,
-      "call_gex": 37.31,
-      "put_gex": -72.58,
-      "net_gex": -35.27
+      "call_gex": 448.37,
+      "put_gex": -32.58,
+      "net_gex": 415.79
     }
   ],
   "monthly_gex": [
     {
+      "strike": 36300.0,
+      "call_gex": 3.91,
+      "put_gex": -14.28,
+      "net_gex": -10.37
+    },
+    {
+      "strike": 36400.0,
+      "call_gex": 2.77,
+      "put_gex": -24.78,
+      "net_gex": -22.01
+    },
+    {
+      "strike": 36500.0,
+      "call_gex": 3.26,
+      "put_gex": -80.56,
+      "net_gex": -77.3
+    },
+    {
+      "strike": 36600.0,
+      "call_gex": 1.45,
+      "put_gex": -23.17,
+      "net_gex": -21.72
+    },
+    {
+      "strike": 36700.0,
+      "call_gex": 1.92,
+      "put_gex": -21.08,
+      "net_gex": -19.16
+    },
+    {
       "strike": 36800.0,
-      "call_gex": 2.43,
-      "put_gex": -36.78,
-      "net_gex": -34.35
+      "call_gex": 2.69,
+      "put_gex": -40.68,
+      "net_gex": -37.99
     },
     {
       "strike": 36900.0,
-      "call_gex": 0.7,
-      "put_gex": -8.48,
-      "net_gex": -7.79
+      "call_gex": 0.76,
+      "put_gex": -9.23,
+      "net_gex": -8.47
     },
     {
       "strike": 37000.0,
-      "call_gex": 21.38,
-      "put_gex": -179.41,
-      "net_gex": -158.04
+      "call_gex": 22.87,
+      "put_gex": -191.98,
+      "net_gex": -169.1
     },
     {
       "strike": 37100.0,
-      "call_gex": 1.6,
-      "put_gex": -36.83,
-      "net_gex": -35.23
+      "call_gex": 1.69,
+      "put_gex": -38.77,
+      "net_gex": -37.08
     },
     {
       "strike": 37200.0,
-      "call_gex": 1.48,
-      "put_gex": -13.35,
-      "net_gex": -11.86
+      "call_gex": 1.54,
+      "put_gex": -13.82,
+      "net_gex": -12.28
     },
     {
       "strike": 37300.0,
-      "call_gex": 0.9,
-      "put_gex": -12.8,
-      "net_gex": -11.89
+      "call_gex": 0.92,
+      "put_gex": -13.03,
+      "net_gex": -12.11
     },
     {
       "strike": 37400.0,
       "call_gex": 1.98,
-      "put_gex": -14.48,
-      "net_gex": -12.49
+      "put_gex": -14.5,
+      "net_gex": -12.52
     },
     {
       "strike": 37500.0,
-      "call_gex": 31.83,
-      "put_gex": -53.04,
-      "net_gex": -21.22
+      "call_gex": 31.36,
+      "put_gex": -52.27,
+      "net_gex": -20.91
     },
     {
       "strike": 37550.0,
       "call_gex": 0.0,
-      "put_gex": -2.31,
-      "net_gex": -2.31
+      "put_gex": -2.26,
+      "net_gex": -2.26
     },
     {
       "strike": 37600.0,
-      "call_gex": 1.24,
-      "put_gex": -35.26,
-      "net_gex": -34.03
+      "call_gex": 1.2,
+      "put_gex": -34.19,
+      "net_gex": -32.99
     },
     {
       "strike": 37650.0,
       "call_gex": 0.0,
-      "put_gex": -1.7,
-      "net_gex": -1.7
+      "put_gex": -1.64,
+      "net_gex": -1.64
     },
     {
       "strike": 37700.0,
-      "call_gex": 2.48,
-      "put_gex": -15.98,
-      "net_gex": -13.5
+      "call_gex": 2.37,
+      "put_gex": -15.24,
+      "net_gex": -12.87
     },
     {
       "strike": 37750.0,
       "call_gex": 0.0,
-      "put_gex": -1.86,
-      "net_gex": -1.86
+      "put_gex": -1.76,
+      "net_gex": -1.76
     },
     {
       "strike": 37800.0,
-      "call_gex": 2.17,
-      "put_gex": -18.3,
-      "net_gex": -16.13
+      "call_gex": 2.04,
+      "put_gex": -17.17,
+      "net_gex": -15.13
     },
     {
       "strike": 37850.0,
-      "call_gex": 0.46,
-      "put_gex": -1.08,
-      "net_gex": -0.62
+      "call_gex": 0.43,
+      "put_gex": -1.01,
+      "net_gex": -0.58
     },
     {
       "strike": 37900.0,
-      "call_gex": 557.14,
-      "put_gex": -25.51,
-      "net_gex": 531.63
+      "call_gex": 514.26,
+      "put_gex": -23.55,
+      "net_gex": 490.71
     },
     {
       "strike": 37950.0,
       "call_gex": 0.0,
-      "put_gex": -2.93,
-      "net_gex": -2.93
+      "put_gex": -2.68,
+      "net_gex": -2.68
     },
     {
       "strike": 38000.0,
-      "call_gex": 542.28,
-      "put_gex": -246.7,
-      "net_gex": 295.58
+      "call_gex": 492.44,
+      "put_gex": -224.03,
+      "net_gex": 268.41
     },
     {
       "strike": 38050.0,
       "call_gex": 0.0,
-      "put_gex": -3.52,
-      "net_gex": -3.52
+      "put_gex": -3.17,
+      "net_gex": -3.17
     },
     {
       "strike": 38100.0,
-      "call_gex": 8.68,
-      "put_gex": -13.41,
-      "net_gex": -4.72
-    },
-    {
-      "strike": 38150.0,
-      "call_gex": 0.3,
-      "put_gex": -4.39,
-      "net_gex": -4.09
-    },
-    {
-      "strike": 38200.0,
-      "call_gex": 197.06,
-      "put_gex": -14.45,
-      "net_gex": 182.61
-    },
-    {
-      "strike": 38250.0,
-      "call_gex": 0.15,
-      "put_gex": -2.24,
-      "net_gex": -2.09
-    },
-    {
-      "strike": 38300.0,
-      "call_gex": 3.26,
-      "put_gex": -12.46,
-      "net_gex": -9.2
-    },
-    {
-      "strike": 38350.0,
-      "call_gex": 0.29,
-      "put_gex": -3.24,
-      "net_gex": -2.94
-    },
-    {
-      "strike": 38400.0,
-      "call_gex": 1.89,
-      "put_gex": -15.3,
-      "net_gex": -13.41
-    },
-    {
-      "strike": 38450.0,
-      "call_gex": 0.14,
-      "put_gex": -4.19,
-      "net_gex": -4.04
-    },
-    {
-      "strike": 38500.0,
-      "call_gex": 21.85,
-      "put_gex": -114.11,
-      "net_gex": -92.26
-    },
-    {
-      "strike": 38550.0,
-      "call_gex": 0.99,
-      "put_gex": -2.54,
-      "net_gex": -1.55
-    },
-    {
-      "strike": 38600.0,
-      "call_gex": 71.02,
-      "put_gex": -17.02,
-      "net_gex": 54.0
+      "call_gex": 7.76,
+      "put_gex": -11.98,
+      "net_gex": -4.22
     }
   ],
   "history_10_sessions": [
     {
       "id": "t4_night",
       "label": "T-4 夜盤",
-      "date_display": "12/4 (五) 🌙",
-      "full_name": "12/4 (五) T-4 夜盤 (05:00 定案版)",
-      "spot_price": 42043.09,
-      "two_price": 324.92,
-      "txf_price": 42261.0,
-      "zero_gamma_level": 41457.2,
-      "gex_plus_flip": 41457.2,
-      "call_wall_strike": 43000.0,
-      "put_wall_strike": 42000.0,
-      "max_pain_strike": 40700.0,
-      "shift_vs_prev": 0,
-      "pc_ratio": 71.83,
-      "margin_maint_market": null,
-      "margin_maint_stock": null,
-      "margin_maint_published": false,
-      "margin_balance_billion": null,
-      "taifex_vix": 39.96,
-      "us_vix": 18.46,
-      "has_snapshot": true,
-      "total_gex": [
-        {
-          "strike": 38000.0,
-          "call_gex": 65.24,
-          "put_gex": -30.46,
-          "net_gex": 34.78,
-          "vex": -8.59,
-          "gex_plus": 26.19,
-          "w1_call": 0.04,
-          "w1_put": -0.8,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 65.19,
-          "mth_put": -29.66,
-          "fri_call": 0.0,
-          "fri_put": -0.0
-        },
-        {
-          "strike": 38050.0,
-          "call_gex": 0.0,
-          "put_gex": -0.45,
-          "net_gex": -0.45,
-          "vex": 0.11,
-          "gex_plus": -0.34,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 0.0,
-          "mth_put": -0.45,
-          "fri_call": 0.0,
-          "fri_put": -0.0
-        },
-        {
-          "strike": 38100.0,
-          "call_gex": 1.27,
-          "put_gex": -1.82,
-          "net_gex": -0.55,
-          "vex": 0.13,
-          "gex_plus": -0.42,
-          "w1_call": 0.09,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 1.18,
-          "mth_put": -1.82,
-          "fri_call": 0.0,
-          "fri_put": -0.0
-        },
-        {
-          "strike": 38150.0,
-          "call_gex": 0.04,
-          "put_gex": -0.63,
-          "net_gex": -0.59,
-          "vex": 0.14,
-          "gex_plus": -0.45,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 0.04,
-          "mth_put": -0.63,
-          "fri_call": 0.0,
-          "fri_put": -0.0
-        },
-        {
-          "strike": 38200.0,
-          "call_gex": 30.24,
-          "put_gex": -2.26,
-          "net_gex": 27.98,
-          "vex": -6.54,
-          "gex_plus": 21.43,
-          "w1_call": 0.0,
-          "w1_put": -0.05,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 30.24,
-          "mth_put": -2.22,
-          "fri_call": 0.0,
-          "fri_put": -0.0
-        },
-        {
-          "strike": 38250.0,
-          "call_gex": 0.02,
-          "put_gex": -0.41,
-          "net_gex": -0.39,
-          "vex": 0.09,
-          "gex_plus": -0.3,
-          "w1_call": 0.0,
-          "w1_put": -0.05,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 0.02,
-          "mth_put": -0.37,
-          "fri_call": 0.0,
-          "fri_put": -0.0
-        },
-        {
-          "strike": 38300.0,
-          "call_gex": 0.57,
-          "put_gex": -2.16,
-          "net_gex": -1.59,
-          "vex": 0.36,
-          "gex_plus": -1.23,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 0.57,
-          "mth_put": -2.16,
-          "fri_call": 0.0,
-          "fri_put": -0.0
-        },
-        {
-          "strike": 38350.0,
-          "call_gex": 0.05,
-          "put_gex": -0.6,
-          "net_gex": -0.54,
-          "vex": 0.12,
-          "gex_plus": -0.42,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 0.05,
-          "mth_put": -0.6,
-          "fri_call": 0.0,
-          "fri_put": -0.0
-        },
-        {
-          "strike": 38400.0,
-          "call_gex": 0.42,
-          "put_gex": -2.99,
-          "net_gex": -2.57,
-          "vex": 0.57,
-          "gex_plus": -2.0,
-          "w1_call": 0.05,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 0.37,
-          "mth_put": -2.99,
-          "fri_call": 0.0,
-          "fri_put": -0.0
-        },
-        {
-          "strike": 38450.0,
-          "call_gex": 0.03,
-          "put_gex": -0.87,
-          "net_gex": -0.84,
-          "vex": 0.18,
-          "gex_plus": -0.66,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 0.03,
-          "mth_put": -0.87,
-          "fri_call": 0.0,
-          "fri_put": -0.0
-        },
-        {
-          "strike": 38500.0,
-          "call_gex": 5.14,
-          "put_gex": -25.19,
-          "net_gex": -20.05,
-          "vex": 4.3,
-          "gex_plus": -15.75,
-          "w1_call": 0.32,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 4.82,
-          "mth_put": -25.19,
-          "fri_call": 0.0,
-          "fri_put": -0.0
-        },
-        {
-          "strike": 38550.0,
-          "call_gex": 0.23,
-          "put_gex": -0.7,
-          "net_gex": -0.47,
-          "vex": 0.1,
-          "gex_plus": -0.37,
-          "w1_call": 0.0,
-          "w1_put": -0.11,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 0.23,
-          "mth_put": -0.6,
-          "fri_call": 0.0,
-          "fri_put": -0.0
-        },
-        {
-          "strike": 38600.0,
-          "call_gex": 17.74,
-          "put_gex": -4.29,
-          "net_gex": 13.45,
-          "vex": -2.8,
-          "gex_plus": 10.65,
-          "w1_call": 0.06,
-          "w1_put": -0.06,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 17.69,
-          "mth_put": -4.24,
-          "fri_call": 0.0,
-          "fri_put": -0.0
-        },
-        {
-          "strike": 38650.0,
-          "call_gex": 0.46,
-          "put_gex": -4.81,
-          "net_gex": -4.35,
-          "vex": 0.89,
-          "gex_plus": -3.46,
-          "w1_call": 0.06,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 0.4,
-          "mth_put": -4.81,
-          "fri_call": 0.0,
-          "fri_put": -0.0
-        },
-        {
-          "strike": 38700.0,
-          "call_gex": 10.25,
-          "put_gex": -3.04,
-          "net_gex": 7.21,
-          "vex": -1.46,
-          "gex_plus": 5.76,
-          "w1_call": 0.06,
-          "w1_put": -0.52,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 10.2,
-          "mth_put": -2.52,
-          "fri_call": 0.0,
-          "fri_put": -0.0
-        },
-        {
-          "strike": 38750.0,
-          "call_gex": 1.24,
-          "put_gex": -0.24,
-          "net_gex": 1.0,
-          "vex": -0.2,
-          "gex_plus": 0.8,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 1.24,
-          "mth_put": -0.24,
-          "fri_call": 0.0,
-          "fri_put": -0.0
-        },
-        {
-          "strike": 38800.0,
-          "call_gex": 8.49,
-          "put_gex": -23.63,
-          "net_gex": -15.14,
-          "vex": 2.96,
-          "gex_plus": -12.18,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 8.49,
-          "mth_put": -23.63,
-          "fri_call": 0.0,
-          "fri_put": -0.0
-        },
-        {
-          "strike": 38850.0,
-          "call_gex": 0.87,
-          "put_gex": -0.92,
-          "net_gex": -0.04,
-          "vex": 0.01,
-          "gex_plus": -0.04,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 0.87,
-          "mth_put": -0.92,
-          "fri_call": 0.0,
-          "fri_put": -0.0
-        },
-        {
-          "strike": 38900.0,
-          "call_gex": 1.83,
-          "put_gex": -11.42,
-          "net_gex": -9.59,
-          "vex": 1.81,
-          "gex_plus": -7.78,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 1.83,
-          "mth_put": -11.42,
-          "fri_call": 0.0,
-          "fri_put": -0.0
-        },
-        {
-          "strike": 38950.0,
-          "call_gex": 1.19,
-          "put_gex": -1.67,
-          "net_gex": -0.48,
-          "vex": 0.09,
-          "gex_plus": -0.39,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 1.19,
-          "mth_put": -1.67,
-          "fri_call": 0.0,
-          "fri_put": -0.0
-        },
-        {
-          "strike": 39000.0,
-          "call_gex": 20.16,
-          "put_gex": -48.0,
-          "net_gex": -27.84,
-          "vex": 5.06,
-          "gex_plus": -22.78,
-          "w1_call": 0.06,
-          "w1_put": -7.76,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 20.1,
-          "mth_put": -40.24,
-          "fri_call": 0.0,
-          "fri_put": -0.0
-        },
-        {
-          "strike": 39050.0,
-          "call_gex": 0.78,
-          "put_gex": -0.79,
-          "net_gex": -0.01,
-          "vex": 0.0,
-          "gex_plus": -0.01,
-          "w1_call": 0.0,
-          "w1_put": -0.07,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 0.78,
-          "mth_put": -0.73,
-          "fri_call": 0.0,
-          "fri_put": -0.0
-        },
-        {
-          "strike": 39100.0,
-          "call_gex": 3.46,
-          "put_gex": -4.27,
-          "net_gex": -0.81,
-          "vex": 0.14,
-          "gex_plus": -0.67,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 3.46,
-          "mth_put": -4.27,
-          "fri_call": 0.0,
-          "fri_put": -0.0
-        },
-        {
-          "strike": 39150.0,
-          "call_gex": 1.69,
-          "put_gex": -1.57,
-          "net_gex": 0.11,
-          "vex": -0.02,
-          "gex_plus": 0.09,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 1.69,
-          "mth_put": -1.57,
-          "fri_call": 0.0,
-          "fri_put": -0.0
-        },
-        {
-          "strike": 39200.0,
-          "call_gex": 3.73,
-          "put_gex": -4.1,
-          "net_gex": -0.37,
-          "vex": 0.06,
-          "gex_plus": -0.31,
-          "w1_call": 0.28,
-          "w1_put": -0.07,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 3.45,
-          "mth_put": -4.03,
-          "fri_call": 0.0,
-          "fri_put": -0.0
-        },
-        {
-          "strike": 39250.0,
-          "call_gex": 1.78,
-          "put_gex": -1.03,
-          "net_gex": 0.74,
-          "vex": -0.12,
-          "gex_plus": 0.62,
-          "w1_call": 0.07,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 1.7,
-          "mth_put": -1.03,
-          "fri_call": 0.01,
-          "fri_put": -0.0
-        },
-        {
-          "strike": 39300.0,
-          "call_gex": 3.48,
-          "put_gex": -6.56,
-          "net_gex": -3.08,
-          "vex": 0.5,
-          "gex_plus": -2.57,
-          "w1_call": 0.07,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 3.41,
-          "mth_put": -6.56,
-          "fri_call": 0.01,
-          "fri_put": -0.0
-        },
-        {
-          "strike": 39350.0,
-          "call_gex": 2.17,
-          "put_gex": -1.51,
-          "net_gex": 0.66,
-          "vex": -0.11,
-          "gex_plus": 0.56,
-          "w1_call": 0.07,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 2.09,
-          "mth_put": -1.5,
-          "fri_call": 0.0,
-          "fri_put": -0.0
-        },
-        {
-          "strike": 39400.0,
-          "call_gex": 5.17,
-          "put_gex": -4.29,
-          "net_gex": 0.88,
-          "vex": -0.14,
-          "gex_plus": 0.74,
-          "w1_call": 0.0,
-          "w1_put": -0.15,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 5.16,
-          "mth_put": -4.14,
-          "fri_call": 0.02,
-          "fri_put": -0.01
-        },
-        {
-          "strike": 39450.0,
-          "call_gex": 1.98,
-          "put_gex": -0.36,
-          "net_gex": 1.62,
-          "vex": -0.25,
-          "gex_plus": 1.37,
-          "w1_call": 0.0,
-          "w1_put": -0.08,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 1.97,
-          "mth_put": -0.28,
-          "fri_call": 0.01,
-          "fri_put": -0.0
-        },
-        {
-          "strike": 39500.0,
-          "call_gex": 11.41,
-          "put_gex": -9.48,
-          "net_gex": 1.93,
-          "vex": -0.29,
-          "gex_plus": 1.64,
-          "w1_call": 0.15,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 11.13,
-          "mth_put": -9.46,
-          "fri_call": 0.12,
-          "fri_put": -0.02
-        },
-        {
-          "strike": 39550.0,
-          "call_gex": 1.83,
-          "put_gex": -0.23,
-          "net_gex": 1.59,
-          "vex": -0.24,
-          "gex_plus": 1.36,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 1.81,
-          "mth_put": -0.23,
-          "fri_call": 0.02,
-          "fri_put": -0.0
-        },
-        {
-          "strike": 39600.0,
-          "call_gex": 5.45,
-          "put_gex": -4.78,
-          "net_gex": 0.67,
-          "vex": -0.1,
-          "gex_plus": 0.57,
-          "w1_call": 0.08,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 5.29,
-          "mth_put": -4.75,
-          "fri_call": 0.07,
-          "fri_put": -0.03
-        },
-        {
-          "strike": 39650.0,
-          "call_gex": 1.41,
-          "put_gex": -0.09,
-          "net_gex": 1.32,
-          "vex": -0.19,
-          "gex_plus": 1.14,
-          "w1_call": 0.32,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 1.05,
-          "mth_put": -0.08,
-          "fri_call": 0.04,
-          "fri_put": -0.01
-        },
-        {
-          "strike": 39700.0,
-          "call_gex": 5.83,
-          "put_gex": -3.79,
-          "net_gex": 2.04,
-          "vex": -0.28,
-          "gex_plus": 1.75,
-          "w1_call": 0.08,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 4.82,
-          "mth_put": -3.74,
-          "fri_call": 0.93,
-          "fri_put": -0.06
-        },
-        {
-          "strike": 39750.0,
-          "call_gex": 1.96,
-          "put_gex": -0.19,
-          "net_gex": 1.77,
-          "vex": -0.24,
-          "gex_plus": 1.53,
-          "w1_call": 0.16,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 1.71,
-          "mth_put": -0.17,
-          "fri_call": 0.08,
-          "fri_put": -0.02
-        },
-        {
-          "strike": 39800.0,
-          "call_gex": 6.02,
-          "put_gex": -11.67,
-          "net_gex": -5.65,
-          "vex": 0.75,
-          "gex_plus": -4.9,
-          "w1_call": 0.08,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 5.03,
-          "mth_put": -11.57,
-          "fri_call": 0.91,
-          "fri_put": -0.1
-        }
-      ],
-      "weekly_gex": [
-        {
-          "strike": 38000.0,
-          "call_gex": 0.04,
-          "put_gex": -0.8,
-          "net_gex": -0.76
-        },
-        {
-          "strike": 38050.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38100.0,
-          "call_gex": 0.09,
-          "put_gex": -0.0,
-          "net_gex": 0.09
-        },
-        {
-          "strike": 38150.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38200.0,
-          "call_gex": 0.0,
-          "put_gex": -0.05,
-          "net_gex": -0.05
-        },
-        {
-          "strike": 38250.0,
-          "call_gex": 0.0,
-          "put_gex": -0.05,
-          "net_gex": -0.05
-        },
-        {
-          "strike": 38300.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38350.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38400.0,
-          "call_gex": 0.05,
-          "put_gex": -0.0,
-          "net_gex": 0.05
-        },
-        {
-          "strike": 38450.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38500.0,
-          "call_gex": 0.32,
-          "put_gex": -0.0,
-          "net_gex": 0.32
-        },
-        {
-          "strike": 38550.0,
-          "call_gex": 0.0,
-          "put_gex": -0.11,
-          "net_gex": -0.11
-        },
-        {
-          "strike": 38600.0,
-          "call_gex": 0.06,
-          "put_gex": -0.06,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38650.0,
-          "call_gex": 0.06,
-          "put_gex": -0.0,
-          "net_gex": 0.06
-        },
-        {
-          "strike": 38700.0,
-          "call_gex": 0.06,
-          "put_gex": -0.52,
-          "net_gex": -0.46
-        },
-        {
-          "strike": 38750.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38800.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38850.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38900.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38950.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 39000.0,
-          "call_gex": 0.06,
-          "put_gex": -7.76,
-          "net_gex": -7.7
-        },
-        {
-          "strike": 39050.0,
-          "call_gex": 0.0,
-          "put_gex": -0.07,
-          "net_gex": -0.07
-        },
-        {
-          "strike": 39100.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 39150.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 39200.0,
-          "call_gex": 0.28,
-          "put_gex": -0.07,
-          "net_gex": 0.21
-        },
-        {
-          "strike": 39250.0,
-          "call_gex": 0.07,
-          "put_gex": -0.0,
-          "net_gex": 0.07
-        },
-        {
-          "strike": 39300.0,
-          "call_gex": 0.07,
-          "put_gex": -0.0,
-          "net_gex": 0.07
-        },
-        {
-          "strike": 39350.0,
-          "call_gex": 0.07,
-          "put_gex": -0.0,
-          "net_gex": 0.07
-        },
-        {
-          "strike": 39400.0,
-          "call_gex": 0.0,
-          "put_gex": -0.15,
-          "net_gex": -0.15
-        },
-        {
-          "strike": 39450.0,
-          "call_gex": 0.0,
-          "put_gex": -0.08,
-          "net_gex": -0.08
-        },
-        {
-          "strike": 39500.0,
-          "call_gex": 0.15,
-          "put_gex": -0.0,
-          "net_gex": 0.15
-        },
-        {
-          "strike": 39550.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 39600.0,
-          "call_gex": 0.08,
-          "put_gex": -0.0,
-          "net_gex": 0.08
-        },
-        {
-          "strike": 39650.0,
-          "call_gex": 0.32,
-          "put_gex": -0.0,
-          "net_gex": 0.32
-        },
-        {
-          "strike": 39700.0,
-          "call_gex": 0.08,
-          "put_gex": -0.0,
-          "net_gex": 0.08
-        },
-        {
-          "strike": 39750.0,
-          "call_gex": 0.16,
-          "put_gex": -0.0,
-          "net_gex": 0.16
-        },
-        {
-          "strike": 39800.0,
-          "call_gex": 0.08,
-          "put_gex": -0.0,
-          "net_gex": 0.08
-        }
-      ],
-      "friday_gex": [
-        {
-          "strike": 38000.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": -0.0
-        },
-        {
-          "strike": 38050.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": -0.0
-        },
-        {
-          "strike": 38100.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38150.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": -0.0
-        },
-        {
-          "strike": 38200.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38250.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": -0.0
-        },
-        {
-          "strike": 38300.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": -0.0
-        },
-        {
-          "strike": 38350.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": -0.0
-        },
-        {
-          "strike": 38400.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": -0.0
-        },
-        {
-          "strike": 38450.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": -0.0
-        },
-        {
-          "strike": 38500.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": -0.0
-        },
-        {
-          "strike": 38550.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38600.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": -0.0
-        },
-        {
-          "strike": 38650.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": -0.0
-        },
-        {
-          "strike": 38700.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": -0.0
-        },
-        {
-          "strike": 38750.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": -0.0
-        },
-        {
-          "strike": 38800.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": -0.0
-        },
-        {
-          "strike": 38850.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": -0.0
-        },
-        {
-          "strike": 38900.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38950.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": -0.0
-        },
-        {
-          "strike": 39000.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": -0.0
-        },
-        {
-          "strike": 39050.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": -0.0
-        },
-        {
-          "strike": 39100.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 39150.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 39200.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 39250.0,
-          "call_gex": 0.01,
-          "put_gex": -0.0,
-          "net_gex": 0.01
-        },
-        {
-          "strike": 39300.0,
-          "call_gex": 0.01,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 39350.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 39400.0,
-          "call_gex": 0.02,
-          "put_gex": -0.01,
-          "net_gex": 0.01
-        },
-        {
-          "strike": 39450.0,
-          "call_gex": 0.01,
-          "put_gex": -0.0,
-          "net_gex": 0.01
-        },
-        {
-          "strike": 39500.0,
-          "call_gex": 0.12,
-          "put_gex": -0.02,
-          "net_gex": 0.11
-        },
-        {
-          "strike": 39550.0,
-          "call_gex": 0.02,
-          "put_gex": -0.0,
-          "net_gex": 0.01
-        },
-        {
-          "strike": 39600.0,
-          "call_gex": 0.07,
-          "put_gex": -0.03,
-          "net_gex": 0.04
-        },
-        {
-          "strike": 39650.0,
-          "call_gex": 0.04,
-          "put_gex": -0.01,
-          "net_gex": 0.04
-        },
-        {
-          "strike": 39700.0,
-          "call_gex": 0.93,
-          "put_gex": -0.06,
-          "net_gex": 0.87
-        },
-        {
-          "strike": 39750.0,
-          "call_gex": 0.08,
-          "put_gex": -0.02,
-          "net_gex": 0.07
-        },
-        {
-          "strike": 39800.0,
-          "call_gex": 0.91,
-          "put_gex": -0.1,
-          "net_gex": 0.8
-        }
-      ],
-      "monthly_gex": [
-        {
-          "strike": 38000.0,
-          "call_gex": 65.19,
-          "put_gex": -29.66,
-          "net_gex": 35.53
-        },
-        {
-          "strike": 38050.0,
-          "call_gex": 0.0,
-          "put_gex": -0.45,
-          "net_gex": -0.45
-        },
-        {
-          "strike": 38100.0,
-          "call_gex": 1.18,
-          "put_gex": -1.82,
-          "net_gex": -0.64
-        },
-        {
-          "strike": 38150.0,
-          "call_gex": 0.04,
-          "put_gex": -0.63,
-          "net_gex": -0.59
-        },
-        {
-          "strike": 38200.0,
-          "call_gex": 30.24,
-          "put_gex": -2.22,
-          "net_gex": 28.02
-        },
-        {
-          "strike": 38250.0,
-          "call_gex": 0.02,
-          "put_gex": -0.37,
-          "net_gex": -0.34
-        },
-        {
-          "strike": 38300.0,
-          "call_gex": 0.57,
-          "put_gex": -2.16,
-          "net_gex": -1.59
-        },
-        {
-          "strike": 38350.0,
-          "call_gex": 0.05,
-          "put_gex": -0.6,
-          "net_gex": -0.54
-        },
-        {
-          "strike": 38400.0,
-          "call_gex": 0.37,
-          "put_gex": -2.99,
-          "net_gex": -2.62
-        },
-        {
-          "strike": 38450.0,
-          "call_gex": 0.03,
-          "put_gex": -0.87,
-          "net_gex": -0.84
-        },
-        {
-          "strike": 38500.0,
-          "call_gex": 4.82,
-          "put_gex": -25.19,
-          "net_gex": -20.37
-        },
-        {
-          "strike": 38550.0,
-          "call_gex": 0.23,
-          "put_gex": -0.6,
-          "net_gex": -0.36
-        },
-        {
-          "strike": 38600.0,
-          "call_gex": 17.69,
-          "put_gex": -4.24,
-          "net_gex": 13.45
-        },
-        {
-          "strike": 38650.0,
-          "call_gex": 0.4,
-          "put_gex": -4.81,
-          "net_gex": -4.41
-        },
-        {
-          "strike": 38700.0,
-          "call_gex": 10.2,
-          "put_gex": -2.52,
-          "net_gex": 7.68
-        },
-        {
-          "strike": 38750.0,
-          "call_gex": 1.24,
-          "put_gex": -0.24,
-          "net_gex": 1.0
-        },
-        {
-          "strike": 38800.0,
-          "call_gex": 8.49,
-          "put_gex": -23.63,
-          "net_gex": -15.14
-        },
-        {
-          "strike": 38850.0,
-          "call_gex": 0.87,
-          "put_gex": -0.92,
-          "net_gex": -0.04
-        },
-        {
-          "strike": 38900.0,
-          "call_gex": 1.83,
-          "put_gex": -11.42,
-          "net_gex": -9.59
-        },
-        {
-          "strike": 38950.0,
-          "call_gex": 1.19,
-          "put_gex": -1.67,
-          "net_gex": -0.48
-        },
-        {
-          "strike": 39000.0,
-          "call_gex": 20.1,
-          "put_gex": -40.24,
-          "net_gex": -20.14
-        },
-        {
-          "strike": 39050.0,
-          "call_gex": 0.78,
-          "put_gex": -0.73,
-          "net_gex": 0.05
-        },
-        {
-          "strike": 39100.0,
-          "call_gex": 3.46,
-          "put_gex": -4.27,
-          "net_gex": -0.81
-        },
-        {
-          "strike": 39150.0,
-          "call_gex": 1.69,
-          "put_gex": -1.57,
-          "net_gex": 0.11
-        },
-        {
-          "strike": 39200.0,
-          "call_gex": 3.45,
-          "put_gex": -4.03,
-          "net_gex": -0.58
-        },
-        {
-          "strike": 39250.0,
-          "call_gex": 1.7,
-          "put_gex": -1.03,
-          "net_gex": 0.67
-        },
-        {
-          "strike": 39300.0,
-          "call_gex": 3.41,
-          "put_gex": -6.56,
-          "net_gex": -3.15
-        },
-        {
-          "strike": 39350.0,
-          "call_gex": 2.09,
-          "put_gex": -1.5,
-          "net_gex": 0.59
-        },
-        {
-          "strike": 39400.0,
-          "call_gex": 5.16,
-          "put_gex": -4.14,
-          "net_gex": 1.02
-        },
-        {
-          "strike": 39450.0,
-          "call_gex": 1.97,
-          "put_gex": -0.28,
-          "net_gex": 1.69
-        },
-        {
-          "strike": 39500.0,
-          "call_gex": 11.13,
-          "put_gex": -9.46,
-          "net_gex": 1.67
-        },
-        {
-          "strike": 39550.0,
-          "call_gex": 1.81,
-          "put_gex": -0.23,
-          "net_gex": 1.58
-        },
-        {
-          "strike": 39600.0,
-          "call_gex": 5.29,
-          "put_gex": -4.75,
-          "net_gex": 0.54
-        },
-        {
-          "strike": 39650.0,
-          "call_gex": 1.05,
-          "put_gex": -0.08,
-          "net_gex": 0.97
-        },
-        {
-          "strike": 39700.0,
-          "call_gex": 4.82,
-          "put_gex": -3.74,
-          "net_gex": 1.08
-        },
-        {
-          "strike": 39750.0,
-          "call_gex": 1.71,
-          "put_gex": -0.17,
-          "net_gex": 1.54
-        },
-        {
-          "strike": 39800.0,
-          "call_gex": 5.03,
-          "put_gex": -11.57,
-          "net_gex": -6.53
-        }
-      ]
-    },
-    {
-      "id": "t4_day",
-      "label": "T-4 日盤",
-      "date_display": "12/4 (五) ☀️",
-      "full_name": "12/4 (五) T-4 日盤 (快照建立中)",
-      "spot_price": null,
-      "two_price": null,
-      "txf_price": null,
-      "zero_gamma_level": null,
-      "gex_plus_flip": null,
-      "call_wall_strike": null,
-      "put_wall_strike": null,
-      "max_pain_strike": null,
-      "shift_vs_prev": null,
-      "pc_ratio": null,
-      "margin_maint_market": null,
-      "margin_maint_stock": null,
-      "margin_maint_published": false,
-      "margin_balance_billion": null,
-      "taifex_vix": null,
-      "us_vix": null,
-      "has_snapshot": false,
-      "total_gex": null,
-      "weekly_gex": null,
-      "friday_gex": null,
-      "monthly_gex": null
-    },
-    {
-      "id": "t3_night",
-      "label": "T-3 夜盤",
       "date_display": "12/7 (一) 🌙",
-      "full_name": "12/7 (一) T-3 夜盤 (05:00 定案版)",
+      "full_name": "12/7 (一) T-4 夜盤 (05:00 定案版)",
       "spot_price": 40963.46,
       "two_price": 317.9,
       "txf_price": 40698.0,
@@ -2459,28 +954,380 @@ window.GEX_EMBEDDED_DATA = {
       "has_snapshot": true,
       "total_gex": [
         {
+          "strike": 36300.0,
+          "call_gex": 0.2,
+          "put_gex": -0.73,
+          "net_gex": -0.53,
+          "vex": 0.16,
+          "gex_plus": -0.37,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.2,
+          "mth_put": -0.73,
+          "fri_call": 0.0,
+          "fri_put": -0.0
+        },
+        {
+          "strike": 36400.0,
+          "call_gex": 0.16,
+          "put_gex": -1.42,
+          "net_gex": -1.26,
+          "vex": 0.36,
+          "gex_plus": -0.9,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.16,
+          "mth_put": -1.42,
+          "fri_call": 0.0,
+          "fri_put": -0.0
+        },
+        {
+          "strike": 36500.0,
+          "call_gex": 0.21,
+          "put_gex": -5.29,
+          "net_gex": -5.08,
+          "vex": 1.43,
+          "gex_plus": -3.65,
+          "w1_call": 0.0,
+          "w1_put": -0.12,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.21,
+          "mth_put": -5.17,
+          "fri_call": 0.0,
+          "fri_put": -0.0
+        },
+        {
+          "strike": 36600.0,
+          "call_gex": 0.1,
+          "put_gex": -1.7,
+          "net_gex": -1.59,
+          "vex": 0.44,
+          "gex_plus": -1.16,
+          "w1_call": 0.0,
+          "w1_put": -0.03,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.1,
+          "mth_put": -1.67,
+          "fri_call": 0.0,
+          "fri_put": -0.0
+        },
+        {
+          "strike": 36700.0,
+          "call_gex": 0.15,
+          "put_gex": -1.7,
+          "net_gex": -1.54,
+          "vex": 0.41,
+          "gex_plus": -1.13,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.15,
+          "mth_put": -1.7,
+          "fri_call": 0.0,
+          "fri_put": -0.0
+        },
+        {
+          "strike": 36800.0,
+          "call_gex": 0.24,
+          "put_gex": -3.86,
+          "net_gex": -3.61,
+          "vex": 0.95,
+          "gex_plus": -2.67,
+          "w1_call": 0.0,
+          "w1_put": -0.18,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.24,
+          "mth_put": -3.67,
+          "fri_call": 0.0,
+          "fri_put": -0.0
+        },
+        {
+          "strike": 36900.0,
+          "call_gex": 0.19,
+          "put_gex": -0.93,
+          "net_gex": -0.74,
+          "vex": 0.19,
+          "gex_plus": -0.55,
+          "w1_call": 0.11,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.08,
+          "mth_put": -0.93,
+          "fri_call": 0.0,
+          "fri_put": -0.0
+        },
+        {
+          "strike": 37000.0,
+          "call_gex": 2.59,
+          "put_gex": -22.16,
+          "net_gex": -19.57,
+          "vex": 4.86,
+          "gex_plus": -14.71,
+          "w1_call": 0.0,
+          "w1_put": -0.4,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 2.59,
+          "mth_put": -21.75,
+          "fri_call": 0.0,
+          "fri_put": -0.0
+        },
+        {
+          "strike": 37100.0,
+          "call_gex": 0.21,
+          "put_gex": -4.92,
+          "net_gex": -4.7,
+          "vex": 1.14,
+          "gex_plus": -3.57,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.21,
+          "mth_put": -4.92,
+          "fri_call": 0.0,
+          "fri_put": -0.0
+        },
+        {
+          "strike": 37200.0,
+          "call_gex": 0.22,
+          "put_gex": -2.01,
+          "net_gex": -1.79,
+          "vex": 0.42,
+          "gex_plus": -1.37,
+          "w1_call": 0.0,
+          "w1_put": -0.04,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.22,
+          "mth_put": -1.96,
+          "fri_call": 0.0,
+          "fri_put": -0.0
+        },
+        {
+          "strike": 37300.0,
+          "call_gex": 0.15,
+          "put_gex": -2.07,
+          "net_gex": -1.92,
+          "vex": 0.44,
+          "gex_plus": -1.48,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.15,
+          "mth_put": -2.07,
+          "fri_call": 0.0,
+          "fri_put": -0.0
+        },
+        {
+          "strike": 37400.0,
+          "call_gex": 0.35,
+          "put_gex": -2.77,
+          "net_gex": -2.42,
+          "vex": 0.54,
+          "gex_plus": -1.88,
+          "w1_call": 0.0,
+          "w1_put": -0.2,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.35,
+          "mth_put": -2.58,
+          "fri_call": 0.0,
+          "fri_put": -0.0
+        },
+        {
+          "strike": 37500.0,
+          "call_gex": 6.23,
+          "put_gex": -10.64,
+          "net_gex": -4.41,
+          "vex": 0.95,
+          "gex_plus": -3.46,
+          "w1_call": 0.0,
+          "w1_put": -0.26,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 6.23,
+          "mth_put": -10.39,
+          "fri_call": 0.0,
+          "fri_put": -0.0
+        },
+        {
+          "strike": 37550.0,
+          "call_gex": 0.0,
+          "put_gex": -0.48,
+          "net_gex": -0.48,
+          "vex": 0.1,
+          "gex_plus": -0.37,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.0,
+          "mth_put": -0.48,
+          "fri_call": 0.0,
+          "fri_put": -0.0
+        },
+        {
+          "strike": 37600.0,
+          "call_gex": 0.27,
+          "put_gex": -7.59,
+          "net_gex": -7.33,
+          "vex": 1.53,
+          "gex_plus": -5.8,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.27,
+          "mth_put": -7.59,
+          "fri_call": 0.0,
+          "fri_put": -0.0
+        },
+        {
+          "strike": 37650.0,
+          "call_gex": 0.0,
+          "put_gex": -0.38,
+          "net_gex": -0.38,
+          "vex": 0.08,
+          "gex_plus": -0.31,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.0,
+          "mth_put": -0.38,
+          "fri_call": 0.0,
+          "fri_put": -0.0
+        },
+        {
+          "strike": 37700.0,
+          "call_gex": 0.59,
+          "put_gex": -3.89,
+          "net_gex": -3.31,
+          "vex": 0.67,
+          "gex_plus": -2.64,
+          "w1_call": 0.0,
+          "w1_put": -0.11,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.59,
+          "mth_put": -3.78,
+          "fri_call": 0.0,
+          "fri_put": -0.0
+        },
+        {
+          "strike": 37750.0,
+          "call_gex": 0.0,
+          "put_gex": -0.46,
+          "net_gex": -0.46,
+          "vex": 0.09,
+          "gex_plus": -0.37,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.0,
+          "mth_put": -0.46,
+          "fri_call": 0.0,
+          "fri_put": -0.0
+        },
+        {
+          "strike": 37800.0,
+          "call_gex": 0.57,
+          "put_gex": -4.76,
+          "net_gex": -4.2,
+          "vex": 0.82,
+          "gex_plus": -3.38,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.57,
+          "mth_put": -4.76,
+          "fri_call": 0.0,
+          "fri_put": -0.0
+        },
+        {
+          "strike": 37850.0,
+          "call_gex": 0.13,
+          "put_gex": -0.3,
+          "net_gex": -0.17,
+          "vex": 0.03,
+          "gex_plus": -0.14,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.13,
+          "mth_put": -0.3,
+          "fri_call": 0.0,
+          "fri_put": -0.0
+        },
+        {
+          "strike": 37900.0,
+          "call_gex": 159.36,
+          "put_gex": -7.3,
+          "net_gex": 152.06,
+          "vex": -28.77,
+          "gex_plus": 123.29,
+          "w1_call": 0.06,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 159.29,
+          "mth_put": -7.29,
+          "fri_call": 0.0,
+          "fri_put": -0.0
+        },
+        {
+          "strike": 37950.0,
+          "call_gex": 0.0,
+          "put_gex": -0.88,
+          "net_gex": -0.88,
+          "vex": 0.16,
+          "gex_plus": -0.72,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.0,
+          "mth_put": -0.88,
+          "fri_call": 0.0,
+          "fri_put": -0.0
+        },
+        {
           "strike": 38000.0,
-          "call_gex": 171.26,
-          "put_gex": -79.08,
-          "net_gex": 92.18,
-          "vex": -16.84,
-          "gex_plus": 75.33,
+          "call_gex": 170.38,
+          "put_gex": -78.68,
+          "net_gex": 91.7,
+          "vex": -16.76,
+          "gex_plus": 74.94,
           "w1_call": 0.06,
           "w1_put": -1.2,
           "w2_call": 0.0,
           "w2_put": -0.0,
-          "mth_call": 171.2,
-          "mth_put": -77.88,
+          "mth_call": 170.32,
+          "mth_put": -77.48,
           "fri_call": 0.0,
           "fri_put": -0.0
         },
         {
           "strike": 38050.0,
           "call_gex": 0.0,
-          "put_gex": -1.17,
-          "net_gex": -1.17,
+          "put_gex": -1.16,
+          "net_gex": -1.16,
           "vex": 0.21,
-          "gex_plus": -0.96,
+          "gex_plus": -0.95,
           "w1_call": 0.0,
           "w1_put": -0.0,
           "w2_call": 0.0,
@@ -2492,566 +1339,154 @@ window.GEX_EMBEDDED_DATA = {
         },
         {
           "strike": 38100.0,
-          "call_gex": 3.16,
-          "put_gex": -4.65,
-          "net_gex": -1.49,
+          "call_gex": 3.14,
+          "put_gex": -4.63,
+          "net_gex": -1.48,
           "vex": 0.26,
-          "gex_plus": -1.23,
+          "gex_plus": -1.22,
           "w1_call": 0.13,
           "w1_put": -0.0,
           "w2_call": 0.0,
           "w2_put": -0.0,
-          "mth_call": 3.01,
-          "mth_put": -4.64,
+          "mth_call": 3.0,
+          "mth_put": -4.62,
           "fri_call": 0.02,
           "fri_put": -0.0
-        },
-        {
-          "strike": 38150.0,
-          "call_gex": 0.11,
-          "put_gex": -1.6,
-          "net_gex": -1.49,
-          "vex": 0.26,
-          "gex_plus": -1.23,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 0.11,
-          "mth_put": -1.59,
-          "fri_call": 0.0,
-          "fri_put": -0.0
-        },
-        {
-          "strike": 38200.0,
-          "call_gex": 74.95,
-          "put_gex": -5.57,
-          "net_gex": 69.39,
-          "vex": -11.78,
-          "gex_plus": 57.61,
-          "w1_call": 0.0,
-          "w1_put": -0.07,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 74.92,
-          "mth_put": -5.49,
-          "fri_call": 0.03,
-          "fri_put": -0.0
-        },
-        {
-          "strike": 38250.0,
-          "call_gex": 0.06,
-          "put_gex": -0.96,
-          "net_gex": -0.9,
-          "vex": 0.15,
-          "gex_plus": -0.75,
-          "w1_call": 0.0,
-          "w1_put": -0.07,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 0.06,
-          "mth_put": -0.89,
-          "fri_call": 0.0,
-          "fri_put": -0.0
-        },
-        {
-          "strike": 38300.0,
-          "call_gex": 1.36,
-          "put_gex": -5.2,
-          "net_gex": -3.84,
-          "vex": 0.63,
-          "gex_plus": -3.21,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 1.36,
-          "mth_put": -5.2,
-          "fri_call": 0.0,
-          "fri_put": -0.01
-        },
-        {
-          "strike": 38350.0,
-          "call_gex": 0.13,
-          "put_gex": -1.42,
-          "net_gex": -1.29,
-          "vex": 0.21,
-          "gex_plus": -1.08,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 0.13,
-          "mth_put": -1.41,
-          "fri_call": 0.0,
-          "fri_put": -0.0
-        },
-        {
-          "strike": 38400.0,
-          "call_gex": 0.94,
-          "put_gex": -7.01,
-          "net_gex": -6.07,
-          "vex": 0.95,
-          "gex_plus": -5.12,
-          "w1_call": 0.07,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 0.87,
-          "mth_put": -7.0,
-          "fri_call": 0.0,
-          "fri_put": -0.01
-        },
-        {
-          "strike": 38450.0,
-          "call_gex": 0.07,
-          "put_gex": -2.02,
-          "net_gex": -1.95,
-          "vex": 0.3,
-          "gex_plus": -1.65,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 0.07,
-          "mth_put": -2.0,
-          "fri_call": 0.0,
-          "fri_put": -0.01
-        },
-        {
-          "strike": 38500.0,
-          "call_gex": 11.43,
-          "put_gex": -57.32,
-          "net_gex": -45.89,
-          "vex": 6.91,
-          "gex_plus": -38.98,
-          "w1_call": 0.45,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 10.96,
-          "mth_put": -57.23,
-          "fri_call": 0.02,
-          "fri_put": -0.09
-        },
-        {
-          "strike": 38550.0,
-          "call_gex": 0.54,
-          "put_gex": -1.5,
-          "net_gex": -0.96,
-          "vex": 0.14,
-          "gex_plus": -0.82,
-          "w1_call": 0.0,
-          "w1_put": -0.15,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 0.52,
-          "mth_put": -1.33,
-          "fri_call": 0.02,
-          "fri_put": -0.01
-        },
-        {
-          "strike": 38600.0,
-          "call_gex": 39.18,
-          "put_gex": -9.54,
-          "net_gex": 29.64,
-          "vex": -4.27,
-          "gex_plus": 25.37,
-          "w1_call": 0.08,
-          "w1_put": -0.08,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 39.05,
-          "mth_put": -9.36,
-          "fri_call": 0.05,
-          "fri_put": -0.1
-        },
-        {
-          "strike": 38650.0,
-          "call_gex": 0.98,
-          "put_gex": -10.53,
-          "net_gex": -9.56,
-          "vex": 1.35,
-          "gex_plus": -8.21,
-          "w1_call": 0.08,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 0.87,
-          "mth_put": -10.47,
-          "fri_call": 0.03,
-          "fri_put": -0.06
-        },
-        {
-          "strike": 38700.0,
-          "call_gex": 22.0,
-          "put_gex": -6.26,
-          "net_gex": 15.74,
-          "vex": -2.17,
-          "gex_plus": 13.57,
-          "w1_call": 0.08,
-          "w1_put": -0.71,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 21.87,
-          "mth_put": -5.41,
-          "fri_call": 0.05,
-          "fri_put": -0.14
-        },
-        {
-          "strike": 38750.0,
-          "call_gex": 2.66,
-          "put_gex": -0.6,
-          "net_gex": 2.07,
-          "vex": -0.28,
-          "gex_plus": 1.79,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 2.62,
-          "mth_put": -0.51,
-          "fri_call": 0.04,
-          "fri_put": -0.09
-        },
-        {
-          "strike": 38800.0,
-          "call_gex": 17.84,
-          "put_gex": -49.46,
-          "net_gex": -31.62,
-          "vex": 4.15,
-          "gex_plus": -27.47,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 17.7,
-          "mth_put": -49.27,
-          "fri_call": 0.14,
-          "fri_put": -0.19
-        },
-        {
-          "strike": 38850.0,
-          "call_gex": 1.87,
-          "put_gex": -2.0,
-          "net_gex": -0.13,
-          "vex": 0.02,
-          "gex_plus": -0.11,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 1.8,
-          "mth_put": -1.89,
-          "fri_call": 0.07,
-          "fri_put": -0.11
-        },
-        {
-          "strike": 38900.0,
-          "call_gex": 7.36,
-          "put_gex": -23.86,
-          "net_gex": -16.5,
-          "vex": 2.06,
-          "gex_plus": -14.44,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 3.7,
-          "mth_put": -23.14,
-          "fri_call": 3.66,
-          "fri_put": -0.72
-        },
-        {
-          "strike": 38950.0,
-          "call_gex": 2.58,
-          "put_gex": -3.56,
-          "net_gex": -0.98,
-          "vex": 0.12,
-          "gex_plus": -0.86,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 2.38,
-          "mth_put": -3.33,
-          "fri_call": 0.2,
-          "fri_put": -0.23
-        },
-        {
-          "strike": 39000.0,
-          "call_gex": 41.52,
-          "put_gex": -92.1,
-          "net_gex": -50.58,
-          "vex": 5.97,
-          "gex_plus": -44.6,
-          "w1_call": 0.09,
-          "w1_put": -10.3,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 39.57,
-          "mth_put": -79.24,
-          "fri_call": 1.86,
-          "fri_put": -2.55
-        },
-        {
-          "strike": 39050.0,
-          "call_gex": 1.86,
-          "put_gex": -1.89,
-          "net_gex": -0.03,
-          "vex": 0.0,
-          "gex_plus": -0.03,
-          "w1_call": 0.0,
-          "w1_put": -0.09,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 1.51,
-          "mth_put": -1.41,
-          "fri_call": 0.35,
-          "fri_put": -0.39
-        },
-        {
-          "strike": 39100.0,
-          "call_gex": 8.07,
-          "put_gex": -9.02,
-          "net_gex": -0.95,
-          "vex": 0.11,
-          "gex_plus": -0.84,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 6.61,
-          "mth_put": -8.16,
-          "fri_call": 1.46,
-          "fri_put": -0.86
-        },
-        {
-          "strike": 39150.0,
-          "call_gex": 3.8,
-          "put_gex": -3.45,
-          "net_gex": 0.35,
-          "vex": -0.04,
-          "gex_plus": 0.31,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 3.18,
-          "mth_put": -2.97,
-          "fri_call": 0.62,
-          "fri_put": -0.48
-        },
-        {
-          "strike": 39200.0,
-          "call_gex": 8.72,
-          "put_gex": -8.58,
-          "net_gex": 0.14,
-          "vex": -0.02,
-          "gex_plus": 0.13,
-          "w1_call": 0.36,
-          "w1_put": -0.09,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 6.42,
-          "mth_put": -7.5,
-          "fri_call": 1.95,
-          "fri_put": -0.98
-        },
-        {
-          "strike": 39250.0,
-          "call_gex": 7.16,
-          "put_gex": -2.51,
-          "net_gex": 4.65,
-          "vex": -0.49,
-          "gex_plus": 4.16,
-          "w1_call": 0.09,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 3.12,
-          "mth_put": -1.89,
-          "fri_call": 3.95,
-          "fri_put": -0.62
-        },
-        {
-          "strike": 39300.0,
-          "call_gex": 9.76,
-          "put_gex": -13.57,
-          "net_gex": -3.8,
-          "vex": 0.38,
-          "gex_plus": -3.43,
-          "w1_call": 0.09,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 6.16,
-          "mth_put": -11.86,
-          "fri_call": 3.51,
-          "fri_put": -1.7
-        },
-        {
-          "strike": 39350.0,
-          "call_gex": 5.47,
-          "put_gex": -3.69,
-          "net_gex": 1.78,
-          "vex": -0.17,
-          "gex_plus": 1.61,
-          "w1_call": 0.09,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 3.73,
-          "mth_put": -2.68,
-          "fri_call": 1.64,
-          "fri_put": -1.01
-        },
-        {
-          "strike": 39400.0,
-          "call_gex": 15.36,
-          "put_gex": -9.95,
-          "net_gex": 5.41,
-          "vex": -0.52,
-          "gex_plus": 4.9,
-          "w1_call": 0.0,
-          "w1_put": -0.19,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 9.07,
-          "mth_put": -7.28,
-          "fri_call": 6.29,
-          "fri_put": -2.48
-        },
-        {
-          "strike": 39450.0,
-          "call_gex": 6.33,
-          "put_gex": -1.75,
-          "net_gex": 4.58,
-          "vex": -0.42,
-          "gex_plus": 4.16,
-          "w1_call": 0.0,
-          "w1_put": -0.09,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 3.41,
-          "mth_put": -0.49,
-          "fri_call": 2.92,
-          "fri_put": -1.17
-        },
-        {
-          "strike": 39500.0,
-          "call_gex": 55.11,
-          "put_gex": -20.82,
-          "net_gex": 34.29,
-          "vex": -3.06,
-          "gex_plus": 31.23,
-          "w1_call": 0.19,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 19.04,
-          "mth_put": -16.18,
-          "fri_call": 35.88,
-          "fri_put": -4.64
-        },
-        {
-          "strike": 39550.0,
-          "call_gex": 7.62,
-          "put_gex": -1.52,
-          "net_gex": 6.09,
-          "vex": -0.52,
-          "gex_plus": 5.57,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 3.05,
-          "mth_put": -0.38,
-          "fri_call": 4.57,
-          "fri_put": -1.14
-        },
-        {
-          "strike": 39600.0,
-          "call_gex": 25.12,
-          "put_gex": -14.37,
-          "net_gex": 10.75,
-          "vex": -0.89,
-          "gex_plus": 9.86,
-          "w1_call": 0.1,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 8.8,
-          "mth_put": -7.9,
-          "fri_call": 16.22,
-          "fri_put": -6.47
-        },
-        {
-          "strike": 39650.0,
-          "call_gex": 10.41,
-          "put_gex": -1.2,
-          "net_gex": 9.22,
-          "vex": -0.73,
-          "gex_plus": 8.48,
-          "w1_call": 0.39,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 1.71,
-          "mth_put": -0.13,
-          "fri_call": 8.3,
-          "fri_put": -1.06
-        },
-        {
-          "strike": 39700.0,
-          "call_gex": 161.29,
-          "put_gex": -15.25,
-          "net_gex": 146.04,
-          "vex": -11.24,
-          "gex_plus": 134.8,
-          "w1_call": 0.1,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 7.79,
-          "mth_put": -6.04,
-          "fri_call": 153.41,
-          "fri_put": -9.21
-        },
-        {
-          "strike": 39750.0,
-          "call_gex": 15.02,
-          "put_gex": -2.86,
-          "net_gex": 12.16,
-          "vex": -0.89,
-          "gex_plus": 11.27,
-          "w1_call": 0.2,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 2.73,
-          "mth_put": -0.27,
-          "fri_call": 12.09,
-          "fri_put": -2.59
-        },
-        {
-          "strike": 39800.0,
-          "call_gex": 119.96,
-          "put_gex": -31.01,
-          "net_gex": 88.95,
-          "vex": -6.32,
-          "gex_plus": 82.63,
-          "w1_call": 0.1,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 7.91,
-          "mth_put": -18.19,
-          "fri_call": 111.94,
-          "fri_put": -12.82
         }
       ],
       "weekly_gex": [
+        {
+          "strike": 36300.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 36400.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 36500.0,
+          "call_gex": 0.0,
+          "put_gex": -0.12,
+          "net_gex": -0.12
+        },
+        {
+          "strike": 36600.0,
+          "call_gex": 0.0,
+          "put_gex": -0.03,
+          "net_gex": -0.03
+        },
+        {
+          "strike": 36700.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 36800.0,
+          "call_gex": 0.0,
+          "put_gex": -0.18,
+          "net_gex": -0.18
+        },
+        {
+          "strike": 36900.0,
+          "call_gex": 0.11,
+          "put_gex": -0.0,
+          "net_gex": 0.11
+        },
+        {
+          "strike": 37000.0,
+          "call_gex": 0.0,
+          "put_gex": -0.4,
+          "net_gex": -0.4
+        },
+        {
+          "strike": 37100.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37200.0,
+          "call_gex": 0.0,
+          "put_gex": -0.04,
+          "net_gex": -0.04
+        },
+        {
+          "strike": 37300.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37400.0,
+          "call_gex": 0.0,
+          "put_gex": -0.2,
+          "net_gex": -0.2
+        },
+        {
+          "strike": 37500.0,
+          "call_gex": 0.0,
+          "put_gex": -0.26,
+          "net_gex": -0.26
+        },
+        {
+          "strike": 37550.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37600.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37650.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37700.0,
+          "call_gex": 0.0,
+          "put_gex": -0.11,
+          "net_gex": -0.11
+        },
+        {
+          "strike": 37750.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37800.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37850.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37900.0,
+          "call_gex": 0.06,
+          "put_gex": -0.0,
+          "net_gex": 0.06
+        },
+        {
+          "strike": 37950.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
         {
           "strike": 38000.0,
           "call_gex": 0.06,
@@ -3069,213 +1504,141 @@ window.GEX_EMBEDDED_DATA = {
           "call_gex": 0.13,
           "put_gex": -0.0,
           "net_gex": 0.13
-        },
-        {
-          "strike": 38150.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38200.0,
-          "call_gex": 0.0,
-          "put_gex": -0.07,
-          "net_gex": -0.07
-        },
-        {
-          "strike": 38250.0,
-          "call_gex": 0.0,
-          "put_gex": -0.07,
-          "net_gex": -0.07
-        },
-        {
-          "strike": 38300.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38350.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38400.0,
-          "call_gex": 0.07,
-          "put_gex": -0.0,
-          "net_gex": 0.07
-        },
-        {
-          "strike": 38450.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38500.0,
-          "call_gex": 0.45,
-          "put_gex": -0.0,
-          "net_gex": 0.45
-        },
-        {
-          "strike": 38550.0,
-          "call_gex": 0.0,
-          "put_gex": -0.15,
-          "net_gex": -0.15
-        },
-        {
-          "strike": 38600.0,
-          "call_gex": 0.08,
-          "put_gex": -0.08,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38650.0,
-          "call_gex": 0.08,
-          "put_gex": -0.0,
-          "net_gex": 0.08
-        },
-        {
-          "strike": 38700.0,
-          "call_gex": 0.08,
-          "put_gex": -0.71,
-          "net_gex": -0.63
-        },
-        {
-          "strike": 38750.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38800.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38850.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38900.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38950.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 39000.0,
-          "call_gex": 0.09,
-          "put_gex": -10.3,
-          "net_gex": -10.22
-        },
-        {
-          "strike": 39050.0,
-          "call_gex": 0.0,
-          "put_gex": -0.09,
-          "net_gex": -0.09
-        },
-        {
-          "strike": 39100.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 39150.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 39200.0,
-          "call_gex": 0.36,
-          "put_gex": -0.09,
-          "net_gex": 0.27
-        },
-        {
-          "strike": 39250.0,
-          "call_gex": 0.09,
-          "put_gex": -0.0,
-          "net_gex": 0.09
-        },
-        {
-          "strike": 39300.0,
-          "call_gex": 0.09,
-          "put_gex": -0.0,
-          "net_gex": 0.09
-        },
-        {
-          "strike": 39350.0,
-          "call_gex": 0.09,
-          "put_gex": -0.0,
-          "net_gex": 0.09
-        },
-        {
-          "strike": 39400.0,
-          "call_gex": 0.0,
-          "put_gex": -0.19,
-          "net_gex": -0.19
-        },
-        {
-          "strike": 39450.0,
-          "call_gex": 0.0,
-          "put_gex": -0.09,
-          "net_gex": -0.09
-        },
-        {
-          "strike": 39500.0,
-          "call_gex": 0.19,
-          "put_gex": -0.0,
-          "net_gex": 0.19
-        },
-        {
-          "strike": 39550.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 39600.0,
-          "call_gex": 0.1,
-          "put_gex": -0.0,
-          "net_gex": 0.1
-        },
-        {
-          "strike": 39650.0,
-          "call_gex": 0.39,
-          "put_gex": -0.0,
-          "net_gex": 0.39
-        },
-        {
-          "strike": 39700.0,
-          "call_gex": 0.1,
-          "put_gex": -0.0,
-          "net_gex": 0.1
-        },
-        {
-          "strike": 39750.0,
-          "call_gex": 0.2,
-          "put_gex": -0.0,
-          "net_gex": 0.2
-        },
-        {
-          "strike": 39800.0,
-          "call_gex": 0.1,
-          "put_gex": -0.0,
-          "net_gex": 0.1
         }
       ],
       "friday_gex": [
+        {
+          "strike": 36300.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": -0.0
+        },
+        {
+          "strike": 36400.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": -0.0
+        },
+        {
+          "strike": 36500.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": -0.0
+        },
+        {
+          "strike": 36600.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": -0.0
+        },
+        {
+          "strike": 36700.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": -0.0
+        },
+        {
+          "strike": 36800.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": -0.0
+        },
+        {
+          "strike": 36900.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": -0.0
+        },
+        {
+          "strike": 37000.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": -0.0
+        },
+        {
+          "strike": 37100.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": -0.0
+        },
+        {
+          "strike": 37200.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": -0.0
+        },
+        {
+          "strike": 37300.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": -0.0
+        },
+        {
+          "strike": 37400.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": -0.0
+        },
+        {
+          "strike": 37500.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": -0.0
+        },
+        {
+          "strike": 37550.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": -0.0
+        },
+        {
+          "strike": 37600.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": -0.0
+        },
+        {
+          "strike": 37650.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": -0.0
+        },
+        {
+          "strike": 37700.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": -0.0
+        },
+        {
+          "strike": 37750.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": -0.0
+        },
+        {
+          "strike": 37800.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": -0.0
+        },
+        {
+          "strike": 37850.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": -0.0
+        },
+        {
+          "strike": 37900.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37950.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": -0.0
+        },
         {
           "strike": 38000.0,
           "call_gex": 0.0,
@@ -3293,218 +1656,146 @@ window.GEX_EMBEDDED_DATA = {
           "call_gex": 0.02,
           "put_gex": -0.0,
           "net_gex": 0.02
-        },
-        {
-          "strike": 38150.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": -0.0
-        },
-        {
-          "strike": 38200.0,
-          "call_gex": 0.03,
-          "put_gex": -0.0,
-          "net_gex": 0.03
-        },
-        {
-          "strike": 38250.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": -0.0
-        },
-        {
-          "strike": 38300.0,
-          "call_gex": 0.0,
-          "put_gex": -0.01,
-          "net_gex": -0.0
-        },
-        {
-          "strike": 38350.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": -0.0
-        },
-        {
-          "strike": 38400.0,
-          "call_gex": 0.0,
-          "put_gex": -0.01,
-          "net_gex": -0.01
-        },
-        {
-          "strike": 38450.0,
-          "call_gex": 0.0,
-          "put_gex": -0.01,
-          "net_gex": -0.01
-        },
-        {
-          "strike": 38500.0,
-          "call_gex": 0.02,
-          "put_gex": -0.09,
-          "net_gex": -0.07
-        },
-        {
-          "strike": 38550.0,
-          "call_gex": 0.02,
-          "put_gex": -0.01,
-          "net_gex": 0.01
-        },
-        {
-          "strike": 38600.0,
-          "call_gex": 0.05,
-          "put_gex": -0.1,
-          "net_gex": -0.05
-        },
-        {
-          "strike": 38650.0,
-          "call_gex": 0.03,
-          "put_gex": -0.06,
-          "net_gex": -0.04
-        },
-        {
-          "strike": 38700.0,
-          "call_gex": 0.05,
-          "put_gex": -0.14,
-          "net_gex": -0.09
-        },
-        {
-          "strike": 38750.0,
-          "call_gex": 0.04,
-          "put_gex": -0.09,
-          "net_gex": -0.05
-        },
-        {
-          "strike": 38800.0,
-          "call_gex": 0.14,
-          "put_gex": -0.19,
-          "net_gex": -0.05
-        },
-        {
-          "strike": 38850.0,
-          "call_gex": 0.07,
-          "put_gex": -0.11,
-          "net_gex": -0.04
-        },
-        {
-          "strike": 38900.0,
-          "call_gex": 3.66,
-          "put_gex": -0.72,
-          "net_gex": 2.94
-        },
-        {
-          "strike": 38950.0,
-          "call_gex": 0.2,
-          "put_gex": -0.23,
-          "net_gex": -0.03
-        },
-        {
-          "strike": 39000.0,
-          "call_gex": 1.86,
-          "put_gex": -2.55,
-          "net_gex": -0.69
-        },
-        {
-          "strike": 39050.0,
-          "call_gex": 0.35,
-          "put_gex": -0.39,
-          "net_gex": -0.04
-        },
-        {
-          "strike": 39100.0,
-          "call_gex": 1.46,
-          "put_gex": -0.86,
-          "net_gex": 0.6
-        },
-        {
-          "strike": 39150.0,
-          "call_gex": 0.62,
-          "put_gex": -0.48,
-          "net_gex": 0.13
-        },
-        {
-          "strike": 39200.0,
-          "call_gex": 1.95,
-          "put_gex": -0.98,
-          "net_gex": 0.96
-        },
-        {
-          "strike": 39250.0,
-          "call_gex": 3.95,
-          "put_gex": -0.62,
-          "net_gex": 3.33
-        },
-        {
-          "strike": 39300.0,
-          "call_gex": 3.51,
-          "put_gex": -1.7,
-          "net_gex": 1.81
-        },
-        {
-          "strike": 39350.0,
-          "call_gex": 1.64,
-          "put_gex": -1.01,
-          "net_gex": 0.64
-        },
-        {
-          "strike": 39400.0,
-          "call_gex": 6.29,
-          "put_gex": -2.48,
-          "net_gex": 3.81
-        },
-        {
-          "strike": 39450.0,
-          "call_gex": 2.92,
-          "put_gex": -1.17,
-          "net_gex": 1.75
-        },
-        {
-          "strike": 39500.0,
-          "call_gex": 35.88,
-          "put_gex": -4.64,
-          "net_gex": 31.24
-        },
-        {
-          "strike": 39550.0,
-          "call_gex": 4.57,
-          "put_gex": -1.14,
-          "net_gex": 3.43
-        },
-        {
-          "strike": 39600.0,
-          "call_gex": 16.22,
-          "put_gex": -6.47,
-          "net_gex": 9.75
-        },
-        {
-          "strike": 39650.0,
-          "call_gex": 8.3,
-          "put_gex": -1.06,
-          "net_gex": 7.24
-        },
-        {
-          "strike": 39700.0,
-          "call_gex": 153.41,
-          "put_gex": -9.21,
-          "net_gex": 144.2
-        },
-        {
-          "strike": 39750.0,
-          "call_gex": 12.09,
-          "put_gex": -2.59,
-          "net_gex": 9.5
-        },
-        {
-          "strike": 39800.0,
-          "call_gex": 111.94,
-          "put_gex": -12.82,
-          "net_gex": 99.13
         }
       ],
       "monthly_gex": [
         {
+          "strike": 36300.0,
+          "call_gex": 0.2,
+          "put_gex": -0.73,
+          "net_gex": -0.53
+        },
+        {
+          "strike": 36400.0,
+          "call_gex": 0.16,
+          "put_gex": -1.42,
+          "net_gex": -1.26
+        },
+        {
+          "strike": 36500.0,
+          "call_gex": 0.21,
+          "put_gex": -5.17,
+          "net_gex": -4.96
+        },
+        {
+          "strike": 36600.0,
+          "call_gex": 0.1,
+          "put_gex": -1.67,
+          "net_gex": -1.56
+        },
+        {
+          "strike": 36700.0,
+          "call_gex": 0.15,
+          "put_gex": -1.7,
+          "net_gex": -1.54
+        },
+        {
+          "strike": 36800.0,
+          "call_gex": 0.24,
+          "put_gex": -3.67,
+          "net_gex": -3.43
+        },
+        {
+          "strike": 36900.0,
+          "call_gex": 0.08,
+          "put_gex": -0.93,
+          "net_gex": -0.86
+        },
+        {
+          "strike": 37000.0,
+          "call_gex": 2.59,
+          "put_gex": -21.75,
+          "net_gex": -19.16
+        },
+        {
+          "strike": 37100.0,
+          "call_gex": 0.21,
+          "put_gex": -4.92,
+          "net_gex": -4.7
+        },
+        {
+          "strike": 37200.0,
+          "call_gex": 0.22,
+          "put_gex": -1.96,
+          "net_gex": -1.74
+        },
+        {
+          "strike": 37300.0,
+          "call_gex": 0.15,
+          "put_gex": -2.07,
+          "net_gex": -1.92
+        },
+        {
+          "strike": 37400.0,
+          "call_gex": 0.35,
+          "put_gex": -2.58,
+          "net_gex": -2.22
+        },
+        {
+          "strike": 37500.0,
+          "call_gex": 6.23,
+          "put_gex": -10.39,
+          "net_gex": -4.15
+        },
+        {
+          "strike": 37550.0,
+          "call_gex": 0.0,
+          "put_gex": -0.48,
+          "net_gex": -0.48
+        },
+        {
+          "strike": 37600.0,
+          "call_gex": 0.27,
+          "put_gex": -7.59,
+          "net_gex": -7.33
+        },
+        {
+          "strike": 37650.0,
+          "call_gex": 0.0,
+          "put_gex": -0.38,
+          "net_gex": -0.38
+        },
+        {
+          "strike": 37700.0,
+          "call_gex": 0.59,
+          "put_gex": -3.78,
+          "net_gex": -3.19
+        },
+        {
+          "strike": 37750.0,
+          "call_gex": 0.0,
+          "put_gex": -0.46,
+          "net_gex": -0.46
+        },
+        {
+          "strike": 37800.0,
+          "call_gex": 0.57,
+          "put_gex": -4.76,
+          "net_gex": -4.2
+        },
+        {
+          "strike": 37850.0,
+          "call_gex": 0.13,
+          "put_gex": -0.3,
+          "net_gex": -0.17
+        },
+        {
+          "strike": 37900.0,
+          "call_gex": 159.29,
+          "put_gex": -7.29,
+          "net_gex": 152.0
+        },
+        {
+          "strike": 37950.0,
+          "call_gex": 0.0,
+          "put_gex": -0.88,
+          "net_gex": -0.88
+        },
+        {
           "strike": 38000.0,
-          "call_gex": 171.2,
-          "put_gex": -77.88,
-          "net_gex": 93.31
+          "call_gex": 170.32,
+          "put_gex": -77.48,
+          "net_gex": 92.83
         },
         {
           "strike": 38050.0,
@@ -3514,221 +1805,17 @@ window.GEX_EMBEDDED_DATA = {
         },
         {
           "strike": 38100.0,
-          "call_gex": 3.01,
-          "put_gex": -4.64,
-          "net_gex": -1.64
-        },
-        {
-          "strike": 38150.0,
-          "call_gex": 0.11,
-          "put_gex": -1.59,
-          "net_gex": -1.48
-        },
-        {
-          "strike": 38200.0,
-          "call_gex": 74.92,
-          "put_gex": -5.49,
-          "net_gex": 69.43
-        },
-        {
-          "strike": 38250.0,
-          "call_gex": 0.06,
-          "put_gex": -0.89,
-          "net_gex": -0.83
-        },
-        {
-          "strike": 38300.0,
-          "call_gex": 1.36,
-          "put_gex": -5.2,
-          "net_gex": -3.84
-        },
-        {
-          "strike": 38350.0,
-          "call_gex": 0.13,
-          "put_gex": -1.41,
-          "net_gex": -1.29
-        },
-        {
-          "strike": 38400.0,
-          "call_gex": 0.87,
-          "put_gex": -7.0,
-          "net_gex": -6.13
-        },
-        {
-          "strike": 38450.0,
-          "call_gex": 0.07,
-          "put_gex": -2.0,
-          "net_gex": -1.94
-        },
-        {
-          "strike": 38500.0,
-          "call_gex": 10.96,
-          "put_gex": -57.23,
-          "net_gex": -46.27
-        },
-        {
-          "strike": 38550.0,
-          "call_gex": 0.52,
-          "put_gex": -1.33,
-          "net_gex": -0.82
-        },
-        {
-          "strike": 38600.0,
-          "call_gex": 39.05,
-          "put_gex": -9.36,
-          "net_gex": 29.69
-        },
-        {
-          "strike": 38650.0,
-          "call_gex": 0.87,
-          "put_gex": -10.47,
-          "net_gex": -9.6
-        },
-        {
-          "strike": 38700.0,
-          "call_gex": 21.87,
-          "put_gex": -5.41,
-          "net_gex": 16.46
-        },
-        {
-          "strike": 38750.0,
-          "call_gex": 2.62,
-          "put_gex": -0.51,
-          "net_gex": 2.11
-        },
-        {
-          "strike": 38800.0,
-          "call_gex": 17.7,
-          "put_gex": -49.27,
-          "net_gex": -31.57
-        },
-        {
-          "strike": 38850.0,
-          "call_gex": 1.8,
-          "put_gex": -1.89,
-          "net_gex": -0.09
-        },
-        {
-          "strike": 38900.0,
-          "call_gex": 3.7,
-          "put_gex": -23.14,
-          "net_gex": -19.44
-        },
-        {
-          "strike": 38950.0,
-          "call_gex": 2.38,
-          "put_gex": -3.33,
-          "net_gex": -0.95
-        },
-        {
-          "strike": 39000.0,
-          "call_gex": 39.57,
-          "put_gex": -79.24,
-          "net_gex": -39.67
-        },
-        {
-          "strike": 39050.0,
-          "call_gex": 1.51,
-          "put_gex": -1.41,
-          "net_gex": 0.1
-        },
-        {
-          "strike": 39100.0,
-          "call_gex": 6.61,
-          "put_gex": -8.16,
-          "net_gex": -1.55
-        },
-        {
-          "strike": 39150.0,
-          "call_gex": 3.18,
-          "put_gex": -2.97,
-          "net_gex": 0.21
-        },
-        {
-          "strike": 39200.0,
-          "call_gex": 6.42,
-          "put_gex": -7.5,
-          "net_gex": -1.09
-        },
-        {
-          "strike": 39250.0,
-          "call_gex": 3.12,
-          "put_gex": -1.89,
-          "net_gex": 1.23
-        },
-        {
-          "strike": 39300.0,
-          "call_gex": 6.16,
-          "put_gex": -11.86,
-          "net_gex": -5.7
-        },
-        {
-          "strike": 39350.0,
-          "call_gex": 3.73,
-          "put_gex": -2.68,
-          "net_gex": 1.05
-        },
-        {
-          "strike": 39400.0,
-          "call_gex": 9.07,
-          "put_gex": -7.28,
-          "net_gex": 1.79
-        },
-        {
-          "strike": 39450.0,
-          "call_gex": 3.41,
-          "put_gex": -0.49,
-          "net_gex": 2.93
-        },
-        {
-          "strike": 39500.0,
-          "call_gex": 19.04,
-          "put_gex": -16.18,
-          "net_gex": 2.86
-        },
-        {
-          "strike": 39550.0,
-          "call_gex": 3.05,
-          "put_gex": -0.38,
-          "net_gex": 2.67
-        },
-        {
-          "strike": 39600.0,
-          "call_gex": 8.8,
-          "put_gex": -7.9,
-          "net_gex": 0.91
-        },
-        {
-          "strike": 39650.0,
-          "call_gex": 1.71,
-          "put_gex": -0.13,
-          "net_gex": 1.58
-        },
-        {
-          "strike": 39700.0,
-          "call_gex": 7.79,
-          "put_gex": -6.04,
-          "net_gex": 1.75
-        },
-        {
-          "strike": 39750.0,
-          "call_gex": 2.73,
-          "put_gex": -0.27,
-          "net_gex": 2.46
-        },
-        {
-          "strike": 39800.0,
-          "call_gex": 7.91,
-          "put_gex": -18.19,
-          "net_gex": -10.28
+          "call_gex": 3.0,
+          "put_gex": -4.62,
+          "net_gex": -1.63
         }
       ]
     },
     {
-      "id": "t3_day",
-      "label": "T-3 日盤",
+      "id": "t4_day",
+      "label": "T-4 日盤",
       "date_display": "12/7 (一) ☀️",
-      "full_name": "12/7 (一) T-3 日盤",
+      "full_name": "12/7 (一) T-4 日盤",
       "spot_price": 39270.42,
       "two_price": 317.9,
       "txf_price": 39490.0,
@@ -3748,599 +1835,539 @@ window.GEX_EMBEDDED_DATA = {
       "has_snapshot": true,
       "total_gex": [
         {
+          "strike": 36300.0,
+          "call_gex": 1.19,
+          "put_gex": -4.35,
+          "net_gex": -3.16,
+          "vex": 0.61,
+          "gex_plus": -2.56,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.19,
+          "mth_put": -4.35,
+          "fri_call": 0.0,
+          "fri_put": -0.0
+        },
+        {
+          "strike": 36400.0,
+          "call_gex": 0.9,
+          "put_gex": -8.07,
+          "net_gex": -7.17,
+          "vex": 1.32,
+          "gex_plus": -5.84,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.9,
+          "mth_put": -8.07,
+          "fri_call": 0.0,
+          "fri_put": -0.0
+        },
+        {
+          "strike": 36500.0,
+          "call_gex": 1.13,
+          "put_gex": -28.24,
+          "net_gex": -27.11,
+          "vex": 4.82,
+          "gex_plus": -22.28,
+          "w1_call": 0.0,
+          "w1_put": -0.25,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.13,
+          "mth_put": -27.99,
+          "fri_call": 0.0,
+          "fri_put": -0.0
+        },
+        {
+          "strike": 36600.0,
+          "call_gex": 0.54,
+          "put_gex": -8.66,
+          "net_gex": -8.12,
+          "vex": 1.39,
+          "gex_plus": -6.73,
+          "w1_call": 0.0,
+          "w1_put": -0.06,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.54,
+          "mth_put": -8.59,
+          "fri_call": 0.0,
+          "fri_put": -0.0
+        },
+        {
+          "strike": 36700.0,
+          "call_gex": 0.76,
+          "put_gex": -8.34,
+          "net_gex": -7.58,
+          "vex": 1.25,
+          "gex_plus": -6.34,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.76,
+          "mth_put": -8.34,
+          "fri_call": 0.0,
+          "fri_put": -0.0
+        },
+        {
+          "strike": 36800.0,
+          "call_gex": 1.14,
+          "put_gex": -17.54,
+          "net_gex": -16.4,
+          "vex": 2.59,
+          "gex_plus": -13.82,
+          "w1_call": 0.0,
+          "w1_put": -0.35,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.14,
+          "mth_put": -17.16,
+          "fri_call": 0.0,
+          "fri_put": -0.03
+        },
+        {
+          "strike": 36900.0,
+          "call_gex": 0.55,
+          "put_gex": -4.18,
+          "net_gex": -3.62,
+          "vex": 0.55,
+          "gex_plus": -3.08,
+          "w1_call": 0.21,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.34,
+          "mth_put": -4.15,
+          "fri_call": 0.0,
+          "fri_put": -0.03
+        },
+        {
+          "strike": 37000.0,
+          "call_gex": 10.98,
+          "put_gex": -93.26,
+          "net_gex": -82.28,
+          "vex": 11.88,
+          "gex_plus": -70.4,
+          "w1_call": 0.0,
+          "w1_put": -0.74,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 10.98,
+          "mth_put": -92.12,
+          "fri_call": 0.0,
+          "fri_put": -0.4
+        },
+        {
+          "strike": 37100.0,
+          "call_gex": 0.86,
+          "put_gex": -19.97,
+          "net_gex": -19.11,
+          "vex": 2.63,
+          "gex_plus": -16.48,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.86,
+          "mth_put": -19.83,
+          "fri_call": 0.0,
+          "fri_put": -0.14
+        },
+        {
+          "strike": 37200.0,
+          "call_gex": 0.84,
+          "put_gex": -7.76,
+          "net_gex": -6.92,
+          "vex": 0.91,
+          "gex_plus": -6.02,
+          "w1_call": 0.0,
+          "w1_put": -0.08,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.84,
+          "mth_put": -7.53,
+          "fri_call": 0.0,
+          "fri_put": -0.15
+        },
+        {
+          "strike": 37300.0,
+          "call_gex": 0.54,
+          "put_gex": -7.89,
+          "net_gex": -7.35,
+          "vex": 0.92,
+          "gex_plus": -6.44,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.53,
+          "mth_put": -7.57,
+          "fri_call": 0.0,
+          "fri_put": -0.32
+        },
+        {
+          "strike": 37400.0,
+          "call_gex": 1.23,
+          "put_gex": -10.25,
+          "net_gex": -9.02,
+          "vex": 1.06,
+          "gex_plus": -7.96,
+          "w1_call": 0.0,
+          "w1_put": -0.33,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.23,
+          "mth_put": -8.98,
+          "fri_call": 0.0,
+          "fri_put": -0.94
+        },
+        {
+          "strike": 37500.0,
+          "call_gex": 20.79,
+          "put_gex": -38.22,
+          "net_gex": -17.43,
+          "vex": 1.95,
+          "gex_plus": -15.49,
+          "w1_call": 0.0,
+          "w1_put": -0.42,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 20.7,
+          "mth_put": -34.49,
+          "fri_call": 0.09,
+          "fri_put": -3.3
+        },
+        {
+          "strike": 37550.0,
+          "call_gex": 0.0,
+          "put_gex": -1.62,
+          "net_gex": -1.62,
+          "vex": 0.17,
+          "gex_plus": -1.44,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.0,
+          "mth_put": -1.54,
+          "fri_call": 0.0,
+          "fri_put": -0.08
+        },
+        {
+          "strike": 37600.0,
+          "call_gex": 0.9,
+          "put_gex": -25.69,
+          "net_gex": -24.79,
+          "vex": 2.6,
+          "gex_plus": -22.19,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.84,
+          "mth_put": -24.03,
+          "fri_call": 0.05,
+          "fri_put": -1.66
+        },
+        {
+          "strike": 37650.0,
+          "call_gex": 0.03,
+          "put_gex": -1.53,
+          "net_gex": -1.5,
+          "vex": 0.15,
+          "gex_plus": -1.34,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.0,
+          "mth_put": -1.19,
+          "fri_call": 0.03,
+          "fri_put": -0.34
+        },
+        {
+          "strike": 37700.0,
+          "call_gex": 1.91,
+          "put_gex": -15.49,
+          "net_gex": -13.58,
+          "vex": 1.34,
+          "gex_plus": -12.24,
+          "w1_call": 0.0,
+          "w1_put": -0.18,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.77,
+          "mth_put": -11.41,
+          "fri_call": 0.14,
+          "fri_put": -3.9
+        },
+        {
+          "strike": 37750.0,
+          "call_gex": 0.02,
+          "put_gex": -2.95,
+          "net_gex": -2.93,
+          "vex": 0.28,
+          "gex_plus": -2.65,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.0,
+          "mth_put": -1.36,
+          "fri_call": 0.02,
+          "fri_put": -1.59
+        },
+        {
+          "strike": 37800.0,
+          "call_gex": 2.65,
+          "put_gex": -22.99,
+          "net_gex": -20.34,
+          "vex": 1.88,
+          "gex_plus": -18.46,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.62,
+          "mth_put": -13.69,
+          "fri_call": 1.03,
+          "fri_put": -9.3
+        },
+        {
+          "strike": 37850.0,
+          "call_gex": 1.64,
+          "put_gex": -2.79,
+          "net_gex": -1.15,
+          "vex": 0.1,
+          "gex_plus": -1.05,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.36,
+          "mth_put": -0.83,
+          "fri_call": 1.28,
+          "fri_put": -1.96
+        },
+        {
+          "strike": 37900.0,
+          "call_gex": 548.7,
+          "put_gex": -26.12,
+          "net_gex": 522.58,
+          "vex": -44.74,
+          "gex_plus": 477.84,
+          "w1_call": 0.09,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 436.52,
+          "mth_put": -19.99,
+          "fri_call": 112.09,
+          "fri_put": -6.13
+        },
+        {
+          "strike": 37950.0,
+          "call_gex": 1.91,
+          "put_gex": -10.52,
+          "net_gex": -8.61,
+          "vex": 0.72,
+          "gex_plus": -7.89,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.0,
+          "mth_put": -2.35,
+          "fri_call": 1.91,
+          "fri_put": -8.17
+        },
+        {
           "strike": 38000.0,
-          "call_gex": 478.51,
-          "put_gex": -268.26,
-          "net_gex": 210.25,
-          "vex": -16.48,
-          "gex_plus": 193.77,
+          "call_gex": 479.39,
+          "put_gex": -268.66,
+          "net_gex": 210.73,
+          "vex": -16.52,
+          "gex_plus": 194.2,
           "w1_call": 0.09,
           "w1_put": -1.78,
           "w2_call": 0.0,
           "w2_put": -0.0,
-          "mth_call": 444.11,
-          "mth_put": -202.04,
+          "mth_call": 444.98,
+          "mth_put": -202.44,
           "fri_call": 34.31,
           "fri_put": -64.44
         },
         {
           "strike": 38050.0,
           "call_gex": 0.79,
-          "put_gex": -14.74,
+          "put_gex": -14.75,
           "net_gex": -13.96,
           "vex": 1.08,
-          "gex_plus": -12.88,
+          "gex_plus": -12.89,
           "w1_call": 0.0,
           "w1_put": -0.0,
           "w2_call": 0.0,
           "w2_put": -0.0,
           "mth_call": 0.0,
-          "mth_put": -2.95,
+          "mth_put": -2.96,
           "fri_call": 0.79,
           "fri_put": -11.79
         },
         {
           "strike": 38100.0,
-          "call_gex": 250.26,
-          "put_gex": -29.12,
-          "net_gex": 221.14,
+          "call_gex": 250.27,
+          "put_gex": -29.15,
+          "net_gex": 221.13,
           "vex": -16.45,
-          "gex_plus": 204.69,
+          "gex_plus": 204.68,
           "w1_call": 0.19,
           "w1_put": -0.0,
           "w2_call": 0.0,
           "w2_put": -0.0,
-          "mth_call": 7.44,
-          "mth_put": -11.49,
+          "mth_call": 7.46,
+          "mth_put": -11.52,
           "fri_call": 242.62,
           "fri_put": -17.63
-        },
-        {
-          "strike": 38150.0,
-          "call_gex": 5.46,
-          "put_gex": -22.09,
-          "net_gex": -16.63,
-          "vex": 1.17,
-          "gex_plus": -15.45,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 0.27,
-          "mth_put": -3.85,
-          "fri_call": 5.2,
-          "fri_put": -18.24
-        },
-        {
-          "strike": 38200.0,
-          "call_gex": 446.69,
-          "put_gex": -50.81,
-          "net_gex": 395.88,
-          "vex": -26.52,
-          "gex_plus": 369.36,
-          "w1_call": 0.0,
-          "w1_put": -0.1,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 176.86,
-          "mth_put": -12.97,
-          "fri_call": 269.83,
-          "fri_put": -37.74
-        },
-        {
-          "strike": 38250.0,
-          "call_gex": 7.54,
-          "put_gex": -14.41,
-          "net_gex": -6.88,
-          "vex": 0.44,
-          "gex_plus": -6.44,
-          "w1_call": 0.0,
-          "w1_put": -0.1,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 0.14,
-          "mth_put": -2.06,
-          "fri_call": 7.4,
-          "fri_put": -12.26
-        },
-        {
-          "strike": 38300.0,
-          "call_gex": 21.53,
-          "put_gex": -42.74,
-          "net_gex": -21.21,
-          "vex": 1.28,
-          "gex_plus": -19.92,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 3.07,
-          "mth_put": -11.7,
-          "fri_call": 18.46,
-          "fri_put": -31.03
-        },
-        {
-          "strike": 38350.0,
-          "call_gex": 1.61,
-          "put_gex": -21.88,
-          "net_gex": -20.26,
-          "vex": 1.17,
-          "gex_plus": -19.09,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 0.28,
-          "mth_put": -3.11,
-          "fri_call": 1.33,
-          "fri_put": -18.77
-        },
-        {
-          "strike": 38400.0,
-          "call_gex": 10.92,
-          "put_gex": -63.54,
-          "net_gex": -52.62,
-          "vex": 2.87,
-          "gex_plus": -49.75,
-          "w1_call": 0.1,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 1.86,
-          "mth_put": -15.04,
-          "fri_call": 8.95,
-          "fri_put": -48.49
-        },
-        {
-          "strike": 38450.0,
-          "call_gex": 5.51,
-          "put_gex": -36.23,
-          "net_gex": -30.71,
-          "vex": 1.58,
-          "gex_plus": -29.13,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 0.15,
-          "mth_put": -4.21,
-          "fri_call": 5.37,
-          "fri_put": -32.02
-        },
-        {
-          "strike": 38500.0,
-          "call_gex": 69.49,
-          "put_gex": -302.17,
-          "net_gex": -232.67,
-          "vex": 11.11,
-          "gex_plus": -221.57,
-          "w1_call": 0.6,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 22.48,
-          "mth_put": -117.37,
-          "fri_call": 46.42,
-          "fri_put": -184.8
-        },
-        {
-          "strike": 38550.0,
-          "call_gex": 31.2,
-          "put_gex": -20.25,
-          "net_gex": 10.95,
-          "vex": -0.5,
-          "gex_plus": 10.45,
-          "w1_call": 0.0,
-          "w1_put": -0.2,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 1.04,
-          "mth_put": -2.67,
-          "fri_call": 30.16,
-          "fri_put": -17.37
-        },
-        {
-          "strike": 38600.0,
-          "call_gex": 145.03,
-          "put_gex": -151.66,
-          "net_gex": -6.63,
-          "vex": 0.4,
-          "gex_plus": -6.23,
-          "w1_call": 0.1,
-          "w1_put": -0.1,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 76.43,
-          "mth_put": -18.32,
-          "fri_call": 68.49,
-          "fri_put": -133.24
-        },
-        {
-          "strike": 38650.0,
-          "call_gex": 27.39,
-          "put_gex": -83.92,
-          "net_gex": -56.53,
-          "vex": 2.17,
-          "gex_plus": -54.36,
-          "w1_call": 0.1,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 1.67,
-          "mth_put": -20.02,
-          "fri_call": 25.62,
-          "fri_put": -63.9
-        },
-        {
-          "strike": 38700.0,
-          "call_gex": 81.5,
-          "put_gex": -122.97,
-          "net_gex": -41.47,
-          "vex": 1.55,
-          "gex_plus": -39.92,
-          "w1_call": 0.1,
-          "w1_put": -0.92,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 40.87,
-          "mth_put": -10.1,
-          "fri_call": 40.53,
-          "fri_put": -111.95
-        },
-        {
-          "strike": 38750.0,
-          "call_gex": 30.59,
-          "put_gex": -55.68,
-          "net_gex": -25.09,
-          "vex": 0.83,
-          "gex_plus": -24.26,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 4.79,
-          "mth_put": -0.93,
-          "fri_call": 25.81,
-          "fri_put": -54.76
-        },
-        {
-          "strike": 38800.0,
-          "call_gex": 100.64,
-          "put_gex": -182.1,
-          "net_gex": -81.46,
-          "vex": 2.28,
-          "gex_plus": -79.18,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 31.58,
-          "mth_put": -87.89,
-          "fri_call": 69.06,
-          "fri_put": -94.21
-        },
-        {
-          "strike": 38850.0,
-          "call_gex": 31.2,
-          "put_gex": -46.19,
-          "net_gex": -14.99,
-          "vex": 0.39,
-          "gex_plus": -14.6,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 3.13,
-          "mth_put": -3.29,
-          "fri_call": 28.06,
-          "fri_put": -42.9
-        },
-        {
-          "strike": 38900.0,
-          "call_gex": 1108.05,
-          "put_gex": -256.61,
-          "net_gex": 851.44,
-          "vex": -19.77,
-          "gex_plus": 831.67,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 6.31,
-          "mth_put": -39.41,
-          "fri_call": 1101.75,
-          "fri_put": -217.2
-        },
-        {
-          "strike": 38950.0,
-          "call_gex": 50.93,
-          "put_gex": -60.12,
-          "net_gex": -9.19,
-          "vex": 0.18,
-          "gex_plus": -9.01,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 3.96,
-          "mth_put": -5.55,
-          "fri_call": 46.97,
-          "fri_put": -54.58
-        },
-        {
-          "strike": 39000.0,
-          "call_gex": 411.69,
-          "put_gex": -617.17,
-          "net_gex": -205.48,
-          "vex": 3.25,
-          "gex_plus": -202.23,
-          "w1_call": 0.1,
-          "w1_put": -12.55,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 64.36,
-          "mth_put": -128.88,
-          "fri_call": 347.23,
-          "fri_put": -475.74
-        },
-        {
-          "strike": 39050.0,
-          "call_gex": 53.29,
-          "put_gex": -59.53,
-          "net_gex": -6.25,
-          "vex": 0.09,
-          "gex_plus": -6.16,
-          "w1_call": 0.0,
-          "w1_put": -0.1,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 2.4,
-          "mth_put": -2.24,
-          "fri_call": 50.89,
-          "fri_put": -57.19
-        },
-        {
-          "strike": 39100.0,
-          "call_gex": 178.42,
-          "put_gex": -111.47,
-          "net_gex": 66.95,
-          "vex": -0.71,
-          "gex_plus": 66.24,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 10.27,
-          "mth_put": -12.68,
-          "fri_call": 168.14,
-          "fri_put": -98.79
-        },
-        {
-          "strike": 39150.0,
-          "call_gex": 60.92,
-          "put_gex": -48.36,
-          "net_gex": 12.56,
-          "vex": -0.09,
-          "gex_plus": 12.47,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 4.83,
-          "mth_put": -4.51,
-          "fri_call": 56.09,
-          "fri_put": -43.85
-        },
-        {
-          "strike": 39200.0,
-          "call_gex": 149.12,
-          "put_gex": -81.6,
-          "net_gex": 67.52,
-          "vex": -0.29,
-          "gex_plus": 67.23,
-          "w1_call": 0.42,
-          "w1_put": -0.11,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 9.52,
-          "mth_put": -11.13,
-          "fri_call": 139.18,
-          "fri_put": -70.37
-        },
-        {
-          "strike": 39250.0,
-          "call_gex": 227.17,
-          "put_gex": -37.67,
-          "net_gex": 189.51,
-          "vex": -0.2,
-          "gex_plus": 189.31,
-          "w1_call": 0.11,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 4.52,
-          "mth_put": -2.75,
-          "fri_call": 222.55,
-          "fri_put": -34.92
-        },
-        {
-          "strike": 39300.0,
-          "call_gex": 164.68,
-          "put_gex": -92.39,
-          "net_gex": 72.29,
-          "vex": 0.13,
-          "gex_plus": 72.43,
-          "w1_call": 0.11,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 8.73,
-          "mth_put": -16.81,
-          "fri_call": 155.85,
-          "fri_put": -75.58
-        },
-        {
-          "strike": 39350.0,
-          "call_gex": 62.73,
-          "put_gex": -38.91,
-          "net_gex": 23.82,
-          "vex": 0.13,
-          "gex_plus": 23.94,
-          "w1_call": 0.11,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 5.17,
-          "mth_put": -3.72,
-          "fri_call": 57.45,
-          "fri_put": -35.19
-        },
-        {
-          "strike": 39400.0,
-          "call_gex": 185.76,
-          "put_gex": -78.44,
-          "net_gex": 107.32,
-          "vex": 0.9,
-          "gex_plus": 108.22,
-          "w1_call": 0.0,
-          "w1_put": -0.21,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 12.28,
-          "mth_put": -9.85,
-          "fri_call": 173.48,
-          "fri_put": -68.37
-        },
-        {
-          "strike": 39450.0,
-          "call_gex": 67.95,
-          "put_gex": -26.22,
-          "net_gex": 41.73,
-          "vex": 0.49,
-          "gex_plus": 42.21,
-          "w1_call": 0.0,
-          "w1_put": -0.11,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 4.52,
-          "mth_put": -0.65,
-          "fri_call": 63.43,
-          "fri_put": -25.47
-        },
-        {
-          "strike": 39500.0,
-          "call_gex": 640.41,
-          "put_gex": -100.54,
-          "net_gex": 539.87,
-          "vex": 7.89,
-          "gex_plus": 547.75,
-          "w1_call": 0.21,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 24.63,
-          "mth_put": -20.93,
-          "fri_call": 615.57,
-          "fri_put": -79.62
-        },
-        {
-          "strike": 39550.0,
-          "call_gex": 65.7,
-          "put_gex": -15.94,
-          "net_gex": 49.76,
-          "vex": 0.89,
-          "gex_plus": 50.64,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 3.85,
-          "mth_put": -0.48,
-          "fri_call": 61.85,
-          "fri_put": -15.46
-        },
-        {
-          "strike": 39600.0,
-          "call_gex": 184.3,
-          "put_gex": -78.91,
-          "net_gex": 105.4,
-          "vex": 2.2,
-          "gex_plus": 107.59,
-          "w1_call": 0.11,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 10.88,
-          "mth_put": -9.76,
-          "fri_call": 173.32,
-          "fri_put": -69.15
-        },
-        {
-          "strike": 39650.0,
-          "call_gex": 72.57,
-          "put_gex": -9.13,
-          "net_gex": 63.44,
-          "vex": 1.52,
-          "gex_plus": 64.96,
-          "w1_call": 0.42,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 2.07,
-          "mth_put": -0.16,
-          "fri_call": 70.08,
-          "fri_put": -8.97
-        },
-        {
-          "strike": 39700.0,
-          "call_gex": 1031.76,
-          "put_gex": -68.52,
-          "net_gex": 963.24,
-          "vex": 26.05,
-          "gex_plus": 989.3,
-          "w1_call": 0.11,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 9.2,
-          "mth_put": -7.14,
-          "fri_call": 1022.46,
-          "fri_put": -61.38
-        },
-        {
-          "strike": 39750.0,
-          "call_gex": 67.03,
-          "put_gex": -13.96,
-          "net_gex": 53.07,
-          "vex": 1.61,
-          "gex_plus": 54.68,
-          "w1_call": 0.21,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 3.15,
-          "mth_put": -0.32,
-          "fri_call": 63.67,
-          "fri_put": -13.64
-        },
-        {
-          "strike": 39800.0,
-          "call_gex": 474.9,
-          "put_gex": -73.87,
-          "net_gex": 401.03,
-          "vex": 13.31,
-          "gex_plus": 414.34,
-          "w1_call": 0.1,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 8.94,
-          "mth_put": -20.54,
-          "fri_call": 465.86,
-          "fri_put": -53.33
         }
       ],
       "weekly_gex": [
+        {
+          "strike": 36300.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 36400.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 36500.0,
+          "call_gex": 0.0,
+          "put_gex": -0.25,
+          "net_gex": -0.25
+        },
+        {
+          "strike": 36600.0,
+          "call_gex": 0.0,
+          "put_gex": -0.06,
+          "net_gex": -0.06
+        },
+        {
+          "strike": 36700.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 36800.0,
+          "call_gex": 0.0,
+          "put_gex": -0.35,
+          "net_gex": -0.35
+        },
+        {
+          "strike": 36900.0,
+          "call_gex": 0.21,
+          "put_gex": -0.0,
+          "net_gex": 0.21
+        },
+        {
+          "strike": 37000.0,
+          "call_gex": 0.0,
+          "put_gex": -0.74,
+          "net_gex": -0.74
+        },
+        {
+          "strike": 37100.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37200.0,
+          "call_gex": 0.0,
+          "put_gex": -0.08,
+          "net_gex": -0.08
+        },
+        {
+          "strike": 37300.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37400.0,
+          "call_gex": 0.0,
+          "put_gex": -0.33,
+          "net_gex": -0.33
+        },
+        {
+          "strike": 37500.0,
+          "call_gex": 0.0,
+          "put_gex": -0.42,
+          "net_gex": -0.42
+        },
+        {
+          "strike": 37550.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37600.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37650.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37700.0,
+          "call_gex": 0.0,
+          "put_gex": -0.18,
+          "net_gex": -0.18
+        },
+        {
+          "strike": 37750.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37800.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37850.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37900.0,
+          "call_gex": 0.09,
+          "put_gex": -0.0,
+          "net_gex": 0.09
+        },
+        {
+          "strike": 37950.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
         {
           "strike": 38000.0,
           "call_gex": 0.09,
@@ -4358,213 +2385,141 @@ window.GEX_EMBEDDED_DATA = {
           "call_gex": 0.19,
           "put_gex": -0.0,
           "net_gex": 0.19
-        },
-        {
-          "strike": 38150.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38200.0,
-          "call_gex": 0.0,
-          "put_gex": -0.1,
-          "net_gex": -0.1
-        },
-        {
-          "strike": 38250.0,
-          "call_gex": 0.0,
-          "put_gex": -0.1,
-          "net_gex": -0.1
-        },
-        {
-          "strike": 38300.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38350.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38400.0,
-          "call_gex": 0.1,
-          "put_gex": -0.0,
-          "net_gex": 0.1
-        },
-        {
-          "strike": 38450.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38500.0,
-          "call_gex": 0.6,
-          "put_gex": -0.0,
-          "net_gex": 0.6
-        },
-        {
-          "strike": 38550.0,
-          "call_gex": 0.0,
-          "put_gex": -0.2,
-          "net_gex": -0.2
-        },
-        {
-          "strike": 38600.0,
-          "call_gex": 0.1,
-          "put_gex": -0.1,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38650.0,
-          "call_gex": 0.1,
-          "put_gex": -0.0,
-          "net_gex": 0.1
-        },
-        {
-          "strike": 38700.0,
-          "call_gex": 0.1,
-          "put_gex": -0.92,
-          "net_gex": -0.82
-        },
-        {
-          "strike": 38750.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38800.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38850.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38900.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38950.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 39000.0,
-          "call_gex": 0.1,
-          "put_gex": -12.55,
-          "net_gex": -12.45
-        },
-        {
-          "strike": 39050.0,
-          "call_gex": 0.0,
-          "put_gex": -0.1,
-          "net_gex": -0.1
-        },
-        {
-          "strike": 39100.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 39150.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 39200.0,
-          "call_gex": 0.42,
-          "put_gex": -0.11,
-          "net_gex": 0.32
-        },
-        {
-          "strike": 39250.0,
-          "call_gex": 0.11,
-          "put_gex": -0.0,
-          "net_gex": 0.11
-        },
-        {
-          "strike": 39300.0,
-          "call_gex": 0.11,
-          "put_gex": -0.0,
-          "net_gex": 0.11
-        },
-        {
-          "strike": 39350.0,
-          "call_gex": 0.11,
-          "put_gex": -0.0,
-          "net_gex": 0.11
-        },
-        {
-          "strike": 39400.0,
-          "call_gex": 0.0,
-          "put_gex": -0.21,
-          "net_gex": -0.21
-        },
-        {
-          "strike": 39450.0,
-          "call_gex": 0.0,
-          "put_gex": -0.11,
-          "net_gex": -0.11
-        },
-        {
-          "strike": 39500.0,
-          "call_gex": 0.21,
-          "put_gex": -0.0,
-          "net_gex": 0.21
-        },
-        {
-          "strike": 39550.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 39600.0,
-          "call_gex": 0.11,
-          "put_gex": -0.0,
-          "net_gex": 0.11
-        },
-        {
-          "strike": 39650.0,
-          "call_gex": 0.42,
-          "put_gex": -0.0,
-          "net_gex": 0.42
-        },
-        {
-          "strike": 39700.0,
-          "call_gex": 0.11,
-          "put_gex": -0.0,
-          "net_gex": 0.11
-        },
-        {
-          "strike": 39750.0,
-          "call_gex": 0.21,
-          "put_gex": -0.0,
-          "net_gex": 0.21
-        },
-        {
-          "strike": 39800.0,
-          "call_gex": 0.1,
-          "put_gex": -0.0,
-          "net_gex": 0.1
         }
       ],
       "friday_gex": [
+        {
+          "strike": 36300.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": -0.0
+        },
+        {
+          "strike": 36400.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": -0.0
+        },
+        {
+          "strike": 36500.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": -0.0
+        },
+        {
+          "strike": 36600.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": -0.0
+        },
+        {
+          "strike": 36700.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": -0.0
+        },
+        {
+          "strike": 36800.0,
+          "call_gex": 0.0,
+          "put_gex": -0.03,
+          "net_gex": -0.03
+        },
+        {
+          "strike": 36900.0,
+          "call_gex": 0.0,
+          "put_gex": -0.03,
+          "net_gex": -0.03
+        },
+        {
+          "strike": 37000.0,
+          "call_gex": 0.0,
+          "put_gex": -0.4,
+          "net_gex": -0.4
+        },
+        {
+          "strike": 37100.0,
+          "call_gex": 0.0,
+          "put_gex": -0.14,
+          "net_gex": -0.14
+        },
+        {
+          "strike": 37200.0,
+          "call_gex": 0.0,
+          "put_gex": -0.15,
+          "net_gex": -0.15
+        },
+        {
+          "strike": 37300.0,
+          "call_gex": 0.0,
+          "put_gex": -0.32,
+          "net_gex": -0.32
+        },
+        {
+          "strike": 37400.0,
+          "call_gex": 0.0,
+          "put_gex": -0.94,
+          "net_gex": -0.94
+        },
+        {
+          "strike": 37500.0,
+          "call_gex": 0.09,
+          "put_gex": -3.3,
+          "net_gex": -3.21
+        },
+        {
+          "strike": 37550.0,
+          "call_gex": 0.0,
+          "put_gex": -0.08,
+          "net_gex": -0.08
+        },
+        {
+          "strike": 37600.0,
+          "call_gex": 0.05,
+          "put_gex": -1.66,
+          "net_gex": -1.6
+        },
+        {
+          "strike": 37650.0,
+          "call_gex": 0.03,
+          "put_gex": -0.34,
+          "net_gex": -0.31
+        },
+        {
+          "strike": 37700.0,
+          "call_gex": 0.14,
+          "put_gex": -3.9,
+          "net_gex": -3.76
+        },
+        {
+          "strike": 37750.0,
+          "call_gex": 0.02,
+          "put_gex": -1.59,
+          "net_gex": -1.57
+        },
+        {
+          "strike": 37800.0,
+          "call_gex": 1.03,
+          "put_gex": -9.3,
+          "net_gex": -8.27
+        },
+        {
+          "strike": 37850.0,
+          "call_gex": 1.28,
+          "put_gex": -1.96,
+          "net_gex": -0.68
+        },
+        {
+          "strike": 37900.0,
+          "call_gex": 112.09,
+          "put_gex": -6.13,
+          "net_gex": 105.96
+        },
+        {
+          "strike": 37950.0,
+          "call_gex": 1.91,
+          "put_gex": -8.17,
+          "net_gex": -6.26
+        },
         {
           "strike": 38000.0,
           "call_gex": 34.31,
@@ -4582,442 +2537,166 @@ window.GEX_EMBEDDED_DATA = {
           "call_gex": 242.62,
           "put_gex": -17.63,
           "net_gex": 224.99
-        },
-        {
-          "strike": 38150.0,
-          "call_gex": 5.2,
-          "put_gex": -18.24,
-          "net_gex": -13.04
-        },
-        {
-          "strike": 38200.0,
-          "call_gex": 269.83,
-          "put_gex": -37.74,
-          "net_gex": 232.09
-        },
-        {
-          "strike": 38250.0,
-          "call_gex": 7.4,
-          "put_gex": -12.26,
-          "net_gex": -4.86
-        },
-        {
-          "strike": 38300.0,
-          "call_gex": 18.46,
-          "put_gex": -31.03,
-          "net_gex": -12.57
-        },
-        {
-          "strike": 38350.0,
-          "call_gex": 1.33,
-          "put_gex": -18.77,
-          "net_gex": -17.44
-        },
-        {
-          "strike": 38400.0,
-          "call_gex": 8.95,
-          "put_gex": -48.49,
-          "net_gex": -39.54
-        },
-        {
-          "strike": 38450.0,
-          "call_gex": 5.37,
-          "put_gex": -32.02,
-          "net_gex": -26.65
-        },
-        {
-          "strike": 38500.0,
-          "call_gex": 46.42,
-          "put_gex": -184.8,
-          "net_gex": -138.38
-        },
-        {
-          "strike": 38550.0,
-          "call_gex": 30.16,
-          "put_gex": -17.37,
-          "net_gex": 12.79
-        },
-        {
-          "strike": 38600.0,
-          "call_gex": 68.49,
-          "put_gex": -133.24,
-          "net_gex": -64.75
-        },
-        {
-          "strike": 38650.0,
-          "call_gex": 25.62,
-          "put_gex": -63.9,
-          "net_gex": -38.28
-        },
-        {
-          "strike": 38700.0,
-          "call_gex": 40.53,
-          "put_gex": -111.95,
-          "net_gex": -71.41
-        },
-        {
-          "strike": 38750.0,
-          "call_gex": 25.81,
-          "put_gex": -54.76,
-          "net_gex": -28.95
-        },
-        {
-          "strike": 38800.0,
-          "call_gex": 69.06,
-          "put_gex": -94.21,
-          "net_gex": -25.15
-        },
-        {
-          "strike": 38850.0,
-          "call_gex": 28.06,
-          "put_gex": -42.9,
-          "net_gex": -14.83
-        },
-        {
-          "strike": 38900.0,
-          "call_gex": 1101.75,
-          "put_gex": -217.2,
-          "net_gex": 884.54
-        },
-        {
-          "strike": 38950.0,
-          "call_gex": 46.97,
-          "put_gex": -54.58,
-          "net_gex": -7.6
-        },
-        {
-          "strike": 39000.0,
-          "call_gex": 347.23,
-          "put_gex": -475.74,
-          "net_gex": -128.52
-        },
-        {
-          "strike": 39050.0,
-          "call_gex": 50.89,
-          "put_gex": -57.19,
-          "net_gex": -6.3
-        },
-        {
-          "strike": 39100.0,
-          "call_gex": 168.14,
-          "put_gex": -98.79,
-          "net_gex": 69.35
-        },
-        {
-          "strike": 39150.0,
-          "call_gex": 56.09,
-          "put_gex": -43.85,
-          "net_gex": 12.24
-        },
-        {
-          "strike": 39200.0,
-          "call_gex": 139.18,
-          "put_gex": -70.37,
-          "net_gex": 68.81
-        },
-        {
-          "strike": 39250.0,
-          "call_gex": 222.55,
-          "put_gex": -34.92,
-          "net_gex": 187.63
-        },
-        {
-          "strike": 39300.0,
-          "call_gex": 155.85,
-          "put_gex": -75.58,
-          "net_gex": 80.27
-        },
-        {
-          "strike": 39350.0,
-          "call_gex": 57.45,
-          "put_gex": -35.19,
-          "net_gex": 22.25
-        },
-        {
-          "strike": 39400.0,
-          "call_gex": 173.48,
-          "put_gex": -68.37,
-          "net_gex": 105.11
-        },
-        {
-          "strike": 39450.0,
-          "call_gex": 63.43,
-          "put_gex": -25.47,
-          "net_gex": 37.96
-        },
-        {
-          "strike": 39500.0,
-          "call_gex": 615.57,
-          "put_gex": -79.62,
-          "net_gex": 535.95
-        },
-        {
-          "strike": 39550.0,
-          "call_gex": 61.85,
-          "put_gex": -15.46,
-          "net_gex": 46.38
-        },
-        {
-          "strike": 39600.0,
-          "call_gex": 173.32,
-          "put_gex": -69.15,
-          "net_gex": 104.17
-        },
-        {
-          "strike": 39650.0,
-          "call_gex": 70.08,
-          "put_gex": -8.97,
-          "net_gex": 61.1
-        },
-        {
-          "strike": 39700.0,
-          "call_gex": 1022.46,
-          "put_gex": -61.38,
-          "net_gex": 961.08
-        },
-        {
-          "strike": 39750.0,
-          "call_gex": 63.67,
-          "put_gex": -13.64,
-          "net_gex": 50.02
-        },
-        {
-          "strike": 39800.0,
-          "call_gex": 465.86,
-          "put_gex": -53.33,
-          "net_gex": 412.53
         }
       ],
       "monthly_gex": [
         {
+          "strike": 36300.0,
+          "call_gex": 1.19,
+          "put_gex": -4.35,
+          "net_gex": -3.16
+        },
+        {
+          "strike": 36400.0,
+          "call_gex": 0.9,
+          "put_gex": -8.07,
+          "net_gex": -7.16
+        },
+        {
+          "strike": 36500.0,
+          "call_gex": 1.13,
+          "put_gex": -27.99,
+          "net_gex": -26.85
+        },
+        {
+          "strike": 36600.0,
+          "call_gex": 0.54,
+          "put_gex": -8.59,
+          "net_gex": -8.05
+        },
+        {
+          "strike": 36700.0,
+          "call_gex": 0.76,
+          "put_gex": -8.34,
+          "net_gex": -7.58
+        },
+        {
+          "strike": 36800.0,
+          "call_gex": 1.14,
+          "put_gex": -17.16,
+          "net_gex": -16.03
+        },
+        {
+          "strike": 36900.0,
+          "call_gex": 0.34,
+          "put_gex": -4.15,
+          "net_gex": -3.81
+        },
+        {
+          "strike": 37000.0,
+          "call_gex": 10.98,
+          "put_gex": -92.12,
+          "net_gex": -81.14
+        },
+        {
+          "strike": 37100.0,
+          "call_gex": 0.86,
+          "put_gex": -19.83,
+          "net_gex": -18.97
+        },
+        {
+          "strike": 37200.0,
+          "call_gex": 0.84,
+          "put_gex": -7.53,
+          "net_gex": -6.7
+        },
+        {
+          "strike": 37300.0,
+          "call_gex": 0.53,
+          "put_gex": -7.57,
+          "net_gex": -7.04
+        },
+        {
+          "strike": 37400.0,
+          "call_gex": 1.23,
+          "put_gex": -8.98,
+          "net_gex": -7.75
+        },
+        {
+          "strike": 37500.0,
+          "call_gex": 20.7,
+          "put_gex": -34.49,
+          "net_gex": -13.8
+        },
+        {
+          "strike": 37550.0,
+          "call_gex": 0.0,
+          "put_gex": -1.54,
+          "net_gex": -1.54
+        },
+        {
+          "strike": 37600.0,
+          "call_gex": 0.84,
+          "put_gex": -24.03,
+          "net_gex": -23.19
+        },
+        {
+          "strike": 37650.0,
+          "call_gex": 0.0,
+          "put_gex": -1.19,
+          "net_gex": -1.19
+        },
+        {
+          "strike": 37700.0,
+          "call_gex": 1.77,
+          "put_gex": -11.41,
+          "net_gex": -9.64
+        },
+        {
+          "strike": 37750.0,
+          "call_gex": 0.0,
+          "put_gex": -1.36,
+          "net_gex": -1.36
+        },
+        {
+          "strike": 37800.0,
+          "call_gex": 1.62,
+          "put_gex": -13.69,
+          "net_gex": -12.07
+        },
+        {
+          "strike": 37850.0,
+          "call_gex": 0.36,
+          "put_gex": -0.83,
+          "net_gex": -0.47
+        },
+        {
+          "strike": 37900.0,
+          "call_gex": 436.52,
+          "put_gex": -19.99,
+          "net_gex": 416.53
+        },
+        {
+          "strike": 37950.0,
+          "call_gex": 0.0,
+          "put_gex": -2.35,
+          "net_gex": -2.35
+        },
+        {
           "strike": 38000.0,
-          "call_gex": 444.11,
-          "put_gex": -202.04,
-          "net_gex": 242.07
+          "call_gex": 444.98,
+          "put_gex": -202.44,
+          "net_gex": 242.54
         },
         {
           "strike": 38050.0,
           "call_gex": 0.0,
-          "put_gex": -2.95,
-          "net_gex": -2.95
+          "put_gex": -2.96,
+          "net_gex": -2.96
         },
         {
           "strike": 38100.0,
-          "call_gex": 7.44,
-          "put_gex": -11.49,
-          "net_gex": -4.05
-        },
-        {
-          "strike": 38150.0,
-          "call_gex": 0.27,
-          "put_gex": -3.85,
-          "net_gex": -3.59
-        },
-        {
-          "strike": 38200.0,
-          "call_gex": 176.86,
-          "put_gex": -12.97,
-          "net_gex": 163.89
-        },
-        {
-          "strike": 38250.0,
-          "call_gex": 0.14,
-          "put_gex": -2.06,
-          "net_gex": -1.92
-        },
-        {
-          "strike": 38300.0,
-          "call_gex": 3.07,
-          "put_gex": -11.7,
-          "net_gex": -8.64
-        },
-        {
-          "strike": 38350.0,
-          "call_gex": 0.28,
-          "put_gex": -3.11,
-          "net_gex": -2.83
-        },
-        {
-          "strike": 38400.0,
-          "call_gex": 1.86,
-          "put_gex": -15.04,
-          "net_gex": -13.18
-        },
-        {
-          "strike": 38450.0,
-          "call_gex": 0.15,
-          "put_gex": -4.21,
+          "call_gex": 7.46,
+          "put_gex": -11.52,
           "net_gex": -4.06
-        },
-        {
-          "strike": 38500.0,
-          "call_gex": 22.48,
-          "put_gex": -117.37,
-          "net_gex": -94.9
-        },
-        {
-          "strike": 38550.0,
-          "call_gex": 1.04,
-          "put_gex": -2.67,
-          "net_gex": -1.63
-        },
-        {
-          "strike": 38600.0,
-          "call_gex": 76.43,
-          "put_gex": -18.32,
-          "net_gex": 58.11
-        },
-        {
-          "strike": 38650.0,
-          "call_gex": 1.67,
-          "put_gex": -20.02,
-          "net_gex": -18.35
-        },
-        {
-          "strike": 38700.0,
-          "call_gex": 40.87,
-          "put_gex": -10.1,
-          "net_gex": 30.76
-        },
-        {
-          "strike": 38750.0,
-          "call_gex": 4.79,
-          "put_gex": -0.93,
-          "net_gex": 3.86
-        },
-        {
-          "strike": 38800.0,
-          "call_gex": 31.58,
-          "put_gex": -87.89,
-          "net_gex": -56.31
-        },
-        {
-          "strike": 38850.0,
-          "call_gex": 3.13,
-          "put_gex": -3.29,
-          "net_gex": -0.16
-        },
-        {
-          "strike": 38900.0,
-          "call_gex": 6.31,
-          "put_gex": -39.41,
-          "net_gex": -33.1
-        },
-        {
-          "strike": 38950.0,
-          "call_gex": 3.96,
-          "put_gex": -5.55,
-          "net_gex": -1.59
-        },
-        {
-          "strike": 39000.0,
-          "call_gex": 64.36,
-          "put_gex": -128.88,
-          "net_gex": -64.52
-        },
-        {
-          "strike": 39050.0,
-          "call_gex": 2.4,
-          "put_gex": -2.24,
-          "net_gex": 0.16
-        },
-        {
-          "strike": 39100.0,
-          "call_gex": 10.27,
-          "put_gex": -12.68,
-          "net_gex": -2.41
-        },
-        {
-          "strike": 39150.0,
-          "call_gex": 4.83,
-          "put_gex": -4.51,
-          "net_gex": 0.32
-        },
-        {
-          "strike": 39200.0,
-          "call_gex": 9.52,
-          "put_gex": -11.13,
-          "net_gex": -1.61
-        },
-        {
-          "strike": 39250.0,
-          "call_gex": 4.52,
-          "put_gex": -2.75,
-          "net_gex": 1.78
-        },
-        {
-          "strike": 39300.0,
-          "call_gex": 8.73,
-          "put_gex": -16.81,
-          "net_gex": -8.08
-        },
-        {
-          "strike": 39350.0,
-          "call_gex": 5.17,
-          "put_gex": -3.72,
-          "net_gex": 1.45
-        },
-        {
-          "strike": 39400.0,
-          "call_gex": 12.28,
-          "put_gex": -9.85,
-          "net_gex": 2.42
-        },
-        {
-          "strike": 39450.0,
-          "call_gex": 4.52,
-          "put_gex": -0.65,
-          "net_gex": 3.87
-        },
-        {
-          "strike": 39500.0,
-          "call_gex": 24.63,
-          "put_gex": -20.93,
-          "net_gex": 3.7
-        },
-        {
-          "strike": 39550.0,
-          "call_gex": 3.85,
-          "put_gex": -0.48,
-          "net_gex": 3.37
-        },
-        {
-          "strike": 39600.0,
-          "call_gex": 10.88,
-          "put_gex": -9.76,
-          "net_gex": 1.12
-        },
-        {
-          "strike": 39650.0,
-          "call_gex": 2.07,
-          "put_gex": -0.16,
-          "net_gex": 1.91
-        },
-        {
-          "strike": 39700.0,
-          "call_gex": 9.2,
-          "put_gex": -7.14,
-          "net_gex": 2.06
-        },
-        {
-          "strike": 39750.0,
-          "call_gex": 3.15,
-          "put_gex": -0.32,
-          "net_gex": 2.84
-        },
-        {
-          "strike": 39800.0,
-          "call_gex": 8.94,
-          "put_gex": -20.54,
-          "net_gex": -11.6
         }
       ]
     },
     {
-      "id": "t2_night",
-      "label": "T-2 夜盤",
+      "id": "t3_night",
+      "label": "T-3 夜盤",
       "date_display": "12/8 (二) 🌙",
-      "full_name": "12/8 (二) T-2 夜盤 (05:00 定案版)",
+      "full_name": "12/8 (二) T-3 夜盤 (05:00 定案版)",
       "spot_price": 38886.28,
       "two_price": 300.13,
       "txf_price": 38534.0,
@@ -5037,28 +2716,380 @@ window.GEX_EMBEDDED_DATA = {
       "has_snapshot": true,
       "total_gex": [
         {
+          "strike": 36300.0,
+          "call_gex": 1.62,
+          "put_gex": -5.92,
+          "net_gex": -4.3,
+          "vex": 0.72,
+          "gex_plus": -3.58,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.62,
+          "mth_put": -5.92,
+          "fri_call": 0.0,
+          "fri_put": -0.0
+        },
+        {
+          "strike": 36400.0,
+          "call_gex": 1.21,
+          "put_gex": -10.84,
+          "net_gex": -9.63,
+          "vex": 1.55,
+          "gex_plus": -8.09,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.21,
+          "mth_put": -10.84,
+          "fri_call": 0.0,
+          "fri_put": -0.01
+        },
+        {
+          "strike": 36500.0,
+          "call_gex": 1.51,
+          "put_gex": -37.52,
+          "net_gex": -36.01,
+          "vex": 5.54,
+          "gex_plus": -30.48,
+          "w1_call": 0.0,
+          "w1_put": -0.28,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.51,
+          "mth_put": -37.17,
+          "fri_call": 0.0,
+          "fri_put": -0.07
+        },
+        {
+          "strike": 36600.0,
+          "call_gex": 0.71,
+          "put_gex": -11.41,
+          "net_gex": -10.7,
+          "vex": 1.57,
+          "gex_plus": -9.13,
+          "w1_call": 0.0,
+          "w1_put": -0.07,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.7,
+          "mth_put": -11.28,
+          "fri_call": 0.0,
+          "fri_put": -0.06
+        },
+        {
+          "strike": 36700.0,
+          "call_gex": 0.98,
+          "put_gex": -10.9,
+          "net_gex": -9.91,
+          "vex": 1.39,
+          "gex_plus": -8.52,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.98,
+          "mth_put": -10.82,
+          "fri_call": 0.0,
+          "fri_put": -0.08
+        },
+        {
+          "strike": 36800.0,
+          "call_gex": 1.46,
+          "put_gex": -22.82,
+          "net_gex": -21.36,
+          "vex": 2.85,
+          "gex_plus": -18.51,
+          "w1_call": 0.0,
+          "w1_put": -0.38,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.46,
+          "mth_put": -22.02,
+          "fri_call": 0.0,
+          "fri_put": -0.41
+        },
+        {
+          "strike": 36900.0,
+          "call_gex": 0.67,
+          "put_gex": -5.59,
+          "net_gex": -4.92,
+          "vex": 0.63,
+          "gex_plus": -4.29,
+          "w1_call": 0.24,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.43,
+          "mth_put": -5.27,
+          "fri_call": 0.0,
+          "fri_put": -0.32
+        },
+        {
+          "strike": 37000.0,
+          "call_gex": 13.79,
+          "put_gex": -120.68,
+          "net_gex": -106.89,
+          "vex": 12.85,
+          "gex_plus": -94.04,
+          "w1_call": 0.0,
+          "w1_put": -0.81,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 13.76,
+          "mth_put": -115.52,
+          "fri_call": 0.03,
+          "fri_put": -4.35
+        },
+        {
+          "strike": 37100.0,
+          "call_gex": 1.08,
+          "put_gex": -25.92,
+          "net_gex": -24.83,
+          "vex": 2.82,
+          "gex_plus": -22.01,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.07,
+          "mth_put": -24.59,
+          "fri_call": 0.01,
+          "fri_put": -1.33
+        },
+        {
+          "strike": 37200.0,
+          "call_gex": 1.04,
+          "put_gex": -10.6,
+          "net_gex": -9.56,
+          "vex": 1.02,
+          "gex_plus": -8.53,
+          "w1_call": 0.0,
+          "w1_put": -0.09,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.03,
+          "mth_put": -9.24,
+          "fri_call": 0.01,
+          "fri_put": -1.28
+        },
+        {
+          "strike": 37300.0,
+          "call_gex": 0.68,
+          "put_gex": -11.6,
+          "net_gex": -10.92,
+          "vex": 1.1,
+          "gex_plus": -9.82,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.65,
+          "mth_put": -9.18,
+          "fri_call": 0.03,
+          "fri_put": -2.42
+        },
+        {
+          "strike": 37400.0,
+          "call_gex": 1.49,
+          "put_gex": -17.47,
+          "net_gex": -15.98,
+          "vex": 1.51,
+          "gex_plus": -14.47,
+          "w1_call": 0.0,
+          "w1_put": -0.36,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.47,
+          "mth_put": -10.76,
+          "fri_call": 0.02,
+          "fri_put": -6.35
+        },
+        {
+          "strike": 37500.0,
+          "call_gex": 25.07,
+          "put_gex": -61.17,
+          "net_gex": -36.1,
+          "vex": 3.18,
+          "gex_plus": -32.91,
+          "w1_call": 0.0,
+          "w1_put": -0.45,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 24.53,
+          "mth_put": -40.88,
+          "fri_call": 0.54,
+          "fri_put": -19.83
+        },
+        {
+          "strike": 37550.0,
+          "call_gex": 0.0,
+          "put_gex": -2.25,
+          "net_gex": -2.25,
+          "vex": 0.19,
+          "gex_plus": -2.06,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.0,
+          "mth_put": -1.82,
+          "fri_call": 0.0,
+          "fri_put": -0.44
+        },
+        {
+          "strike": 37600.0,
+          "call_gex": 1.28,
+          "put_gex": -37.01,
+          "net_gex": -35.74,
+          "vex": 2.9,
+          "gex_plus": -32.84,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.99,
+          "mth_put": -28.16,
+          "fri_call": 0.29,
+          "fri_put": -8.86
+        },
+        {
+          "strike": 37650.0,
+          "call_gex": 0.15,
+          "put_gex": -3.09,
+          "net_gex": -2.94,
+          "vex": 0.23,
+          "gex_plus": -2.71,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.0,
+          "mth_put": -1.39,
+          "fri_call": 0.15,
+          "fri_put": -1.7
+        },
+        {
+          "strike": 37700.0,
+          "call_gex": 2.72,
+          "put_gex": -32.0,
+          "net_gex": -29.28,
+          "vex": 2.2,
+          "gex_plus": -27.08,
+          "w1_call": 0.0,
+          "w1_put": -0.19,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 2.05,
+          "mth_put": -13.22,
+          "fri_call": 0.66,
+          "fri_put": -18.59
+        },
+        {
+          "strike": 37750.0,
+          "call_gex": 0.07,
+          "put_gex": -8.72,
+          "net_gex": -8.64,
+          "vex": 0.63,
+          "gex_plus": -8.02,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.0,
+          "mth_put": -1.57,
+          "fri_call": 0.07,
+          "fri_put": -7.15
+        },
+        {
+          "strike": 37800.0,
+          "call_gex": 6.23,
+          "put_gex": -55.17,
+          "net_gex": -48.94,
+          "vex": 3.38,
+          "gex_plus": -45.57,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.86,
+          "mth_put": -15.69,
+          "fri_call": 4.37,
+          "fri_put": -39.49
+        },
+        {
+          "strike": 37850.0,
+          "call_gex": 5.55,
+          "put_gex": -8.81,
+          "net_gex": -3.26,
+          "vex": 0.22,
+          "gex_plus": -3.05,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.41,
+          "mth_put": -0.95,
+          "fri_call": 5.14,
+          "fri_put": -7.86
+        },
+        {
+          "strike": 37900.0,
+          "call_gex": 918.71,
+          "put_gex": -45.85,
+          "net_gex": 872.86,
+          "vex": -54.07,
+          "gex_plus": 818.8,
+          "w1_call": 0.1,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 494.67,
+          "mth_put": -22.65,
+          "fri_call": 423.94,
+          "fri_put": -23.19
+        },
+        {
+          "strike": 37950.0,
+          "call_gex": 6.82,
+          "put_gex": -31.84,
+          "net_gex": -25.02,
+          "vex": 1.49,
+          "gex_plus": -23.52,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.0,
+          "mth_put": -2.65,
+          "fri_call": 6.82,
+          "fri_put": -29.19
+        },
+        {
           "strike": 38000.0,
-          "call_gex": 613.07,
-          "put_gex": -445.38,
-          "net_gex": 167.69,
-          "vex": -8.92,
-          "gex_plus": 158.77,
+          "call_gex": 614.48,
+          "put_gex": -446.02,
+          "net_gex": 168.46,
+          "vex": -8.96,
+          "gex_plus": 159.49,
           "w1_call": 0.1,
           "w1_put": -1.87,
           "w2_call": 0.0,
           "w2_put": -0.0,
-          "mth_call": 497.27,
-          "mth_put": -226.23,
+          "mth_call": 498.68,
+          "mth_put": -226.87,
           "fri_call": 115.7,
           "fri_put": -217.29
         },
         {
           "strike": 38050.0,
           "call_gex": 2.5,
-          "put_gex": -40.83,
-          "net_gex": -38.33,
+          "put_gex": -40.84,
+          "net_gex": -38.34,
           "vex": 2.04,
-          "gex_plus": -36.29,
+          "gex_plus": -36.3,
           "w1_call": 0.0,
           "w1_put": -0.0,
           "w2_call": 0.0,
@@ -5070,566 +3101,154 @@ window.GEX_EMBEDDED_DATA = {
         },
         {
           "strike": 38100.0,
-          "call_gex": 737.95,
-          "put_gex": -65.73,
-          "net_gex": 672.22,
+          "call_gex": 737.97,
+          "put_gex": -65.77,
+          "net_gex": 672.2,
           "vex": -33.7,
-          "gex_plus": 638.51,
+          "gex_plus": 638.5,
           "w1_call": 0.2,
           "w1_put": -0.0,
           "w2_call": 0.0,
           "w2_put": -0.0,
-          "mth_call": 8.24,
-          "mth_put": -12.73,
+          "mth_call": 8.27,
+          "mth_put": -12.77,
           "fri_call": 729.5,
           "fri_put": -53.0
-        },
-        {
-          "strike": 38150.0,
-          "call_gex": 15.06,
-          "put_gex": -56.03,
-          "net_gex": -40.97,
-          "vex": 1.91,
-          "gex_plus": -39.06,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 0.29,
-          "mth_put": -4.24,
-          "fri_call": 14.76,
-          "fri_put": -51.79
-        },
-        {
-          "strike": 38200.0,
-          "call_gex": 917.43,
-          "put_gex": -115.53,
-          "net_gex": 801.9,
-          "vex": -34.63,
-          "gex_plus": 767.28,
-          "w1_call": 0.0,
-          "w1_put": -0.1,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 193.73,
-          "mth_put": -14.21,
-          "fri_call": 723.7,
-          "fri_put": -101.22
-        },
-        {
-          "strike": 38250.0,
-          "call_gex": 18.89,
-          "put_gex": -33.39,
-          "net_gex": -14.5,
-          "vex": 0.58,
-          "gex_plus": -13.92,
-          "w1_call": 0.0,
-          "w1_put": -0.1,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 0.15,
-          "mth_put": -2.24,
-          "fri_call": 18.74,
-          "fri_put": -31.05
-        },
-        {
-          "strike": 38300.0,
-          "call_gex": 47.51,
-          "put_gex": -86.94,
-          "net_gex": -39.43,
-          "vex": 1.45,
-          "gex_plus": -37.99,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 3.32,
-          "mth_put": -12.68,
-          "fri_call": 44.19,
-          "fri_put": -74.26
-        },
-        {
-          "strike": 38350.0,
-          "call_gex": 3.31,
-          "put_gex": -45.78,
-          "net_gex": -42.47,
-          "vex": 1.44,
-          "gex_plus": -41.03,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 0.3,
-          "mth_put": -3.35,
-          "fri_call": 3.01,
-          "fri_put": -42.43
-        },
-        {
-          "strike": 38400.0,
-          "call_gex": 21.23,
-          "put_gex": -119.7,
-          "net_gex": -98.47,
-          "vex": 3.0,
-          "gex_plus": -95.47,
-          "w1_call": 0.1,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 2.0,
-          "mth_put": -16.12,
-          "fri_call": 19.13,
-          "fri_put": -103.57
-        },
-        {
-          "strike": 38450.0,
-          "call_gex": 10.99,
-          "put_gex": -69.1,
-          "net_gex": -58.11,
-          "vex": 1.59,
-          "gex_plus": -56.52,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 0.15,
-          "mth_put": -4.49,
-          "fri_call": 10.83,
-          "fri_put": -64.61
-        },
-        {
-          "strike": 38500.0,
-          "call_gex": 112.96,
-          "put_gex": -476.83,
-          "net_gex": -363.87,
-          "vex": 8.66,
-          "gex_plus": -355.21,
-          "w1_call": 0.62,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 23.83,
-          "mth_put": -124.43,
-          "fri_call": 88.51,
-          "fri_put": -352.4
-        },
-        {
-          "strike": 38550.0,
-          "call_gex": 55.44,
-          "put_gex": -34.33,
-          "net_gex": 21.11,
-          "vex": -0.45,
-          "gex_plus": 20.66,
-          "w1_call": 0.0,
-          "w1_put": -0.21,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 1.1,
-          "mth_put": -2.82,
-          "fri_call": 54.34,
-          "fri_put": -31.3
-        },
-        {
-          "strike": 38600.0,
-          "call_gex": 196.9,
-          "put_gex": -246.23,
-          "net_gex": -49.33,
-          "vex": 1.02,
-          "gex_plus": -48.31,
-          "w1_call": 0.1,
-          "w1_put": -0.1,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 80.15,
-          "mth_put": -19.21,
-          "fri_call": 116.65,
-          "fri_put": -226.91
-        },
-        {
-          "strike": 38650.0,
-          "call_gex": 43.08,
-          "put_gex": -123.74,
-          "net_gex": -80.66,
-          "vex": 1.15,
-          "gex_plus": -79.5,
-          "w1_call": 0.1,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 1.74,
-          "mth_put": -20.88,
-          "fri_call": 41.24,
-          "fri_put": -102.86
-        },
-        {
-          "strike": 38700.0,
-          "call_gex": 104.16,
-          "put_gex": -181.73,
-          "net_gex": -77.57,
-          "vex": 0.96,
-          "gex_plus": -76.6,
-          "w1_call": 0.1,
-          "w1_put": -0.94,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 42.39,
-          "mth_put": -10.48,
-          "fri_call": 61.67,
-          "fri_put": -170.32
-        },
-        {
-          "strike": 38750.0,
-          "call_gex": 42.05,
-          "put_gex": -79.7,
-          "net_gex": -37.65,
-          "vex": 0.33,
-          "gex_plus": -37.32,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 4.94,
-          "mth_put": -0.96,
-          "fri_call": 37.12,
-          "fri_put": -78.75
-        },
-        {
-          "strike": 38800.0,
-          "call_gex": 126.29,
-          "put_gex": -218.27,
-          "net_gex": -91.97,
-          "vex": 0.36,
-          "gex_plus": -91.61,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 32.4,
-          "mth_put": -90.19,
-          "fri_call": 93.89,
-          "fri_put": -128.08
-        },
-        {
-          "strike": 38850.0,
-          "call_gex": 39.27,
-          "put_gex": -58.49,
-          "net_gex": -19.22,
-          "vex": 0.04,
-          "gex_plus": -19.19,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 3.2,
-          "mth_put": -3.36,
-          "fri_call": 36.07,
-          "fri_put": -55.13
-        },
-        {
-          "strike": 38900.0,
-          "call_gex": 1345.22,
-          "put_gex": -303.95,
-          "net_gex": 1041.27,
-          "vex": 1.07,
-          "gex_plus": 1042.34,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 6.4,
-          "mth_put": -40.01,
-          "fri_call": 1338.82,
-          "fri_put": -263.94
-        },
-        {
-          "strike": 38950.0,
-          "call_gex": 57.97,
-          "put_gex": -68.31,
-          "net_gex": -10.34,
-          "vex": -0.05,
-          "gex_plus": -10.39,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 4.0,
-          "mth_put": -5.6,
-          "fri_call": 53.97,
-          "fri_put": -62.71
-        },
-        {
-          "strike": 39000.0,
-          "call_gex": 442.0,
-          "put_gex": -658.87,
-          "net_gex": -216.87,
-          "vex": -1.81,
-          "gex_plus": -218.69,
-          "w1_call": 0.1,
-          "w1_put": -12.55,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 64.64,
-          "mth_put": -129.43,
-          "fri_call": 377.26,
-          "fri_put": -516.89
-        },
-        {
-          "strike": 39050.0,
-          "call_gex": 54.68,
-          "put_gex": -61.1,
-          "net_gex": -6.42,
-          "vex": -0.07,
-          "gex_plus": -6.49,
-          "w1_call": 0.0,
-          "w1_put": -0.1,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 2.4,
-          "mth_put": -2.24,
-          "fri_call": 52.29,
-          "fri_put": -58.76
-        },
-        {
-          "strike": 39100.0,
-          "call_gex": 173.6,
-          "put_gex": -108.6,
-          "net_gex": 65.0,
-          "vex": 0.89,
-          "gex_plus": 65.89,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 10.21,
-          "mth_put": -12.6,
-          "fri_call": 163.39,
-          "fri_put": -96.0
-        },
-        {
-          "strike": 39150.0,
-          "call_gex": 56.32,
-          "put_gex": -44.76,
-          "net_gex": 11.57,
-          "vex": 0.2,
-          "gex_plus": 11.76,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 4.77,
-          "mth_put": -4.45,
-          "fri_call": 51.55,
-          "fri_put": -40.3
-        },
-        {
-          "strike": 39200.0,
-          "call_gex": 130.76,
-          "put_gex": -72.22,
-          "net_gex": 58.55,
-          "vex": 1.17,
-          "gex_plus": 59.72,
-          "w1_call": 0.42,
-          "w1_put": -0.1,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 9.36,
-          "mth_put": -10.94,
-          "fri_call": 120.99,
-          "fri_put": -61.17
-        },
-        {
-          "strike": 39250.0,
-          "call_gex": 187.53,
-          "put_gex": -31.4,
-          "net_gex": 156.13,
-          "vex": 3.62,
-          "gex_plus": 159.75,
-          "w1_call": 0.1,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 4.42,
-          "mth_put": -2.69,
-          "fri_call": 183.0,
-          "fri_put": -28.71
-        },
-        {
-          "strike": 39300.0,
-          "call_gex": 129.83,
-          "put_gex": -75.14,
-          "net_gex": 54.69,
-          "vex": 1.42,
-          "gex_plus": 56.11,
-          "w1_call": 0.1,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 8.49,
-          "mth_put": -16.35,
-          "fri_call": 121.24,
-          "fri_put": -58.79
-        },
-        {
-          "strike": 39350.0,
-          "call_gex": 47.39,
-          "put_gex": -29.5,
-          "net_gex": 17.89,
-          "vex": 0.53,
-          "gex_plus": 18.42,
-          "w1_call": 0.1,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 5.0,
-          "mth_put": -3.6,
-          "fri_call": 42.28,
-          "fri_put": -25.9
-        },
-        {
-          "strike": 39400.0,
-          "call_gex": 132.62,
-          "put_gex": -57.3,
-          "net_gex": 75.32,
-          "vex": 2.46,
-          "gex_plus": 77.77,
-          "w1_call": 0.0,
-          "w1_put": -0.21,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 11.81,
-          "mth_put": -9.48,
-          "fri_call": 120.8,
-          "fri_put": -47.61
-        },
-        {
-          "strike": 39450.0,
-          "call_gex": 46.12,
-          "put_gex": -17.5,
-          "net_gex": 28.61,
-          "vex": 1.03,
-          "gex_plus": 29.64,
-          "w1_call": 0.0,
-          "w1_put": -0.1,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 4.32,
-          "mth_put": -0.62,
-          "fri_call": 41.79,
-          "fri_put": -16.78
-        },
-        {
-          "strike": 39500.0,
-          "call_gex": 407.45,
-          "put_gex": -69.57,
-          "net_gex": 337.88,
-          "vex": 13.13,
-          "gex_plus": 351.01,
-          "w1_call": 0.21,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 23.45,
-          "mth_put": -19.93,
-          "fri_call": 383.79,
-          "fri_put": -49.64
-        },
-        {
-          "strike": 39550.0,
-          "call_gex": 40.14,
-          "put_gex": -9.58,
-          "net_gex": 30.56,
-          "vex": 1.29,
-          "gex_plus": 31.85,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 3.65,
-          "mth_put": -0.46,
-          "fri_call": 36.49,
-          "fri_put": -9.12
-        },
-        {
-          "strike": 39600.0,
-          "call_gex": 107.13,
-          "put_gex": -47.81,
-          "net_gex": 59.33,
-          "vex": 2.68,
-          "gex_plus": 62.0,
-          "w1_call": 0.1,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 10.25,
-          "mth_put": -9.19,
-          "fri_call": 96.78,
-          "fri_put": -38.61
-        },
-        {
-          "strike": 39650.0,
-          "call_gex": 39.39,
-          "put_gex": -4.89,
-          "net_gex": 34.49,
-          "vex": 1.67,
-          "gex_plus": 36.16,
-          "w1_call": 0.41,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 1.94,
-          "mth_put": -0.15,
-          "fri_call": 37.04,
-          "fri_put": -4.74
-        },
-        {
-          "strike": 39700.0,
-          "call_gex": 520.16,
-          "put_gex": -37.36,
-          "net_gex": 482.81,
-          "vex": 24.76,
-          "gex_plus": 507.56,
-          "w1_call": 0.1,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 8.57,
-          "mth_put": -6.65,
-          "fri_call": 511.49,
-          "fri_put": -30.71
-        },
-        {
-          "strike": 39750.0,
-          "call_gex": 33.28,
-          "put_gex": -6.75,
-          "net_gex": 26.52,
-          "vex": 1.45,
-          "gex_plus": 27.97,
-          "w1_call": 0.2,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 2.93,
-          "mth_put": -0.29,
-          "fri_call": 30.15,
-          "fri_put": -6.46
-        },
-        {
-          "strike": 39800.0,
-          "call_gex": 217.18,
-          "put_gex": -42.85,
-          "net_gex": 174.33,
-          "vex": 10.0,
-          "gex_plus": 184.33,
-          "w1_call": 0.1,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 8.24,
-          "mth_put": -18.94,
-          "fri_call": 208.84,
-          "fri_put": -23.91
         }
       ],
       "weekly_gex": [
+        {
+          "strike": 36300.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 36400.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 36500.0,
+          "call_gex": 0.0,
+          "put_gex": -0.28,
+          "net_gex": -0.28
+        },
+        {
+          "strike": 36600.0,
+          "call_gex": 0.0,
+          "put_gex": -0.07,
+          "net_gex": -0.07
+        },
+        {
+          "strike": 36700.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 36800.0,
+          "call_gex": 0.0,
+          "put_gex": -0.38,
+          "net_gex": -0.38
+        },
+        {
+          "strike": 36900.0,
+          "call_gex": 0.24,
+          "put_gex": -0.0,
+          "net_gex": 0.24
+        },
+        {
+          "strike": 37000.0,
+          "call_gex": 0.0,
+          "put_gex": -0.81,
+          "net_gex": -0.81
+        },
+        {
+          "strike": 37100.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37200.0,
+          "call_gex": 0.0,
+          "put_gex": -0.09,
+          "net_gex": -0.09
+        },
+        {
+          "strike": 37300.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37400.0,
+          "call_gex": 0.0,
+          "put_gex": -0.36,
+          "net_gex": -0.36
+        },
+        {
+          "strike": 37500.0,
+          "call_gex": 0.0,
+          "put_gex": -0.45,
+          "net_gex": -0.45
+        },
+        {
+          "strike": 37550.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37600.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37650.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37700.0,
+          "call_gex": 0.0,
+          "put_gex": -0.19,
+          "net_gex": -0.19
+        },
+        {
+          "strike": 37750.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37800.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37850.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37900.0,
+          "call_gex": 0.1,
+          "put_gex": -0.0,
+          "net_gex": 0.1
+        },
+        {
+          "strike": 37950.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
         {
           "strike": 38000.0,
           "call_gex": 0.1,
@@ -5647,213 +3266,141 @@ window.GEX_EMBEDDED_DATA = {
           "call_gex": 0.2,
           "put_gex": -0.0,
           "net_gex": 0.2
-        },
-        {
-          "strike": 38150.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38200.0,
-          "call_gex": 0.0,
-          "put_gex": -0.1,
-          "net_gex": -0.1
-        },
-        {
-          "strike": 38250.0,
-          "call_gex": 0.0,
-          "put_gex": -0.1,
-          "net_gex": -0.1
-        },
-        {
-          "strike": 38300.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38350.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38400.0,
-          "call_gex": 0.1,
-          "put_gex": -0.0,
-          "net_gex": 0.1
-        },
-        {
-          "strike": 38450.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38500.0,
-          "call_gex": 0.62,
-          "put_gex": -0.0,
-          "net_gex": 0.62
-        },
-        {
-          "strike": 38550.0,
-          "call_gex": 0.0,
-          "put_gex": -0.21,
-          "net_gex": -0.21
-        },
-        {
-          "strike": 38600.0,
-          "call_gex": 0.1,
-          "put_gex": -0.1,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38650.0,
-          "call_gex": 0.1,
-          "put_gex": -0.0,
-          "net_gex": 0.1
-        },
-        {
-          "strike": 38700.0,
-          "call_gex": 0.1,
-          "put_gex": -0.94,
-          "net_gex": -0.83
-        },
-        {
-          "strike": 38750.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38800.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38850.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38900.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38950.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 39000.0,
-          "call_gex": 0.1,
-          "put_gex": -12.55,
-          "net_gex": -12.44
-        },
-        {
-          "strike": 39050.0,
-          "call_gex": 0.0,
-          "put_gex": -0.1,
-          "net_gex": -0.1
-        },
-        {
-          "strike": 39100.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 39150.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 39200.0,
-          "call_gex": 0.42,
-          "put_gex": -0.1,
-          "net_gex": 0.31
-        },
-        {
-          "strike": 39250.0,
-          "call_gex": 0.1,
-          "put_gex": -0.0,
-          "net_gex": 0.1
-        },
-        {
-          "strike": 39300.0,
-          "call_gex": 0.1,
-          "put_gex": -0.0,
-          "net_gex": 0.1
-        },
-        {
-          "strike": 39350.0,
-          "call_gex": 0.1,
-          "put_gex": -0.0,
-          "net_gex": 0.1
-        },
-        {
-          "strike": 39400.0,
-          "call_gex": 0.0,
-          "put_gex": -0.21,
-          "net_gex": -0.21
-        },
-        {
-          "strike": 39450.0,
-          "call_gex": 0.0,
-          "put_gex": -0.1,
-          "net_gex": -0.1
-        },
-        {
-          "strike": 39500.0,
-          "call_gex": 0.21,
-          "put_gex": -0.0,
-          "net_gex": 0.21
-        },
-        {
-          "strike": 39550.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 39600.0,
-          "call_gex": 0.1,
-          "put_gex": -0.0,
-          "net_gex": 0.1
-        },
-        {
-          "strike": 39650.0,
-          "call_gex": 0.41,
-          "put_gex": -0.0,
-          "net_gex": 0.41
-        },
-        {
-          "strike": 39700.0,
-          "call_gex": 0.1,
-          "put_gex": -0.0,
-          "net_gex": 0.1
-        },
-        {
-          "strike": 39750.0,
-          "call_gex": 0.2,
-          "put_gex": -0.0,
-          "net_gex": 0.2
-        },
-        {
-          "strike": 39800.0,
-          "call_gex": 0.1,
-          "put_gex": -0.0,
-          "net_gex": 0.1
         }
       ],
       "friday_gex": [
+        {
+          "strike": 36300.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": -0.0
+        },
+        {
+          "strike": 36400.0,
+          "call_gex": 0.0,
+          "put_gex": -0.01,
+          "net_gex": -0.01
+        },
+        {
+          "strike": 36500.0,
+          "call_gex": 0.0,
+          "put_gex": -0.07,
+          "net_gex": -0.07
+        },
+        {
+          "strike": 36600.0,
+          "call_gex": 0.0,
+          "put_gex": -0.06,
+          "net_gex": -0.06
+        },
+        {
+          "strike": 36700.0,
+          "call_gex": 0.0,
+          "put_gex": -0.08,
+          "net_gex": -0.08
+        },
+        {
+          "strike": 36800.0,
+          "call_gex": 0.0,
+          "put_gex": -0.41,
+          "net_gex": -0.41
+        },
+        {
+          "strike": 36900.0,
+          "call_gex": 0.0,
+          "put_gex": -0.32,
+          "net_gex": -0.32
+        },
+        {
+          "strike": 37000.0,
+          "call_gex": 0.03,
+          "put_gex": -4.35,
+          "net_gex": -4.32
+        },
+        {
+          "strike": 37100.0,
+          "call_gex": 0.01,
+          "put_gex": -1.33,
+          "net_gex": -1.31
+        },
+        {
+          "strike": 37200.0,
+          "call_gex": 0.01,
+          "put_gex": -1.28,
+          "net_gex": -1.26
+        },
+        {
+          "strike": 37300.0,
+          "call_gex": 0.03,
+          "put_gex": -2.42,
+          "net_gex": -2.39
+        },
+        {
+          "strike": 37400.0,
+          "call_gex": 0.02,
+          "put_gex": -6.35,
+          "net_gex": -6.33
+        },
+        {
+          "strike": 37500.0,
+          "call_gex": 0.54,
+          "put_gex": -19.83,
+          "net_gex": -19.29
+        },
+        {
+          "strike": 37550.0,
+          "call_gex": 0.0,
+          "put_gex": -0.44,
+          "net_gex": -0.44
+        },
+        {
+          "strike": 37600.0,
+          "call_gex": 0.29,
+          "put_gex": -8.86,
+          "net_gex": -8.57
+        },
+        {
+          "strike": 37650.0,
+          "call_gex": 0.15,
+          "put_gex": -1.7,
+          "net_gex": -1.55
+        },
+        {
+          "strike": 37700.0,
+          "call_gex": 0.66,
+          "put_gex": -18.59,
+          "net_gex": -17.93
+        },
+        {
+          "strike": 37750.0,
+          "call_gex": 0.07,
+          "put_gex": -7.15,
+          "net_gex": -7.07
+        },
+        {
+          "strike": 37800.0,
+          "call_gex": 4.37,
+          "put_gex": -39.49,
+          "net_gex": -35.12
+        },
+        {
+          "strike": 37850.0,
+          "call_gex": 5.14,
+          "put_gex": -7.86,
+          "net_gex": -2.72
+        },
+        {
+          "strike": 37900.0,
+          "call_gex": 423.94,
+          "put_gex": -23.19,
+          "net_gex": 400.75
+        },
+        {
+          "strike": 37950.0,
+          "call_gex": 6.82,
+          "put_gex": -29.19,
+          "net_gex": -22.37
+        },
         {
           "strike": 38000.0,
           "call_gex": 115.7,
@@ -5871,218 +3418,146 @@ window.GEX_EMBEDDED_DATA = {
           "call_gex": 729.5,
           "put_gex": -53.0,
           "net_gex": 676.5
-        },
-        {
-          "strike": 38150.0,
-          "call_gex": 14.76,
-          "put_gex": -51.79,
-          "net_gex": -37.02
-        },
-        {
-          "strike": 38200.0,
-          "call_gex": 723.7,
-          "put_gex": -101.22,
-          "net_gex": 622.49
-        },
-        {
-          "strike": 38250.0,
-          "call_gex": 18.74,
-          "put_gex": -31.05,
-          "net_gex": -12.31
-        },
-        {
-          "strike": 38300.0,
-          "call_gex": 44.19,
-          "put_gex": -74.26,
-          "net_gex": -30.07
-        },
-        {
-          "strike": 38350.0,
-          "call_gex": 3.01,
-          "put_gex": -42.43,
-          "net_gex": -39.42
-        },
-        {
-          "strike": 38400.0,
-          "call_gex": 19.13,
-          "put_gex": -103.57,
-          "net_gex": -84.45
-        },
-        {
-          "strike": 38450.0,
-          "call_gex": 10.83,
-          "put_gex": -64.61,
-          "net_gex": -53.78
-        },
-        {
-          "strike": 38500.0,
-          "call_gex": 88.51,
-          "put_gex": -352.4,
-          "net_gex": -263.89
-        },
-        {
-          "strike": 38550.0,
-          "call_gex": 54.34,
-          "put_gex": -31.3,
-          "net_gex": 23.04
-        },
-        {
-          "strike": 38600.0,
-          "call_gex": 116.65,
-          "put_gex": -226.91,
-          "net_gex": -110.27
-        },
-        {
-          "strike": 38650.0,
-          "call_gex": 41.24,
-          "put_gex": -102.86,
-          "net_gex": -61.62
-        },
-        {
-          "strike": 38700.0,
-          "call_gex": 61.67,
-          "put_gex": -170.32,
-          "net_gex": -108.65
-        },
-        {
-          "strike": 38750.0,
-          "call_gex": 37.12,
-          "put_gex": -78.75,
-          "net_gex": -41.63
-        },
-        {
-          "strike": 38800.0,
-          "call_gex": 93.89,
-          "put_gex": -128.08,
-          "net_gex": -34.19
-        },
-        {
-          "strike": 38850.0,
-          "call_gex": 36.07,
-          "put_gex": -55.13,
-          "net_gex": -19.07
-        },
-        {
-          "strike": 38900.0,
-          "call_gex": 1338.82,
-          "put_gex": -263.94,
-          "net_gex": 1074.88
-        },
-        {
-          "strike": 38950.0,
-          "call_gex": 53.97,
-          "put_gex": -62.71,
-          "net_gex": -8.74
-        },
-        {
-          "strike": 39000.0,
-          "call_gex": 377.26,
-          "put_gex": -516.89,
-          "net_gex": -139.63
-        },
-        {
-          "strike": 39050.0,
-          "call_gex": 52.29,
-          "put_gex": -58.76,
-          "net_gex": -6.47
-        },
-        {
-          "strike": 39100.0,
-          "call_gex": 163.39,
-          "put_gex": -96.0,
-          "net_gex": 67.39
-        },
-        {
-          "strike": 39150.0,
-          "call_gex": 51.55,
-          "put_gex": -40.3,
-          "net_gex": 11.25
-        },
-        {
-          "strike": 39200.0,
-          "call_gex": 120.99,
-          "put_gex": -61.17,
-          "net_gex": 59.82
-        },
-        {
-          "strike": 39250.0,
-          "call_gex": 183.0,
-          "put_gex": -28.71,
-          "net_gex": 154.29
-        },
-        {
-          "strike": 39300.0,
-          "call_gex": 121.24,
-          "put_gex": -58.79,
-          "net_gex": 62.44
-        },
-        {
-          "strike": 39350.0,
-          "call_gex": 42.28,
-          "put_gex": -25.9,
-          "net_gex": 16.38
-        },
-        {
-          "strike": 39400.0,
-          "call_gex": 120.8,
-          "put_gex": -47.61,
-          "net_gex": 73.19
-        },
-        {
-          "strike": 39450.0,
-          "call_gex": 41.79,
-          "put_gex": -16.78,
-          "net_gex": 25.01
-        },
-        {
-          "strike": 39500.0,
-          "call_gex": 383.79,
-          "put_gex": -49.64,
-          "net_gex": 334.15
-        },
-        {
-          "strike": 39550.0,
-          "call_gex": 36.49,
-          "put_gex": -9.12,
-          "net_gex": 27.37
-        },
-        {
-          "strike": 39600.0,
-          "call_gex": 96.78,
-          "put_gex": -38.61,
-          "net_gex": 58.17
-        },
-        {
-          "strike": 39650.0,
-          "call_gex": 37.04,
-          "put_gex": -4.74,
-          "net_gex": 32.29
-        },
-        {
-          "strike": 39700.0,
-          "call_gex": 511.49,
-          "put_gex": -30.71,
-          "net_gex": 480.78
-        },
-        {
-          "strike": 39750.0,
-          "call_gex": 30.15,
-          "put_gex": -6.46,
-          "net_gex": 23.69
-        },
-        {
-          "strike": 39800.0,
-          "call_gex": 208.84,
-          "put_gex": -23.91,
-          "net_gex": 184.93
         }
       ],
       "monthly_gex": [
         {
+          "strike": 36300.0,
+          "call_gex": 1.62,
+          "put_gex": -5.92,
+          "net_gex": -4.3
+        },
+        {
+          "strike": 36400.0,
+          "call_gex": 1.21,
+          "put_gex": -10.84,
+          "net_gex": -9.63
+        },
+        {
+          "strike": 36500.0,
+          "call_gex": 1.51,
+          "put_gex": -37.17,
+          "net_gex": -35.67
+        },
+        {
+          "strike": 36600.0,
+          "call_gex": 0.7,
+          "put_gex": -11.28,
+          "net_gex": -10.57
+        },
+        {
+          "strike": 36700.0,
+          "call_gex": 0.98,
+          "put_gex": -10.82,
+          "net_gex": -9.84
+        },
+        {
+          "strike": 36800.0,
+          "call_gex": 1.46,
+          "put_gex": -22.02,
+          "net_gex": -20.57
+        },
+        {
+          "strike": 36900.0,
+          "call_gex": 0.43,
+          "put_gex": -5.27,
+          "net_gex": -4.83
+        },
+        {
+          "strike": 37000.0,
+          "call_gex": 13.76,
+          "put_gex": -115.52,
+          "net_gex": -101.76
+        },
+        {
+          "strike": 37100.0,
+          "call_gex": 1.07,
+          "put_gex": -24.59,
+          "net_gex": -23.52
+        },
+        {
+          "strike": 37200.0,
+          "call_gex": 1.03,
+          "put_gex": -9.24,
+          "net_gex": -8.21
+        },
+        {
+          "strike": 37300.0,
+          "call_gex": 0.65,
+          "put_gex": -9.18,
+          "net_gex": -8.53
+        },
+        {
+          "strike": 37400.0,
+          "call_gex": 1.47,
+          "put_gex": -10.76,
+          "net_gex": -9.29
+        },
+        {
+          "strike": 37500.0,
+          "call_gex": 24.53,
+          "put_gex": -40.88,
+          "net_gex": -16.35
+        },
+        {
+          "strike": 37550.0,
+          "call_gex": 0.0,
+          "put_gex": -1.82,
+          "net_gex": -1.82
+        },
+        {
+          "strike": 37600.0,
+          "call_gex": 0.99,
+          "put_gex": -28.16,
+          "net_gex": -27.17
+        },
+        {
+          "strike": 37650.0,
+          "call_gex": 0.0,
+          "put_gex": -1.39,
+          "net_gex": -1.39
+        },
+        {
+          "strike": 37700.0,
+          "call_gex": 2.05,
+          "put_gex": -13.22,
+          "net_gex": -11.17
+        },
+        {
+          "strike": 37750.0,
+          "call_gex": 0.0,
+          "put_gex": -1.57,
+          "net_gex": -1.57
+        },
+        {
+          "strike": 37800.0,
+          "call_gex": 1.86,
+          "put_gex": -15.69,
+          "net_gex": -13.83
+        },
+        {
+          "strike": 37850.0,
+          "call_gex": 0.41,
+          "put_gex": -0.95,
+          "net_gex": -0.54
+        },
+        {
+          "strike": 37900.0,
+          "call_gex": 494.67,
+          "put_gex": -22.65,
+          "net_gex": 472.02
+        },
+        {
+          "strike": 37950.0,
+          "call_gex": 0.0,
+          "put_gex": -2.65,
+          "net_gex": -2.65
+        },
+        {
           "strike": 38000.0,
-          "call_gex": 497.27,
-          "put_gex": -226.23,
-          "net_gex": 271.05
+          "call_gex": 498.68,
+          "put_gex": -226.87,
+          "net_gex": 271.81
         },
         {
           "strike": 38050.0,
@@ -6092,221 +3567,17 @@ window.GEX_EMBEDDED_DATA = {
         },
         {
           "strike": 38100.0,
-          "call_gex": 8.24,
-          "put_gex": -12.73,
-          "net_gex": -4.48
-        },
-        {
-          "strike": 38150.0,
-          "call_gex": 0.29,
-          "put_gex": -4.24,
-          "net_gex": -3.95
-        },
-        {
-          "strike": 38200.0,
-          "call_gex": 193.73,
-          "put_gex": -14.21,
-          "net_gex": 179.52
-        },
-        {
-          "strike": 38250.0,
-          "call_gex": 0.15,
-          "put_gex": -2.24,
-          "net_gex": -2.09
-        },
-        {
-          "strike": 38300.0,
-          "call_gex": 3.32,
-          "put_gex": -12.68,
-          "net_gex": -9.36
-        },
-        {
-          "strike": 38350.0,
-          "call_gex": 0.3,
-          "put_gex": -3.35,
-          "net_gex": -3.05
-        },
-        {
-          "strike": 38400.0,
-          "call_gex": 2.0,
-          "put_gex": -16.12,
-          "net_gex": -14.13
-        },
-        {
-          "strike": 38450.0,
-          "call_gex": 0.15,
-          "put_gex": -4.49,
-          "net_gex": -4.33
-        },
-        {
-          "strike": 38500.0,
-          "call_gex": 23.83,
-          "put_gex": -124.43,
-          "net_gex": -100.6
-        },
-        {
-          "strike": 38550.0,
-          "call_gex": 1.1,
-          "put_gex": -2.82,
-          "net_gex": -1.72
-        },
-        {
-          "strike": 38600.0,
-          "call_gex": 80.15,
-          "put_gex": -19.21,
-          "net_gex": 60.94
-        },
-        {
-          "strike": 38650.0,
-          "call_gex": 1.74,
-          "put_gex": -20.88,
-          "net_gex": -19.14
-        },
-        {
-          "strike": 38700.0,
-          "call_gex": 42.39,
-          "put_gex": -10.48,
-          "net_gex": 31.91
-        },
-        {
-          "strike": 38750.0,
-          "call_gex": 4.94,
-          "put_gex": -0.96,
-          "net_gex": 3.98
-        },
-        {
-          "strike": 38800.0,
-          "call_gex": 32.4,
-          "put_gex": -90.19,
-          "net_gex": -57.79
-        },
-        {
-          "strike": 38850.0,
-          "call_gex": 3.2,
-          "put_gex": -3.36,
-          "net_gex": -0.16
-        },
-        {
-          "strike": 38900.0,
-          "call_gex": 6.4,
-          "put_gex": -40.01,
-          "net_gex": -33.61
-        },
-        {
-          "strike": 38950.0,
-          "call_gex": 4.0,
-          "put_gex": -5.6,
-          "net_gex": -1.6
-        },
-        {
-          "strike": 39000.0,
-          "call_gex": 64.64,
-          "put_gex": -129.43,
-          "net_gex": -64.8
-        },
-        {
-          "strike": 39050.0,
-          "call_gex": 2.4,
-          "put_gex": -2.24,
-          "net_gex": 0.16
-        },
-        {
-          "strike": 39100.0,
-          "call_gex": 10.21,
-          "put_gex": -12.6,
-          "net_gex": -2.39
-        },
-        {
-          "strike": 39150.0,
-          "call_gex": 4.77,
-          "put_gex": -4.45,
-          "net_gex": 0.32
-        },
-        {
-          "strike": 39200.0,
-          "call_gex": 9.36,
-          "put_gex": -10.94,
-          "net_gex": -1.59
-        },
-        {
-          "strike": 39250.0,
-          "call_gex": 4.42,
-          "put_gex": -2.69,
-          "net_gex": 1.74
-        },
-        {
-          "strike": 39300.0,
-          "call_gex": 8.49,
-          "put_gex": -16.35,
-          "net_gex": -7.86
-        },
-        {
-          "strike": 39350.0,
-          "call_gex": 5.0,
-          "put_gex": -3.6,
-          "net_gex": 1.41
-        },
-        {
-          "strike": 39400.0,
-          "call_gex": 11.81,
-          "put_gex": -9.48,
-          "net_gex": 2.33
-        },
-        {
-          "strike": 39450.0,
-          "call_gex": 4.32,
-          "put_gex": -0.62,
-          "net_gex": 3.71
-        },
-        {
-          "strike": 39500.0,
-          "call_gex": 23.45,
-          "put_gex": -19.93,
-          "net_gex": 3.53
-        },
-        {
-          "strike": 39550.0,
-          "call_gex": 3.65,
-          "put_gex": -0.46,
-          "net_gex": 3.19
-        },
-        {
-          "strike": 39600.0,
-          "call_gex": 10.25,
-          "put_gex": -9.19,
-          "net_gex": 1.06
-        },
-        {
-          "strike": 39650.0,
-          "call_gex": 1.94,
-          "put_gex": -0.15,
-          "net_gex": 1.79
-        },
-        {
-          "strike": 39700.0,
-          "call_gex": 8.57,
-          "put_gex": -6.65,
-          "net_gex": 1.92
-        },
-        {
-          "strike": 39750.0,
-          "call_gex": 2.93,
-          "put_gex": -0.29,
-          "net_gex": 2.63
-        },
-        {
-          "strike": 39800.0,
-          "call_gex": 8.24,
-          "put_gex": -18.94,
-          "net_gex": -10.7
+          "call_gex": 8.27,
+          "put_gex": -12.77,
+          "net_gex": -4.5
         }
       ]
     },
     {
-      "id": "t2_day",
-      "label": "T-2 日盤",
+      "id": "t3_day",
+      "label": "T-3 日盤",
       "date_display": "12/8 (二) ☀️",
-      "full_name": "12/8 (二) T-2 日盤",
+      "full_name": "12/8 (二) T-3 日盤",
       "spot_price": 38907.18,
       "two_price": 302.71,
       "txf_price": 38940.0,
@@ -6326,604 +3597,544 @@ window.GEX_EMBEDDED_DATA = {
       "has_snapshot": true,
       "total_gex": [
         {
+          "strike": 36300.0,
+          "call_gex": 1.59,
+          "put_gex": -5.83,
+          "net_gex": -4.23,
+          "vex": 0.71,
+          "gex_plus": -3.52,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.59,
+          "mth_put": -5.82,
+          "fri_call": 0.0,
+          "fri_put": -0.0
+        },
+        {
+          "strike": 36400.0,
+          "call_gex": 1.19,
+          "put_gex": -10.68,
+          "net_gex": -9.49,
+          "vex": 1.54,
+          "gex_plus": -7.95,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.19,
+          "mth_put": -10.68,
+          "fri_call": 0.0,
+          "fri_put": -0.01
+        },
+        {
+          "strike": 36500.0,
+          "call_gex": 1.48,
+          "put_gex": -36.98,
+          "net_gex": -35.49,
+          "vex": 5.5,
+          "gex_plus": -29.99,
+          "w1_call": 0.0,
+          "w1_put": -0.28,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.48,
+          "mth_put": -36.64,
+          "fri_call": 0.0,
+          "fri_put": -0.06
+        },
+        {
+          "strike": 36600.0,
+          "call_gex": 0.7,
+          "put_gex": -11.24,
+          "net_gex": -10.55,
+          "vex": 1.56,
+          "gex_plus": -8.98,
+          "w1_call": 0.0,
+          "w1_put": -0.07,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.7,
+          "mth_put": -11.12,
+          "fri_call": 0.0,
+          "fri_put": -0.05
+        },
+        {
+          "strike": 36700.0,
+          "call_gex": 0.97,
+          "put_gex": -10.75,
+          "net_gex": -9.77,
+          "vex": 1.38,
+          "gex_plus": -8.39,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.97,
+          "mth_put": -10.68,
+          "fri_call": 0.0,
+          "fri_put": -0.07
+        },
+        {
+          "strike": 36800.0,
+          "call_gex": 1.44,
+          "put_gex": -22.49,
+          "net_gex": -21.05,
+          "vex": 2.84,
+          "gex_plus": -18.21,
+          "w1_call": 0.0,
+          "w1_put": -0.38,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.44,
+          "mth_put": -21.75,
+          "fri_call": 0.0,
+          "fri_put": -0.36
+        },
+        {
+          "strike": 36900.0,
+          "call_gex": 0.66,
+          "put_gex": -5.49,
+          "net_gex": -4.83,
+          "vex": 0.62,
+          "gex_plus": -4.21,
+          "w1_call": 0.24,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.43,
+          "mth_put": -5.2,
+          "fri_call": 0.0,
+          "fri_put": -0.28
+        },
+        {
+          "strike": 37000.0,
+          "call_gex": 13.63,
+          "put_gex": -118.89,
+          "net_gex": -105.26,
+          "vex": 12.8,
+          "gex_plus": -92.46,
+          "w1_call": 0.0,
+          "w1_put": -0.81,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 13.61,
+          "mth_put": -114.22,
+          "fri_call": 0.03,
+          "fri_put": -3.86
+        },
+        {
+          "strike": 37100.0,
+          "call_gex": 1.07,
+          "put_gex": -25.52,
+          "net_gex": -24.44,
+          "vex": 2.81,
+          "gex_plus": -21.63,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.06,
+          "mth_put": -24.33,
+          "fri_call": 0.01,
+          "fri_put": -1.19
+        },
+        {
+          "strike": 37200.0,
+          "call_gex": 1.03,
+          "put_gex": -10.38,
+          "net_gex": -9.35,
+          "vex": 1.01,
+          "gex_plus": -8.33,
+          "w1_call": 0.0,
+          "w1_put": -0.08,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.02,
+          "mth_put": -9.14,
+          "fri_call": 0.01,
+          "fri_put": -1.15
+        },
+        {
+          "strike": 37300.0,
+          "call_gex": 0.67,
+          "put_gex": -11.29,
+          "net_gex": -10.61,
+          "vex": 1.08,
+          "gex_plus": -9.53,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.64,
+          "mth_put": -9.09,
+          "fri_call": 0.03,
+          "fri_put": -2.19
+        },
+        {
+          "strike": 37400.0,
+          "call_gex": 1.48,
+          "put_gex": -16.81,
+          "net_gex": -15.33,
+          "vex": 1.47,
+          "gex_plus": -13.86,
+          "w1_call": 0.0,
+          "w1_put": -0.35,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.46,
+          "mth_put": -10.67,
+          "fri_call": 0.02,
+          "fri_put": -5.78
+        },
+        {
+          "strike": 37500.0,
+          "call_gex": 24.82,
+          "put_gex": -59.18,
+          "net_gex": -34.35,
+          "vex": 3.07,
+          "gex_plus": -31.28,
+          "w1_call": 0.0,
+          "w1_put": -0.45,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 24.33,
+          "mth_put": -40.54,
+          "fri_call": 0.5,
+          "fri_put": -18.18
+        },
+        {
+          "strike": 37550.0,
+          "call_gex": 0.0,
+          "put_gex": -2.2,
+          "net_gex": -2.2,
+          "vex": 0.19,
+          "gex_plus": -2.01,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.0,
+          "mth_put": -1.8,
+          "fri_call": 0.0,
+          "fri_put": -0.4
+        },
+        {
+          "strike": 37600.0,
+          "call_gex": 1.25,
+          "put_gex": -36.12,
+          "net_gex": -34.87,
+          "vex": 2.87,
+          "gex_plus": -32.0,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.98,
+          "mth_put": -27.95,
+          "fri_call": 0.27,
+          "fri_put": -8.17
+        },
+        {
+          "strike": 37650.0,
+          "call_gex": 0.14,
+          "put_gex": -2.95,
+          "net_gex": -2.81,
+          "vex": 0.22,
+          "gex_plus": -2.59,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.0,
+          "mth_put": -1.38,
+          "fri_call": 0.14,
+          "fri_put": -1.58
+        },
+        {
+          "strike": 37700.0,
+          "call_gex": 2.66,
+          "put_gex": -30.57,
+          "net_gex": -27.92,
+          "vex": 2.14,
+          "gex_plus": -25.78,
+          "w1_call": 0.0,
+          "w1_put": -0.19,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 2.04,
+          "mth_put": -13.13,
+          "fri_call": 0.62,
+          "fri_put": -17.26
+        },
+        {
+          "strike": 37750.0,
+          "call_gex": 0.07,
+          "put_gex": -8.21,
+          "net_gex": -8.15,
+          "vex": 0.6,
+          "gex_plus": -7.55,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.0,
+          "mth_put": -1.56,
+          "fri_call": 0.07,
+          "fri_put": -6.66
+        },
+        {
+          "strike": 37800.0,
+          "call_gex": 5.93,
+          "put_gex": -52.48,
+          "net_gex": -46.55,
+          "vex": 3.27,
+          "gex_plus": -43.28,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.85,
+          "mth_put": -15.59,
+          "fri_call": 4.08,
+          "fri_put": -36.89
+        },
+        {
+          "strike": 37850.0,
+          "call_gex": 5.22,
+          "put_gex": -8.31,
+          "net_gex": -3.09,
+          "vex": 0.21,
+          "gex_plus": -2.88,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.4,
+          "mth_put": -0.94,
+          "fri_call": 4.82,
+          "fri_put": -7.37
+        },
+        {
+          "strike": 37900.0,
+          "call_gex": 890.52,
+          "put_gex": -44.33,
+          "net_gex": 846.19,
+          "vex": -53.51,
+          "gex_plus": 792.68,
+          "w1_call": 0.1,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 491.83,
+          "mth_put": -22.52,
+          "fri_call": 398.6,
+          "fri_put": -21.81
+        },
+        {
+          "strike": 37950.0,
+          "call_gex": 6.43,
+          "put_gex": -30.16,
+          "net_gex": -23.73,
+          "vex": 1.45,
+          "gex_plus": -22.28,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.0,
+          "mth_put": -2.63,
+          "fri_call": 6.43,
+          "fri_put": -27.53
+        },
+        {
           "strike": 38000.0,
-          "call_gex": 604.3,
-          "put_gex": -432.51,
-          "net_gex": 171.78,
-          "vex": -9.38,
-          "gex_plus": 162.4,
+          "call_gex": 605.68,
+          "put_gex": -433.15,
+          "net_gex": 172.53,
+          "vex": -9.43,
+          "gex_plus": 163.11,
           "w1_call": 0.1,
           "w1_put": -1.86,
           "w2_call": 0.0,
           "w2_put": -0.0,
-          "mth_call": 494.73,
-          "mth_put": -225.07,
+          "mth_call": 496.11,
+          "mth_put": -225.7,
           "fri_call": 109.47,
           "fri_put": -205.58
         },
         {
           "strike": 38050.0,
           "call_gex": 2.38,
-          "put_gex": -38.9,
-          "net_gex": -36.53,
+          "put_gex": -38.91,
+          "net_gex": -36.54,
           "vex": 1.99,
-          "gex_plus": -34.54,
+          "gex_plus": -34.55,
           "w1_call": 0.0,
           "w1_put": -0.0,
           "w2_call": 0.0,
           "w2_put": -0.0,
           "mth_call": 0.0,
-          "mth_put": -3.27,
+          "mth_put": -3.28,
           "fri_call": 2.38,
           "fri_put": -35.63
         },
         {
           "strike": 38100.0,
-          "call_gex": 702.96,
-          "put_gex": -63.14,
-          "net_gex": 639.82,
-          "vex": -32.93,
-          "gex_plus": 606.9,
+          "call_gex": 702.98,
+          "put_gex": -63.17,
+          "net_gex": 639.81,
+          "vex": -32.92,
+          "gex_plus": 606.88,
           "w1_call": 0.2,
           "w1_put": -0.0,
           "w2_call": 0.0,
           "w2_put": -0.0,
-          "mth_call": 8.21,
-          "mth_put": -12.67,
+          "mth_call": 8.23,
+          "mth_put": -12.71,
           "fri_call": 694.55,
           "fri_put": -50.46
-        },
-        {
-          "strike": 38150.0,
-          "call_gex": 14.39,
-          "put_gex": -53.69,
-          "net_gex": -39.29,
-          "vex": 1.89,
-          "gex_plus": -37.41,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 0.29,
-          "mth_put": -4.23,
-          "fri_call": 14.1,
-          "fri_put": -49.46
-        },
-        {
-          "strike": 38200.0,
-          "call_gex": 886.31,
-          "put_gex": -111.22,
-          "net_gex": 775.09,
-          "vex": -34.48,
-          "gex_plus": 740.61,
-          "w1_call": 0.0,
-          "w1_put": -0.1,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 192.97,
-          "mth_put": -14.15,
-          "fri_call": 693.34,
-          "fri_put": -96.97
-        },
-        {
-          "strike": 38250.0,
-          "call_gex": 18.16,
-          "put_gex": -32.18,
-          "net_gex": -14.02,
-          "vex": 0.58,
-          "gex_plus": -13.44,
-          "w1_call": 0.0,
-          "w1_put": -0.1,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 0.15,
-          "mth_put": -2.23,
-          "fri_call": 18.01,
-          "fri_put": -29.84
-        },
-        {
-          "strike": 38300.0,
-          "call_gex": 45.91,
-          "put_gex": -84.23,
-          "net_gex": -38.32,
-          "vex": 1.46,
-          "gex_plus": -36.86,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 3.31,
-          "mth_put": -12.64,
-          "fri_call": 42.6,
-          "fri_put": -71.59
-        },
-        {
-          "strike": 38350.0,
-          "call_gex": 3.21,
-          "put_gex": -44.37,
-          "net_gex": -41.16,
-          "vex": 1.45,
-          "gex_plus": -39.71,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 0.3,
-          "mth_put": -3.34,
-          "fri_call": 2.91,
-          "fri_put": -41.03
-        },
-        {
-          "strike": 38400.0,
-          "call_gex": 20.65,
-          "put_gex": -116.55,
-          "net_gex": -95.91,
-          "vex": 3.05,
-          "gex_plus": -92.85,
-          "w1_call": 0.1,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 1.99,
-          "mth_put": -16.08,
-          "fri_call": 18.55,
-          "fri_put": -100.47
-        },
-        {
-          "strike": 38450.0,
-          "call_gex": 10.7,
-          "put_gex": -67.35,
-          "net_gex": -56.65,
-          "vex": 1.63,
-          "gex_plus": -55.02,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 0.15,
-          "mth_put": -4.48,
-          "fri_call": 10.54,
-          "fri_put": -62.87
-        },
-        {
-          "strike": 38500.0,
-          "call_gex": 110.79,
-          "put_gex": -468.13,
-          "net_gex": -357.35,
-          "vex": 8.97,
-          "gex_plus": -348.37,
-          "w1_call": 0.62,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 23.78,
-          "mth_put": -124.16,
-          "fri_call": 86.4,
-          "fri_put": -343.97
-        },
-        {
-          "strike": 38550.0,
-          "call_gex": 54.3,
-          "put_gex": -33.67,
-          "net_gex": 20.63,
-          "vex": -0.47,
-          "gex_plus": 20.16,
-          "w1_call": 0.0,
-          "w1_put": -0.21,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 1.09,
-          "mth_put": -2.81,
-          "fri_call": 53.21,
-          "fri_put": -30.65
-        },
-        {
-          "strike": 38600.0,
-          "call_gex": 194.7,
-          "put_gex": -242.15,
-          "net_gex": -47.45,
-          "vex": 1.05,
-          "gex_plus": -46.4,
-          "w1_call": 0.1,
-          "w1_put": -0.1,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 80.03,
-          "mth_put": -19.18,
-          "fri_call": 114.56,
-          "fri_put": -222.86
-        },
-        {
-          "strike": 38650.0,
-          "call_gex": 42.47,
-          "put_gex": -122.19,
-          "net_gex": -79.72,
-          "vex": 1.24,
-          "gex_plus": -78.47,
-          "w1_call": 0.1,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 1.74,
-          "mth_put": -20.85,
-          "fri_call": 40.63,
-          "fri_put": -101.33
-        },
-        {
-          "strike": 38700.0,
-          "call_gex": 103.4,
-          "put_gex": -179.71,
-          "net_gex": -76.32,
-          "vex": 1.05,
-          "gex_plus": -75.27,
-          "w1_call": 0.1,
-          "w1_put": -0.94,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 42.35,
-          "mth_put": -10.47,
-          "fri_call": 60.94,
-          "fri_put": -168.31
-        },
-        {
-          "strike": 38750.0,
-          "call_gex": 41.73,
-          "put_gex": -79.01,
-          "net_gex": -37.29,
-          "vex": 0.37,
-          "gex_plus": -36.92,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 4.93,
-          "mth_put": -0.95,
-          "fri_call": 36.79,
-          "fri_put": -78.06
-        },
-        {
-          "strike": 38800.0,
-          "call_gex": 125.75,
-          "put_gex": -217.51,
-          "net_gex": -91.76,
-          "vex": 0.48,
-          "gex_plus": -91.28,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 32.39,
-          "mth_put": -90.16,
-          "fri_call": 93.35,
-          "fri_put": -127.35
-        },
-        {
-          "strike": 38850.0,
-          "call_gex": 39.17,
-          "put_gex": -58.35,
-          "net_gex": -19.17,
-          "vex": 0.06,
-          "gex_plus": -19.11,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 3.2,
-          "mth_put": -3.36,
-          "fri_call": 35.97,
-          "fri_put": -54.99
-        },
-        {
-          "strike": 38900.0,
-          "call_gex": 1345.78,
-          "put_gex": -304.07,
-          "net_gex": 1041.71,
-          "vex": -0.31,
-          "gex_plus": 1041.4,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 6.4,
-          "mth_put": -40.02,
-          "fri_call": 1339.38,
-          "fri_put": -264.05
-        },
-        {
-          "strike": 38950.0,
-          "call_gex": 58.16,
-          "put_gex": -68.53,
-          "net_gex": -10.37,
-          "vex": -0.03,
-          "gex_plus": -10.4,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 4.0,
-          "mth_put": -5.61,
-          "fri_call": 54.16,
-          "fri_put": -62.93
-        },
-        {
-          "strike": 39000.0,
-          "call_gex": 444.53,
-          "put_gex": -662.38,
-          "net_gex": -217.85,
-          "vex": -1.53,
-          "gex_plus": -219.38,
-          "w1_call": 0.1,
-          "w1_put": -12.55,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 64.69,
-          "mth_put": -129.54,
-          "fri_call": 379.74,
-          "fri_put": -520.28
-        },
-        {
-          "strike": 39050.0,
-          "call_gex": 55.19,
-          "put_gex": -61.67,
-          "net_gex": -6.48,
-          "vex": -0.06,
-          "gex_plus": -6.54,
-          "w1_call": 0.0,
-          "w1_put": -0.1,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 2.4,
-          "mth_put": -2.24,
-          "fri_call": 52.79,
-          "fri_put": -59.33
-        },
-        {
-          "strike": 39100.0,
-          "call_gex": 175.69,
-          "put_gex": -109.84,
-          "net_gex": 65.85,
-          "vex": 0.81,
-          "gex_plus": 66.67,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 10.22,
-          "mth_put": -12.62,
-          "fri_call": 165.47,
-          "fri_put": -97.22
-        },
-        {
-          "strike": 39150.0,
-          "call_gex": 57.15,
-          "put_gex": -45.4,
-          "net_gex": 11.74,
-          "vex": 0.18,
-          "gex_plus": 11.93,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 4.78,
-          "mth_put": -4.46,
-          "fri_call": 52.37,
-          "fri_put": -40.94
-        },
-        {
-          "strike": 39200.0,
-          "call_gex": 133.07,
-          "put_gex": -73.39,
-          "net_gex": 59.68,
-          "vex": 1.11,
-          "gex_plus": 60.79,
-          "w1_call": 0.42,
-          "w1_put": -0.1,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 9.37,
-          "mth_put": -10.96,
-          "fri_call": 123.28,
-          "fri_put": -62.33
-        },
-        {
-          "strike": 39250.0,
-          "call_gex": 191.57,
-          "put_gex": -32.04,
-          "net_gex": 159.53,
-          "vex": 3.49,
-          "gex_plus": 163.02,
-          "w1_call": 0.1,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 4.43,
-          "mth_put": -2.69,
-          "fri_call": 187.03,
-          "fri_put": -29.35
-        },
-        {
-          "strike": 39300.0,
-          "call_gex": 132.9,
-          "put_gex": -76.66,
-          "net_gex": 56.23,
-          "vex": 1.39,
-          "gex_plus": 57.62,
-          "w1_call": 0.1,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 8.51,
-          "mth_put": -16.39,
-          "fri_call": 124.28,
-          "fri_put": -60.27
-        },
-        {
-          "strike": 39350.0,
-          "call_gex": 48.6,
-          "put_gex": -30.24,
-          "net_gex": 18.36,
-          "vex": 0.52,
-          "gex_plus": 18.88,
-          "w1_call": 0.1,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 5.02,
-          "mth_put": -3.61,
-          "fri_call": 43.47,
-          "fri_put": -26.63
-        },
-        {
-          "strike": 39400.0,
-          "call_gex": 136.44,
-          "put_gex": -58.82,
-          "net_gex": 77.62,
-          "vex": 2.43,
-          "gex_plus": 80.05,
-          "w1_call": 0.0,
-          "w1_put": -0.21,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 11.85,
-          "mth_put": -9.51,
-          "fri_call": 124.59,
-          "fri_put": -49.1
-        },
-        {
-          "strike": 39450.0,
-          "call_gex": 47.57,
-          "put_gex": -18.09,
-          "net_gex": 29.49,
-          "vex": 1.02,
-          "gex_plus": 30.51,
-          "w1_call": 0.0,
-          "w1_put": -0.1,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 4.34,
-          "mth_put": -0.62,
-          "fri_call": 43.23,
-          "fri_put": -17.36
-        },
-        {
-          "strike": 39500.0,
-          "call_gex": 421.96,
-          "put_gex": -71.51,
-          "net_gex": 350.46,
-          "vex": 13.15,
-          "gex_plus": 363.61,
-          "w1_call": 0.21,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 23.54,
-          "mth_put": -20.0,
-          "fri_call": 398.22,
-          "fri_put": -51.5
-        },
-        {
-          "strike": 39550.0,
-          "call_gex": 41.64,
-          "put_gex": -9.95,
-          "net_gex": 31.69,
-          "vex": 1.29,
-          "gex_plus": 32.98,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 3.66,
-          "mth_put": -0.46,
-          "fri_call": 37.98,
-          "fri_put": -9.49
-        },
-        {
-          "strike": 39600.0,
-          "call_gex": 111.42,
-          "put_gex": -49.54,
-          "net_gex": 61.88,
-          "vex": 2.71,
-          "gex_plus": 64.59,
-          "w1_call": 0.1,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 10.29,
-          "mth_put": -9.23,
-          "fri_call": 101.03,
-          "fri_put": -40.31
-        },
-        {
-          "strike": 39650.0,
-          "call_gex": 41.14,
-          "put_gex": -5.12,
-          "net_gex": 36.02,
-          "vex": 1.69,
-          "gex_plus": 37.71,
-          "w1_call": 0.41,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 1.95,
-          "mth_put": -0.15,
-          "fri_call": 38.78,
-          "fri_put": -4.97
-        },
-        {
-          "strike": 39700.0,
-          "call_gex": 545.86,
-          "put_gex": -38.93,
-          "net_gex": 506.93,
-          "vex": 25.32,
-          "gex_plus": 532.25,
-          "w1_call": 0.1,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 8.62,
-          "mth_put": -6.69,
-          "fri_call": 537.14,
-          "fri_put": -32.25
-        },
-        {
-          "strike": 39750.0,
-          "call_gex": 34.9,
-          "put_gex": -7.1,
-          "net_gex": 27.8,
-          "vex": 1.48,
-          "gex_plus": 29.28,
-          "w1_call": 0.2,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 2.94,
-          "mth_put": -0.29,
-          "fri_call": 31.76,
-          "fri_put": -6.8
-        },
-        {
-          "strike": 39800.0,
-          "call_gex": 229.02,
-          "put_gex": -44.31,
-          "net_gex": 184.71,
-          "vex": 10.35,
-          "gex_plus": 195.06,
-          "w1_call": 0.1,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 8.29,
-          "mth_put": -19.05,
-          "fri_call": 220.63,
-          "fri_put": -25.26
         }
       ],
       "weekly_gex": [
         {
+          "strike": 36300.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 36400.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 36500.0,
+          "call_gex": 0.0,
+          "put_gex": -0.28,
+          "net_gex": -0.28
+        },
+        {
+          "strike": 36600.0,
+          "call_gex": 0.0,
+          "put_gex": -0.07,
+          "net_gex": -0.07
+        },
+        {
+          "strike": 36700.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 36800.0,
+          "call_gex": 0.0,
+          "put_gex": -0.38,
+          "net_gex": -0.38
+        },
+        {
+          "strike": 36900.0,
+          "call_gex": 0.24,
+          "put_gex": -0.0,
+          "net_gex": 0.24
+        },
+        {
+          "strike": 37000.0,
+          "call_gex": 0.0,
+          "put_gex": -0.81,
+          "net_gex": -0.81
+        },
+        {
+          "strike": 37100.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37200.0,
+          "call_gex": 0.0,
+          "put_gex": -0.08,
+          "net_gex": -0.08
+        },
+        {
+          "strike": 37300.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37400.0,
+          "call_gex": 0.0,
+          "put_gex": -0.35,
+          "net_gex": -0.35
+        },
+        {
+          "strike": 37500.0,
+          "call_gex": 0.0,
+          "put_gex": -0.45,
+          "net_gex": -0.45
+        },
+        {
+          "strike": 37550.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37600.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37650.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37700.0,
+          "call_gex": 0.0,
+          "put_gex": -0.19,
+          "net_gex": -0.19
+        },
+        {
+          "strike": 37750.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37800.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37850.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37900.0,
+          "call_gex": 0.1,
+          "put_gex": -0.0,
+          "net_gex": 0.1
+        },
+        {
+          "strike": 37950.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
           "strike": 38000.0,
           "call_gex": 0.1,
           "put_gex": -1.86,
-          "net_gex": -1.76
+          "net_gex": -1.77
         },
         {
           "strike": 38050.0,
@@ -6936,213 +4147,141 @@ window.GEX_EMBEDDED_DATA = {
           "call_gex": 0.2,
           "put_gex": -0.0,
           "net_gex": 0.2
-        },
-        {
-          "strike": 38150.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38200.0,
-          "call_gex": 0.0,
-          "put_gex": -0.1,
-          "net_gex": -0.1
-        },
-        {
-          "strike": 38250.0,
-          "call_gex": 0.0,
-          "put_gex": -0.1,
-          "net_gex": -0.1
-        },
-        {
-          "strike": 38300.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38350.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38400.0,
-          "call_gex": 0.1,
-          "put_gex": -0.0,
-          "net_gex": 0.1
-        },
-        {
-          "strike": 38450.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38500.0,
-          "call_gex": 0.62,
-          "put_gex": -0.0,
-          "net_gex": 0.62
-        },
-        {
-          "strike": 38550.0,
-          "call_gex": 0.0,
-          "put_gex": -0.21,
-          "net_gex": -0.21
-        },
-        {
-          "strike": 38600.0,
-          "call_gex": 0.1,
-          "put_gex": -0.1,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38650.0,
-          "call_gex": 0.1,
-          "put_gex": -0.0,
-          "net_gex": 0.1
-        },
-        {
-          "strike": 38700.0,
-          "call_gex": 0.1,
-          "put_gex": -0.94,
-          "net_gex": -0.83
-        },
-        {
-          "strike": 38750.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38800.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38850.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38900.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38950.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 39000.0,
-          "call_gex": 0.1,
-          "put_gex": -12.55,
-          "net_gex": -12.45
-        },
-        {
-          "strike": 39050.0,
-          "call_gex": 0.0,
-          "put_gex": -0.1,
-          "net_gex": -0.1
-        },
-        {
-          "strike": 39100.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 39150.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 39200.0,
-          "call_gex": 0.42,
-          "put_gex": -0.1,
-          "net_gex": 0.31
-        },
-        {
-          "strike": 39250.0,
-          "call_gex": 0.1,
-          "put_gex": -0.0,
-          "net_gex": 0.1
-        },
-        {
-          "strike": 39300.0,
-          "call_gex": 0.1,
-          "put_gex": -0.0,
-          "net_gex": 0.1
-        },
-        {
-          "strike": 39350.0,
-          "call_gex": 0.1,
-          "put_gex": -0.0,
-          "net_gex": 0.1
-        },
-        {
-          "strike": 39400.0,
-          "call_gex": 0.0,
-          "put_gex": -0.21,
-          "net_gex": -0.21
-        },
-        {
-          "strike": 39450.0,
-          "call_gex": 0.0,
-          "put_gex": -0.1,
-          "net_gex": -0.1
-        },
-        {
-          "strike": 39500.0,
-          "call_gex": 0.21,
-          "put_gex": -0.0,
-          "net_gex": 0.21
-        },
-        {
-          "strike": 39550.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 39600.0,
-          "call_gex": 0.1,
-          "put_gex": -0.0,
-          "net_gex": 0.1
-        },
-        {
-          "strike": 39650.0,
-          "call_gex": 0.41,
-          "put_gex": -0.0,
-          "net_gex": 0.41
-        },
-        {
-          "strike": 39700.0,
-          "call_gex": 0.1,
-          "put_gex": -0.0,
-          "net_gex": 0.1
-        },
-        {
-          "strike": 39750.0,
-          "call_gex": 0.2,
-          "put_gex": -0.0,
-          "net_gex": 0.2
-        },
-        {
-          "strike": 39800.0,
-          "call_gex": 0.1,
-          "put_gex": -0.0,
-          "net_gex": 0.1
         }
       ],
       "friday_gex": [
+        {
+          "strike": 36300.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": -0.0
+        },
+        {
+          "strike": 36400.0,
+          "call_gex": 0.0,
+          "put_gex": -0.01,
+          "net_gex": -0.01
+        },
+        {
+          "strike": 36500.0,
+          "call_gex": 0.0,
+          "put_gex": -0.06,
+          "net_gex": -0.06
+        },
+        {
+          "strike": 36600.0,
+          "call_gex": 0.0,
+          "put_gex": -0.05,
+          "net_gex": -0.05
+        },
+        {
+          "strike": 36700.0,
+          "call_gex": 0.0,
+          "put_gex": -0.07,
+          "net_gex": -0.07
+        },
+        {
+          "strike": 36800.0,
+          "call_gex": 0.0,
+          "put_gex": -0.36,
+          "net_gex": -0.36
+        },
+        {
+          "strike": 36900.0,
+          "call_gex": 0.0,
+          "put_gex": -0.28,
+          "net_gex": -0.28
+        },
+        {
+          "strike": 37000.0,
+          "call_gex": 0.03,
+          "put_gex": -3.86,
+          "net_gex": -3.84
+        },
+        {
+          "strike": 37100.0,
+          "call_gex": 0.01,
+          "put_gex": -1.19,
+          "net_gex": -1.17
+        },
+        {
+          "strike": 37200.0,
+          "call_gex": 0.01,
+          "put_gex": -1.15,
+          "net_gex": -1.14
+        },
+        {
+          "strike": 37300.0,
+          "call_gex": 0.03,
+          "put_gex": -2.19,
+          "net_gex": -2.16
+        },
+        {
+          "strike": 37400.0,
+          "call_gex": 0.02,
+          "put_gex": -5.78,
+          "net_gex": -5.77
+        },
+        {
+          "strike": 37500.0,
+          "call_gex": 0.5,
+          "put_gex": -18.18,
+          "net_gex": -17.68
+        },
+        {
+          "strike": 37550.0,
+          "call_gex": 0.0,
+          "put_gex": -0.4,
+          "net_gex": -0.4
+        },
+        {
+          "strike": 37600.0,
+          "call_gex": 0.27,
+          "put_gex": -8.17,
+          "net_gex": -7.9
+        },
+        {
+          "strike": 37650.0,
+          "call_gex": 0.14,
+          "put_gex": -1.58,
+          "net_gex": -1.44
+        },
+        {
+          "strike": 37700.0,
+          "call_gex": 0.62,
+          "put_gex": -17.26,
+          "net_gex": -16.64
+        },
+        {
+          "strike": 37750.0,
+          "call_gex": 0.07,
+          "put_gex": -6.66,
+          "net_gex": -6.59
+        },
+        {
+          "strike": 37800.0,
+          "call_gex": 4.08,
+          "put_gex": -36.89,
+          "net_gex": -32.81
+        },
+        {
+          "strike": 37850.0,
+          "call_gex": 4.82,
+          "put_gex": -7.37,
+          "net_gex": -2.55
+        },
+        {
+          "strike": 37900.0,
+          "call_gex": 398.6,
+          "put_gex": -21.81,
+          "net_gex": 376.79
+        },
+        {
+          "strike": 37950.0,
+          "call_gex": 6.43,
+          "put_gex": -27.53,
+          "net_gex": -21.1
+        },
         {
           "strike": 38000.0,
           "call_gex": 109.47,
@@ -7160,442 +4299,166 @@ window.GEX_EMBEDDED_DATA = {
           "call_gex": 694.55,
           "put_gex": -50.46,
           "net_gex": 644.09
-        },
-        {
-          "strike": 38150.0,
-          "call_gex": 14.1,
-          "put_gex": -49.46,
-          "net_gex": -35.36
-        },
-        {
-          "strike": 38200.0,
-          "call_gex": 693.34,
-          "put_gex": -96.97,
-          "net_gex": 596.37
-        },
-        {
-          "strike": 38250.0,
-          "call_gex": 18.01,
-          "put_gex": -29.84,
-          "net_gex": -11.83
-        },
-        {
-          "strike": 38300.0,
-          "call_gex": 42.6,
-          "put_gex": -71.59,
-          "net_gex": -28.99
-        },
-        {
-          "strike": 38350.0,
-          "call_gex": 2.91,
-          "put_gex": -41.03,
-          "net_gex": -38.12
-        },
-        {
-          "strike": 38400.0,
-          "call_gex": 18.55,
-          "put_gex": -100.47,
-          "net_gex": -81.92
-        },
-        {
-          "strike": 38450.0,
-          "call_gex": 10.54,
-          "put_gex": -62.87,
-          "net_gex": -52.33
-        },
-        {
-          "strike": 38500.0,
-          "call_gex": 86.4,
-          "put_gex": -343.97,
-          "net_gex": -257.58
-        },
-        {
-          "strike": 38550.0,
-          "call_gex": 53.21,
-          "put_gex": -30.65,
-          "net_gex": 22.56
-        },
-        {
-          "strike": 38600.0,
-          "call_gex": 114.56,
-          "put_gex": -222.86,
-          "net_gex": -108.3
-        },
-        {
-          "strike": 38650.0,
-          "call_gex": 40.63,
-          "put_gex": -101.33,
-          "net_gex": -60.71
-        },
-        {
-          "strike": 38700.0,
-          "call_gex": 60.94,
-          "put_gex": -168.31,
-          "net_gex": -107.37
-        },
-        {
-          "strike": 38750.0,
-          "call_gex": 36.79,
-          "put_gex": -78.06,
-          "net_gex": -41.27
-        },
-        {
-          "strike": 38800.0,
-          "call_gex": 93.35,
-          "put_gex": -127.35,
-          "net_gex": -33.99
-        },
-        {
-          "strike": 38850.0,
-          "call_gex": 35.97,
-          "put_gex": -54.99,
-          "net_gex": -19.01
-        },
-        {
-          "strike": 38900.0,
-          "call_gex": 1339.38,
-          "put_gex": -264.05,
-          "net_gex": 1075.33
-        },
-        {
-          "strike": 38950.0,
-          "call_gex": 54.16,
-          "put_gex": -62.93,
-          "net_gex": -8.77
-        },
-        {
-          "strike": 39000.0,
-          "call_gex": 379.74,
-          "put_gex": -520.28,
-          "net_gex": -140.55
-        },
-        {
-          "strike": 39050.0,
-          "call_gex": 52.79,
-          "put_gex": -59.33,
-          "net_gex": -6.54
-        },
-        {
-          "strike": 39100.0,
-          "call_gex": 165.47,
-          "put_gex": -97.22,
-          "net_gex": 68.25
-        },
-        {
-          "strike": 39150.0,
-          "call_gex": 52.37,
-          "put_gex": -40.94,
-          "net_gex": 11.43
-        },
-        {
-          "strike": 39200.0,
-          "call_gex": 123.28,
-          "put_gex": -62.33,
-          "net_gex": 60.95
-        },
-        {
-          "strike": 39250.0,
-          "call_gex": 187.03,
-          "put_gex": -29.35,
-          "net_gex": 157.68
-        },
-        {
-          "strike": 39300.0,
-          "call_gex": 124.28,
-          "put_gex": -60.27,
-          "net_gex": 64.01
-        },
-        {
-          "strike": 39350.0,
-          "call_gex": 43.47,
-          "put_gex": -26.63,
-          "net_gex": 16.84
-        },
-        {
-          "strike": 39400.0,
-          "call_gex": 124.59,
-          "put_gex": -49.1,
-          "net_gex": 75.49
-        },
-        {
-          "strike": 39450.0,
-          "call_gex": 43.23,
-          "put_gex": -17.36,
-          "net_gex": 25.87
-        },
-        {
-          "strike": 39500.0,
-          "call_gex": 398.22,
-          "put_gex": -51.5,
-          "net_gex": 346.71
-        },
-        {
-          "strike": 39550.0,
-          "call_gex": 37.98,
-          "put_gex": -9.49,
-          "net_gex": 28.48
-        },
-        {
-          "strike": 39600.0,
-          "call_gex": 101.03,
-          "put_gex": -40.31,
-          "net_gex": 60.72
-        },
-        {
-          "strike": 39650.0,
-          "call_gex": 38.78,
-          "put_gex": -4.97,
-          "net_gex": 33.81
-        },
-        {
-          "strike": 39700.0,
-          "call_gex": 537.14,
-          "put_gex": -32.25,
-          "net_gex": 504.89
-        },
-        {
-          "strike": 39750.0,
-          "call_gex": 31.76,
-          "put_gex": -6.8,
-          "net_gex": 24.95
-        },
-        {
-          "strike": 39800.0,
-          "call_gex": 220.63,
-          "put_gex": -25.26,
-          "net_gex": 195.37
         }
       ],
       "monthly_gex": [
         {
+          "strike": 36300.0,
+          "call_gex": 1.59,
+          "put_gex": -5.82,
+          "net_gex": -4.23
+        },
+        {
+          "strike": 36400.0,
+          "call_gex": 1.19,
+          "put_gex": -10.68,
+          "net_gex": -9.48
+        },
+        {
+          "strike": 36500.0,
+          "call_gex": 1.48,
+          "put_gex": -36.64,
+          "net_gex": -35.15
+        },
+        {
+          "strike": 36600.0,
+          "call_gex": 0.7,
+          "put_gex": -11.12,
+          "net_gex": -10.43
+        },
+        {
+          "strike": 36700.0,
+          "call_gex": 0.97,
+          "put_gex": -10.68,
+          "net_gex": -9.71
+        },
+        {
+          "strike": 36800.0,
+          "call_gex": 1.44,
+          "put_gex": -21.75,
+          "net_gex": -20.31
+        },
+        {
+          "strike": 36900.0,
+          "call_gex": 0.43,
+          "put_gex": -5.2,
+          "net_gex": -4.78
+        },
+        {
+          "strike": 37000.0,
+          "call_gex": 13.61,
+          "put_gex": -114.22,
+          "net_gex": -100.61
+        },
+        {
+          "strike": 37100.0,
+          "call_gex": 1.06,
+          "put_gex": -24.33,
+          "net_gex": -23.27
+        },
+        {
+          "strike": 37200.0,
+          "call_gex": 1.02,
+          "put_gex": -9.14,
+          "net_gex": -8.13
+        },
+        {
+          "strike": 37300.0,
+          "call_gex": 0.64,
+          "put_gex": -9.09,
+          "net_gex": -8.45
+        },
+        {
+          "strike": 37400.0,
+          "call_gex": 1.46,
+          "put_gex": -10.67,
+          "net_gex": -9.21
+        },
+        {
+          "strike": 37500.0,
+          "call_gex": 24.33,
+          "put_gex": -40.54,
+          "net_gex": -16.22
+        },
+        {
+          "strike": 37550.0,
+          "call_gex": 0.0,
+          "put_gex": -1.8,
+          "net_gex": -1.8
+        },
+        {
+          "strike": 37600.0,
+          "call_gex": 0.98,
+          "put_gex": -27.95,
+          "net_gex": -26.97
+        },
+        {
+          "strike": 37650.0,
+          "call_gex": 0.0,
+          "put_gex": -1.38,
+          "net_gex": -1.38
+        },
+        {
+          "strike": 37700.0,
+          "call_gex": 2.04,
+          "put_gex": -13.13,
+          "net_gex": -11.09
+        },
+        {
+          "strike": 37750.0,
+          "call_gex": 0.0,
+          "put_gex": -1.56,
+          "net_gex": -1.56
+        },
+        {
+          "strike": 37800.0,
+          "call_gex": 1.85,
+          "put_gex": -15.59,
+          "net_gex": -13.74
+        },
+        {
+          "strike": 37850.0,
+          "call_gex": 0.4,
+          "put_gex": -0.94,
+          "net_gex": -0.54
+        },
+        {
+          "strike": 37900.0,
+          "call_gex": 491.83,
+          "put_gex": -22.52,
+          "net_gex": 469.3
+        },
+        {
+          "strike": 37950.0,
+          "call_gex": 0.0,
+          "put_gex": -2.63,
+          "net_gex": -2.63
+        },
+        {
           "strike": 38000.0,
-          "call_gex": 494.73,
-          "put_gex": -225.07,
-          "net_gex": 269.66
+          "call_gex": 496.11,
+          "put_gex": -225.7,
+          "net_gex": 270.42
         },
         {
           "strike": 38050.0,
           "call_gex": 0.0,
-          "put_gex": -3.27,
-          "net_gex": -3.27
+          "put_gex": -3.28,
+          "net_gex": -3.28
         },
         {
           "strike": 38100.0,
-          "call_gex": 8.21,
-          "put_gex": -12.67,
-          "net_gex": -4.46
-        },
-        {
-          "strike": 38150.0,
-          "call_gex": 0.29,
-          "put_gex": -4.23,
-          "net_gex": -3.94
-        },
-        {
-          "strike": 38200.0,
-          "call_gex": 192.97,
-          "put_gex": -14.15,
-          "net_gex": 178.82
-        },
-        {
-          "strike": 38250.0,
-          "call_gex": 0.15,
-          "put_gex": -2.23,
-          "net_gex": -2.09
-        },
-        {
-          "strike": 38300.0,
-          "call_gex": 3.31,
-          "put_gex": -12.64,
-          "net_gex": -9.33
-        },
-        {
-          "strike": 38350.0,
-          "call_gex": 0.3,
-          "put_gex": -3.34,
-          "net_gex": -3.04
-        },
-        {
-          "strike": 38400.0,
-          "call_gex": 1.99,
-          "put_gex": -16.08,
-          "net_gex": -14.09
-        },
-        {
-          "strike": 38450.0,
-          "call_gex": 0.15,
-          "put_gex": -4.48,
-          "net_gex": -4.32
-        },
-        {
-          "strike": 38500.0,
-          "call_gex": 23.78,
-          "put_gex": -124.16,
-          "net_gex": -100.39
-        },
-        {
-          "strike": 38550.0,
-          "call_gex": 1.09,
-          "put_gex": -2.81,
-          "net_gex": -1.72
-        },
-        {
-          "strike": 38600.0,
-          "call_gex": 80.03,
-          "put_gex": -19.18,
-          "net_gex": 60.85
-        },
-        {
-          "strike": 38650.0,
-          "call_gex": 1.74,
-          "put_gex": -20.85,
-          "net_gex": -19.12
-        },
-        {
-          "strike": 38700.0,
-          "call_gex": 42.35,
-          "put_gex": -10.47,
-          "net_gex": 31.88
-        },
-        {
-          "strike": 38750.0,
-          "call_gex": 4.93,
-          "put_gex": -0.95,
-          "net_gex": 3.98
-        },
-        {
-          "strike": 38800.0,
-          "call_gex": 32.39,
-          "put_gex": -90.16,
-          "net_gex": -57.77
-        },
-        {
-          "strike": 38850.0,
-          "call_gex": 3.2,
-          "put_gex": -3.36,
-          "net_gex": -0.16
-        },
-        {
-          "strike": 38900.0,
-          "call_gex": 6.4,
-          "put_gex": -40.02,
-          "net_gex": -33.62
-        },
-        {
-          "strike": 38950.0,
-          "call_gex": 4.0,
-          "put_gex": -5.61,
-          "net_gex": -1.6
-        },
-        {
-          "strike": 39000.0,
-          "call_gex": 64.69,
-          "put_gex": -129.54,
-          "net_gex": -64.85
-        },
-        {
-          "strike": 39050.0,
-          "call_gex": 2.4,
-          "put_gex": -2.24,
-          "net_gex": 0.16
-        },
-        {
-          "strike": 39100.0,
-          "call_gex": 10.22,
-          "put_gex": -12.62,
-          "net_gex": -2.4
-        },
-        {
-          "strike": 39150.0,
-          "call_gex": 4.78,
-          "put_gex": -4.46,
-          "net_gex": 0.32
-        },
-        {
-          "strike": 39200.0,
-          "call_gex": 9.37,
-          "put_gex": -10.96,
-          "net_gex": -1.59
-        },
-        {
-          "strike": 39250.0,
-          "call_gex": 4.43,
-          "put_gex": -2.69,
-          "net_gex": 1.74
-        },
-        {
-          "strike": 39300.0,
-          "call_gex": 8.51,
-          "put_gex": -16.39,
-          "net_gex": -7.88
-        },
-        {
-          "strike": 39350.0,
-          "call_gex": 5.02,
-          "put_gex": -3.61,
-          "net_gex": 1.41
-        },
-        {
-          "strike": 39400.0,
-          "call_gex": 11.85,
-          "put_gex": -9.51,
-          "net_gex": 2.34
-        },
-        {
-          "strike": 39450.0,
-          "call_gex": 4.34,
-          "put_gex": -0.62,
-          "net_gex": 3.72
-        },
-        {
-          "strike": 39500.0,
-          "call_gex": 23.54,
-          "put_gex": -20.0,
-          "net_gex": 3.54
-        },
-        {
-          "strike": 39550.0,
-          "call_gex": 3.66,
-          "put_gex": -0.46,
-          "net_gex": 3.21
-        },
-        {
-          "strike": 39600.0,
-          "call_gex": 10.29,
-          "put_gex": -9.23,
-          "net_gex": 1.06
-        },
-        {
-          "strike": 39650.0,
-          "call_gex": 1.95,
-          "put_gex": -0.15,
-          "net_gex": 1.8
-        },
-        {
-          "strike": 39700.0,
-          "call_gex": 8.62,
-          "put_gex": -6.69,
-          "net_gex": 1.93
-        },
-        {
-          "strike": 39750.0,
-          "call_gex": 2.94,
-          "put_gex": -0.29,
-          "net_gex": 2.65
-        },
-        {
-          "strike": 39800.0,
-          "call_gex": 8.29,
-          "put_gex": -19.05,
-          "net_gex": -10.76
+          "call_gex": 8.23,
+          "put_gex": -12.71,
+          "net_gex": -4.48
         }
       ]
     },
     {
-      "id": "t1_night",
-      "label": "T-1 夜盤",
+      "id": "t2_night",
+      "label": "T-2 夜盤",
       "date_display": "12/9 (三) 🌙",
-      "full_name": "12/9 (三) T-1 夜盤 (05:00 定案版)",
+      "full_name": "12/9 (三) T-2 夜盤 (05:00 定案版)",
       "spot_price": 38976.81,
       "two_price": 304.39,
       "txf_price": 38942.0,
@@ -7615,599 +4478,539 @@ window.GEX_EMBEDDED_DATA = {
       "has_snapshot": true,
       "total_gex": [
         {
+          "strike": 36300.0,
+          "call_gex": 1.51,
+          "put_gex": -5.52,
+          "net_gex": -4.01,
+          "vex": 0.69,
+          "gex_plus": -3.32,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.51,
+          "mth_put": -5.52,
+          "fri_call": 0.0,
+          "fri_put": -0.0
+        },
+        {
+          "strike": 36400.0,
+          "call_gex": 1.13,
+          "put_gex": -10.15,
+          "net_gex": -9.01,
+          "vex": 1.5,
+          "gex_plus": -7.52,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.13,
+          "mth_put": -10.14,
+          "fri_call": 0.0,
+          "fri_put": -0.0
+        },
+        {
+          "strike": 36500.0,
+          "call_gex": 1.41,
+          "put_gex": -35.2,
+          "net_gex": -33.78,
+          "vex": 5.39,
+          "gex_plus": -28.4,
+          "w1_call": 0.0,
+          "w1_put": -0.27,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.41,
+          "mth_put": -34.89,
+          "fri_call": 0.0,
+          "fri_put": -0.04
+        },
+        {
+          "strike": 36600.0,
+          "call_gex": 0.66,
+          "put_gex": -10.71,
+          "net_gex": -10.05,
+          "vex": 1.53,
+          "gex_plus": -8.52,
+          "w1_call": 0.0,
+          "w1_put": -0.07,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.66,
+          "mth_put": -10.62,
+          "fri_call": 0.0,
+          "fri_put": -0.03
+        },
+        {
+          "strike": 36700.0,
+          "call_gex": 0.93,
+          "put_gex": -10.25,
+          "net_gex": -9.33,
+          "vex": 1.36,
+          "gex_plus": -7.96,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.93,
+          "mth_put": -10.21,
+          "fri_call": 0.0,
+          "fri_put": -0.04
+        },
+        {
+          "strike": 36800.0,
+          "call_gex": 1.38,
+          "put_gex": -21.44,
+          "net_gex": -20.06,
+          "vex": 2.79,
+          "gex_plus": -17.27,
+          "w1_call": 0.0,
+          "w1_put": -0.38,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.38,
+          "mth_put": -20.84,
+          "fri_call": 0.0,
+          "fri_put": -0.23
+        },
+        {
+          "strike": 36900.0,
+          "call_gex": 0.64,
+          "put_gex": -5.18,
+          "net_gex": -4.54,
+          "vex": 0.6,
+          "gex_plus": -3.94,
+          "w1_call": 0.23,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.41,
+          "mth_put": -5.0,
+          "fri_call": 0.0,
+          "fri_put": -0.19
+        },
+        {
+          "strike": 37000.0,
+          "call_gex": 13.11,
+          "put_gex": -113.28,
+          "net_gex": -100.17,
+          "vex": 12.62,
+          "gex_plus": -87.55,
+          "w1_call": 0.0,
+          "w1_put": -0.79,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 13.09,
+          "mth_put": -109.91,
+          "fri_call": 0.02,
+          "fri_put": -2.58
+        },
+        {
+          "strike": 37100.0,
+          "call_gex": 1.03,
+          "put_gex": -24.27,
+          "net_gex": -23.24,
+          "vex": 2.77,
+          "gex_plus": -20.46,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.02,
+          "mth_put": -23.46,
+          "fri_call": 0.01,
+          "fri_put": -0.81
+        },
+        {
+          "strike": 37200.0,
+          "call_gex": 0.99,
+          "put_gex": -9.72,
+          "net_gex": -8.73,
+          "vex": 0.98,
+          "gex_plus": -7.74,
+          "w1_call": 0.0,
+          "w1_put": -0.08,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.98,
+          "mth_put": -8.83,
+          "fri_call": 0.01,
+          "fri_put": -0.8
+        },
+        {
+          "strike": 37300.0,
+          "call_gex": 0.64,
+          "put_gex": -10.36,
+          "net_gex": -9.72,
+          "vex": 1.03,
+          "gex_plus": -8.69,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.62,
+          "mth_put": -8.81,
+          "fri_call": 0.02,
+          "fri_put": -1.56
+        },
+        {
+          "strike": 37400.0,
+          "call_gex": 1.43,
+          "put_gex": -14.9,
+          "net_gex": -13.48,
+          "vex": 1.35,
+          "gex_plus": -12.13,
+          "w1_call": 0.0,
+          "w1_put": -0.35,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.42,
+          "mth_put": -10.35,
+          "fri_call": 0.01,
+          "fri_put": -4.2
+        },
+        {
+          "strike": 37500.0,
+          "call_gex": 24.02,
+          "put_gex": -53.35,
+          "net_gex": -29.33,
+          "vex": 2.75,
+          "gex_plus": -26.58,
+          "w1_call": 0.0,
+          "w1_put": -0.45,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 23.65,
+          "mth_put": -39.41,
+          "fri_call": 0.37,
+          "fri_put": -13.49
+        },
+        {
+          "strike": 37550.0,
+          "call_gex": 0.0,
+          "put_gex": -2.05,
+          "net_gex": -2.05,
+          "vex": 0.18,
+          "gex_plus": -1.87,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.0,
+          "mth_put": -1.75,
+          "fri_call": 0.0,
+          "fri_put": -0.3
+        },
+        {
+          "strike": 37600.0,
+          "call_gex": 1.16,
+          "put_gex": -33.42,
+          "net_gex": -32.26,
+          "vex": 2.8,
+          "gex_plus": -29.46,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.96,
+          "mth_put": -27.22,
+          "fri_call": 0.2,
+          "fri_put": -6.19
+        },
+        {
+          "strike": 37650.0,
+          "call_gex": 0.11,
+          "put_gex": -2.55,
+          "net_gex": -2.44,
+          "vex": 0.2,
+          "gex_plus": -2.24,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.0,
+          "mth_put": -1.34,
+          "fri_call": 0.11,
+          "fri_put": -1.21
+        },
+        {
+          "strike": 37700.0,
+          "call_gex": 2.47,
+          "put_gex": -26.36,
+          "net_gex": -23.89,
+          "vex": 1.93,
+          "gex_plus": -21.96,
+          "w1_call": 0.0,
+          "w1_put": -0.19,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.99,
+          "mth_put": -12.81,
+          "fri_call": 0.48,
+          "fri_put": -13.36
+        },
+        {
+          "strike": 37750.0,
+          "call_gex": 0.05,
+          "put_gex": -6.73,
+          "net_gex": -6.68,
+          "vex": 0.52,
+          "gex_plus": -6.15,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.0,
+          "mth_put": -1.52,
+          "fri_call": 0.05,
+          "fri_put": -5.21
+        },
+        {
+          "strike": 37800.0,
+          "call_gex": 5.03,
+          "put_gex": -44.4,
+          "net_gex": -39.37,
+          "vex": 2.94,
+          "gex_plus": -36.43,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.81,
+          "mth_put": -15.25,
+          "fri_call": 3.23,
+          "fri_put": -29.16
+        },
+        {
+          "strike": 37850.0,
+          "call_gex": 4.24,
+          "put_gex": -6.81,
+          "net_gex": -2.56,
+          "vex": 0.18,
+          "gex_plus": -2.38,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.39,
+          "mth_put": -0.92,
+          "fri_call": 3.85,
+          "fri_put": -5.89
+        },
+        {
+          "strike": 37900.0,
+          "call_gex": 803.84,
+          "put_gex": -39.67,
+          "net_gex": 764.17,
+          "vex": -51.61,
+          "gex_plus": 712.56,
+          "w1_call": 0.1,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 482.05,
+          "mth_put": -22.08,
+          "fri_call": 321.69,
+          "fri_put": -17.6
+        },
+        {
+          "strike": 37950.0,
+          "call_gex": 5.25,
+          "put_gex": -25.04,
+          "net_gex": -19.79,
+          "vex": 1.29,
+          "gex_plus": -18.5,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.0,
+          "mth_put": -2.58,
+          "fri_call": 5.25,
+          "fri_put": -22.45
+        },
+        {
           "strike": 38000.0,
-          "call_gex": 576.26,
-          "put_gex": -392.34,
-          "net_gex": 183.91,
-          "vex": -10.9,
-          "gex_plus": 173.01,
+          "call_gex": 577.55,
+          "put_gex": -392.93,
+          "net_gex": 184.61,
+          "vex": -10.95,
+          "gex_plus": 173.66,
           "w1_call": 0.1,
           "w1_put": -1.85,
           "w2_call": 0.0,
           "w2_put": -0.0,
-          "mth_call": 485.95,
-          "mth_put": -221.07,
+          "mth_call": 487.24,
+          "mth_put": -221.66,
           "fri_call": 90.21,
           "fri_put": -169.42
         },
         {
           "strike": 38050.0,
           "call_gex": 1.98,
-          "put_gex": -32.89,
-          "net_gex": -30.91,
+          "put_gex": -32.9,
+          "net_gex": -30.92,
           "vex": 1.82,
-          "gex_plus": -29.09,
+          "gex_plus": -29.1,
           "w1_call": 0.0,
           "w1_put": -0.0,
           "w2_call": 0.0,
           "w2_put": -0.0,
           "mth_call": 0.0,
-          "mth_put": -3.21,
+          "mth_put": -3.22,
           "fri_call": 1.98,
           "fri_put": -29.67
         },
         {
           "strike": 38100.0,
-          "call_gex": 592.71,
-          "put_gex": -54.93,
-          "net_gex": 537.78,
-          "vex": -30.05,
-          "gex_plus": 507.73,
+          "call_gex": 592.74,
+          "put_gex": -54.97,
+          "net_gex": 537.77,
+          "vex": -30.04,
+          "gex_plus": 507.72,
           "w1_call": 0.2,
           "w1_put": -0.0,
           "w2_call": 0.0,
           "w2_put": -0.0,
-          "mth_call": 8.08,
-          "mth_put": -12.47,
+          "mth_call": 8.1,
+          "mth_put": -12.51,
           "fri_call": 584.44,
           "fri_put": -42.46
-        },
-        {
-          "strike": 38150.0,
-          "call_gex": 12.28,
-          "put_gex": -46.22,
-          "net_gex": -33.94,
-          "vex": 1.78,
-          "gex_plus": -32.16,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 0.29,
-          "mth_put": -4.16,
-          "fri_call": 11.99,
-          "fri_put": -42.05
-        },
-        {
-          "strike": 38200.0,
-          "call_gex": 785.98,
-          "put_gex": -97.37,
-          "net_gex": 688.61,
-          "vex": -33.63,
-          "gex_plus": 654.98,
-          "w1_call": 0.0,
-          "w1_put": -0.1,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 190.3,
-          "mth_put": -13.96,
-          "fri_call": 595.68,
-          "fri_put": -83.31
-        },
-        {
-          "strike": 38250.0,
-          "call_gex": 15.78,
-          "put_gex": -28.21,
-          "net_gex": -12.43,
-          "vex": 0.57,
-          "gex_plus": -11.86,
-          "w1_call": 0.0,
-          "w1_put": -0.1,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 0.15,
-          "mth_put": -2.21,
-          "fri_call": 15.64,
-          "fri_put": -25.9
-        },
-        {
-          "strike": 38300.0,
-          "call_gex": 40.64,
-          "put_gex": -75.28,
-          "net_gex": -34.65,
-          "vex": 1.47,
-          "gex_plus": -33.18,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 3.27,
-          "mth_put": -12.49,
-          "fri_call": 37.37,
-          "fri_put": -62.8
-        },
-        {
-          "strike": 38350.0,
-          "call_gex": 2.88,
-          "put_gex": -39.66,
-          "net_gex": -36.79,
-          "vex": 1.46,
-          "gex_plus": -35.33,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 0.3,
-          "mth_put": -3.3,
-          "fri_call": 2.58,
-          "fri_put": -36.36
-        },
-        {
-          "strike": 38400.0,
-          "call_gex": 18.69,
-          "put_gex": -105.89,
-          "net_gex": -87.2,
-          "vex": 3.16,
-          "gex_plus": -84.05,
-          "w1_call": 0.1,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 1.97,
-          "mth_put": -15.92,
-          "fri_call": 16.61,
-          "fri_put": -89.97
-        },
-        {
-          "strike": 38450.0,
-          "call_gex": 9.69,
-          "put_gex": -61.32,
-          "net_gex": -51.63,
-          "vex": 1.71,
-          "gex_plus": -49.92,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 0.15,
-          "mth_put": -4.44,
-          "fri_call": 9.54,
-          "fri_put": -56.89
-        },
-        {
-          "strike": 38500.0,
-          "call_gex": 103.18,
-          "put_gex": -437.61,
-          "net_gex": -334.43,
-          "vex": 9.86,
-          "gex_plus": -324.57,
-          "w1_call": 0.62,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 23.59,
-          "mth_put": -123.18,
-          "fri_call": 78.98,
-          "fri_put": -314.43
-        },
-        {
-          "strike": 38550.0,
-          "call_gex": 50.23,
-          "put_gex": -31.31,
-          "net_gex": 18.92,
-          "vex": -0.51,
-          "gex_plus": 18.41,
-          "w1_call": 0.0,
-          "w1_put": -0.21,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 1.09,
-          "mth_put": -2.8,
-          "fri_call": 49.14,
-          "fri_put": -28.31
-        },
-        {
-          "strike": 38600.0,
-          "call_gex": 186.56,
-          "put_gex": -227.13,
-          "net_gex": -40.57,
-          "vex": 1.09,
-          "gex_plus": -39.48,
-          "w1_call": 0.1,
-          "w1_put": -0.1,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 79.55,
-          "mth_put": -19.07,
-          "fri_call": 106.9,
-          "fri_put": -207.96
-        },
-        {
-          "strike": 38650.0,
-          "call_gex": 40.13,
-          "put_gex": -116.28,
-          "net_gex": -76.15,
-          "vex": 1.52,
-          "gex_plus": -74.62,
-          "w1_call": 0.1,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 1.73,
-          "mth_put": -20.75,
-          "fri_call": 38.3,
-          "fri_put": -95.53
-        },
-        {
-          "strike": 38700.0,
-          "call_gex": 100.33,
-          "put_gex": -171.67,
-          "net_gex": -71.34,
-          "vex": 1.3,
-          "gex_plus": -70.04,
-          "w1_call": 0.1,
-          "w1_put": -0.93,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 42.18,
-          "mth_put": -10.43,
-          "fri_call": 58.04,
-          "fri_put": -160.31
-        },
-        {
-          "strike": 38750.0,
-          "call_gex": 40.32,
-          "put_gex": -76.07,
-          "net_gex": -35.74,
-          "vex": 0.51,
-          "gex_plus": -35.23,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 4.92,
-          "mth_put": -0.95,
-          "fri_call": 35.4,
-          "fri_put": -75.11
-        },
-        {
-          "strike": 38800.0,
-          "call_gex": 123.08,
-          "put_gex": -213.78,
-          "net_gex": -90.69,
-          "vex": 0.87,
-          "gex_plus": -89.82,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 32.33,
-          "mth_put": -89.97,
-          "fri_call": 90.75,
-          "fri_put": -123.8
-        },
-        {
-          "strike": 38850.0,
-          "call_gex": 38.53,
-          "put_gex": -57.36,
-          "net_gex": -18.83,
-          "vex": 0.15,
-          "gex_plus": -18.69,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 3.19,
-          "mth_put": -3.35,
-          "fri_call": 35.33,
-          "fri_put": -54.01
-        },
-        {
-          "strike": 38900.0,
-          "call_gex": 1335.35,
-          "put_gex": -302.01,
-          "net_gex": 1033.34,
-          "vex": -4.86,
-          "gex_plus": 1028.48,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 6.4,
-          "mth_put": -40.02,
-          "fri_call": 1328.94,
-          "fri_put": -261.99
-        },
-        {
-          "strike": 38950.0,
-          "call_gex": 58.29,
-          "put_gex": -68.68,
-          "net_gex": -10.39,
-          "vex": 0.01,
-          "gex_plus": -10.38,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 4.01,
-          "mth_put": -5.61,
-          "fri_call": 54.29,
-          "fri_put": -63.07
-        },
-        {
-          "strike": 39000.0,
-          "call_gex": 449.44,
-          "put_gex": -669.2,
-          "net_gex": -219.76,
-          "vex": -0.58,
-          "gex_plus": -220.33,
-          "w1_call": 0.1,
-          "w1_put": -12.57,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 64.81,
-          "mth_put": -129.78,
-          "fri_call": 384.53,
-          "fri_put": -526.85
-        },
-        {
-          "strike": 39050.0,
-          "call_gex": 56.41,
-          "put_gex": -63.04,
-          "net_gex": -6.63,
-          "vex": -0.03,
-          "gex_plus": -6.66,
-          "w1_call": 0.0,
-          "w1_put": -0.1,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 2.41,
-          "mth_put": -2.25,
-          "fri_call": 54.0,
-          "fri_put": -60.69
-        },
-        {
-          "strike": 39100.0,
-          "call_gex": 181.25,
-          "put_gex": -113.13,
-          "net_gex": 68.12,
-          "vex": 0.54,
-          "gex_plus": 68.66,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 10.26,
-          "mth_put": -12.67,
-          "fri_call": 170.99,
-          "fri_put": -100.46
-        },
-        {
-          "strike": 39150.0,
-          "call_gex": 59.47,
-          "put_gex": -47.22,
-          "net_gex": 12.25,
-          "vex": 0.14,
-          "gex_plus": 12.38,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 4.8,
-          "mth_put": -4.48,
-          "fri_call": 54.67,
-          "fri_put": -42.74
-        },
-        {
-          "strike": 39200.0,
-          "call_gex": 139.85,
-          "put_gex": -76.86,
-          "net_gex": 62.99,
-          "vex": 0.9,
-          "gex_plus": 63.89,
-          "w1_call": 0.42,
-          "w1_put": -0.1,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 9.43,
-          "mth_put": -11.03,
-          "fri_call": 130.0,
-          "fri_put": -65.73
-        },
-        {
-          "strike": 39250.0,
-          "call_gex": 203.8,
-          "put_gex": -33.97,
-          "net_gex": 169.83,
-          "vex": 2.97,
-          "gex_plus": 172.8,
-          "w1_call": 0.1,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 4.46,
-          "mth_put": -2.71,
-          "fri_call": 199.23,
-          "fri_put": -31.26
-        },
-        {
-          "strike": 39300.0,
-          "call_gex": 142.42,
-          "put_gex": -81.37,
-          "net_gex": 61.04,
-          "vex": 1.24,
-          "gex_plus": 62.28,
-          "w1_call": 0.1,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 8.58,
-          "mth_put": -16.52,
-          "fri_call": 133.73,
-          "fri_put": -64.85
-        },
-        {
-          "strike": 39350.0,
-          "call_gex": 52.42,
-          "put_gex": -32.59,
-          "net_gex": 19.83,
-          "vex": 0.47,
-          "gex_plus": 20.31,
-          "w1_call": 0.1,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 5.06,
-          "mth_put": -3.64,
-          "fri_call": 47.25,
-          "fri_put": -28.95
-        },
-        {
-          "strike": 39400.0,
-          "call_gex": 148.76,
-          "put_gex": -63.73,
-          "net_gex": 85.03,
-          "vex": 2.29,
-          "gex_plus": 87.32,
-          "w1_call": 0.0,
-          "w1_put": -0.21,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 11.97,
-          "mth_put": -9.6,
-          "fri_call": 136.79,
-          "fri_put": -53.91
-        },
-        {
-          "strike": 39450.0,
-          "call_gex": 52.33,
-          "put_gex": -19.99,
-          "net_gex": 32.35,
-          "vex": 0.98,
-          "gex_plus": 33.33,
-          "w1_call": 0.0,
-          "w1_put": -0.1,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 4.38,
-          "mth_put": -0.63,
-          "fri_call": 47.95,
-          "fri_put": -19.26
-        },
-        {
-          "strike": 39500.0,
-          "call_gex": 470.13,
-          "put_gex": -77.93,
-          "net_gex": 392.2,
-          "vex": 12.99,
-          "gex_plus": 405.18,
-          "w1_call": 0.21,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 23.81,
-          "mth_put": -20.23,
-          "fri_call": 446.11,
-          "fri_put": -57.7
-        },
-        {
-          "strike": 39550.0,
-          "call_gex": 46.68,
-          "put_gex": -11.21,
-          "net_gex": 35.48,
-          "vex": 1.29,
-          "gex_plus": 36.77,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 3.71,
-          "mth_put": -0.46,
-          "fri_call": 42.97,
-          "fri_put": -10.74
-        },
-        {
-          "strike": 39600.0,
-          "call_gex": 126.01,
-          "put_gex": -55.43,
-          "net_gex": 70.58,
-          "vex": 2.78,
-          "gex_plus": 73.36,
-          "w1_call": 0.1,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 10.43,
-          "mth_put": -9.36,
-          "fri_call": 115.47,
-          "fri_put": -46.07
-        },
-        {
-          "strike": 39650.0,
-          "call_gex": 47.16,
-          "put_gex": -5.88,
-          "net_gex": 41.27,
-          "vex": 1.76,
-          "gex_plus": 43.03,
-          "w1_call": 0.41,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 1.98,
-          "mth_put": -0.15,
-          "fri_call": 44.77,
-          "fri_put": -5.73
-        },
-        {
-          "strike": 39700.0,
-          "call_gex": 635.18,
-          "put_gex": -44.39,
-          "net_gex": 590.79,
-          "vex": 26.91,
-          "gex_plus": 617.7,
-          "w1_call": 0.1,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 8.75,
-          "mth_put": -6.79,
-          "fri_call": 626.33,
-          "fri_put": -37.6
-        },
-        {
-          "strike": 39750.0,
-          "call_gex": 40.59,
-          "put_gex": -8.31,
-          "net_gex": 32.28,
-          "vex": 1.58,
-          "gex_plus": 33.86,
-          "w1_call": 0.2,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 2.99,
-          "mth_put": -0.3,
-          "fri_call": 37.4,
-          "fri_put": -8.01
-        },
-        {
-          "strike": 39800.0,
-          "call_gex": 270.98,
-          "put_gex": -49.43,
-          "net_gex": 221.56,
-          "vex": 11.44,
-          "gex_plus": 233.0,
-          "w1_call": 0.1,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 8.43,
-          "mth_put": -19.38,
-          "fri_call": 262.45,
-          "fri_put": -30.05
         }
       ],
       "weekly_gex": [
+        {
+          "strike": 36300.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 36400.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 36500.0,
+          "call_gex": 0.0,
+          "put_gex": -0.27,
+          "net_gex": -0.27
+        },
+        {
+          "strike": 36600.0,
+          "call_gex": 0.0,
+          "put_gex": -0.07,
+          "net_gex": -0.07
+        },
+        {
+          "strike": 36700.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 36800.0,
+          "call_gex": 0.0,
+          "put_gex": -0.38,
+          "net_gex": -0.38
+        },
+        {
+          "strike": 36900.0,
+          "call_gex": 0.23,
+          "put_gex": -0.0,
+          "net_gex": 0.23
+        },
+        {
+          "strike": 37000.0,
+          "call_gex": 0.0,
+          "put_gex": -0.79,
+          "net_gex": -0.79
+        },
+        {
+          "strike": 37100.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37200.0,
+          "call_gex": 0.0,
+          "put_gex": -0.08,
+          "net_gex": -0.08
+        },
+        {
+          "strike": 37300.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37400.0,
+          "call_gex": 0.0,
+          "put_gex": -0.35,
+          "net_gex": -0.35
+        },
+        {
+          "strike": 37500.0,
+          "call_gex": 0.0,
+          "put_gex": -0.45,
+          "net_gex": -0.45
+        },
+        {
+          "strike": 37550.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37600.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37650.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37700.0,
+          "call_gex": 0.0,
+          "put_gex": -0.19,
+          "net_gex": -0.19
+        },
+        {
+          "strike": 37750.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37800.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37850.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37900.0,
+          "call_gex": 0.1,
+          "put_gex": -0.0,
+          "net_gex": 0.1
+        },
+        {
+          "strike": 37950.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
         {
           "strike": 38000.0,
           "call_gex": 0.1,
@@ -8225,213 +5028,141 @@ window.GEX_EMBEDDED_DATA = {
           "call_gex": 0.2,
           "put_gex": -0.0,
           "net_gex": 0.2
-        },
-        {
-          "strike": 38150.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38200.0,
-          "call_gex": 0.0,
-          "put_gex": -0.1,
-          "net_gex": -0.1
-        },
-        {
-          "strike": 38250.0,
-          "call_gex": 0.0,
-          "put_gex": -0.1,
-          "net_gex": -0.1
-        },
-        {
-          "strike": 38300.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38350.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38400.0,
-          "call_gex": 0.1,
-          "put_gex": -0.0,
-          "net_gex": 0.1
-        },
-        {
-          "strike": 38450.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38500.0,
-          "call_gex": 0.62,
-          "put_gex": -0.0,
-          "net_gex": 0.62
-        },
-        {
-          "strike": 38550.0,
-          "call_gex": 0.0,
-          "put_gex": -0.21,
-          "net_gex": -0.21
-        },
-        {
-          "strike": 38600.0,
-          "call_gex": 0.1,
-          "put_gex": -0.1,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38650.0,
-          "call_gex": 0.1,
-          "put_gex": -0.0,
-          "net_gex": 0.1
-        },
-        {
-          "strike": 38700.0,
-          "call_gex": 0.1,
-          "put_gex": -0.93,
-          "net_gex": -0.83
-        },
-        {
-          "strike": 38750.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38800.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38850.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38900.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38950.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 39000.0,
-          "call_gex": 0.1,
-          "put_gex": -12.57,
-          "net_gex": -12.46
-        },
-        {
-          "strike": 39050.0,
-          "call_gex": 0.0,
-          "put_gex": -0.1,
-          "net_gex": -0.1
-        },
-        {
-          "strike": 39100.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 39150.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 39200.0,
-          "call_gex": 0.42,
-          "put_gex": -0.1,
-          "net_gex": 0.31
-        },
-        {
-          "strike": 39250.0,
-          "call_gex": 0.1,
-          "put_gex": -0.0,
-          "net_gex": 0.1
-        },
-        {
-          "strike": 39300.0,
-          "call_gex": 0.1,
-          "put_gex": -0.0,
-          "net_gex": 0.1
-        },
-        {
-          "strike": 39350.0,
-          "call_gex": 0.1,
-          "put_gex": -0.0,
-          "net_gex": 0.1
-        },
-        {
-          "strike": 39400.0,
-          "call_gex": 0.0,
-          "put_gex": -0.21,
-          "net_gex": -0.21
-        },
-        {
-          "strike": 39450.0,
-          "call_gex": 0.0,
-          "put_gex": -0.1,
-          "net_gex": -0.1
-        },
-        {
-          "strike": 39500.0,
-          "call_gex": 0.21,
-          "put_gex": -0.0,
-          "net_gex": 0.21
-        },
-        {
-          "strike": 39550.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 39600.0,
-          "call_gex": 0.1,
-          "put_gex": -0.0,
-          "net_gex": 0.1
-        },
-        {
-          "strike": 39650.0,
-          "call_gex": 0.41,
-          "put_gex": -0.0,
-          "net_gex": 0.41
-        },
-        {
-          "strike": 39700.0,
-          "call_gex": 0.1,
-          "put_gex": -0.0,
-          "net_gex": 0.1
-        },
-        {
-          "strike": 39750.0,
-          "call_gex": 0.2,
-          "put_gex": -0.0,
-          "net_gex": 0.2
-        },
-        {
-          "strike": 39800.0,
-          "call_gex": 0.1,
-          "put_gex": -0.0,
-          "net_gex": 0.1
         }
       ],
       "friday_gex": [
+        {
+          "strike": 36300.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": -0.0
+        },
+        {
+          "strike": 36400.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": -0.0
+        },
+        {
+          "strike": 36500.0,
+          "call_gex": 0.0,
+          "put_gex": -0.04,
+          "net_gex": -0.04
+        },
+        {
+          "strike": 36600.0,
+          "call_gex": 0.0,
+          "put_gex": -0.03,
+          "net_gex": -0.03
+        },
+        {
+          "strike": 36700.0,
+          "call_gex": 0.0,
+          "put_gex": -0.04,
+          "net_gex": -0.04
+        },
+        {
+          "strike": 36800.0,
+          "call_gex": 0.0,
+          "put_gex": -0.23,
+          "net_gex": -0.23
+        },
+        {
+          "strike": 36900.0,
+          "call_gex": 0.0,
+          "put_gex": -0.19,
+          "net_gex": -0.19
+        },
+        {
+          "strike": 37000.0,
+          "call_gex": 0.02,
+          "put_gex": -2.58,
+          "net_gex": -2.56
+        },
+        {
+          "strike": 37100.0,
+          "call_gex": 0.01,
+          "put_gex": -0.81,
+          "net_gex": -0.8
+        },
+        {
+          "strike": 37200.0,
+          "call_gex": 0.01,
+          "put_gex": -0.8,
+          "net_gex": -0.79
+        },
+        {
+          "strike": 37300.0,
+          "call_gex": 0.02,
+          "put_gex": -1.56,
+          "net_gex": -1.54
+        },
+        {
+          "strike": 37400.0,
+          "call_gex": 0.01,
+          "put_gex": -4.2,
+          "net_gex": -4.19
+        },
+        {
+          "strike": 37500.0,
+          "call_gex": 0.37,
+          "put_gex": -13.49,
+          "net_gex": -13.12
+        },
+        {
+          "strike": 37550.0,
+          "call_gex": 0.0,
+          "put_gex": -0.3,
+          "net_gex": -0.3
+        },
+        {
+          "strike": 37600.0,
+          "call_gex": 0.2,
+          "put_gex": -6.19,
+          "net_gex": -5.99
+        },
+        {
+          "strike": 37650.0,
+          "call_gex": 0.11,
+          "put_gex": -1.21,
+          "net_gex": -1.1
+        },
+        {
+          "strike": 37700.0,
+          "call_gex": 0.48,
+          "put_gex": -13.36,
+          "net_gex": -12.88
+        },
+        {
+          "strike": 37750.0,
+          "call_gex": 0.05,
+          "put_gex": -5.21,
+          "net_gex": -5.15
+        },
+        {
+          "strike": 37800.0,
+          "call_gex": 3.23,
+          "put_gex": -29.16,
+          "net_gex": -25.93
+        },
+        {
+          "strike": 37850.0,
+          "call_gex": 3.85,
+          "put_gex": -5.89,
+          "net_gex": -2.04
+        },
+        {
+          "strike": 37900.0,
+          "call_gex": 321.69,
+          "put_gex": -17.6,
+          "net_gex": 304.1
+        },
+        {
+          "strike": 37950.0,
+          "call_gex": 5.25,
+          "put_gex": -22.45,
+          "net_gex": -17.21
+        },
         {
           "strike": 38000.0,
           "call_gex": 90.21,
@@ -8449,442 +5180,166 @@ window.GEX_EMBEDDED_DATA = {
           "call_gex": 584.44,
           "put_gex": -42.46,
           "net_gex": 541.97
-        },
-        {
-          "strike": 38150.0,
-          "call_gex": 11.99,
-          "put_gex": -42.05,
-          "net_gex": -30.06
-        },
-        {
-          "strike": 38200.0,
-          "call_gex": 595.68,
-          "put_gex": -83.31,
-          "net_gex": 512.37
-        },
-        {
-          "strike": 38250.0,
-          "call_gex": 15.64,
-          "put_gex": -25.9,
-          "net_gex": -10.27
-        },
-        {
-          "strike": 38300.0,
-          "call_gex": 37.37,
-          "put_gex": -62.8,
-          "net_gex": -25.43
-        },
-        {
-          "strike": 38350.0,
-          "call_gex": 2.58,
-          "put_gex": -36.36,
-          "net_gex": -33.78
-        },
-        {
-          "strike": 38400.0,
-          "call_gex": 16.61,
-          "put_gex": -89.97,
-          "net_gex": -73.35
-        },
-        {
-          "strike": 38450.0,
-          "call_gex": 9.54,
-          "put_gex": -56.89,
-          "net_gex": -47.35
-        },
-        {
-          "strike": 38500.0,
-          "call_gex": 78.98,
-          "put_gex": -314.43,
-          "net_gex": -235.46
-        },
-        {
-          "strike": 38550.0,
-          "call_gex": 49.14,
-          "put_gex": -28.31,
-          "net_gex": 20.84
-        },
-        {
-          "strike": 38600.0,
-          "call_gex": 106.9,
-          "put_gex": -207.96,
-          "net_gex": -101.05
-        },
-        {
-          "strike": 38650.0,
-          "call_gex": 38.3,
-          "put_gex": -95.53,
-          "net_gex": -57.23
-        },
-        {
-          "strike": 38700.0,
-          "call_gex": 58.04,
-          "put_gex": -160.31,
-          "net_gex": -102.26
-        },
-        {
-          "strike": 38750.0,
-          "call_gex": 35.4,
-          "put_gex": -75.11,
-          "net_gex": -39.71
-        },
-        {
-          "strike": 38800.0,
-          "call_gex": 90.75,
-          "put_gex": -123.8,
-          "net_gex": -33.05
-        },
-        {
-          "strike": 38850.0,
-          "call_gex": 35.33,
-          "put_gex": -54.01,
-          "net_gex": -18.68
-        },
-        {
-          "strike": 38900.0,
-          "call_gex": 1328.94,
-          "put_gex": -261.99,
-          "net_gex": 1066.95
-        },
-        {
-          "strike": 38950.0,
-          "call_gex": 54.29,
-          "put_gex": -63.07,
-          "net_gex": -8.79
-        },
-        {
-          "strike": 39000.0,
-          "call_gex": 384.53,
-          "put_gex": -526.85,
-          "net_gex": -142.32
-        },
-        {
-          "strike": 39050.0,
-          "call_gex": 54.0,
-          "put_gex": -60.69,
-          "net_gex": -6.69
-        },
-        {
-          "strike": 39100.0,
-          "call_gex": 170.99,
-          "put_gex": -100.46,
-          "net_gex": 70.53
-        },
-        {
-          "strike": 39150.0,
-          "call_gex": 54.67,
-          "put_gex": -42.74,
-          "net_gex": 11.93
-        },
-        {
-          "strike": 39200.0,
-          "call_gex": 130.0,
-          "put_gex": -65.73,
-          "net_gex": 64.28
-        },
-        {
-          "strike": 39250.0,
-          "call_gex": 199.23,
-          "put_gex": -31.26,
-          "net_gex": 167.97
-        },
-        {
-          "strike": 39300.0,
-          "call_gex": 133.73,
-          "put_gex": -64.85,
-          "net_gex": 68.88
-        },
-        {
-          "strike": 39350.0,
-          "call_gex": 47.25,
-          "put_gex": -28.95,
-          "net_gex": 18.31
-        },
-        {
-          "strike": 39400.0,
-          "call_gex": 136.79,
-          "put_gex": -53.91,
-          "net_gex": 82.88
-        },
-        {
-          "strike": 39450.0,
-          "call_gex": 47.95,
-          "put_gex": -19.26,
-          "net_gex": 28.69
-        },
-        {
-          "strike": 39500.0,
-          "call_gex": 446.11,
-          "put_gex": -57.7,
-          "net_gex": 388.41
-        },
-        {
-          "strike": 39550.0,
-          "call_gex": 42.97,
-          "put_gex": -10.74,
-          "net_gex": 32.23
-        },
-        {
-          "strike": 39600.0,
-          "call_gex": 115.47,
-          "put_gex": -46.07,
-          "net_gex": 69.4
-        },
-        {
-          "strike": 39650.0,
-          "call_gex": 44.77,
-          "put_gex": -5.73,
-          "net_gex": 39.03
-        },
-        {
-          "strike": 39700.0,
-          "call_gex": 626.33,
-          "put_gex": -37.6,
-          "net_gex": 588.73
-        },
-        {
-          "strike": 39750.0,
-          "call_gex": 37.4,
-          "put_gex": -8.01,
-          "net_gex": 29.39
-        },
-        {
-          "strike": 39800.0,
-          "call_gex": 262.45,
-          "put_gex": -30.05,
-          "net_gex": 232.4
         }
       ],
       "monthly_gex": [
         {
+          "strike": 36300.0,
+          "call_gex": 1.51,
+          "put_gex": -5.52,
+          "net_gex": -4.01
+        },
+        {
+          "strike": 36400.0,
+          "call_gex": 1.13,
+          "put_gex": -10.14,
+          "net_gex": -9.01
+        },
+        {
+          "strike": 36500.0,
+          "call_gex": 1.41,
+          "put_gex": -34.89,
+          "net_gex": -33.48
+        },
+        {
+          "strike": 36600.0,
+          "call_gex": 0.66,
+          "put_gex": -10.62,
+          "net_gex": -9.95
+        },
+        {
+          "strike": 36700.0,
+          "call_gex": 0.93,
+          "put_gex": -10.21,
+          "net_gex": -9.28
+        },
+        {
+          "strike": 36800.0,
+          "call_gex": 1.38,
+          "put_gex": -20.84,
+          "net_gex": -19.46
+        },
+        {
+          "strike": 36900.0,
+          "call_gex": 0.41,
+          "put_gex": -5.0,
+          "net_gex": -4.59
+        },
+        {
+          "strike": 37000.0,
+          "call_gex": 13.09,
+          "put_gex": -109.91,
+          "net_gex": -96.81
+        },
+        {
+          "strike": 37100.0,
+          "call_gex": 1.02,
+          "put_gex": -23.46,
+          "net_gex": -22.44
+        },
+        {
+          "strike": 37200.0,
+          "call_gex": 0.98,
+          "put_gex": -8.83,
+          "net_gex": -7.85
+        },
+        {
+          "strike": 37300.0,
+          "call_gex": 0.62,
+          "put_gex": -8.81,
+          "net_gex": -8.18
+        },
+        {
+          "strike": 37400.0,
+          "call_gex": 1.42,
+          "put_gex": -10.35,
+          "net_gex": -8.93
+        },
+        {
+          "strike": 37500.0,
+          "call_gex": 23.65,
+          "put_gex": -39.41,
+          "net_gex": -15.77
+        },
+        {
+          "strike": 37550.0,
+          "call_gex": 0.0,
+          "put_gex": -1.75,
+          "net_gex": -1.75
+        },
+        {
+          "strike": 37600.0,
+          "call_gex": 0.96,
+          "put_gex": -27.22,
+          "net_gex": -26.27
+        },
+        {
+          "strike": 37650.0,
+          "call_gex": 0.0,
+          "put_gex": -1.34,
+          "net_gex": -1.34
+        },
+        {
+          "strike": 37700.0,
+          "call_gex": 1.99,
+          "put_gex": -12.81,
+          "net_gex": -10.82
+        },
+        {
+          "strike": 37750.0,
+          "call_gex": 0.0,
+          "put_gex": -1.52,
+          "net_gex": -1.52
+        },
+        {
+          "strike": 37800.0,
+          "call_gex": 1.81,
+          "put_gex": -15.25,
+          "net_gex": -13.44
+        },
+        {
+          "strike": 37850.0,
+          "call_gex": 0.39,
+          "put_gex": -0.92,
+          "net_gex": -0.53
+        },
+        {
+          "strike": 37900.0,
+          "call_gex": 482.05,
+          "put_gex": -22.08,
+          "net_gex": 459.98
+        },
+        {
+          "strike": 37950.0,
+          "call_gex": 0.0,
+          "put_gex": -2.58,
+          "net_gex": -2.58
+        },
+        {
           "strike": 38000.0,
-          "call_gex": 485.95,
-          "put_gex": -221.07,
-          "net_gex": 264.88
+          "call_gex": 487.24,
+          "put_gex": -221.66,
+          "net_gex": 265.58
         },
         {
           "strike": 38050.0,
           "call_gex": 0.0,
-          "put_gex": -3.21,
-          "net_gex": -3.21
+          "put_gex": -3.22,
+          "net_gex": -3.22
         },
         {
           "strike": 38100.0,
-          "call_gex": 8.08,
-          "put_gex": -12.47,
-          "net_gex": -4.39
-        },
-        {
-          "strike": 38150.0,
-          "call_gex": 0.29,
-          "put_gex": -4.16,
-          "net_gex": -3.88
-        },
-        {
-          "strike": 38200.0,
-          "call_gex": 190.3,
-          "put_gex": -13.96,
-          "net_gex": 176.35
-        },
-        {
-          "strike": 38250.0,
-          "call_gex": 0.15,
-          "put_gex": -2.21,
-          "net_gex": -2.06
-        },
-        {
-          "strike": 38300.0,
-          "call_gex": 3.27,
-          "put_gex": -12.49,
-          "net_gex": -9.22
-        },
-        {
-          "strike": 38350.0,
-          "call_gex": 0.3,
-          "put_gex": -3.3,
-          "net_gex": -3.0
-        },
-        {
-          "strike": 38400.0,
-          "call_gex": 1.97,
-          "put_gex": -15.92,
-          "net_gex": -13.95
-        },
-        {
-          "strike": 38450.0,
-          "call_gex": 0.15,
-          "put_gex": -4.44,
-          "net_gex": -4.28
-        },
-        {
-          "strike": 38500.0,
-          "call_gex": 23.59,
-          "put_gex": -123.18,
-          "net_gex": -99.59
-        },
-        {
-          "strike": 38550.0,
-          "call_gex": 1.09,
-          "put_gex": -2.8,
-          "net_gex": -1.71
-        },
-        {
-          "strike": 38600.0,
-          "call_gex": 79.55,
-          "put_gex": -19.07,
-          "net_gex": 60.48
-        },
-        {
-          "strike": 38650.0,
-          "call_gex": 1.73,
-          "put_gex": -20.75,
-          "net_gex": -19.02
-        },
-        {
-          "strike": 38700.0,
-          "call_gex": 42.18,
-          "put_gex": -10.43,
-          "net_gex": 31.76
-        },
-        {
-          "strike": 38750.0,
-          "call_gex": 4.92,
-          "put_gex": -0.95,
-          "net_gex": 3.97
-        },
-        {
-          "strike": 38800.0,
-          "call_gex": 32.33,
-          "put_gex": -89.97,
-          "net_gex": -57.65
-        },
-        {
-          "strike": 38850.0,
-          "call_gex": 3.19,
-          "put_gex": -3.35,
-          "net_gex": -0.16
-        },
-        {
-          "strike": 38900.0,
-          "call_gex": 6.4,
-          "put_gex": -40.02,
-          "net_gex": -33.61
-        },
-        {
-          "strike": 38950.0,
-          "call_gex": 4.01,
-          "put_gex": -5.61,
-          "net_gex": -1.6
-        },
-        {
-          "strike": 39000.0,
-          "call_gex": 64.81,
-          "put_gex": -129.78,
-          "net_gex": -64.97
-        },
-        {
-          "strike": 39050.0,
-          "call_gex": 2.41,
-          "put_gex": -2.25,
-          "net_gex": 0.16
-        },
-        {
-          "strike": 39100.0,
-          "call_gex": 10.26,
-          "put_gex": -12.67,
-          "net_gex": -2.41
-        },
-        {
-          "strike": 39150.0,
-          "call_gex": 4.8,
-          "put_gex": -4.48,
-          "net_gex": 0.32
-        },
-        {
-          "strike": 39200.0,
-          "call_gex": 9.43,
-          "put_gex": -11.03,
-          "net_gex": -1.6
-        },
-        {
-          "strike": 39250.0,
-          "call_gex": 4.46,
-          "put_gex": -2.71,
-          "net_gex": 1.75
-        },
-        {
-          "strike": 39300.0,
-          "call_gex": 8.58,
-          "put_gex": -16.52,
-          "net_gex": -7.94
-        },
-        {
-          "strike": 39350.0,
-          "call_gex": 5.06,
-          "put_gex": -3.64,
-          "net_gex": 1.42
-        },
-        {
-          "strike": 39400.0,
-          "call_gex": 11.97,
-          "put_gex": -9.6,
-          "net_gex": 2.36
-        },
-        {
-          "strike": 39450.0,
-          "call_gex": 4.38,
-          "put_gex": -0.63,
-          "net_gex": 3.76
-        },
-        {
-          "strike": 39500.0,
-          "call_gex": 23.81,
-          "put_gex": -20.23,
-          "net_gex": 3.58
-        },
-        {
-          "strike": 39550.0,
-          "call_gex": 3.71,
-          "put_gex": -0.46,
-          "net_gex": 3.25
-        },
-        {
-          "strike": 39600.0,
-          "call_gex": 10.43,
-          "put_gex": -9.36,
-          "net_gex": 1.07
-        },
-        {
-          "strike": 39650.0,
-          "call_gex": 1.98,
-          "put_gex": -0.15,
-          "net_gex": 1.83
-        },
-        {
-          "strike": 39700.0,
-          "call_gex": 8.75,
-          "put_gex": -6.79,
-          "net_gex": 1.96
-        },
-        {
-          "strike": 39750.0,
-          "call_gex": 2.99,
-          "put_gex": -0.3,
-          "net_gex": 2.69
-        },
-        {
-          "strike": 39800.0,
-          "call_gex": 8.43,
-          "put_gex": -19.38,
-          "net_gex": -10.95
+          "call_gex": 8.1,
+          "put_gex": -12.51,
+          "net_gex": -4.41
         }
       ]
     },
     {
-      "id": "t1_day",
-      "label": "T-1 日盤",
+      "id": "t2_day",
+      "label": "T-2 日盤",
       "date_display": "12/9 (三) ☀️",
-      "full_name": "12/9 (三) T-1 日盤",
+      "full_name": "12/9 (三) T-2 日盤",
       "spot_price": 38633.29,
       "two_price": 302.13,
       "txf_price": 38633.0,
@@ -8904,604 +5359,544 @@ window.GEX_EMBEDDED_DATA = {
       "has_snapshot": true,
       "total_gex": [
         {
-          "strike": 38000.0,
-          "call_gex": 728.74,
-          "put_gex": -624.62,
-          "net_gex": 104.12,
-          "vex": -3.61,
-          "gex_plus": 100.51,
-          "w1_call": 0.1,
-          "w1_put": -1.9,
+          "strike": 36300.0,
+          "call_gex": 1.94,
+          "put_gex": -7.11,
+          "net_gex": -5.17,
+          "vex": 0.78,
+          "gex_plus": -4.39,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
           "w2_call": 0.0,
           "w2_put": -0.0,
-          "mth_call": 524.0,
-          "mth_put": -238.38,
+          "mth_call": 1.94,
+          "mth_put": -7.09,
+          "fri_call": 0.0,
+          "fri_put": -0.02
+        },
+        {
+          "strike": 36400.0,
+          "call_gex": 1.44,
+          "put_gex": -12.93,
+          "net_gex": -11.49,
+          "vex": 1.66,
+          "gex_plus": -9.83,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.44,
+          "mth_put": -12.89,
+          "fri_call": 0.0,
+          "fri_put": -0.04
+        },
+        {
+          "strike": 36500.0,
+          "call_gex": 1.78,
+          "put_gex": -44.56,
+          "net_gex": -42.78,
+          "vex": 5.89,
+          "gex_plus": -36.89,
+          "w1_call": 0.0,
+          "w1_put": -0.3,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.78,
+          "mth_put": -43.86,
+          "fri_call": 0.0,
+          "fri_put": -0.39
+        },
+        {
+          "strike": 36600.0,
+          "call_gex": 0.83,
+          "put_gex": -13.58,
+          "net_gex": -12.75,
+          "vex": 1.67,
+          "gex_plus": -11.08,
+          "w1_call": 0.0,
+          "w1_put": -0.08,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.83,
+          "mth_put": -13.21,
+          "fri_call": 0.0,
+          "fri_put": -0.29
+        },
+        {
+          "strike": 36700.0,
+          "call_gex": 1.14,
+          "put_gex": -12.94,
+          "net_gex": -11.8,
+          "vex": 1.47,
+          "gex_plus": -10.33,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.14,
+          "mth_put": -12.58,
+          "fri_call": 0.0,
+          "fri_put": -0.37
+        },
+        {
+          "strike": 36800.0,
+          "call_gex": 1.68,
+          "put_gex": -27.64,
+          "net_gex": -25.96,
+          "vex": 3.05,
+          "gex_plus": -22.91,
+          "w1_call": 0.0,
+          "w1_put": -0.41,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.68,
+          "mth_put": -25.4,
+          "fri_call": 0.0,
+          "fri_put": -1.83
+        },
+        {
+          "strike": 36900.0,
+          "call_gex": 0.74,
+          "put_gex": -7.36,
+          "net_gex": -6.62,
+          "vex": 0.74,
+          "gex_plus": -5.88,
+          "w1_call": 0.25,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.49,
+          "mth_put": -6.03,
+          "fri_call": 0.0,
+          "fri_put": -1.34
+        },
+        {
+          "strike": 37000.0,
+          "call_gex": 15.75,
+          "put_gex": -148.73,
+          "net_gex": -132.98,
+          "vex": 13.88,
+          "gex_plus": -119.11,
+          "w1_call": 0.0,
+          "w1_put": -0.85,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 15.63,
+          "mth_put": -131.22,
+          "fri_call": 0.11,
+          "fri_put": -16.65
+        },
+        {
+          "strike": 37100.0,
+          "call_gex": 1.26,
+          "put_gex": -32.42,
+          "net_gex": -31.16,
+          "vex": 3.05,
+          "gex_plus": -28.12,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.21,
+          "mth_put": -27.72,
+          "fri_call": 0.05,
+          "fri_put": -4.7
+        },
+        {
+          "strike": 37200.0,
+          "call_gex": 1.19,
+          "put_gex": -14.6,
+          "net_gex": -13.41,
+          "vex": 1.23,
+          "gex_plus": -12.18,
+          "w1_call": 0.0,
+          "w1_put": -0.09,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.15,
+          "mth_put": -10.33,
+          "fri_call": 0.04,
+          "fri_put": -4.18
+        },
+        {
+          "strike": 37300.0,
+          "call_gex": 0.82,
+          "put_gex": -17.53,
+          "net_gex": -16.71,
+          "vex": 1.42,
+          "gex_plus": -15.29,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.72,
+          "mth_put": -10.2,
+          "fri_call": 0.1,
+          "fri_put": -7.34
+        },
+        {
+          "strike": 37400.0,
+          "call_gex": 1.67,
+          "put_gex": -30.04,
+          "net_gex": -28.37,
+          "vex": 2.24,
+          "gex_plus": -26.13,
+          "w1_call": 0.0,
+          "w1_put": -0.37,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.62,
+          "mth_put": -11.86,
+          "fri_call": 0.05,
+          "fri_put": -17.8
+        },
+        {
+          "strike": 37500.0,
+          "call_gex": 28.24,
+          "put_gex": -96.67,
+          "net_gex": -68.42,
+          "vex": 4.97,
+          "gex_plus": -63.46,
+          "w1_call": 0.0,
+          "w1_put": -0.47,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 26.83,
+          "mth_put": -44.72,
+          "fri_call": 1.41,
+          "fri_put": -51.48
+        },
+        {
+          "strike": 37550.0,
+          "call_gex": 0.0,
+          "put_gex": -3.07,
+          "net_gex": -3.07,
+          "vex": 0.21,
+          "gex_plus": -2.86,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.0,
+          "mth_put": -1.98,
+          "fri_call": 0.0,
+          "fri_put": -1.09
+        },
+        {
+          "strike": 37600.0,
+          "call_gex": 1.77,
+          "put_gex": -51.85,
+          "net_gex": -50.09,
+          "vex": 3.27,
+          "gex_plus": -46.82,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.07,
+          "mth_put": -30.58,
+          "fri_call": 0.69,
+          "fri_put": -21.28
+        },
+        {
+          "strike": 37650.0,
+          "call_gex": 0.35,
+          "put_gex": -5.43,
+          "net_gex": -5.09,
+          "vex": 0.32,
+          "gex_plus": -4.77,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.0,
+          "mth_put": -1.5,
+          "fri_call": 0.35,
+          "fri_put": -3.94
+        },
+        {
+          "strike": 37700.0,
+          "call_gex": 3.69,
+          "put_gex": -55.81,
+          "net_gex": -52.11,
+          "vex": 3.1,
+          "gex_plus": -49.01,
+          "w1_call": 0.0,
+          "w1_put": -0.19,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 2.21,
+          "mth_put": -14.25,
+          "fri_call": 1.48,
+          "fri_put": -41.36
+        },
+        {
+          "strike": 37750.0,
+          "call_gex": 0.15,
+          "put_gex": -16.99,
+          "net_gex": -16.83,
+          "vex": 0.95,
+          "gex_plus": -15.88,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.0,
+          "mth_put": -1.68,
+          "fri_call": 0.15,
+          "fri_put": -15.3
+        },
+        {
+          "strike": 37800.0,
+          "call_gex": 10.99,
+          "put_gex": -98.15,
+          "net_gex": -87.16,
+          "vex": 4.63,
+          "gex_plus": -82.53,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.99,
+          "mth_put": -16.78,
+          "fri_call": 9.0,
+          "fri_put": -81.37
+        },
+        {
+          "strike": 37850.0,
+          "call_gex": 10.63,
+          "put_gex": -16.61,
+          "net_gex": -5.98,
+          "vex": 0.3,
+          "gex_plus": -5.68,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.43,
+          "mth_put": -1.01,
+          "fri_call": 10.2,
+          "fri_put": -15.6
+        },
+        {
+          "strike": 37900.0,
+          "call_gex": 1334.73,
+          "put_gex": -68.33,
+          "net_gex": 1266.39,
+          "vex": -58.46,
+          "gex_plus": 1207.93,
+          "w1_call": 0.1,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 525.33,
+          "mth_put": -24.06,
+          "fri_call": 809.3,
+          "fri_put": -44.27
+        },
+        {
+          "strike": 37950.0,
+          "call_gex": 12.53,
+          "put_gex": -56.43,
+          "net_gex": -43.9,
+          "vex": 1.92,
+          "gex_plus": -41.99,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.0,
+          "mth_put": -2.8,
+          "fri_call": 12.53,
+          "fri_put": -53.63
+        },
+        {
+          "strike": 38000.0,
+          "call_gex": 730.44,
+          "put_gex": -625.39,
+          "net_gex": 105.04,
+          "vex": -3.66,
+          "gex_plus": 101.39,
+          "w1_call": 0.1,
+          "w1_put": -1.91,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 525.69,
+          "mth_put": -239.15,
           "fri_call": 204.64,
           "fri_put": -384.33
         },
         {
           "strike": 38050.0,
           "call_gex": 4.26,
-          "put_gex": -67.38,
-          "net_gex": -63.12,
-          "vex": 2.34,
-          "gex_plus": -60.77,
+          "put_gex": -67.39,
+          "net_gex": -63.13,
+          "vex": 2.35,
+          "gex_plus": -60.78,
           "w1_call": 0.0,
           "w1_put": -0.0,
           "w2_call": 0.0,
           "w2_put": -0.0,
           "mth_call": 0.0,
-          "mth_put": -3.45,
+          "mth_put": -3.46,
           "fri_call": 4.26,
           "fri_put": -63.93
         },
         {
           "strike": 38100.0,
-          "call_gex": 1204.63,
-          "put_gex": -100.2,
-          "net_gex": 1104.43,
+          "call_gex": 1204.65,
+          "put_gex": -100.24,
+          "net_gex": 1104.41,
           "vex": -37.6,
-          "gex_plus": 1066.83,
+          "gex_plus": 1066.82,
           "w1_call": 0.2,
           "w1_put": -0.0,
           "w2_call": 0.0,
           "w2_put": -0.0,
-          "mth_call": 8.62,
-          "mth_put": -13.32,
+          "mth_call": 8.65,
+          "mth_put": -13.36,
           "fri_call": 1195.8,
           "fri_put": -86.88
-        },
-        {
-          "strike": 38150.0,
-          "call_gex": 23.6,
-          "put_gex": -86.15,
-          "net_gex": -62.55,
-          "vex": 1.92,
-          "gex_plus": -60.63,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 0.31,
-          "mth_put": -4.42,
-          "fri_call": 23.3,
-          "fri_put": -81.73
-        },
-        {
-          "strike": 38200.0,
-          "call_gex": 1300.78,
-          "put_gex": -168.65,
-          "net_gex": 1132.13,
-          "vex": -30.82,
-          "gex_plus": 1101.32,
-          "w1_call": 0.0,
-          "w1_put": -0.1,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 201.18,
-          "mth_put": -14.75,
-          "fri_call": 1099.6,
-          "fri_put": -153.79
-        },
-        {
-          "strike": 38250.0,
-          "call_gex": 27.57,
-          "put_gex": -47.85,
-          "net_gex": -20.27,
-          "vex": 0.49,
-          "gex_plus": -19.79,
-          "w1_call": 0.0,
-          "w1_put": -0.1,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 0.15,
-          "mth_put": -2.32,
-          "fri_call": 27.42,
-          "fri_put": -45.43
-        },
-        {
-          "strike": 38300.0,
-          "call_gex": 65.67,
-          "put_gex": -117.68,
-          "net_gex": -52.01,
-          "vex": 1.08,
-          "gex_plus": -50.93,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 3.42,
-          "mth_put": -13.07,
-          "fri_call": 62.25,
-          "fri_put": -104.61
-        },
-        {
-          "strike": 38350.0,
-          "call_gex": 4.39,
-          "put_gex": -60.99,
-          "net_gex": -56.6,
-          "vex": 1.01,
-          "gex_plus": -55.59,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 0.31,
-          "mth_put": -3.44,
-          "fri_call": 4.08,
-          "fri_put": -57.55
-        },
-        {
-          "strike": 38400.0,
-          "call_gex": 27.13,
-          "put_gex": -151.8,
-          "net_gex": -124.67,
-          "vex": 1.8,
-          "gex_plus": -122.86,
-          "w1_call": 0.1,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 2.04,
-          "mth_put": -16.5,
-          "fri_call": 24.98,
-          "fri_put": -135.29
-        },
-        {
-          "strike": 38450.0,
-          "call_gex": 13.79,
-          "put_gex": -85.86,
-          "net_gex": -72.07,
-          "vex": 0.82,
-          "gex_plus": -71.25,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 0.16,
-          "mth_put": -4.58,
-          "fri_call": 13.63,
-          "fri_put": -81.28
-        },
-        {
-          "strike": 38500.0,
-          "call_gex": 132.06,
-          "put_gex": -553.37,
-          "net_gex": -421.31,
-          "vex": 3.28,
-          "gex_plus": -418.03,
-          "w1_call": 0.62,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 24.21,
-          "mth_put": -126.43,
-          "fri_call": 107.23,
-          "fri_put": -426.94
-        },
-        {
-          "strike": 38550.0,
-          "call_gex": 64.52,
-          "put_gex": -39.59,
-          "net_gex": 24.93,
-          "vex": -0.13,
-          "gex_plus": 24.8,
-          "w1_call": 0.0,
-          "w1_put": -0.21,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 1.11,
-          "mth_put": -2.85,
-          "fri_call": 63.41,
-          "fri_put": -36.52
-        },
-        {
-          "strike": 38600.0,
-          "call_gex": 212.06,
-          "put_gex": -274.5,
-          "net_gex": -62.45,
-          "vex": 0.25,
-          "gex_plus": -62.2,
-          "w1_call": 0.1,
-          "w1_put": -0.1,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 80.86,
-          "mth_put": -19.38,
-          "fri_call": 131.09,
-          "fri_put": -255.02
-        },
-        {
-          "strike": 38650.0,
-          "call_gex": 46.49,
-          "put_gex": -132.33,
-          "net_gex": -85.84,
-          "vex": -0.15,
-          "gex_plus": -85.99,
-          "w1_call": 0.1,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 1.75,
-          "mth_put": -20.99,
-          "fri_call": 44.64,
-          "fri_put": -111.35
-        },
-        {
-          "strike": 38700.0,
-          "call_gex": 106.87,
-          "put_gex": -189.03,
-          "net_gex": -82.16,
-          "vex": -0.3,
-          "gex_plus": -82.47,
-          "w1_call": 0.1,
-          "w1_put": -0.93,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 42.46,
-          "mth_put": -10.5,
-          "fri_call": 64.3,
-          "fri_put": -177.6
-        },
-        {
-          "strike": 38750.0,
-          "call_gex": 42.21,
-          "put_gex": -80.06,
-          "net_gex": -37.85,
-          "vex": -0.28,
-          "gex_plus": -38.13,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 4.93,
-          "mth_put": -0.95,
-          "fri_call": 37.28,
-          "fri_put": -79.1
-        },
-        {
-          "strike": 38800.0,
-          "call_gex": 123.08,
-          "put_gex": -213.63,
-          "net_gex": -90.55,
-          "vex": -1.1,
-          "gex_plus": -91.65,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 32.23,
-          "mth_put": -89.69,
-          "fri_call": 90.85,
-          "fri_put": -123.94
-        },
-        {
-          "strike": 38850.0,
-          "call_gex": 36.8,
-          "put_gex": -54.73,
-          "net_gex": -17.93,
-          "vex": -0.25,
-          "gex_plus": -18.18,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 3.17,
-          "mth_put": -3.33,
-          "fri_call": 33.63,
-          "fri_put": -51.4
-        },
-        {
-          "strike": 38900.0,
-          "call_gex": 1208.85,
-          "put_gex": -276.58,
-          "net_gex": 932.27,
-          "vex": 15.95,
-          "gex_plus": 948.23,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 6.32,
-          "mth_put": -39.5,
-          "fri_call": 1202.53,
-          "fri_put": -237.07
-        },
-        {
-          "strike": 38950.0,
-          "call_gex": 50.64,
-          "put_gex": -59.78,
-          "net_gex": -9.14,
-          "vex": -0.19,
-          "gex_plus": -9.33,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 3.94,
-          "mth_put": -5.51,
-          "fri_call": 46.71,
-          "fri_put": -54.27
-        },
-        {
-          "strike": 39000.0,
-          "call_gex": 378.05,
-          "put_gex": -570.33,
-          "net_gex": -192.28,
-          "vex": -4.72,
-          "gex_plus": -197.0,
-          "w1_call": 0.1,
-          "w1_put": -12.42,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 63.37,
-          "mth_put": -126.89,
-          "fri_call": 314.58,
-          "fri_put": -431.02
-        },
-        {
-          "strike": 39050.0,
-          "call_gex": 44.35,
-          "put_gex": -49.5,
-          "net_gex": -5.15,
-          "vex": -0.14,
-          "gex_plus": -5.29,
-          "w1_call": 0.0,
-          "w1_put": -0.1,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 2.34,
-          "mth_put": -2.19,
-          "fri_call": 42.01,
-          "fri_put": -47.21
-        },
-        {
-          "strike": 39100.0,
-          "call_gex": 136.45,
-          "put_gex": -86.59,
-          "net_gex": 49.85,
-          "vex": 1.48,
-          "gex_plus": 51.33,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 9.94,
-          "mth_put": -12.27,
-          "fri_call": 126.51,
-          "fri_put": -74.33
-        },
-        {
-          "strike": 39150.0,
-          "call_gex": 43.1,
-          "put_gex": -34.39,
-          "net_gex": 8.7,
-          "vex": 0.29,
-          "gex_plus": 8.99,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 4.63,
-          "mth_put": -4.32,
-          "fri_call": 38.47,
-          "fri_put": -30.07
-        },
-        {
-          "strike": 39200.0,
-          "call_gex": 96.46,
-          "put_gex": -54.66,
-          "net_gex": 41.79,
-          "vex": 1.51,
-          "gex_plus": 43.3,
-          "w1_call": 0.41,
-          "w1_put": -0.1,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 9.04,
-          "mth_put": -10.58,
-          "fri_call": 87.0,
-          "fri_put": -43.99
-        },
-        {
-          "strike": 39250.0,
-          "call_gex": 131.19,
-          "put_gex": -22.49,
-          "net_gex": 108.7,
-          "vex": 4.27,
-          "gex_plus": 112.98,
-          "w1_call": 0.1,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 4.26,
-          "mth_put": -2.59,
-          "fri_call": 126.83,
-          "fri_put": -19.9
-        },
-        {
-          "strike": 39300.0,
-          "call_gex": 89.23,
-          "put_gex": -54.96,
-          "net_gex": 34.27,
-          "vex": 1.44,
-          "gex_plus": 35.71,
-          "w1_call": 0.1,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 8.15,
-          "mth_put": -15.69,
-          "fri_call": 80.98,
-          "fri_put": -39.27
-        },
-        {
-          "strike": 39350.0,
-          "call_gex": 32.11,
-          "put_gex": -20.12,
-          "net_gex": 11.99,
-          "vex": 0.55,
-          "gex_plus": 12.54,
-          "w1_call": 0.1,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 4.79,
-          "mth_put": -3.44,
-          "fri_call": 27.22,
-          "fri_put": -16.68
-        },
-        {
-          "strike": 39400.0,
-          "call_gex": 86.23,
-          "put_gex": -38.78,
-          "net_gex": 47.44,
-          "vex": 2.31,
-          "gex_plus": 49.75,
-          "w1_call": 0.0,
-          "w1_put": -0.2,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 11.26,
-          "mth_put": -9.04,
-          "fri_call": 74.97,
-          "fri_put": -29.55
-        },
-        {
-          "strike": 39450.0,
-          "call_gex": 29.11,
-          "put_gex": -10.73,
-          "net_gex": 18.38,
-          "vex": 0.96,
-          "gex_plus": 19.34,
-          "w1_call": 0.0,
-          "w1_put": -0.1,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 4.11,
-          "mth_put": -0.59,
-          "fri_call": 25.0,
-          "fri_put": -10.04
-        },
-        {
-          "strike": 39500.0,
-          "call_gex": 243.72,
-          "put_gex": -47.48,
-          "net_gex": 196.24,
-          "vex": 10.78,
-          "gex_plus": 207.02,
-          "w1_call": 0.2,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 22.19,
-          "mth_put": -18.85,
-          "fri_call": 221.33,
-          "fri_put": -28.63
-        },
-        {
-          "strike": 39550.0,
-          "call_gex": 23.73,
-          "put_gex": -5.5,
-          "net_gex": 18.23,
-          "vex": 1.06,
-          "gex_plus": 19.29,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 3.44,
-          "mth_put": -0.43,
-          "fri_call": 20.29,
-          "fri_put": -5.07
-        },
-        {
-          "strike": 39600.0,
-          "call_gex": 61.6,
-          "put_gex": -29.33,
-          "net_gex": 32.27,
-          "vex": 1.98,
-          "gex_plus": 34.24,
-          "w1_call": 0.1,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 9.63,
-          "mth_put": -8.64,
-          "fri_call": 51.87,
-          "fri_put": -20.7
-        },
-        {
-          "strike": 39650.0,
-          "call_gex": 21.35,
-          "put_gex": -2.59,
-          "net_gex": 18.76,
-          "vex": 1.21,
-          "gex_plus": 19.97,
-          "w1_call": 0.4,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 1.82,
-          "mth_put": -0.14,
-          "fri_call": 19.14,
-          "fri_put": -2.45
-        },
-        {
-          "strike": 39700.0,
-          "call_gex": 262.94,
-          "put_gex": -21.51,
-          "net_gex": 241.44,
-          "vex": 16.27,
-          "gex_plus": 257.7,
-          "w1_call": 0.1,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 8.0,
-          "mth_put": -6.21,
-          "fri_call": 254.84,
-          "fri_put": -15.3
-        },
-        {
-          "strike": 39750.0,
-          "call_gex": 17.4,
-          "put_gex": -3.38,
-          "net_gex": 14.02,
-          "vex": 0.99,
-          "gex_plus": 15.02,
-          "w1_call": 0.2,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 2.72,
-          "mth_put": -0.27,
-          "fri_call": 14.48,
-          "fri_put": -3.1
-        },
-        {
-          "strike": 39800.0,
-          "call_gex": 104.48,
-          "put_gex": -28.63,
-          "net_gex": 75.85,
-          "vex": 5.56,
-          "gex_plus": 81.41,
-          "w1_call": 0.1,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 7.64,
-          "mth_put": -17.55,
-          "fri_call": 96.74,
-          "fri_put": -11.08
         }
       ],
       "weekly_gex": [
         {
+          "strike": 36300.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 36400.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 36500.0,
+          "call_gex": 0.0,
+          "put_gex": -0.3,
+          "net_gex": -0.3
+        },
+        {
+          "strike": 36600.0,
+          "call_gex": 0.0,
+          "put_gex": -0.08,
+          "net_gex": -0.08
+        },
+        {
+          "strike": 36700.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 36800.0,
+          "call_gex": 0.0,
+          "put_gex": -0.41,
+          "net_gex": -0.41
+        },
+        {
+          "strike": 36900.0,
+          "call_gex": 0.25,
+          "put_gex": -0.0,
+          "net_gex": 0.25
+        },
+        {
+          "strike": 37000.0,
+          "call_gex": 0.0,
+          "put_gex": -0.85,
+          "net_gex": -0.85
+        },
+        {
+          "strike": 37100.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37200.0,
+          "call_gex": 0.0,
+          "put_gex": -0.09,
+          "net_gex": -0.09
+        },
+        {
+          "strike": 37300.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37400.0,
+          "call_gex": 0.0,
+          "put_gex": -0.37,
+          "net_gex": -0.37
+        },
+        {
+          "strike": 37500.0,
+          "call_gex": 0.0,
+          "put_gex": -0.47,
+          "net_gex": -0.47
+        },
+        {
+          "strike": 37550.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37600.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37650.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37700.0,
+          "call_gex": 0.0,
+          "put_gex": -0.19,
+          "net_gex": -0.19
+        },
+        {
+          "strike": 37750.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37800.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37850.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37900.0,
+          "call_gex": 0.1,
+          "put_gex": -0.0,
+          "net_gex": 0.1
+        },
+        {
+          "strike": 37950.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
           "strike": 38000.0,
           "call_gex": 0.1,
-          "put_gex": -1.9,
-          "net_gex": -1.8
+          "put_gex": -1.91,
+          "net_gex": -1.81
         },
         {
           "strike": 38050.0,
@@ -9514,213 +5909,141 @@ window.GEX_EMBEDDED_DATA = {
           "call_gex": 0.2,
           "put_gex": -0.0,
           "net_gex": 0.2
-        },
-        {
-          "strike": 38150.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38200.0,
-          "call_gex": 0.0,
-          "put_gex": -0.1,
-          "net_gex": -0.1
-        },
-        {
-          "strike": 38250.0,
-          "call_gex": 0.0,
-          "put_gex": -0.1,
-          "net_gex": -0.1
-        },
-        {
-          "strike": 38300.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38350.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38400.0,
-          "call_gex": 0.1,
-          "put_gex": -0.0,
-          "net_gex": 0.1
-        },
-        {
-          "strike": 38450.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38500.0,
-          "call_gex": 0.62,
-          "put_gex": -0.0,
-          "net_gex": 0.62
-        },
-        {
-          "strike": 38550.0,
-          "call_gex": 0.0,
-          "put_gex": -0.21,
-          "net_gex": -0.21
-        },
-        {
-          "strike": 38600.0,
-          "call_gex": 0.1,
-          "put_gex": -0.1,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38650.0,
-          "call_gex": 0.1,
-          "put_gex": -0.0,
-          "net_gex": 0.1
-        },
-        {
-          "strike": 38700.0,
-          "call_gex": 0.1,
-          "put_gex": -0.93,
-          "net_gex": -0.83
-        },
-        {
-          "strike": 38750.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38800.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38850.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38900.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38950.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 39000.0,
-          "call_gex": 0.1,
-          "put_gex": -12.42,
-          "net_gex": -12.32
-        },
-        {
-          "strike": 39050.0,
-          "call_gex": 0.0,
-          "put_gex": -0.1,
-          "net_gex": -0.1
-        },
-        {
-          "strike": 39100.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 39150.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 39200.0,
-          "call_gex": 0.41,
-          "put_gex": -0.1,
-          "net_gex": 0.31
-        },
-        {
-          "strike": 39250.0,
-          "call_gex": 0.1,
-          "put_gex": -0.0,
-          "net_gex": 0.1
-        },
-        {
-          "strike": 39300.0,
-          "call_gex": 0.1,
-          "put_gex": -0.0,
-          "net_gex": 0.1
-        },
-        {
-          "strike": 39350.0,
-          "call_gex": 0.1,
-          "put_gex": -0.0,
-          "net_gex": 0.1
-        },
-        {
-          "strike": 39400.0,
-          "call_gex": 0.0,
-          "put_gex": -0.2,
-          "net_gex": -0.2
-        },
-        {
-          "strike": 39450.0,
-          "call_gex": 0.0,
-          "put_gex": -0.1,
-          "net_gex": -0.1
-        },
-        {
-          "strike": 39500.0,
-          "call_gex": 0.2,
-          "put_gex": -0.0,
-          "net_gex": 0.2
-        },
-        {
-          "strike": 39550.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 39600.0,
-          "call_gex": 0.1,
-          "put_gex": -0.0,
-          "net_gex": 0.1
-        },
-        {
-          "strike": 39650.0,
-          "call_gex": 0.4,
-          "put_gex": -0.0,
-          "net_gex": 0.4
-        },
-        {
-          "strike": 39700.0,
-          "call_gex": 0.1,
-          "put_gex": -0.0,
-          "net_gex": 0.1
-        },
-        {
-          "strike": 39750.0,
-          "call_gex": 0.2,
-          "put_gex": -0.0,
-          "net_gex": 0.2
-        },
-        {
-          "strike": 39800.0,
-          "call_gex": 0.1,
-          "put_gex": -0.0,
-          "net_gex": 0.1
         }
       ],
       "friday_gex": [
+        {
+          "strike": 36300.0,
+          "call_gex": 0.0,
+          "put_gex": -0.02,
+          "net_gex": -0.02
+        },
+        {
+          "strike": 36400.0,
+          "call_gex": 0.0,
+          "put_gex": -0.04,
+          "net_gex": -0.04
+        },
+        {
+          "strike": 36500.0,
+          "call_gex": 0.0,
+          "put_gex": -0.39,
+          "net_gex": -0.39
+        },
+        {
+          "strike": 36600.0,
+          "call_gex": 0.0,
+          "put_gex": -0.29,
+          "net_gex": -0.29
+        },
+        {
+          "strike": 36700.0,
+          "call_gex": 0.0,
+          "put_gex": -0.37,
+          "net_gex": -0.37
+        },
+        {
+          "strike": 36800.0,
+          "call_gex": 0.0,
+          "put_gex": -1.83,
+          "net_gex": -1.83
+        },
+        {
+          "strike": 36900.0,
+          "call_gex": 0.0,
+          "put_gex": -1.34,
+          "net_gex": -1.34
+        },
+        {
+          "strike": 37000.0,
+          "call_gex": 0.11,
+          "put_gex": -16.65,
+          "net_gex": -16.54
+        },
+        {
+          "strike": 37100.0,
+          "call_gex": 0.05,
+          "put_gex": -4.7,
+          "net_gex": -4.64
+        },
+        {
+          "strike": 37200.0,
+          "call_gex": 0.04,
+          "put_gex": -4.18,
+          "net_gex": -4.13
+        },
+        {
+          "strike": 37300.0,
+          "call_gex": 0.1,
+          "put_gex": -7.34,
+          "net_gex": -7.24
+        },
+        {
+          "strike": 37400.0,
+          "call_gex": 0.05,
+          "put_gex": -17.8,
+          "net_gex": -17.75
+        },
+        {
+          "strike": 37500.0,
+          "call_gex": 1.41,
+          "put_gex": -51.48,
+          "net_gex": -50.07
+        },
+        {
+          "strike": 37550.0,
+          "call_gex": 0.0,
+          "put_gex": -1.09,
+          "net_gex": -1.09
+        },
+        {
+          "strike": 37600.0,
+          "call_gex": 0.69,
+          "put_gex": -21.28,
+          "net_gex": -20.58
+        },
+        {
+          "strike": 37650.0,
+          "call_gex": 0.35,
+          "put_gex": -3.94,
+          "net_gex": -3.59
+        },
+        {
+          "strike": 37700.0,
+          "call_gex": 1.48,
+          "put_gex": -41.36,
+          "net_gex": -39.89
+        },
+        {
+          "strike": 37750.0,
+          "call_gex": 0.15,
+          "put_gex": -15.3,
+          "net_gex": -15.15
+        },
+        {
+          "strike": 37800.0,
+          "call_gex": 9.0,
+          "put_gex": -81.37,
+          "net_gex": -72.37
+        },
+        {
+          "strike": 37850.0,
+          "call_gex": 10.2,
+          "put_gex": -15.6,
+          "net_gex": -5.4
+        },
+        {
+          "strike": 37900.0,
+          "call_gex": 809.3,
+          "put_gex": -44.27,
+          "net_gex": 765.03
+        },
+        {
+          "strike": 37950.0,
+          "call_gex": 12.53,
+          "put_gex": -53.63,
+          "net_gex": -41.1
+        },
         {
           "strike": 38000.0,
           "call_gex": 204.64,
@@ -9738,442 +6061,166 @@ window.GEX_EMBEDDED_DATA = {
           "call_gex": 1195.8,
           "put_gex": -86.88,
           "net_gex": 1108.92
-        },
-        {
-          "strike": 38150.0,
-          "call_gex": 23.3,
-          "put_gex": -81.73,
-          "net_gex": -58.43
-        },
-        {
-          "strike": 38200.0,
-          "call_gex": 1099.6,
-          "put_gex": -153.79,
-          "net_gex": 945.81
-        },
-        {
-          "strike": 38250.0,
-          "call_gex": 27.42,
-          "put_gex": -45.43,
-          "net_gex": -18.01
-        },
-        {
-          "strike": 38300.0,
-          "call_gex": 62.25,
-          "put_gex": -104.61,
-          "net_gex": -42.36
-        },
-        {
-          "strike": 38350.0,
-          "call_gex": 4.08,
-          "put_gex": -57.55,
-          "net_gex": -53.47
-        },
-        {
-          "strike": 38400.0,
-          "call_gex": 24.98,
-          "put_gex": -135.29,
-          "net_gex": -110.31
-        },
-        {
-          "strike": 38450.0,
-          "call_gex": 13.63,
-          "put_gex": -81.28,
-          "net_gex": -67.65
-        },
-        {
-          "strike": 38500.0,
-          "call_gex": 107.23,
-          "put_gex": -426.94,
-          "net_gex": -319.7
-        },
-        {
-          "strike": 38550.0,
-          "call_gex": 63.41,
-          "put_gex": -36.52,
-          "net_gex": 26.89
-        },
-        {
-          "strike": 38600.0,
-          "call_gex": 131.09,
-          "put_gex": -255.02,
-          "net_gex": -123.93
-        },
-        {
-          "strike": 38650.0,
-          "call_gex": 44.64,
-          "put_gex": -111.35,
-          "net_gex": -66.7
-        },
-        {
-          "strike": 38700.0,
-          "call_gex": 64.3,
-          "put_gex": -177.6,
-          "net_gex": -113.29
-        },
-        {
-          "strike": 38750.0,
-          "call_gex": 37.28,
-          "put_gex": -79.1,
-          "net_gex": -41.82
-        },
-        {
-          "strike": 38800.0,
-          "call_gex": 90.85,
-          "put_gex": -123.94,
-          "net_gex": -33.08
-        },
-        {
-          "strike": 38850.0,
-          "call_gex": 33.63,
-          "put_gex": -51.4,
-          "net_gex": -17.77
-        },
-        {
-          "strike": 38900.0,
-          "call_gex": 1202.53,
-          "put_gex": -237.07,
-          "net_gex": 965.46
-        },
-        {
-          "strike": 38950.0,
-          "call_gex": 46.71,
-          "put_gex": -54.27,
-          "net_gex": -7.56
-        },
-        {
-          "strike": 39000.0,
-          "call_gex": 314.58,
-          "put_gex": -431.02,
-          "net_gex": -116.43
-        },
-        {
-          "strike": 39050.0,
-          "call_gex": 42.01,
-          "put_gex": -47.21,
-          "net_gex": -5.2
-        },
-        {
-          "strike": 39100.0,
-          "call_gex": 126.51,
-          "put_gex": -74.33,
-          "net_gex": 52.18
-        },
-        {
-          "strike": 39150.0,
-          "call_gex": 38.47,
-          "put_gex": -30.07,
-          "net_gex": 8.39
-        },
-        {
-          "strike": 39200.0,
-          "call_gex": 87.0,
-          "put_gex": -43.99,
-          "net_gex": 43.02
-        },
-        {
-          "strike": 39250.0,
-          "call_gex": 126.83,
-          "put_gex": -19.9,
-          "net_gex": 106.93
-        },
-        {
-          "strike": 39300.0,
-          "call_gex": 80.98,
-          "put_gex": -39.27,
-          "net_gex": 41.71
-        },
-        {
-          "strike": 39350.0,
-          "call_gex": 27.22,
-          "put_gex": -16.68,
-          "net_gex": 10.55
-        },
-        {
-          "strike": 39400.0,
-          "call_gex": 74.97,
-          "put_gex": -29.55,
-          "net_gex": 45.42
-        },
-        {
-          "strike": 39450.0,
-          "call_gex": 25.0,
-          "put_gex": -10.04,
-          "net_gex": 14.96
-        },
-        {
-          "strike": 39500.0,
-          "call_gex": 221.33,
-          "put_gex": -28.63,
-          "net_gex": 192.7
-        },
-        {
-          "strike": 39550.0,
-          "call_gex": 20.29,
-          "put_gex": -5.07,
-          "net_gex": 15.21
-        },
-        {
-          "strike": 39600.0,
-          "call_gex": 51.87,
-          "put_gex": -20.7,
-          "net_gex": 31.18
-        },
-        {
-          "strike": 39650.0,
-          "call_gex": 19.14,
-          "put_gex": -2.45,
-          "net_gex": 16.69
-        },
-        {
-          "strike": 39700.0,
-          "call_gex": 254.84,
-          "put_gex": -15.3,
-          "net_gex": 239.54
-        },
-        {
-          "strike": 39750.0,
-          "call_gex": 14.48,
-          "put_gex": -3.1,
-          "net_gex": 11.38
-        },
-        {
-          "strike": 39800.0,
-          "call_gex": 96.74,
-          "put_gex": -11.08,
-          "net_gex": 85.67
         }
       ],
       "monthly_gex": [
         {
+          "strike": 36300.0,
+          "call_gex": 1.94,
+          "put_gex": -7.09,
+          "net_gex": -5.15
+        },
+        {
+          "strike": 36400.0,
+          "call_gex": 1.44,
+          "put_gex": -12.89,
+          "net_gex": -11.45
+        },
+        {
+          "strike": 36500.0,
+          "call_gex": 1.78,
+          "put_gex": -43.86,
+          "net_gex": -42.09
+        },
+        {
+          "strike": 36600.0,
+          "call_gex": 0.83,
+          "put_gex": -13.21,
+          "net_gex": -12.38
+        },
+        {
+          "strike": 36700.0,
+          "call_gex": 1.14,
+          "put_gex": -12.58,
+          "net_gex": -11.43
+        },
+        {
+          "strike": 36800.0,
+          "call_gex": 1.68,
+          "put_gex": -25.4,
+          "net_gex": -23.72
+        },
+        {
+          "strike": 36900.0,
+          "call_gex": 0.49,
+          "put_gex": -6.03,
+          "net_gex": -5.53
+        },
+        {
+          "strike": 37000.0,
+          "call_gex": 15.63,
+          "put_gex": -131.22,
+          "net_gex": -115.59
+        },
+        {
+          "strike": 37100.0,
+          "call_gex": 1.21,
+          "put_gex": -27.72,
+          "net_gex": -26.52
+        },
+        {
+          "strike": 37200.0,
+          "call_gex": 1.15,
+          "put_gex": -10.33,
+          "net_gex": -9.19
+        },
+        {
+          "strike": 37300.0,
+          "call_gex": 0.72,
+          "put_gex": -10.2,
+          "net_gex": -9.48
+        },
+        {
+          "strike": 37400.0,
+          "call_gex": 1.62,
+          "put_gex": -11.86,
+          "net_gex": -10.24
+        },
+        {
+          "strike": 37500.0,
+          "call_gex": 26.83,
+          "put_gex": -44.72,
+          "net_gex": -17.89
+        },
+        {
+          "strike": 37550.0,
+          "call_gex": 0.0,
+          "put_gex": -1.98,
+          "net_gex": -1.98
+        },
+        {
+          "strike": 37600.0,
+          "call_gex": 1.07,
+          "put_gex": -30.58,
+          "net_gex": -29.5
+        },
+        {
+          "strike": 37650.0,
+          "call_gex": 0.0,
+          "put_gex": -1.5,
+          "net_gex": -1.5
+        },
+        {
+          "strike": 37700.0,
+          "call_gex": 2.21,
+          "put_gex": -14.25,
+          "net_gex": -12.03
+        },
+        {
+          "strike": 37750.0,
+          "call_gex": 0.0,
+          "put_gex": -1.68,
+          "net_gex": -1.68
+        },
+        {
+          "strike": 37800.0,
+          "call_gex": 1.99,
+          "put_gex": -16.78,
+          "net_gex": -14.79
+        },
+        {
+          "strike": 37850.0,
+          "call_gex": 0.43,
+          "put_gex": -1.01,
+          "net_gex": -0.58
+        },
+        {
+          "strike": 37900.0,
+          "call_gex": 525.33,
+          "put_gex": -24.06,
+          "net_gex": 501.27
+        },
+        {
+          "strike": 37950.0,
+          "call_gex": 0.0,
+          "put_gex": -2.8,
+          "net_gex": -2.8
+        },
+        {
           "strike": 38000.0,
-          "call_gex": 524.0,
-          "put_gex": -238.38,
-          "net_gex": 285.61
+          "call_gex": 525.69,
+          "put_gex": -239.15,
+          "net_gex": 286.54
         },
         {
           "strike": 38050.0,
           "call_gex": 0.0,
-          "put_gex": -3.45,
-          "net_gex": -3.45
+          "put_gex": -3.46,
+          "net_gex": -3.46
         },
         {
           "strike": 38100.0,
-          "call_gex": 8.62,
-          "put_gex": -13.32,
-          "net_gex": -4.69
-        },
-        {
-          "strike": 38150.0,
-          "call_gex": 0.31,
-          "put_gex": -4.42,
-          "net_gex": -4.12
-        },
-        {
-          "strike": 38200.0,
-          "call_gex": 201.18,
-          "put_gex": -14.75,
-          "net_gex": 186.43
-        },
-        {
-          "strike": 38250.0,
-          "call_gex": 0.15,
-          "put_gex": -2.32,
-          "net_gex": -2.17
-        },
-        {
-          "strike": 38300.0,
-          "call_gex": 3.42,
-          "put_gex": -13.07,
-          "net_gex": -9.65
-        },
-        {
-          "strike": 38350.0,
-          "call_gex": 0.31,
-          "put_gex": -3.44,
-          "net_gex": -3.13
-        },
-        {
-          "strike": 38400.0,
-          "call_gex": 2.04,
-          "put_gex": -16.5,
-          "net_gex": -14.46
-        },
-        {
-          "strike": 38450.0,
-          "call_gex": 0.16,
-          "put_gex": -4.58,
-          "net_gex": -4.42
-        },
-        {
-          "strike": 38500.0,
-          "call_gex": 24.21,
-          "put_gex": -126.43,
-          "net_gex": -102.22
-        },
-        {
-          "strike": 38550.0,
-          "call_gex": 1.11,
-          "put_gex": -2.85,
-          "net_gex": -1.74
-        },
-        {
-          "strike": 38600.0,
-          "call_gex": 80.86,
-          "put_gex": -19.38,
-          "net_gex": 61.48
-        },
-        {
-          "strike": 38650.0,
-          "call_gex": 1.75,
-          "put_gex": -20.99,
-          "net_gex": -19.24
-        },
-        {
-          "strike": 38700.0,
-          "call_gex": 42.46,
-          "put_gex": -10.5,
-          "net_gex": 31.96
-        },
-        {
-          "strike": 38750.0,
-          "call_gex": 4.93,
-          "put_gex": -0.95,
-          "net_gex": 3.97
-        },
-        {
-          "strike": 38800.0,
-          "call_gex": 32.23,
-          "put_gex": -89.69,
-          "net_gex": -57.47
-        },
-        {
-          "strike": 38850.0,
-          "call_gex": 3.17,
-          "put_gex": -3.33,
-          "net_gex": -0.16
-        },
-        {
-          "strike": 38900.0,
-          "call_gex": 6.32,
-          "put_gex": -39.5,
-          "net_gex": -33.18
-        },
-        {
-          "strike": 38950.0,
-          "call_gex": 3.94,
-          "put_gex": -5.51,
-          "net_gex": -1.57
-        },
-        {
-          "strike": 39000.0,
-          "call_gex": 63.37,
-          "put_gex": -126.89,
-          "net_gex": -63.52
-        },
-        {
-          "strike": 39050.0,
-          "call_gex": 2.34,
-          "put_gex": -2.19,
-          "net_gex": 0.16
-        },
-        {
-          "strike": 39100.0,
-          "call_gex": 9.94,
-          "put_gex": -12.27,
-          "net_gex": -2.33
-        },
-        {
-          "strike": 39150.0,
-          "call_gex": 4.63,
-          "put_gex": -4.32,
-          "net_gex": 0.31
-        },
-        {
-          "strike": 39200.0,
-          "call_gex": 9.04,
-          "put_gex": -10.58,
-          "net_gex": -1.53
-        },
-        {
-          "strike": 39250.0,
-          "call_gex": 4.26,
-          "put_gex": -2.59,
-          "net_gex": 1.67
-        },
-        {
-          "strike": 39300.0,
-          "call_gex": 8.15,
-          "put_gex": -15.69,
-          "net_gex": -7.54
-        },
-        {
-          "strike": 39350.0,
-          "call_gex": 4.79,
-          "put_gex": -3.44,
-          "net_gex": 1.35
-        },
-        {
-          "strike": 39400.0,
-          "call_gex": 11.26,
-          "put_gex": -9.04,
-          "net_gex": 2.22
-        },
-        {
-          "strike": 39450.0,
-          "call_gex": 4.11,
-          "put_gex": -0.59,
-          "net_gex": 3.52
-        },
-        {
-          "strike": 39500.0,
-          "call_gex": 22.19,
-          "put_gex": -18.85,
-          "net_gex": 3.34
-        },
-        {
-          "strike": 39550.0,
-          "call_gex": 3.44,
-          "put_gex": -0.43,
-          "net_gex": 3.01
-        },
-        {
-          "strike": 39600.0,
-          "call_gex": 9.63,
-          "put_gex": -8.64,
-          "net_gex": 0.99
-        },
-        {
-          "strike": 39650.0,
-          "call_gex": 1.82,
-          "put_gex": -0.14,
-          "net_gex": 1.68
-        },
-        {
-          "strike": 39700.0,
-          "call_gex": 8.0,
-          "put_gex": -6.21,
-          "net_gex": 1.79
-        },
-        {
-          "strike": 39750.0,
-          "call_gex": 2.72,
-          "put_gex": -0.27,
-          "net_gex": 2.45
-        },
-        {
-          "strike": 39800.0,
-          "call_gex": 7.64,
-          "put_gex": -17.55,
-          "net_gex": -9.92
+          "call_gex": 8.65,
+          "put_gex": -13.36,
+          "net_gex": -4.71
         }
       ]
     },
     {
-      "id": "t0_night_pre",
-      "label": "T 夜盤",
+      "id": "t1_night",
+      "label": "T-1 夜盤",
       "date_display": "12/10 (四) 🌙",
-      "full_name": "12/10 (四) T 夜盤 (05:00 定案版)",
+      "full_name": "12/10 (四) T-1 夜盤 (05:00 定案版)",
       "spot_price": 38633.29,
       "two_price": 302.13,
       "txf_price": 39695.0,
@@ -10193,604 +6240,544 @@ window.GEX_EMBEDDED_DATA = {
       "has_snapshot": true,
       "total_gex": [
         {
-          "strike": 38000.0,
-          "call_gex": 728.74,
-          "put_gex": -624.62,
-          "net_gex": 104.12,
-          "vex": -3.61,
-          "gex_plus": 100.51,
-          "w1_call": 0.1,
-          "w1_put": -1.9,
+          "strike": 36300.0,
+          "call_gex": 1.94,
+          "put_gex": -7.11,
+          "net_gex": -5.17,
+          "vex": 0.78,
+          "gex_plus": -4.39,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
           "w2_call": 0.0,
           "w2_put": -0.0,
-          "mth_call": 524.0,
-          "mth_put": -238.38,
+          "mth_call": 1.94,
+          "mth_put": -7.09,
+          "fri_call": 0.0,
+          "fri_put": -0.02
+        },
+        {
+          "strike": 36400.0,
+          "call_gex": 1.44,
+          "put_gex": -12.93,
+          "net_gex": -11.49,
+          "vex": 1.66,
+          "gex_plus": -9.83,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.44,
+          "mth_put": -12.89,
+          "fri_call": 0.0,
+          "fri_put": -0.04
+        },
+        {
+          "strike": 36500.0,
+          "call_gex": 1.78,
+          "put_gex": -44.56,
+          "net_gex": -42.78,
+          "vex": 5.89,
+          "gex_plus": -36.89,
+          "w1_call": 0.0,
+          "w1_put": -0.3,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.78,
+          "mth_put": -43.86,
+          "fri_call": 0.0,
+          "fri_put": -0.39
+        },
+        {
+          "strike": 36600.0,
+          "call_gex": 0.83,
+          "put_gex": -13.58,
+          "net_gex": -12.75,
+          "vex": 1.67,
+          "gex_plus": -11.08,
+          "w1_call": 0.0,
+          "w1_put": -0.08,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.83,
+          "mth_put": -13.21,
+          "fri_call": 0.0,
+          "fri_put": -0.29
+        },
+        {
+          "strike": 36700.0,
+          "call_gex": 1.14,
+          "put_gex": -12.94,
+          "net_gex": -11.8,
+          "vex": 1.47,
+          "gex_plus": -10.33,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.14,
+          "mth_put": -12.58,
+          "fri_call": 0.0,
+          "fri_put": -0.37
+        },
+        {
+          "strike": 36800.0,
+          "call_gex": 1.68,
+          "put_gex": -27.64,
+          "net_gex": -25.96,
+          "vex": 3.05,
+          "gex_plus": -22.91,
+          "w1_call": 0.0,
+          "w1_put": -0.41,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.68,
+          "mth_put": -25.4,
+          "fri_call": 0.0,
+          "fri_put": -1.83
+        },
+        {
+          "strike": 36900.0,
+          "call_gex": 0.74,
+          "put_gex": -7.36,
+          "net_gex": -6.62,
+          "vex": 0.74,
+          "gex_plus": -5.88,
+          "w1_call": 0.25,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.49,
+          "mth_put": -6.03,
+          "fri_call": 0.0,
+          "fri_put": -1.34
+        },
+        {
+          "strike": 37000.0,
+          "call_gex": 15.75,
+          "put_gex": -148.73,
+          "net_gex": -132.98,
+          "vex": 13.88,
+          "gex_plus": -119.11,
+          "w1_call": 0.0,
+          "w1_put": -0.85,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 15.63,
+          "mth_put": -131.22,
+          "fri_call": 0.11,
+          "fri_put": -16.65
+        },
+        {
+          "strike": 37100.0,
+          "call_gex": 1.26,
+          "put_gex": -32.42,
+          "net_gex": -31.16,
+          "vex": 3.05,
+          "gex_plus": -28.12,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.21,
+          "mth_put": -27.72,
+          "fri_call": 0.05,
+          "fri_put": -4.7
+        },
+        {
+          "strike": 37200.0,
+          "call_gex": 1.19,
+          "put_gex": -14.6,
+          "net_gex": -13.41,
+          "vex": 1.23,
+          "gex_plus": -12.18,
+          "w1_call": 0.0,
+          "w1_put": -0.09,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.15,
+          "mth_put": -10.33,
+          "fri_call": 0.04,
+          "fri_put": -4.18
+        },
+        {
+          "strike": 37300.0,
+          "call_gex": 0.82,
+          "put_gex": -17.53,
+          "net_gex": -16.71,
+          "vex": 1.42,
+          "gex_plus": -15.29,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.72,
+          "mth_put": -10.2,
+          "fri_call": 0.1,
+          "fri_put": -7.34
+        },
+        {
+          "strike": 37400.0,
+          "call_gex": 1.67,
+          "put_gex": -30.04,
+          "net_gex": -28.37,
+          "vex": 2.24,
+          "gex_plus": -26.13,
+          "w1_call": 0.0,
+          "w1_put": -0.37,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.62,
+          "mth_put": -11.86,
+          "fri_call": 0.05,
+          "fri_put": -17.8
+        },
+        {
+          "strike": 37500.0,
+          "call_gex": 28.24,
+          "put_gex": -96.67,
+          "net_gex": -68.42,
+          "vex": 4.97,
+          "gex_plus": -63.46,
+          "w1_call": 0.0,
+          "w1_put": -0.47,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 26.83,
+          "mth_put": -44.72,
+          "fri_call": 1.41,
+          "fri_put": -51.48
+        },
+        {
+          "strike": 37550.0,
+          "call_gex": 0.0,
+          "put_gex": -3.07,
+          "net_gex": -3.07,
+          "vex": 0.21,
+          "gex_plus": -2.86,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.0,
+          "mth_put": -1.98,
+          "fri_call": 0.0,
+          "fri_put": -1.09
+        },
+        {
+          "strike": 37600.0,
+          "call_gex": 1.77,
+          "put_gex": -51.85,
+          "net_gex": -50.09,
+          "vex": 3.27,
+          "gex_plus": -46.82,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.07,
+          "mth_put": -30.58,
+          "fri_call": 0.69,
+          "fri_put": -21.28
+        },
+        {
+          "strike": 37650.0,
+          "call_gex": 0.35,
+          "put_gex": -5.43,
+          "net_gex": -5.09,
+          "vex": 0.32,
+          "gex_plus": -4.77,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.0,
+          "mth_put": -1.5,
+          "fri_call": 0.35,
+          "fri_put": -3.94
+        },
+        {
+          "strike": 37700.0,
+          "call_gex": 3.69,
+          "put_gex": -55.81,
+          "net_gex": -52.11,
+          "vex": 3.1,
+          "gex_plus": -49.01,
+          "w1_call": 0.0,
+          "w1_put": -0.19,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 2.21,
+          "mth_put": -14.25,
+          "fri_call": 1.48,
+          "fri_put": -41.36
+        },
+        {
+          "strike": 37750.0,
+          "call_gex": 0.15,
+          "put_gex": -16.99,
+          "net_gex": -16.83,
+          "vex": 0.95,
+          "gex_plus": -15.88,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.0,
+          "mth_put": -1.68,
+          "fri_call": 0.15,
+          "fri_put": -15.3
+        },
+        {
+          "strike": 37800.0,
+          "call_gex": 10.99,
+          "put_gex": -98.15,
+          "net_gex": -87.16,
+          "vex": 4.63,
+          "gex_plus": -82.53,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.99,
+          "mth_put": -16.78,
+          "fri_call": 9.0,
+          "fri_put": -81.37
+        },
+        {
+          "strike": 37850.0,
+          "call_gex": 10.63,
+          "put_gex": -16.61,
+          "net_gex": -5.98,
+          "vex": 0.3,
+          "gex_plus": -5.68,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.43,
+          "mth_put": -1.01,
+          "fri_call": 10.2,
+          "fri_put": -15.6
+        },
+        {
+          "strike": 37900.0,
+          "call_gex": 1334.73,
+          "put_gex": -68.33,
+          "net_gex": 1266.39,
+          "vex": -58.46,
+          "gex_plus": 1207.93,
+          "w1_call": 0.1,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 525.33,
+          "mth_put": -24.06,
+          "fri_call": 809.3,
+          "fri_put": -44.27
+        },
+        {
+          "strike": 37950.0,
+          "call_gex": 12.53,
+          "put_gex": -56.43,
+          "net_gex": -43.9,
+          "vex": 1.92,
+          "gex_plus": -41.99,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.0,
+          "mth_put": -2.8,
+          "fri_call": 12.53,
+          "fri_put": -53.63
+        },
+        {
+          "strike": 38000.0,
+          "call_gex": 730.44,
+          "put_gex": -625.39,
+          "net_gex": 105.04,
+          "vex": -3.66,
+          "gex_plus": 101.39,
+          "w1_call": 0.1,
+          "w1_put": -1.91,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 525.69,
+          "mth_put": -239.15,
           "fri_call": 204.64,
           "fri_put": -384.33
         },
         {
           "strike": 38050.0,
           "call_gex": 4.26,
-          "put_gex": -67.38,
-          "net_gex": -63.12,
-          "vex": 2.34,
-          "gex_plus": -60.77,
+          "put_gex": -67.39,
+          "net_gex": -63.13,
+          "vex": 2.35,
+          "gex_plus": -60.78,
           "w1_call": 0.0,
           "w1_put": -0.0,
           "w2_call": 0.0,
           "w2_put": -0.0,
           "mth_call": 0.0,
-          "mth_put": -3.45,
+          "mth_put": -3.46,
           "fri_call": 4.26,
           "fri_put": -63.93
         },
         {
           "strike": 38100.0,
-          "call_gex": 1204.63,
-          "put_gex": -100.2,
-          "net_gex": 1104.43,
+          "call_gex": 1204.65,
+          "put_gex": -100.24,
+          "net_gex": 1104.41,
           "vex": -37.6,
-          "gex_plus": 1066.83,
+          "gex_plus": 1066.82,
           "w1_call": 0.2,
           "w1_put": -0.0,
           "w2_call": 0.0,
           "w2_put": -0.0,
-          "mth_call": 8.62,
-          "mth_put": -13.32,
+          "mth_call": 8.65,
+          "mth_put": -13.36,
           "fri_call": 1195.8,
           "fri_put": -86.88
-        },
-        {
-          "strike": 38150.0,
-          "call_gex": 23.6,
-          "put_gex": -86.15,
-          "net_gex": -62.55,
-          "vex": 1.92,
-          "gex_plus": -60.63,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 0.31,
-          "mth_put": -4.42,
-          "fri_call": 23.3,
-          "fri_put": -81.73
-        },
-        {
-          "strike": 38200.0,
-          "call_gex": 1300.78,
-          "put_gex": -168.65,
-          "net_gex": 1132.13,
-          "vex": -30.82,
-          "gex_plus": 1101.32,
-          "w1_call": 0.0,
-          "w1_put": -0.1,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 201.18,
-          "mth_put": -14.75,
-          "fri_call": 1099.6,
-          "fri_put": -153.79
-        },
-        {
-          "strike": 38250.0,
-          "call_gex": 27.57,
-          "put_gex": -47.85,
-          "net_gex": -20.27,
-          "vex": 0.49,
-          "gex_plus": -19.79,
-          "w1_call": 0.0,
-          "w1_put": -0.1,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 0.15,
-          "mth_put": -2.32,
-          "fri_call": 27.42,
-          "fri_put": -45.43
-        },
-        {
-          "strike": 38300.0,
-          "call_gex": 65.67,
-          "put_gex": -117.68,
-          "net_gex": -52.01,
-          "vex": 1.08,
-          "gex_plus": -50.93,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 3.42,
-          "mth_put": -13.07,
-          "fri_call": 62.25,
-          "fri_put": -104.61
-        },
-        {
-          "strike": 38350.0,
-          "call_gex": 4.39,
-          "put_gex": -60.99,
-          "net_gex": -56.6,
-          "vex": 1.01,
-          "gex_plus": -55.59,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 0.31,
-          "mth_put": -3.44,
-          "fri_call": 4.08,
-          "fri_put": -57.55
-        },
-        {
-          "strike": 38400.0,
-          "call_gex": 27.13,
-          "put_gex": -151.8,
-          "net_gex": -124.67,
-          "vex": 1.8,
-          "gex_plus": -122.86,
-          "w1_call": 0.1,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 2.04,
-          "mth_put": -16.5,
-          "fri_call": 24.98,
-          "fri_put": -135.29
-        },
-        {
-          "strike": 38450.0,
-          "call_gex": 13.79,
-          "put_gex": -85.86,
-          "net_gex": -72.07,
-          "vex": 0.82,
-          "gex_plus": -71.25,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 0.16,
-          "mth_put": -4.58,
-          "fri_call": 13.63,
-          "fri_put": -81.28
-        },
-        {
-          "strike": 38500.0,
-          "call_gex": 132.06,
-          "put_gex": -553.37,
-          "net_gex": -421.31,
-          "vex": 3.28,
-          "gex_plus": -418.03,
-          "w1_call": 0.62,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 24.21,
-          "mth_put": -126.43,
-          "fri_call": 107.23,
-          "fri_put": -426.94
-        },
-        {
-          "strike": 38550.0,
-          "call_gex": 64.52,
-          "put_gex": -39.59,
-          "net_gex": 24.93,
-          "vex": -0.13,
-          "gex_plus": 24.8,
-          "w1_call": 0.0,
-          "w1_put": -0.21,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 1.11,
-          "mth_put": -2.85,
-          "fri_call": 63.41,
-          "fri_put": -36.52
-        },
-        {
-          "strike": 38600.0,
-          "call_gex": 212.06,
-          "put_gex": -274.5,
-          "net_gex": -62.45,
-          "vex": 0.25,
-          "gex_plus": -62.2,
-          "w1_call": 0.1,
-          "w1_put": -0.1,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 80.86,
-          "mth_put": -19.38,
-          "fri_call": 131.09,
-          "fri_put": -255.02
-        },
-        {
-          "strike": 38650.0,
-          "call_gex": 46.49,
-          "put_gex": -132.33,
-          "net_gex": -85.84,
-          "vex": -0.15,
-          "gex_plus": -85.99,
-          "w1_call": 0.1,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 1.75,
-          "mth_put": -20.99,
-          "fri_call": 44.64,
-          "fri_put": -111.35
-        },
-        {
-          "strike": 38700.0,
-          "call_gex": 106.87,
-          "put_gex": -189.03,
-          "net_gex": -82.16,
-          "vex": -0.3,
-          "gex_plus": -82.47,
-          "w1_call": 0.1,
-          "w1_put": -0.93,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 42.46,
-          "mth_put": -10.5,
-          "fri_call": 64.3,
-          "fri_put": -177.6
-        },
-        {
-          "strike": 38750.0,
-          "call_gex": 42.21,
-          "put_gex": -80.06,
-          "net_gex": -37.85,
-          "vex": -0.28,
-          "gex_plus": -38.13,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 4.93,
-          "mth_put": -0.95,
-          "fri_call": 37.28,
-          "fri_put": -79.1
-        },
-        {
-          "strike": 38800.0,
-          "call_gex": 123.08,
-          "put_gex": -213.63,
-          "net_gex": -90.55,
-          "vex": -1.1,
-          "gex_plus": -91.65,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 32.23,
-          "mth_put": -89.69,
-          "fri_call": 90.85,
-          "fri_put": -123.94
-        },
-        {
-          "strike": 38850.0,
-          "call_gex": 36.8,
-          "put_gex": -54.73,
-          "net_gex": -17.93,
-          "vex": -0.25,
-          "gex_plus": -18.18,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 3.17,
-          "mth_put": -3.33,
-          "fri_call": 33.63,
-          "fri_put": -51.4
-        },
-        {
-          "strike": 38900.0,
-          "call_gex": 1208.85,
-          "put_gex": -276.58,
-          "net_gex": 932.27,
-          "vex": 15.95,
-          "gex_plus": 948.23,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 6.32,
-          "mth_put": -39.5,
-          "fri_call": 1202.53,
-          "fri_put": -237.07
-        },
-        {
-          "strike": 38950.0,
-          "call_gex": 50.64,
-          "put_gex": -59.78,
-          "net_gex": -9.14,
-          "vex": -0.19,
-          "gex_plus": -9.33,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 3.94,
-          "mth_put": -5.51,
-          "fri_call": 46.71,
-          "fri_put": -54.27
-        },
-        {
-          "strike": 39000.0,
-          "call_gex": 378.05,
-          "put_gex": -570.33,
-          "net_gex": -192.28,
-          "vex": -4.72,
-          "gex_plus": -197.0,
-          "w1_call": 0.1,
-          "w1_put": -12.42,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 63.37,
-          "mth_put": -126.89,
-          "fri_call": 314.58,
-          "fri_put": -431.02
-        },
-        {
-          "strike": 39050.0,
-          "call_gex": 44.35,
-          "put_gex": -49.5,
-          "net_gex": -5.15,
-          "vex": -0.14,
-          "gex_plus": -5.29,
-          "w1_call": 0.0,
-          "w1_put": -0.1,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 2.34,
-          "mth_put": -2.19,
-          "fri_call": 42.01,
-          "fri_put": -47.21
-        },
-        {
-          "strike": 39100.0,
-          "call_gex": 136.45,
-          "put_gex": -86.59,
-          "net_gex": 49.85,
-          "vex": 1.48,
-          "gex_plus": 51.33,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 9.94,
-          "mth_put": -12.27,
-          "fri_call": 126.51,
-          "fri_put": -74.33
-        },
-        {
-          "strike": 39150.0,
-          "call_gex": 43.1,
-          "put_gex": -34.39,
-          "net_gex": 8.7,
-          "vex": 0.29,
-          "gex_plus": 8.99,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 4.63,
-          "mth_put": -4.32,
-          "fri_call": 38.47,
-          "fri_put": -30.07
-        },
-        {
-          "strike": 39200.0,
-          "call_gex": 96.46,
-          "put_gex": -54.66,
-          "net_gex": 41.79,
-          "vex": 1.51,
-          "gex_plus": 43.3,
-          "w1_call": 0.41,
-          "w1_put": -0.1,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 9.04,
-          "mth_put": -10.58,
-          "fri_call": 87.0,
-          "fri_put": -43.99
-        },
-        {
-          "strike": 39250.0,
-          "call_gex": 131.19,
-          "put_gex": -22.49,
-          "net_gex": 108.7,
-          "vex": 4.27,
-          "gex_plus": 112.98,
-          "w1_call": 0.1,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 4.26,
-          "mth_put": -2.59,
-          "fri_call": 126.83,
-          "fri_put": -19.9
-        },
-        {
-          "strike": 39300.0,
-          "call_gex": 89.23,
-          "put_gex": -54.96,
-          "net_gex": 34.27,
-          "vex": 1.44,
-          "gex_plus": 35.71,
-          "w1_call": 0.1,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 8.15,
-          "mth_put": -15.69,
-          "fri_call": 80.98,
-          "fri_put": -39.27
-        },
-        {
-          "strike": 39350.0,
-          "call_gex": 32.11,
-          "put_gex": -20.12,
-          "net_gex": 11.99,
-          "vex": 0.55,
-          "gex_plus": 12.54,
-          "w1_call": 0.1,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 4.79,
-          "mth_put": -3.44,
-          "fri_call": 27.22,
-          "fri_put": -16.68
-        },
-        {
-          "strike": 39400.0,
-          "call_gex": 86.23,
-          "put_gex": -38.78,
-          "net_gex": 47.44,
-          "vex": 2.31,
-          "gex_plus": 49.75,
-          "w1_call": 0.0,
-          "w1_put": -0.2,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 11.26,
-          "mth_put": -9.04,
-          "fri_call": 74.97,
-          "fri_put": -29.55
-        },
-        {
-          "strike": 39450.0,
-          "call_gex": 29.11,
-          "put_gex": -10.73,
-          "net_gex": 18.38,
-          "vex": 0.96,
-          "gex_plus": 19.34,
-          "w1_call": 0.0,
-          "w1_put": -0.1,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 4.11,
-          "mth_put": -0.59,
-          "fri_call": 25.0,
-          "fri_put": -10.04
-        },
-        {
-          "strike": 39500.0,
-          "call_gex": 243.72,
-          "put_gex": -47.48,
-          "net_gex": 196.24,
-          "vex": 10.78,
-          "gex_plus": 207.02,
-          "w1_call": 0.2,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 22.19,
-          "mth_put": -18.85,
-          "fri_call": 221.33,
-          "fri_put": -28.63
-        },
-        {
-          "strike": 39550.0,
-          "call_gex": 23.73,
-          "put_gex": -5.5,
-          "net_gex": 18.23,
-          "vex": 1.06,
-          "gex_plus": 19.29,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 3.44,
-          "mth_put": -0.43,
-          "fri_call": 20.29,
-          "fri_put": -5.07
-        },
-        {
-          "strike": 39600.0,
-          "call_gex": 61.6,
-          "put_gex": -29.33,
-          "net_gex": 32.27,
-          "vex": 1.98,
-          "gex_plus": 34.24,
-          "w1_call": 0.1,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 9.63,
-          "mth_put": -8.64,
-          "fri_call": 51.87,
-          "fri_put": -20.7
-        },
-        {
-          "strike": 39650.0,
-          "call_gex": 21.35,
-          "put_gex": -2.59,
-          "net_gex": 18.76,
-          "vex": 1.21,
-          "gex_plus": 19.97,
-          "w1_call": 0.4,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 1.82,
-          "mth_put": -0.14,
-          "fri_call": 19.14,
-          "fri_put": -2.45
-        },
-        {
-          "strike": 39700.0,
-          "call_gex": 262.94,
-          "put_gex": -21.51,
-          "net_gex": 241.44,
-          "vex": 16.27,
-          "gex_plus": 257.7,
-          "w1_call": 0.1,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 8.0,
-          "mth_put": -6.21,
-          "fri_call": 254.84,
-          "fri_put": -15.3
-        },
-        {
-          "strike": 39750.0,
-          "call_gex": 17.4,
-          "put_gex": -3.38,
-          "net_gex": 14.02,
-          "vex": 0.99,
-          "gex_plus": 15.02,
-          "w1_call": 0.2,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 2.72,
-          "mth_put": -0.27,
-          "fri_call": 14.48,
-          "fri_put": -3.1
-        },
-        {
-          "strike": 39800.0,
-          "call_gex": 104.48,
-          "put_gex": -28.63,
-          "net_gex": 75.85,
-          "vex": 5.56,
-          "gex_plus": 81.41,
-          "w1_call": 0.1,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 7.64,
-          "mth_put": -17.55,
-          "fri_call": 96.74,
-          "fri_put": -11.08
         }
       ],
       "weekly_gex": [
         {
+          "strike": 36300.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 36400.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 36500.0,
+          "call_gex": 0.0,
+          "put_gex": -0.3,
+          "net_gex": -0.3
+        },
+        {
+          "strike": 36600.0,
+          "call_gex": 0.0,
+          "put_gex": -0.08,
+          "net_gex": -0.08
+        },
+        {
+          "strike": 36700.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 36800.0,
+          "call_gex": 0.0,
+          "put_gex": -0.41,
+          "net_gex": -0.41
+        },
+        {
+          "strike": 36900.0,
+          "call_gex": 0.25,
+          "put_gex": -0.0,
+          "net_gex": 0.25
+        },
+        {
+          "strike": 37000.0,
+          "call_gex": 0.0,
+          "put_gex": -0.85,
+          "net_gex": -0.85
+        },
+        {
+          "strike": 37100.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37200.0,
+          "call_gex": 0.0,
+          "put_gex": -0.09,
+          "net_gex": -0.09
+        },
+        {
+          "strike": 37300.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37400.0,
+          "call_gex": 0.0,
+          "put_gex": -0.37,
+          "net_gex": -0.37
+        },
+        {
+          "strike": 37500.0,
+          "call_gex": 0.0,
+          "put_gex": -0.47,
+          "net_gex": -0.47
+        },
+        {
+          "strike": 37550.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37600.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37650.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37700.0,
+          "call_gex": 0.0,
+          "put_gex": -0.19,
+          "net_gex": -0.19
+        },
+        {
+          "strike": 37750.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37800.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37850.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37900.0,
+          "call_gex": 0.1,
+          "put_gex": -0.0,
+          "net_gex": 0.1
+        },
+        {
+          "strike": 37950.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
           "strike": 38000.0,
           "call_gex": 0.1,
-          "put_gex": -1.9,
-          "net_gex": -1.8
+          "put_gex": -1.91,
+          "net_gex": -1.81
         },
         {
           "strike": 38050.0,
@@ -10803,213 +6790,141 @@ window.GEX_EMBEDDED_DATA = {
           "call_gex": 0.2,
           "put_gex": -0.0,
           "net_gex": 0.2
-        },
-        {
-          "strike": 38150.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38200.0,
-          "call_gex": 0.0,
-          "put_gex": -0.1,
-          "net_gex": -0.1
-        },
-        {
-          "strike": 38250.0,
-          "call_gex": 0.0,
-          "put_gex": -0.1,
-          "net_gex": -0.1
-        },
-        {
-          "strike": 38300.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38350.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38400.0,
-          "call_gex": 0.1,
-          "put_gex": -0.0,
-          "net_gex": 0.1
-        },
-        {
-          "strike": 38450.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38500.0,
-          "call_gex": 0.62,
-          "put_gex": -0.0,
-          "net_gex": 0.62
-        },
-        {
-          "strike": 38550.0,
-          "call_gex": 0.0,
-          "put_gex": -0.21,
-          "net_gex": -0.21
-        },
-        {
-          "strike": 38600.0,
-          "call_gex": 0.1,
-          "put_gex": -0.1,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38650.0,
-          "call_gex": 0.1,
-          "put_gex": -0.0,
-          "net_gex": 0.1
-        },
-        {
-          "strike": 38700.0,
-          "call_gex": 0.1,
-          "put_gex": -0.93,
-          "net_gex": -0.83
-        },
-        {
-          "strike": 38750.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38800.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38850.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38900.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38950.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 39000.0,
-          "call_gex": 0.1,
-          "put_gex": -12.42,
-          "net_gex": -12.32
-        },
-        {
-          "strike": 39050.0,
-          "call_gex": 0.0,
-          "put_gex": -0.1,
-          "net_gex": -0.1
-        },
-        {
-          "strike": 39100.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 39150.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 39200.0,
-          "call_gex": 0.41,
-          "put_gex": -0.1,
-          "net_gex": 0.31
-        },
-        {
-          "strike": 39250.0,
-          "call_gex": 0.1,
-          "put_gex": -0.0,
-          "net_gex": 0.1
-        },
-        {
-          "strike": 39300.0,
-          "call_gex": 0.1,
-          "put_gex": -0.0,
-          "net_gex": 0.1
-        },
-        {
-          "strike": 39350.0,
-          "call_gex": 0.1,
-          "put_gex": -0.0,
-          "net_gex": 0.1
-        },
-        {
-          "strike": 39400.0,
-          "call_gex": 0.0,
-          "put_gex": -0.2,
-          "net_gex": -0.2
-        },
-        {
-          "strike": 39450.0,
-          "call_gex": 0.0,
-          "put_gex": -0.1,
-          "net_gex": -0.1
-        },
-        {
-          "strike": 39500.0,
-          "call_gex": 0.2,
-          "put_gex": -0.0,
-          "net_gex": 0.2
-        },
-        {
-          "strike": 39550.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 39600.0,
-          "call_gex": 0.1,
-          "put_gex": -0.0,
-          "net_gex": 0.1
-        },
-        {
-          "strike": 39650.0,
-          "call_gex": 0.4,
-          "put_gex": -0.0,
-          "net_gex": 0.4
-        },
-        {
-          "strike": 39700.0,
-          "call_gex": 0.1,
-          "put_gex": -0.0,
-          "net_gex": 0.1
-        },
-        {
-          "strike": 39750.0,
-          "call_gex": 0.2,
-          "put_gex": -0.0,
-          "net_gex": 0.2
-        },
-        {
-          "strike": 39800.0,
-          "call_gex": 0.1,
-          "put_gex": -0.0,
-          "net_gex": 0.1
         }
       ],
       "friday_gex": [
+        {
+          "strike": 36300.0,
+          "call_gex": 0.0,
+          "put_gex": -0.02,
+          "net_gex": -0.02
+        },
+        {
+          "strike": 36400.0,
+          "call_gex": 0.0,
+          "put_gex": -0.04,
+          "net_gex": -0.04
+        },
+        {
+          "strike": 36500.0,
+          "call_gex": 0.0,
+          "put_gex": -0.39,
+          "net_gex": -0.39
+        },
+        {
+          "strike": 36600.0,
+          "call_gex": 0.0,
+          "put_gex": -0.29,
+          "net_gex": -0.29
+        },
+        {
+          "strike": 36700.0,
+          "call_gex": 0.0,
+          "put_gex": -0.37,
+          "net_gex": -0.37
+        },
+        {
+          "strike": 36800.0,
+          "call_gex": 0.0,
+          "put_gex": -1.83,
+          "net_gex": -1.83
+        },
+        {
+          "strike": 36900.0,
+          "call_gex": 0.0,
+          "put_gex": -1.34,
+          "net_gex": -1.34
+        },
+        {
+          "strike": 37000.0,
+          "call_gex": 0.11,
+          "put_gex": -16.65,
+          "net_gex": -16.54
+        },
+        {
+          "strike": 37100.0,
+          "call_gex": 0.05,
+          "put_gex": -4.7,
+          "net_gex": -4.64
+        },
+        {
+          "strike": 37200.0,
+          "call_gex": 0.04,
+          "put_gex": -4.18,
+          "net_gex": -4.13
+        },
+        {
+          "strike": 37300.0,
+          "call_gex": 0.1,
+          "put_gex": -7.34,
+          "net_gex": -7.24
+        },
+        {
+          "strike": 37400.0,
+          "call_gex": 0.05,
+          "put_gex": -17.8,
+          "net_gex": -17.75
+        },
+        {
+          "strike": 37500.0,
+          "call_gex": 1.41,
+          "put_gex": -51.48,
+          "net_gex": -50.07
+        },
+        {
+          "strike": 37550.0,
+          "call_gex": 0.0,
+          "put_gex": -1.09,
+          "net_gex": -1.09
+        },
+        {
+          "strike": 37600.0,
+          "call_gex": 0.69,
+          "put_gex": -21.28,
+          "net_gex": -20.58
+        },
+        {
+          "strike": 37650.0,
+          "call_gex": 0.35,
+          "put_gex": -3.94,
+          "net_gex": -3.59
+        },
+        {
+          "strike": 37700.0,
+          "call_gex": 1.48,
+          "put_gex": -41.36,
+          "net_gex": -39.89
+        },
+        {
+          "strike": 37750.0,
+          "call_gex": 0.15,
+          "put_gex": -15.3,
+          "net_gex": -15.15
+        },
+        {
+          "strike": 37800.0,
+          "call_gex": 9.0,
+          "put_gex": -81.37,
+          "net_gex": -72.37
+        },
+        {
+          "strike": 37850.0,
+          "call_gex": 10.2,
+          "put_gex": -15.6,
+          "net_gex": -5.4
+        },
+        {
+          "strike": 37900.0,
+          "call_gex": 809.3,
+          "put_gex": -44.27,
+          "net_gex": 765.03
+        },
+        {
+          "strike": 37950.0,
+          "call_gex": 12.53,
+          "put_gex": -53.63,
+          "net_gex": -41.1
+        },
         {
           "strike": 38000.0,
           "call_gex": 204.64,
@@ -11027,1065 +6942,723 @@ window.GEX_EMBEDDED_DATA = {
           "call_gex": 1195.8,
           "put_gex": -86.88,
           "net_gex": 1108.92
-        },
-        {
-          "strike": 38150.0,
-          "call_gex": 23.3,
-          "put_gex": -81.73,
-          "net_gex": -58.43
-        },
-        {
-          "strike": 38200.0,
-          "call_gex": 1099.6,
-          "put_gex": -153.79,
-          "net_gex": 945.81
-        },
-        {
-          "strike": 38250.0,
-          "call_gex": 27.42,
-          "put_gex": -45.43,
-          "net_gex": -18.01
-        },
-        {
-          "strike": 38300.0,
-          "call_gex": 62.25,
-          "put_gex": -104.61,
-          "net_gex": -42.36
-        },
-        {
-          "strike": 38350.0,
-          "call_gex": 4.08,
-          "put_gex": -57.55,
-          "net_gex": -53.47
-        },
-        {
-          "strike": 38400.0,
-          "call_gex": 24.98,
-          "put_gex": -135.29,
-          "net_gex": -110.31
-        },
-        {
-          "strike": 38450.0,
-          "call_gex": 13.63,
-          "put_gex": -81.28,
-          "net_gex": -67.65
-        },
-        {
-          "strike": 38500.0,
-          "call_gex": 107.23,
-          "put_gex": -426.94,
-          "net_gex": -319.7
-        },
-        {
-          "strike": 38550.0,
-          "call_gex": 63.41,
-          "put_gex": -36.52,
-          "net_gex": 26.89
-        },
-        {
-          "strike": 38600.0,
-          "call_gex": 131.09,
-          "put_gex": -255.02,
-          "net_gex": -123.93
-        },
-        {
-          "strike": 38650.0,
-          "call_gex": 44.64,
-          "put_gex": -111.35,
-          "net_gex": -66.7
-        },
-        {
-          "strike": 38700.0,
-          "call_gex": 64.3,
-          "put_gex": -177.6,
-          "net_gex": -113.29
-        },
-        {
-          "strike": 38750.0,
-          "call_gex": 37.28,
-          "put_gex": -79.1,
-          "net_gex": -41.82
-        },
-        {
-          "strike": 38800.0,
-          "call_gex": 90.85,
-          "put_gex": -123.94,
-          "net_gex": -33.08
-        },
-        {
-          "strike": 38850.0,
-          "call_gex": 33.63,
-          "put_gex": -51.4,
-          "net_gex": -17.77
-        },
-        {
-          "strike": 38900.0,
-          "call_gex": 1202.53,
-          "put_gex": -237.07,
-          "net_gex": 965.46
-        },
-        {
-          "strike": 38950.0,
-          "call_gex": 46.71,
-          "put_gex": -54.27,
-          "net_gex": -7.56
-        },
-        {
-          "strike": 39000.0,
-          "call_gex": 314.58,
-          "put_gex": -431.02,
-          "net_gex": -116.43
-        },
-        {
-          "strike": 39050.0,
-          "call_gex": 42.01,
-          "put_gex": -47.21,
-          "net_gex": -5.2
-        },
-        {
-          "strike": 39100.0,
-          "call_gex": 126.51,
-          "put_gex": -74.33,
-          "net_gex": 52.18
-        },
-        {
-          "strike": 39150.0,
-          "call_gex": 38.47,
-          "put_gex": -30.07,
-          "net_gex": 8.39
-        },
-        {
-          "strike": 39200.0,
-          "call_gex": 87.0,
-          "put_gex": -43.99,
-          "net_gex": 43.02
-        },
-        {
-          "strike": 39250.0,
-          "call_gex": 126.83,
-          "put_gex": -19.9,
-          "net_gex": 106.93
-        },
-        {
-          "strike": 39300.0,
-          "call_gex": 80.98,
-          "put_gex": -39.27,
-          "net_gex": 41.71
-        },
-        {
-          "strike": 39350.0,
-          "call_gex": 27.22,
-          "put_gex": -16.68,
-          "net_gex": 10.55
-        },
-        {
-          "strike": 39400.0,
-          "call_gex": 74.97,
-          "put_gex": -29.55,
-          "net_gex": 45.42
-        },
-        {
-          "strike": 39450.0,
-          "call_gex": 25.0,
-          "put_gex": -10.04,
-          "net_gex": 14.96
-        },
-        {
-          "strike": 39500.0,
-          "call_gex": 221.33,
-          "put_gex": -28.63,
-          "net_gex": 192.7
-        },
-        {
-          "strike": 39550.0,
-          "call_gex": 20.29,
-          "put_gex": -5.07,
-          "net_gex": 15.21
-        },
-        {
-          "strike": 39600.0,
-          "call_gex": 51.87,
-          "put_gex": -20.7,
-          "net_gex": 31.18
-        },
-        {
-          "strike": 39650.0,
-          "call_gex": 19.14,
-          "put_gex": -2.45,
-          "net_gex": 16.69
-        },
-        {
-          "strike": 39700.0,
-          "call_gex": 254.84,
-          "put_gex": -15.3,
-          "net_gex": 239.54
-        },
-        {
-          "strike": 39750.0,
-          "call_gex": 14.48,
-          "put_gex": -3.1,
-          "net_gex": 11.38
-        },
-        {
-          "strike": 39800.0,
-          "call_gex": 96.74,
-          "put_gex": -11.08,
-          "net_gex": 85.67
         }
       ],
       "monthly_gex": [
         {
+          "strike": 36300.0,
+          "call_gex": 1.94,
+          "put_gex": -7.09,
+          "net_gex": -5.15
+        },
+        {
+          "strike": 36400.0,
+          "call_gex": 1.44,
+          "put_gex": -12.89,
+          "net_gex": -11.45
+        },
+        {
+          "strike": 36500.0,
+          "call_gex": 1.78,
+          "put_gex": -43.86,
+          "net_gex": -42.09
+        },
+        {
+          "strike": 36600.0,
+          "call_gex": 0.83,
+          "put_gex": -13.21,
+          "net_gex": -12.38
+        },
+        {
+          "strike": 36700.0,
+          "call_gex": 1.14,
+          "put_gex": -12.58,
+          "net_gex": -11.43
+        },
+        {
+          "strike": 36800.0,
+          "call_gex": 1.68,
+          "put_gex": -25.4,
+          "net_gex": -23.72
+        },
+        {
+          "strike": 36900.0,
+          "call_gex": 0.49,
+          "put_gex": -6.03,
+          "net_gex": -5.53
+        },
+        {
+          "strike": 37000.0,
+          "call_gex": 15.63,
+          "put_gex": -131.22,
+          "net_gex": -115.59
+        },
+        {
+          "strike": 37100.0,
+          "call_gex": 1.21,
+          "put_gex": -27.72,
+          "net_gex": -26.52
+        },
+        {
+          "strike": 37200.0,
+          "call_gex": 1.15,
+          "put_gex": -10.33,
+          "net_gex": -9.19
+        },
+        {
+          "strike": 37300.0,
+          "call_gex": 0.72,
+          "put_gex": -10.2,
+          "net_gex": -9.48
+        },
+        {
+          "strike": 37400.0,
+          "call_gex": 1.62,
+          "put_gex": -11.86,
+          "net_gex": -10.24
+        },
+        {
+          "strike": 37500.0,
+          "call_gex": 26.83,
+          "put_gex": -44.72,
+          "net_gex": -17.89
+        },
+        {
+          "strike": 37550.0,
+          "call_gex": 0.0,
+          "put_gex": -1.98,
+          "net_gex": -1.98
+        },
+        {
+          "strike": 37600.0,
+          "call_gex": 1.07,
+          "put_gex": -30.58,
+          "net_gex": -29.5
+        },
+        {
+          "strike": 37650.0,
+          "call_gex": 0.0,
+          "put_gex": -1.5,
+          "net_gex": -1.5
+        },
+        {
+          "strike": 37700.0,
+          "call_gex": 2.21,
+          "put_gex": -14.25,
+          "net_gex": -12.03
+        },
+        {
+          "strike": 37750.0,
+          "call_gex": 0.0,
+          "put_gex": -1.68,
+          "net_gex": -1.68
+        },
+        {
+          "strike": 37800.0,
+          "call_gex": 1.99,
+          "put_gex": -16.78,
+          "net_gex": -14.79
+        },
+        {
+          "strike": 37850.0,
+          "call_gex": 0.43,
+          "put_gex": -1.01,
+          "net_gex": -0.58
+        },
+        {
+          "strike": 37900.0,
+          "call_gex": 525.33,
+          "put_gex": -24.06,
+          "net_gex": 501.27
+        },
+        {
+          "strike": 37950.0,
+          "call_gex": 0.0,
+          "put_gex": -2.8,
+          "net_gex": -2.8
+        },
+        {
           "strike": 38000.0,
-          "call_gex": 524.0,
-          "put_gex": -238.38,
-          "net_gex": 285.61
+          "call_gex": 525.69,
+          "put_gex": -239.15,
+          "net_gex": 286.54
         },
         {
           "strike": 38050.0,
           "call_gex": 0.0,
-          "put_gex": -3.45,
-          "net_gex": -3.45
+          "put_gex": -3.46,
+          "net_gex": -3.46
         },
         {
           "strike": 38100.0,
-          "call_gex": 8.62,
-          "put_gex": -13.32,
-          "net_gex": -4.69
-        },
-        {
-          "strike": 38150.0,
-          "call_gex": 0.31,
-          "put_gex": -4.42,
-          "net_gex": -4.12
-        },
-        {
-          "strike": 38200.0,
-          "call_gex": 201.18,
-          "put_gex": -14.75,
-          "net_gex": 186.43
-        },
-        {
-          "strike": 38250.0,
-          "call_gex": 0.15,
-          "put_gex": -2.32,
-          "net_gex": -2.17
-        },
-        {
-          "strike": 38300.0,
-          "call_gex": 3.42,
-          "put_gex": -13.07,
-          "net_gex": -9.65
-        },
-        {
-          "strike": 38350.0,
-          "call_gex": 0.31,
-          "put_gex": -3.44,
-          "net_gex": -3.13
-        },
-        {
-          "strike": 38400.0,
-          "call_gex": 2.04,
-          "put_gex": -16.5,
-          "net_gex": -14.46
-        },
-        {
-          "strike": 38450.0,
-          "call_gex": 0.16,
-          "put_gex": -4.58,
-          "net_gex": -4.42
-        },
-        {
-          "strike": 38500.0,
-          "call_gex": 24.21,
-          "put_gex": -126.43,
-          "net_gex": -102.22
-        },
-        {
-          "strike": 38550.0,
-          "call_gex": 1.11,
-          "put_gex": -2.85,
-          "net_gex": -1.74
-        },
-        {
-          "strike": 38600.0,
-          "call_gex": 80.86,
-          "put_gex": -19.38,
-          "net_gex": 61.48
-        },
-        {
-          "strike": 38650.0,
-          "call_gex": 1.75,
-          "put_gex": -20.99,
-          "net_gex": -19.24
-        },
-        {
-          "strike": 38700.0,
-          "call_gex": 42.46,
-          "put_gex": -10.5,
-          "net_gex": 31.96
-        },
-        {
-          "strike": 38750.0,
-          "call_gex": 4.93,
-          "put_gex": -0.95,
-          "net_gex": 3.97
-        },
-        {
-          "strike": 38800.0,
-          "call_gex": 32.23,
-          "put_gex": -89.69,
-          "net_gex": -57.47
-        },
-        {
-          "strike": 38850.0,
-          "call_gex": 3.17,
-          "put_gex": -3.33,
-          "net_gex": -0.16
-        },
-        {
-          "strike": 38900.0,
-          "call_gex": 6.32,
-          "put_gex": -39.5,
-          "net_gex": -33.18
-        },
-        {
-          "strike": 38950.0,
-          "call_gex": 3.94,
-          "put_gex": -5.51,
-          "net_gex": -1.57
-        },
-        {
-          "strike": 39000.0,
-          "call_gex": 63.37,
-          "put_gex": -126.89,
-          "net_gex": -63.52
-        },
-        {
-          "strike": 39050.0,
-          "call_gex": 2.34,
-          "put_gex": -2.19,
-          "net_gex": 0.16
-        },
-        {
-          "strike": 39100.0,
-          "call_gex": 9.94,
-          "put_gex": -12.27,
-          "net_gex": -2.33
-        },
-        {
-          "strike": 39150.0,
-          "call_gex": 4.63,
-          "put_gex": -4.32,
-          "net_gex": 0.31
-        },
-        {
-          "strike": 39200.0,
-          "call_gex": 9.04,
-          "put_gex": -10.58,
-          "net_gex": -1.53
-        },
-        {
-          "strike": 39250.0,
-          "call_gex": 4.26,
-          "put_gex": -2.59,
-          "net_gex": 1.67
-        },
-        {
-          "strike": 39300.0,
-          "call_gex": 8.15,
-          "put_gex": -15.69,
-          "net_gex": -7.54
-        },
-        {
-          "strike": 39350.0,
-          "call_gex": 4.79,
-          "put_gex": -3.44,
-          "net_gex": 1.35
-        },
-        {
-          "strike": 39400.0,
-          "call_gex": 11.26,
-          "put_gex": -9.04,
-          "net_gex": 2.22
-        },
-        {
-          "strike": 39450.0,
-          "call_gex": 4.11,
-          "put_gex": -0.59,
-          "net_gex": 3.52
-        },
-        {
-          "strike": 39500.0,
-          "call_gex": 22.19,
-          "put_gex": -18.85,
-          "net_gex": 3.34
-        },
-        {
-          "strike": 39550.0,
-          "call_gex": 3.44,
-          "put_gex": -0.43,
-          "net_gex": 3.01
-        },
-        {
-          "strike": 39600.0,
-          "call_gex": 9.63,
-          "put_gex": -8.64,
-          "net_gex": 0.99
-        },
-        {
-          "strike": 39650.0,
-          "call_gex": 1.82,
-          "put_gex": -0.14,
-          "net_gex": 1.68
-        },
-        {
-          "strike": 39700.0,
-          "call_gex": 8.0,
-          "put_gex": -6.21,
-          "net_gex": 1.79
-        },
-        {
-          "strike": 39750.0,
-          "call_gex": 2.72,
-          "put_gex": -0.27,
-          "net_gex": 2.45
-        },
-        {
-          "strike": 39800.0,
-          "call_gex": 7.64,
-          "put_gex": -17.55,
-          "net_gex": -9.92
+          "call_gex": 8.65,
+          "put_gex": -13.36,
+          "net_gex": -4.71
         }
       ]
     },
     {
-      "id": "t0_day",
-      "label": "☀️ 日盤 (定案)",
+      "id": "t1_day",
+      "label": "T-1 日盤",
       "date_display": "12/10 (四) ☀️",
-      "full_name": "12/10 (四) 日盤 (定案版)",
-      "spot_price": 38880.12,
-      "two_price": 310.27,
-      "txf_price": 38930.0,
-      "zero_gamma_level": 38041.8,
-      "gex_plus_flip": 38041.8,
-      "call_wall_strike": 39700.0,
-      "zero_gamma_is_estimate": false,
-      "gex_plus_flip_is_estimate": false,
-      "put_wall_strike": 38500.0,
-      "max_pain_strike": 38350.0,
-      "shift_vs_prev": -765.0,
-      "pc_ratio": 54.83,
+      "full_name": "12/10 (四) T-1 日盤",
+      "spot_price": 39122.8,
+      "two_price": 311.36,
+      "txf_price": 39104.0,
+      "zero_gamma_level": 38246.8,
+      "gex_plus_flip": 38246.8,
+      "call_wall_strike": 40000.0,
+      "put_wall_strike": 39000.0,
+      "max_pain_strike": 38100.0,
+      "shift_vs_prev": -591.0,
+      "pc_ratio": 55.97,
       "margin_maint_market": null,
       "margin_maint_stock": null,
       "margin_maint_published": true,
-      "margin_maint_is_estimated": true,
-      "margin_balance_billion": 4334.03,
-      "taifex_vix": 40.57,
-      "us_vix": 26.23,
+      "margin_balance_billion": null,
+      "taifex_vix": 42.59,
+      "us_vix": 20.73,
       "has_snapshot": true,
-      "margin_bal_1d_chg_pct": null,
-      "margin_bal_Nd_chg_pct": null,
-      "margin_bal_n_days": 0,
       "total_gex": [
         {
-          "strike": 38000.0,
-          "call_gex": 615.68,
-          "put_gex": -449.24,
-          "net_gex": 166.45,
-          "vex": -8.78,
-          "gex_plus": 157.67,
-          "w1_call": 0.1,
-          "w1_put": -1.87,
+          "strike": 36300.0,
+          "call_gex": 1.35,
+          "put_gex": -4.92,
+          "net_gex": -3.57,
+          "vex": 0.65,
+          "gex_plus": -2.92,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
           "w2_call": 0.0,
           "w2_put": -0.0,
-          "mth_call": 498.01,
-          "mth_put": -226.56,
-          "fri_call": 117.57,
-          "fri_put": -220.81
+          "mth_call": 1.35,
+          "mth_put": -4.92,
+          "fri_call": 0.0,
+          "fri_put": -0.0
         },
         {
-          "strike": 38050.0,
-          "call_gex": 2.54,
-          "put_gex": -41.41,
-          "net_gex": -38.87,
-          "vex": 2.05,
-          "gex_plus": -36.82,
+          "strike": 36400.0,
+          "call_gex": 1.01,
+          "put_gex": -9.08,
+          "net_gex": -8.06,
+          "vex": 1.41,
+          "gex_plus": -6.65,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.01,
+          "mth_put": -9.08,
+          "fri_call": 0.0,
+          "fri_put": -0.0
+        },
+        {
+          "strike": 36500.0,
+          "call_gex": 1.27,
+          "put_gex": -31.63,
+          "net_gex": -30.36,
+          "vex": 5.12,
+          "gex_plus": -25.24,
+          "w1_call": 0.0,
+          "w1_put": -0.26,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.27,
+          "mth_put": -31.36,
+          "fri_call": 0.0,
+          "fri_put": -0.01
+        },
+        {
+          "strike": 36600.0,
+          "call_gex": 0.6,
+          "put_gex": -9.66,
+          "net_gex": -9.06,
+          "vex": 1.47,
+          "gex_plus": -7.59,
+          "w1_call": 0.0,
+          "w1_put": -0.07,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.6,
+          "mth_put": -9.58,
+          "fri_call": 0.0,
+          "fri_put": -0.01
+        },
+        {
+          "strike": 36700.0,
+          "call_gex": 0.84,
+          "put_gex": -9.27,
+          "net_gex": -8.43,
+          "vex": 1.31,
+          "gex_plus": -7.12,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.84,
+          "mth_put": -9.26,
+          "fri_call": 0.0,
+          "fri_put": -0.01
+        },
+        {
+          "strike": 36800.0,
+          "call_gex": 1.26,
+          "put_gex": -19.42,
+          "net_gex": -18.17,
+          "vex": 2.7,
+          "gex_plus": -15.47,
+          "w1_call": 0.0,
+          "w1_put": -0.36,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.26,
+          "mth_put": -18.98,
+          "fri_call": 0.0,
+          "fri_put": -0.09
+        },
+        {
+          "strike": 36900.0,
+          "call_gex": 0.6,
+          "put_gex": -4.64,
+          "net_gex": -4.05,
+          "vex": 0.57,
+          "gex_plus": -3.47,
+          "w1_call": 0.22,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.37,
+          "mth_put": -4.57,
+          "fri_call": 0.0,
+          "fri_put": -0.07
+        },
+        {
+          "strike": 37000.0,
+          "call_gex": 12.04,
+          "put_gex": -102.78,
+          "net_gex": -90.74,
+          "vex": 12.26,
+          "gex_plus": -78.48,
+          "w1_call": 0.0,
+          "w1_put": -0.77,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 12.03,
+          "mth_put": -100.96,
+          "fri_call": 0.01,
+          "fri_put": -1.06
+        },
+        {
+          "strike": 37100.0,
+          "call_gex": 0.94,
+          "put_gex": -21.99,
+          "net_gex": -21.04,
+          "vex": 2.7,
+          "gex_plus": -18.34,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.94,
+          "mth_put": -21.64,
+          "fri_call": 0.0,
+          "fri_put": -0.35
+        },
+        {
+          "strike": 37200.0,
+          "call_gex": 0.91,
+          "put_gex": -8.62,
+          "net_gex": -7.71,
+          "vex": 0.94,
+          "gex_plus": -6.77,
+          "w1_call": 0.0,
+          "w1_put": -0.08,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.91,
+          "mth_put": -8.19,
+          "fri_call": 0.0,
+          "fri_put": -0.36
+        },
+        {
+          "strike": 37300.0,
+          "call_gex": 0.59,
+          "put_gex": -8.92,
+          "net_gex": -8.34,
+          "vex": 0.96,
+          "gex_plus": -7.37,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.58,
+          "mth_put": -8.19,
+          "fri_call": 0.01,
+          "fri_put": -0.73
+        },
+        {
+          "strike": 37400.0,
+          "call_gex": 1.33,
+          "put_gex": -12.07,
+          "net_gex": -10.74,
+          "vex": 1.17,
+          "gex_plus": -9.57,
+          "w1_call": 0.0,
+          "w1_put": -0.34,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.32,
+          "mth_put": -9.67,
+          "fri_call": 0.01,
+          "fri_put": -2.06
+        },
+        {
+          "strike": 37500.0,
+          "call_gex": 22.38,
+          "put_gex": -44.33,
+          "net_gex": -21.95,
+          "vex": 2.25,
+          "gex_plus": -19.69,
+          "w1_call": 0.0,
+          "w1_put": -0.44,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 22.2,
+          "mth_put": -36.99,
+          "fri_call": 0.19,
+          "fri_put": -6.9
+        },
+        {
+          "strike": 37550.0,
+          "call_gex": 0.0,
+          "put_gex": -1.81,
+          "net_gex": -1.81,
+          "vex": 0.18,
+          "gex_plus": -1.63,
           "w1_call": 0.0,
           "w1_put": -0.0,
           "w2_call": 0.0,
           "w2_put": -0.0,
           "mth_call": 0.0,
-          "mth_put": -3.29,
-          "fri_call": 2.54,
-          "fri_put": -38.12
+          "mth_put": -1.65,
+          "fri_call": 0.0,
+          "fri_put": -0.16
+        },
+        {
+          "strike": 37600.0,
+          "call_gex": 1.01,
+          "put_gex": -28.97,
+          "net_gex": -27.96,
+          "vex": 2.68,
+          "gex_plus": -25.29,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.9,
+          "mth_put": -25.66,
+          "fri_call": 0.11,
+          "fri_put": -3.31
+        },
+        {
+          "strike": 37650.0,
+          "call_gex": 0.06,
+          "put_gex": -1.93,
+          "net_gex": -1.87,
+          "vex": 0.17,
+          "gex_plus": -1.69,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.0,
+          "mth_put": -1.27,
+          "fri_call": 0.06,
+          "fri_put": -0.66
+        },
+        {
+          "strike": 37700.0,
+          "call_gex": 2.15,
+          "put_gex": -19.78,
+          "net_gex": -17.63,
+          "vex": 1.58,
+          "gex_plus": -16.04,
+          "w1_call": 0.0,
+          "w1_put": -0.18,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.88,
+          "mth_put": -12.13,
+          "fri_call": 0.27,
+          "fri_put": -7.47
+        },
+        {
+          "strike": 37750.0,
+          "call_gex": 0.03,
+          "put_gex": -4.42,
+          "net_gex": -4.39,
+          "vex": 0.38,
+          "gex_plus": -4.01,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.0,
+          "mth_put": -1.44,
+          "fri_call": 0.03,
+          "fri_put": -2.97
+        },
+        {
+          "strike": 37800.0,
+          "call_gex": 3.6,
+          "put_gex": -31.52,
+          "net_gex": -27.92,
+          "vex": 2.33,
+          "gex_plus": -25.59,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.72,
+          "mth_put": -14.49,
+          "fri_call": 1.88,
+          "fri_put": -17.03
+        },
+        {
+          "strike": 37850.0,
+          "call_gex": 2.67,
+          "put_gex": -4.39,
+          "net_gex": -1.72,
+          "vex": 0.14,
+          "gex_plus": -1.58,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.38,
+          "mth_put": -0.88,
+          "fri_call": 2.3,
+          "fri_put": -3.51
+        },
+        {
+          "strike": 37900.0,
+          "call_gex": 656.58,
+          "put_gex": -31.81,
+          "net_gex": 624.77,
+          "vex": -47.82,
+          "gex_plus": 576.95,
+          "w1_call": 0.09,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 460.19,
+          "mth_put": -21.07,
+          "fri_call": 196.29,
+          "fri_put": -10.74
+        },
+        {
+          "strike": 37950.0,
+          "call_gex": 3.27,
+          "put_gex": -16.47,
+          "net_gex": -13.2,
+          "vex": 0.98,
+          "gex_plus": -12.22,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.0,
+          "mth_put": -2.47,
+          "fri_call": 3.27,
+          "fri_put": -14.0
+        },
+        {
+          "strike": 38000.0,
+          "call_gex": 524.72,
+          "put_gex": -322.32,
+          "net_gex": 202.4,
+          "vex": -13.95,
+          "gex_plus": 188.45,
+          "w1_call": 0.1,
+          "w1_put": -1.82,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 467.12,
+          "mth_put": -212.51,
+          "fri_call": 57.5,
+          "fri_put": -107.99
+        },
+        {
+          "strike": 38050.0,
+          "call_gex": 1.29,
+          "put_gex": -22.43,
+          "net_gex": -21.14,
+          "vex": 1.44,
+          "gex_plus": -19.7,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.0,
+          "mth_put": -3.1,
+          "fri_call": 1.29,
+          "fri_put": -19.33
         },
         {
           "strike": 38100.0,
-          "call_gex": 748.42,
-          "put_gex": -66.51,
-          "net_gex": 681.91,
-          "vex": -33.92,
-          "gex_plus": 647.99,
-          "w1_call": 0.2,
+          "call_gex": 397.13,
+          "put_gex": -40.31,
+          "net_gex": 356.81,
+          "vex": -23.23,
+          "gex_plus": 333.59,
+          "w1_call": 0.19,
           "w1_put": -0.0,
           "w2_call": 0.0,
           "w2_put": -0.0,
-          "mth_call": 8.26,
-          "mth_put": -12.75,
-          "fri_call": 739.96,
-          "fri_put": -53.76
-        },
-        {
-          "strike": 38150.0,
-          "call_gex": 15.25,
-          "put_gex": -56.73,
-          "net_gex": -41.48,
-          "vex": 1.92,
-          "gex_plus": -39.56,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 0.29,
-          "mth_put": -4.25,
-          "fri_call": 14.96,
-          "fri_put": -52.48
-        },
-        {
-          "strike": 38200.0,
-          "call_gex": 926.67,
-          "put_gex": -116.8,
-          "net_gex": 809.87,
-          "vex": -34.66,
-          "gex_plus": 775.21,
-          "w1_call": 0.0,
-          "w1_put": -0.1,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 193.95,
-          "mth_put": -14.22,
-          "fri_call": 732.73,
-          "fri_put": -102.48
-        },
-        {
-          "strike": 38250.0,
-          "call_gex": 19.11,
-          "put_gex": -33.75,
-          "net_gex": -14.65,
-          "vex": 0.58,
-          "gex_plus": -14.07,
-          "w1_call": 0.0,
-          "w1_put": -0.1,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 0.15,
-          "mth_put": -2.25,
-          "fri_call": 18.96,
-          "fri_put": -31.41
-        },
-        {
-          "strike": 38300.0,
-          "call_gex": 47.98,
-          "put_gex": -87.74,
-          "net_gex": -39.76,
-          "vex": 1.44,
-          "gex_plus": -38.32,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 3.32,
-          "mth_put": -12.69,
-          "fri_call": 44.66,
-          "fri_put": -75.05
-        },
-        {
-          "strike": 38350.0,
-          "call_gex": 3.34,
-          "put_gex": -46.19,
-          "net_gex": -42.85,
-          "vex": 1.43,
-          "gex_plus": -41.42,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 0.3,
-          "mth_put": -3.35,
-          "fri_call": 3.04,
-          "fri_put": -42.84
-        },
-        {
-          "strike": 38400.0,
-          "call_gex": 21.39,
-          "put_gex": -120.62,
-          "net_gex": -99.22,
-          "vex": 2.99,
-          "gex_plus": -96.24,
-          "w1_call": 0.1,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 2.0,
-          "mth_put": -16.14,
-          "fri_call": 19.29,
-          "fri_put": -104.48
-        },
-        {
-          "strike": 38450.0,
-          "call_gex": 11.07,
-          "put_gex": -69.61,
-          "net_gex": -58.54,
-          "vex": 1.58,
-          "gex_plus": -56.95,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 0.15,
-          "mth_put": -4.49,
-          "fri_call": 10.92,
-          "fri_put": -65.12
-        },
-        {
-          "strike": 38500.0,
-          "call_gex": 113.58,
-          "put_gex": -479.34,
-          "net_gex": -365.76,
-          "vex": 8.56,
-          "gex_plus": -357.2,
-          "w1_call": 0.62,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 23.84,
-          "mth_put": -124.5,
-          "fri_call": 89.12,
-          "fri_put": -354.84
-        },
-        {
-          "strike": 38550.0,
-          "call_gex": 55.77,
-          "put_gex": -34.52,
-          "net_gex": 21.25,
-          "vex": -0.45,
-          "gex_plus": 20.8,
-          "w1_call": 0.0,
-          "w1_put": -0.21,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 1.1,
-          "mth_put": -2.82,
-          "fri_call": 54.67,
-          "fri_put": -31.49
-        },
-        {
-          "strike": 38600.0,
-          "call_gex": 197.53,
-          "put_gex": -247.39,
-          "net_gex": -49.86,
-          "vex": 1.01,
-          "gex_plus": -48.85,
-          "w1_call": 0.1,
-          "w1_put": -0.1,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 80.19,
-          "mth_put": -19.22,
-          "fri_call": 117.24,
-          "fri_put": -228.07
-        },
-        {
-          "strike": 38650.0,
-          "call_gex": 43.25,
-          "put_gex": -124.17,
-          "net_gex": -80.92,
-          "vex": 1.13,
-          "gex_plus": -79.79,
-          "w1_call": 0.1,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 1.74,
-          "mth_put": -20.89,
-          "fri_call": 41.41,
-          "fri_put": -103.29
-        },
-        {
-          "strike": 38700.0,
-          "call_gex": 104.37,
-          "put_gex": -182.29,
-          "net_gex": -77.91,
-          "vex": 0.94,
-          "gex_plus": -76.98,
-          "w1_call": 0.1,
-          "w1_put": -0.94,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 42.4,
-          "mth_put": -10.48,
-          "fri_call": 61.87,
-          "fri_put": -170.87
-        },
-        {
-          "strike": 38750.0,
-          "call_gex": 42.14,
-          "put_gex": -79.89,
-          "net_gex": -37.75,
-          "vex": 0.31,
-          "gex_plus": -37.44,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 4.94,
-          "mth_put": -0.96,
-          "fri_call": 37.2,
-          "fri_put": -78.93
-        },
-        {
-          "strike": 38800.0,
-          "call_gex": 126.43,
-          "put_gex": -218.46,
-          "net_gex": -92.03,
-          "vex": 0.32,
-          "gex_plus": -91.7,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 32.41,
-          "mth_put": -90.2,
-          "fri_call": 94.02,
-          "fri_put": -128.26
-        },
-        {
-          "strike": 38850.0,
-          "call_gex": 39.29,
-          "put_gex": -58.52,
-          "net_gex": -19.24,
-          "vex": 0.03,
-          "gex_plus": -19.2,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 3.2,
-          "mth_put": -3.36,
-          "fri_call": 36.09,
-          "fri_put": -55.16
-        },
-        {
-          "strike": 38900.0,
-          "call_gex": 1344.73,
-          "put_gex": -303.85,
-          "net_gex": 1040.88,
-          "vex": 1.48,
-          "gex_plus": 1042.35,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 6.4,
-          "mth_put": -40.01,
-          "fri_call": 1338.32,
-          "fri_put": -263.84
-        },
-        {
-          "strike": 38950.0,
-          "call_gex": 57.9,
-          "put_gex": -68.23,
-          "net_gex": -10.33,
-          "vex": -0.05,
-          "gex_plus": -10.38,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 4.0,
-          "mth_put": -5.6,
-          "fri_call": 53.9,
-          "fri_put": -62.63
-        },
-        {
-          "strike": 39000.0,
-          "call_gex": 441.17,
-          "put_gex": -657.72,
-          "net_gex": -216.55,
-          "vex": -1.9,
-          "gex_plus": -218.45,
-          "w1_call": 0.1,
-          "w1_put": -12.54,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 64.62,
-          "mth_put": -129.4,
-          "fri_call": 376.44,
-          "fri_put": -515.77
-        },
-        {
-          "strike": 39050.0,
-          "call_gex": 54.52,
-          "put_gex": -60.92,
-          "net_gex": -6.4,
-          "vex": -0.07,
-          "gex_plus": -6.47,
-          "w1_call": 0.0,
-          "w1_put": -0.1,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 2.4,
-          "mth_put": -2.24,
-          "fri_call": 52.13,
-          "fri_put": -58.58
-        },
-        {
-          "strike": 39100.0,
-          "call_gex": 172.94,
-          "put_gex": -108.21,
-          "net_gex": 64.73,
-          "vex": 0.91,
-          "gex_plus": 65.64,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 10.2,
-          "mth_put": -12.6,
-          "fri_call": 162.74,
-          "fri_put": -95.62
-        },
-        {
-          "strike": 39150.0,
-          "call_gex": 56.07,
-          "put_gex": -44.56,
-          "net_gex": 11.51,
-          "vex": 0.2,
-          "gex_plus": 11.71,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 4.77,
-          "mth_put": -4.45,
-          "fri_call": 51.3,
-          "fri_put": -40.11
-        },
-        {
-          "strike": 39200.0,
-          "call_gex": 130.06,
-          "put_gex": -71.86,
-          "net_gex": 58.2,
-          "vex": 1.19,
-          "gex_plus": 59.39,
-          "w1_call": 0.42,
-          "w1_put": -0.1,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 9.35,
-          "mth_put": -10.93,
-          "fri_call": 120.29,
-          "fri_put": -60.82
-        },
-        {
-          "strike": 39250.0,
-          "call_gex": 186.31,
-          "put_gex": -31.21,
-          "net_gex": 155.1,
-          "vex": 3.66,
-          "gex_plus": 158.76,
-          "w1_call": 0.1,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 4.42,
-          "mth_put": -2.68,
-          "fri_call": 181.79,
-          "fri_put": -28.52
-        },
-        {
-          "strike": 39300.0,
-          "call_gex": 128.91,
-          "put_gex": -74.69,
-          "net_gex": 54.22,
-          "vex": 1.43,
-          "gex_plus": 55.65,
-          "w1_call": 0.1,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 8.48,
-          "mth_put": -16.34,
-          "fri_call": 120.32,
-          "fri_put": -58.35
-        },
-        {
-          "strike": 39350.0,
-          "call_gex": 47.03,
-          "put_gex": -29.28,
-          "net_gex": 17.75,
-          "vex": 0.53,
-          "gex_plus": 18.28,
-          "w1_call": 0.1,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 5.0,
-          "mth_put": -3.59,
-          "fri_call": 41.92,
-          "fri_put": -25.68
-        },
-        {
-          "strike": 39400.0,
-          "call_gex": 131.48,
-          "put_gex": -56.85,
-          "net_gex": 74.63,
-          "vex": 2.46,
-          "gex_plus": 77.1,
-          "w1_call": 0.0,
-          "w1_put": -0.21,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 11.8,
-          "mth_put": -9.47,
-          "fri_call": 119.68,
-          "fri_put": -47.17
-        },
-        {
-          "strike": 39450.0,
-          "call_gex": 45.69,
-          "put_gex": -17.33,
-          "net_gex": 28.35,
-          "vex": 1.03,
-          "gex_plus": 29.39,
-          "w1_call": 0.0,
-          "w1_put": -0.1,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 4.32,
-          "mth_put": -0.62,
-          "fri_call": 41.37,
-          "fri_put": -16.61
-        },
-        {
-          "strike": 39500.0,
-          "call_gex": 403.18,
-          "put_gex": -68.99,
-          "net_gex": 334.18,
-          "vex": 13.11,
-          "gex_plus": 347.3,
-          "w1_call": 0.21,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 23.43,
-          "mth_put": -19.9,
-          "fri_call": 379.55,
-          "fri_put": -49.09
-        },
-        {
-          "strike": 39550.0,
-          "call_gex": 39.7,
-          "put_gex": -9.47,
-          "net_gex": 30.23,
-          "vex": 1.29,
-          "gex_plus": 31.52,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 3.64,
-          "mth_put": -0.46,
-          "fri_call": 36.05,
-          "fri_put": -9.01
-        },
-        {
-          "strike": 39600.0,
-          "call_gex": 105.88,
-          "put_gex": -47.3,
-          "net_gex": 58.58,
-          "vex": 2.67,
-          "gex_plus": 61.24,
-          "w1_call": 0.1,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 10.24,
-          "mth_put": -9.18,
-          "fri_call": 95.54,
-          "fri_put": -38.12
-        },
-        {
-          "strike": 39650.0,
-          "call_gex": 38.88,
-          "put_gex": -4.83,
-          "net_gex": 34.05,
-          "vex": 1.66,
-          "gex_plus": 35.71,
-          "w1_call": 0.41,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 1.94,
-          "mth_put": -0.15,
-          "fri_call": 36.53,
-          "fri_put": -4.68
-        },
-        {
-          "strike": 39700.0,
-          "call_gex": 512.7,
-          "put_gex": -36.9,
-          "net_gex": 475.8,
-          "vex": 24.59,
-          "gex_plus": 500.39,
-          "w1_call": 0.1,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 8.56,
-          "mth_put": -6.64,
-          "fri_call": 504.04,
-          "fri_put": -30.26
-        },
-        {
-          "strike": 39750.0,
-          "call_gex": 32.81,
-          "put_gex": -6.65,
-          "net_gex": 26.15,
-          "vex": 1.44,
-          "gex_plus": 27.59,
-          "w1_call": 0.2,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 2.92,
-          "mth_put": -0.29,
-          "fri_call": 29.68,
-          "fri_put": -6.36
-        },
-        {
-          "strike": 39800.0,
-          "call_gex": 213.76,
-          "put_gex": -42.43,
-          "net_gex": 171.33,
-          "vex": 9.89,
-          "gex_plus": 181.22,
-          "w1_call": 0.1,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 8.23,
-          "mth_put": -18.91,
-          "fri_call": 205.43,
-          "fri_put": -23.52
+          "mth_call": 7.8,
+          "mth_put": -12.04,
+          "fri_call": 389.13,
+          "fri_put": -28.27
         }
       ],
       "weekly_gex": [
         {
+          "strike": 36300.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 36400.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 36500.0,
+          "call_gex": 0.0,
+          "put_gex": -0.26,
+          "net_gex": -0.26
+        },
+        {
+          "strike": 36600.0,
+          "call_gex": 0.0,
+          "put_gex": -0.07,
+          "net_gex": -0.07
+        },
+        {
+          "strike": 36700.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 36800.0,
+          "call_gex": 0.0,
+          "put_gex": -0.36,
+          "net_gex": -0.36
+        },
+        {
+          "strike": 36900.0,
+          "call_gex": 0.22,
+          "put_gex": -0.0,
+          "net_gex": 0.22
+        },
+        {
+          "strike": 37000.0,
+          "call_gex": 0.0,
+          "put_gex": -0.77,
+          "net_gex": -0.77
+        },
+        {
+          "strike": 37100.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37200.0,
+          "call_gex": 0.0,
+          "put_gex": -0.08,
+          "net_gex": -0.08
+        },
+        {
+          "strike": 37300.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37400.0,
+          "call_gex": 0.0,
+          "put_gex": -0.34,
+          "net_gex": -0.34
+        },
+        {
+          "strike": 37500.0,
+          "call_gex": 0.0,
+          "put_gex": -0.44,
+          "net_gex": -0.44
+        },
+        {
+          "strike": 37550.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37600.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37650.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37700.0,
+          "call_gex": 0.0,
+          "put_gex": -0.18,
+          "net_gex": -0.18
+        },
+        {
+          "strike": 37750.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37800.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37850.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37900.0,
+          "call_gex": 0.09,
+          "put_gex": -0.0,
+          "net_gex": 0.09
+        },
+        {
+          "strike": 37950.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
           "strike": 38000.0,
           "call_gex": 0.1,
-          "put_gex": -1.87,
-          "net_gex": -1.77
+          "put_gex": -1.82,
+          "net_gex": -1.72
         },
         {
           "strike": 38050.0,
@@ -12095,671 +7668,323 @@ window.GEX_EMBEDDED_DATA = {
         },
         {
           "strike": 38100.0,
-          "call_gex": 0.2,
+          "call_gex": 0.19,
           "put_gex": -0.0,
-          "net_gex": 0.2
-        },
-        {
-          "strike": 38150.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38200.0,
-          "call_gex": 0.0,
-          "put_gex": -0.1,
-          "net_gex": -0.1
-        },
-        {
-          "strike": 38250.0,
-          "call_gex": 0.0,
-          "put_gex": -0.1,
-          "net_gex": -0.1
-        },
-        {
-          "strike": 38300.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38350.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38400.0,
-          "call_gex": 0.1,
-          "put_gex": -0.0,
-          "net_gex": 0.1
-        },
-        {
-          "strike": 38450.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38500.0,
-          "call_gex": 0.62,
-          "put_gex": -0.0,
-          "net_gex": 0.62
-        },
-        {
-          "strike": 38550.0,
-          "call_gex": 0.0,
-          "put_gex": -0.21,
-          "net_gex": -0.21
-        },
-        {
-          "strike": 38600.0,
-          "call_gex": 0.1,
-          "put_gex": -0.1,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38650.0,
-          "call_gex": 0.1,
-          "put_gex": -0.0,
-          "net_gex": 0.1
-        },
-        {
-          "strike": 38700.0,
-          "call_gex": 0.1,
-          "put_gex": -0.94,
-          "net_gex": -0.83
-        },
-        {
-          "strike": 38750.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38800.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38850.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38900.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38950.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 39000.0,
-          "call_gex": 0.1,
-          "put_gex": -12.54,
-          "net_gex": -12.44
-        },
-        {
-          "strike": 39050.0,
-          "call_gex": 0.0,
-          "put_gex": -0.1,
-          "net_gex": -0.1
-        },
-        {
-          "strike": 39100.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 39150.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 39200.0,
-          "call_gex": 0.42,
-          "put_gex": -0.1,
-          "net_gex": 0.31
-        },
-        {
-          "strike": 39250.0,
-          "call_gex": 0.1,
-          "put_gex": -0.0,
-          "net_gex": 0.1
-        },
-        {
-          "strike": 39300.0,
-          "call_gex": 0.1,
-          "put_gex": -0.0,
-          "net_gex": 0.1
-        },
-        {
-          "strike": 39350.0,
-          "call_gex": 0.1,
-          "put_gex": -0.0,
-          "net_gex": 0.1
-        },
-        {
-          "strike": 39400.0,
-          "call_gex": 0.0,
-          "put_gex": -0.21,
-          "net_gex": -0.21
-        },
-        {
-          "strike": 39450.0,
-          "call_gex": 0.0,
-          "put_gex": -0.1,
-          "net_gex": -0.1
-        },
-        {
-          "strike": 39500.0,
-          "call_gex": 0.21,
-          "put_gex": -0.0,
-          "net_gex": 0.21
-        },
-        {
-          "strike": 39550.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 39600.0,
-          "call_gex": 0.1,
-          "put_gex": -0.0,
-          "net_gex": 0.1
-        },
-        {
-          "strike": 39650.0,
-          "call_gex": 0.41,
-          "put_gex": -0.0,
-          "net_gex": 0.41
-        },
-        {
-          "strike": 39700.0,
-          "call_gex": 0.1,
-          "put_gex": -0.0,
-          "net_gex": 0.1
-        },
-        {
-          "strike": 39750.0,
-          "call_gex": 0.2,
-          "put_gex": -0.0,
-          "net_gex": 0.2
-        },
-        {
-          "strike": 39800.0,
-          "call_gex": 0.1,
-          "put_gex": -0.0,
-          "net_gex": 0.1
+          "net_gex": 0.19
         }
       ],
       "friday_gex": [
         {
+          "strike": 36300.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": -0.0
+        },
+        {
+          "strike": 36400.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": -0.0
+        },
+        {
+          "strike": 36500.0,
+          "call_gex": 0.0,
+          "put_gex": -0.01,
+          "net_gex": -0.01
+        },
+        {
+          "strike": 36600.0,
+          "call_gex": 0.0,
+          "put_gex": -0.01,
+          "net_gex": -0.01
+        },
+        {
+          "strike": 36700.0,
+          "call_gex": 0.0,
+          "put_gex": -0.01,
+          "net_gex": -0.01
+        },
+        {
+          "strike": 36800.0,
+          "call_gex": 0.0,
+          "put_gex": -0.09,
+          "net_gex": -0.09
+        },
+        {
+          "strike": 36900.0,
+          "call_gex": 0.0,
+          "put_gex": -0.07,
+          "net_gex": -0.07
+        },
+        {
+          "strike": 37000.0,
+          "call_gex": 0.01,
+          "put_gex": -1.06,
+          "net_gex": -1.05
+        },
+        {
+          "strike": 37100.0,
+          "call_gex": 0.0,
+          "put_gex": -0.35,
+          "net_gex": -0.34
+        },
+        {
+          "strike": 37200.0,
+          "call_gex": 0.0,
+          "put_gex": -0.36,
+          "net_gex": -0.35
+        },
+        {
+          "strike": 37300.0,
+          "call_gex": 0.01,
+          "put_gex": -0.73,
+          "net_gex": -0.72
+        },
+        {
+          "strike": 37400.0,
+          "call_gex": 0.01,
+          "put_gex": -2.06,
+          "net_gex": -2.05
+        },
+        {
+          "strike": 37500.0,
+          "call_gex": 0.19,
+          "put_gex": -6.9,
+          "net_gex": -6.71
+        },
+        {
+          "strike": 37550.0,
+          "call_gex": 0.0,
+          "put_gex": -0.16,
+          "net_gex": -0.16
+        },
+        {
+          "strike": 37600.0,
+          "call_gex": 0.11,
+          "put_gex": -3.31,
+          "net_gex": -3.2
+        },
+        {
+          "strike": 37650.0,
+          "call_gex": 0.06,
+          "put_gex": -0.66,
+          "net_gex": -0.6
+        },
+        {
+          "strike": 37700.0,
+          "call_gex": 0.27,
+          "put_gex": -7.47,
+          "net_gex": -7.2
+        },
+        {
+          "strike": 37750.0,
+          "call_gex": 0.03,
+          "put_gex": -2.97,
+          "net_gex": -2.94
+        },
+        {
+          "strike": 37800.0,
+          "call_gex": 1.88,
+          "put_gex": -17.03,
+          "net_gex": -15.14
+        },
+        {
+          "strike": 37850.0,
+          "call_gex": 2.3,
+          "put_gex": -3.51,
+          "net_gex": -1.22
+        },
+        {
+          "strike": 37900.0,
+          "call_gex": 196.29,
+          "put_gex": -10.74,
+          "net_gex": 185.55
+        },
+        {
+          "strike": 37950.0,
+          "call_gex": 3.27,
+          "put_gex": -14.0,
+          "net_gex": -10.73
+        },
+        {
           "strike": 38000.0,
-          "call_gex": 117.57,
-          "put_gex": -220.81,
-          "net_gex": -103.23
+          "call_gex": 57.5,
+          "put_gex": -107.99,
+          "net_gex": -50.49
         },
         {
           "strike": 38050.0,
-          "call_gex": 2.54,
-          "put_gex": -38.12,
-          "net_gex": -35.58
+          "call_gex": 1.29,
+          "put_gex": -19.33,
+          "net_gex": -18.04
         },
         {
           "strike": 38100.0,
-          "call_gex": 739.96,
-          "put_gex": -53.76,
-          "net_gex": 686.2
-        },
-        {
-          "strike": 38150.0,
-          "call_gex": 14.96,
-          "put_gex": -52.48,
-          "net_gex": -37.52
-        },
-        {
-          "strike": 38200.0,
-          "call_gex": 732.73,
-          "put_gex": -102.48,
-          "net_gex": 630.25
-        },
-        {
-          "strike": 38250.0,
-          "call_gex": 18.96,
-          "put_gex": -31.41,
-          "net_gex": -12.45
-        },
-        {
-          "strike": 38300.0,
-          "call_gex": 44.66,
-          "put_gex": -75.05,
-          "net_gex": -30.39
-        },
-        {
-          "strike": 38350.0,
-          "call_gex": 3.04,
-          "put_gex": -42.84,
-          "net_gex": -39.8
-        },
-        {
-          "strike": 38400.0,
-          "call_gex": 19.29,
-          "put_gex": -104.48,
-          "net_gex": -85.19
-        },
-        {
-          "strike": 38450.0,
-          "call_gex": 10.92,
-          "put_gex": -65.12,
-          "net_gex": -54.2
-        },
-        {
-          "strike": 38500.0,
-          "call_gex": 89.12,
-          "put_gex": -354.84,
-          "net_gex": -265.72
-        },
-        {
-          "strike": 38550.0,
-          "call_gex": 54.67,
-          "put_gex": -31.49,
-          "net_gex": 23.18
-        },
-        {
-          "strike": 38600.0,
-          "call_gex": 117.24,
-          "put_gex": -228.07,
-          "net_gex": -110.83
-        },
-        {
-          "strike": 38650.0,
-          "call_gex": 41.41,
-          "put_gex": -103.29,
-          "net_gex": -61.88
-        },
-        {
-          "strike": 38700.0,
-          "call_gex": 61.87,
-          "put_gex": -170.87,
-          "net_gex": -109.0
-        },
-        {
-          "strike": 38750.0,
-          "call_gex": 37.2,
-          "put_gex": -78.93,
-          "net_gex": -41.73
-        },
-        {
-          "strike": 38800.0,
-          "call_gex": 94.02,
-          "put_gex": -128.26,
-          "net_gex": -34.24
-        },
-        {
-          "strike": 38850.0,
-          "call_gex": 36.09,
-          "put_gex": -55.16,
-          "net_gex": -19.08
-        },
-        {
-          "strike": 38900.0,
-          "call_gex": 1338.32,
-          "put_gex": -263.84,
-          "net_gex": 1074.48
-        },
-        {
-          "strike": 38950.0,
-          "call_gex": 53.9,
-          "put_gex": -62.63,
-          "net_gex": -8.73
-        },
-        {
-          "strike": 39000.0,
-          "call_gex": 376.44,
-          "put_gex": -515.77,
-          "net_gex": -139.33
-        },
-        {
-          "strike": 39050.0,
-          "call_gex": 52.13,
-          "put_gex": -58.58,
-          "net_gex": -6.45
-        },
-        {
-          "strike": 39100.0,
-          "call_gex": 162.74,
-          "put_gex": -95.62,
-          "net_gex": 67.12
-        },
-        {
-          "strike": 39150.0,
-          "call_gex": 51.3,
-          "put_gex": -40.11,
-          "net_gex": 11.19
-        },
-        {
-          "strike": 39200.0,
-          "call_gex": 120.29,
-          "put_gex": -60.82,
-          "net_gex": 59.48
-        },
-        {
-          "strike": 39250.0,
-          "call_gex": 181.79,
-          "put_gex": -28.52,
-          "net_gex": 153.26
-        },
-        {
-          "strike": 39300.0,
-          "call_gex": 120.32,
-          "put_gex": -58.35,
-          "net_gex": 61.97
-        },
-        {
-          "strike": 39350.0,
-          "call_gex": 41.92,
-          "put_gex": -25.68,
-          "net_gex": 16.24
-        },
-        {
-          "strike": 39400.0,
-          "call_gex": 119.68,
-          "put_gex": -47.17,
-          "net_gex": 72.51
-        },
-        {
-          "strike": 39450.0,
-          "call_gex": 41.37,
-          "put_gex": -16.61,
-          "net_gex": 24.76
-        },
-        {
-          "strike": 39500.0,
-          "call_gex": 379.55,
-          "put_gex": -49.09,
-          "net_gex": 330.46
-        },
-        {
-          "strike": 39550.0,
-          "call_gex": 36.05,
-          "put_gex": -9.01,
-          "net_gex": 27.04
-        },
-        {
-          "strike": 39600.0,
-          "call_gex": 95.54,
-          "put_gex": -38.12,
-          "net_gex": 57.42
-        },
-        {
-          "strike": 39650.0,
-          "call_gex": 36.53,
-          "put_gex": -4.68,
-          "net_gex": 31.85
-        },
-        {
-          "strike": 39700.0,
-          "call_gex": 504.04,
-          "put_gex": -30.26,
-          "net_gex": 473.78
-        },
-        {
-          "strike": 39750.0,
-          "call_gex": 29.68,
-          "put_gex": -6.36,
-          "net_gex": 23.32
-        },
-        {
-          "strike": 39800.0,
-          "call_gex": 205.43,
-          "put_gex": -23.52,
-          "net_gex": 181.92
+          "call_gex": 389.13,
+          "put_gex": -28.27,
+          "net_gex": 360.86
         }
       ],
       "monthly_gex": [
         {
+          "strike": 36300.0,
+          "call_gex": 1.35,
+          "put_gex": -4.92,
+          "net_gex": -3.57
+        },
+        {
+          "strike": 36400.0,
+          "call_gex": 1.01,
+          "put_gex": -9.08,
+          "net_gex": -8.06
+        },
+        {
+          "strike": 36500.0,
+          "call_gex": 1.27,
+          "put_gex": -31.36,
+          "net_gex": -30.09
+        },
+        {
+          "strike": 36600.0,
+          "call_gex": 0.6,
+          "put_gex": -9.58,
+          "net_gex": -8.98
+        },
+        {
+          "strike": 36700.0,
+          "call_gex": 0.84,
+          "put_gex": -9.26,
+          "net_gex": -8.42
+        },
+        {
+          "strike": 36800.0,
+          "call_gex": 1.26,
+          "put_gex": -18.98,
+          "net_gex": -17.72
+        },
+        {
+          "strike": 36900.0,
+          "call_gex": 0.37,
+          "put_gex": -4.57,
+          "net_gex": -4.2
+        },
+        {
+          "strike": 37000.0,
+          "call_gex": 12.03,
+          "put_gex": -100.96,
+          "net_gex": -88.93
+        },
+        {
+          "strike": 37100.0,
+          "call_gex": 0.94,
+          "put_gex": -21.64,
+          "net_gex": -20.7
+        },
+        {
+          "strike": 37200.0,
+          "call_gex": 0.91,
+          "put_gex": -8.19,
+          "net_gex": -7.28
+        },
+        {
+          "strike": 37300.0,
+          "call_gex": 0.58,
+          "put_gex": -8.19,
+          "net_gex": -7.62
+        },
+        {
+          "strike": 37400.0,
+          "call_gex": 1.32,
+          "put_gex": -9.67,
+          "net_gex": -8.35
+        },
+        {
+          "strike": 37500.0,
+          "call_gex": 22.2,
+          "put_gex": -36.99,
+          "net_gex": -14.8
+        },
+        {
+          "strike": 37550.0,
+          "call_gex": 0.0,
+          "put_gex": -1.65,
+          "net_gex": -1.65
+        },
+        {
+          "strike": 37600.0,
+          "call_gex": 0.9,
+          "put_gex": -25.66,
+          "net_gex": -24.76
+        },
+        {
+          "strike": 37650.0,
+          "call_gex": 0.0,
+          "put_gex": -1.27,
+          "net_gex": -1.27
+        },
+        {
+          "strike": 37700.0,
+          "call_gex": 1.88,
+          "put_gex": -12.13,
+          "net_gex": -10.25
+        },
+        {
+          "strike": 37750.0,
+          "call_gex": 0.0,
+          "put_gex": -1.44,
+          "net_gex": -1.44
+        },
+        {
+          "strike": 37800.0,
+          "call_gex": 1.72,
+          "put_gex": -14.49,
+          "net_gex": -12.77
+        },
+        {
+          "strike": 37850.0,
+          "call_gex": 0.38,
+          "put_gex": -0.88,
+          "net_gex": -0.5
+        },
+        {
+          "strike": 37900.0,
+          "call_gex": 460.19,
+          "put_gex": -21.07,
+          "net_gex": 439.12
+        },
+        {
+          "strike": 37950.0,
+          "call_gex": 0.0,
+          "put_gex": -2.47,
+          "net_gex": -2.47
+        },
+        {
           "strike": 38000.0,
-          "call_gex": 498.01,
-          "put_gex": -226.56,
-          "net_gex": 271.45
+          "call_gex": 467.12,
+          "put_gex": -212.51,
+          "net_gex": 254.61
         },
         {
           "strike": 38050.0,
           "call_gex": 0.0,
-          "put_gex": -3.29,
-          "net_gex": -3.29
+          "put_gex": -3.1,
+          "net_gex": -3.1
         },
         {
           "strike": 38100.0,
-          "call_gex": 8.26,
-          "put_gex": -12.75,
-          "net_gex": -4.49
-        },
-        {
-          "strike": 38150.0,
-          "call_gex": 0.29,
-          "put_gex": -4.25,
-          "net_gex": -3.96
-        },
-        {
-          "strike": 38200.0,
-          "call_gex": 193.95,
-          "put_gex": -14.22,
-          "net_gex": 179.72
-        },
-        {
-          "strike": 38250.0,
-          "call_gex": 0.15,
-          "put_gex": -2.25,
-          "net_gex": -2.1
-        },
-        {
-          "strike": 38300.0,
-          "call_gex": 3.32,
-          "put_gex": -12.69,
-          "net_gex": -9.37
-        },
-        {
-          "strike": 38350.0,
-          "call_gex": 0.3,
-          "put_gex": -3.35,
-          "net_gex": -3.05
-        },
-        {
-          "strike": 38400.0,
-          "call_gex": 2.0,
-          "put_gex": -16.14,
-          "net_gex": -14.14
-        },
-        {
-          "strike": 38450.0,
-          "call_gex": 0.15,
-          "put_gex": -4.49,
-          "net_gex": -4.33
-        },
-        {
-          "strike": 38500.0,
-          "call_gex": 23.84,
-          "put_gex": -124.5,
-          "net_gex": -100.66
-        },
-        {
-          "strike": 38550.0,
-          "call_gex": 1.1,
-          "put_gex": -2.82,
-          "net_gex": -1.72
-        },
-        {
-          "strike": 38600.0,
-          "call_gex": 80.19,
-          "put_gex": -19.22,
-          "net_gex": 60.97
-        },
-        {
-          "strike": 38650.0,
-          "call_gex": 1.74,
-          "put_gex": -20.89,
-          "net_gex": -19.15
-        },
-        {
-          "strike": 38700.0,
-          "call_gex": 42.4,
-          "put_gex": -10.48,
-          "net_gex": 31.92
-        },
-        {
-          "strike": 38750.0,
-          "call_gex": 4.94,
-          "put_gex": -0.96,
-          "net_gex": 3.98
-        },
-        {
-          "strike": 38800.0,
-          "call_gex": 32.41,
-          "put_gex": -90.2,
-          "net_gex": -57.79
-        },
-        {
-          "strike": 38850.0,
-          "call_gex": 3.2,
-          "put_gex": -3.36,
-          "net_gex": -0.16
-        },
-        {
-          "strike": 38900.0,
-          "call_gex": 6.4,
-          "put_gex": -40.01,
-          "net_gex": -33.6
-        },
-        {
-          "strike": 38950.0,
-          "call_gex": 4.0,
-          "put_gex": -5.6,
-          "net_gex": -1.6
-        },
-        {
-          "strike": 39000.0,
-          "call_gex": 64.62,
-          "put_gex": -129.4,
-          "net_gex": -64.78
-        },
-        {
-          "strike": 39050.0,
-          "call_gex": 2.4,
-          "put_gex": -2.24,
-          "net_gex": 0.16
-        },
-        {
-          "strike": 39100.0,
-          "call_gex": 10.2,
-          "put_gex": -12.6,
-          "net_gex": -2.39
-        },
-        {
-          "strike": 39150.0,
-          "call_gex": 4.77,
-          "put_gex": -4.45,
-          "net_gex": 0.32
-        },
-        {
-          "strike": 39200.0,
-          "call_gex": 9.35,
-          "put_gex": -10.93,
-          "net_gex": -1.58
-        },
-        {
-          "strike": 39250.0,
-          "call_gex": 4.42,
-          "put_gex": -2.68,
-          "net_gex": 1.74
-        },
-        {
-          "strike": 39300.0,
-          "call_gex": 8.48,
-          "put_gex": -16.34,
-          "net_gex": -7.85
-        },
-        {
-          "strike": 39350.0,
-          "call_gex": 5.0,
-          "put_gex": -3.59,
-          "net_gex": 1.41
-        },
-        {
-          "strike": 39400.0,
-          "call_gex": 11.8,
-          "put_gex": -9.47,
-          "net_gex": 2.33
-        },
-        {
-          "strike": 39450.0,
-          "call_gex": 4.32,
-          "put_gex": -0.62,
-          "net_gex": 3.7
-        },
-        {
-          "strike": 39500.0,
-          "call_gex": 23.43,
-          "put_gex": -19.9,
-          "net_gex": 3.52
-        },
-        {
-          "strike": 39550.0,
-          "call_gex": 3.64,
-          "put_gex": -0.46,
-          "net_gex": 3.19
-        },
-        {
-          "strike": 39600.0,
-          "call_gex": 10.24,
-          "put_gex": -9.18,
-          "net_gex": 1.05
-        },
-        {
-          "strike": 39650.0,
-          "call_gex": 1.94,
-          "put_gex": -0.15,
-          "net_gex": 1.79
-        },
-        {
-          "strike": 39700.0,
-          "call_gex": 8.56,
-          "put_gex": -6.64,
-          "net_gex": 1.92
-        },
-        {
-          "strike": 39750.0,
-          "call_gex": 2.92,
-          "put_gex": -0.29,
-          "net_gex": 2.63
-        },
-        {
-          "strike": 39800.0,
-          "call_gex": 8.23,
-          "put_gex": -18.91,
-          "net_gex": -10.68
+          "call_gex": 7.8,
+          "put_gex": -12.04,
+          "net_gex": -4.24
         }
       ]
     },
     {
       "id": "t0_night",
-      "label": "🌙 夜盤 (05:00 定案)",
+      "label": "🌙 T夜盤 (05:00 定案)",
       "date_display": "12/11 (五) 🌙",
-      "full_name": "12/11 (五) 夜盤 (05:00 定案版)",
+      "full_name": "12/11 (五) T夜盤 (05:00 定案版)",
       "spot_price": 37695.0,
-      "two_price": 310.27,
+      "two_price": 292.05,
       "txf_price": 37695.0,
       "zero_gamma_level": 37850.3,
       "gex_plus_flip": 37850.3,
@@ -12768,8 +7993,8 @@ window.GEX_EMBEDDED_DATA = {
       "call_wall_strike": 37900.0,
       "put_wall_strike": 37000.0,
       "max_pain_strike": 38350.0,
-      "shift_vs_prev": -1235.0,
-      "pc_ratio": 54.83,
+      "shift_vs_prev": -1409.0,
+      "pc_ratio": 104.05,
       "margin_maint_market": null,
       "margin_maint_stock": null,
       "margin_maint_published": false,
@@ -12783,599 +8008,539 @@ window.GEX_EMBEDDED_DATA = {
       "margin_bal_n_days": 0,
       "total_gex": [
         {
+          "strike": 36300.0,
+          "call_gex": 3.25,
+          "put_gex": -16.52,
+          "net_gex": -13.26,
+          "vex": 1.21,
+          "gex_plus": -12.05,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 3.25,
+          "mth_put": -11.9,
+          "fri_call": 0.0,
+          "fri_put": -4.62
+        },
+        {
+          "strike": 36400.0,
+          "call_gex": 2.38,
+          "put_gex": -28.41,
+          "net_gex": -26.03,
+          "vex": 2.2,
+          "gex_plus": -23.83,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 2.35,
+          "mth_put": -21.0,
+          "fri_call": 0.03,
+          "fri_put": -7.41
+        },
+        {
+          "strike": 36500.0,
+          "call_gex": 2.91,
+          "put_gex": -119.77,
+          "net_gex": -116.86,
+          "vex": 9.11,
+          "gex_plus": -107.75,
+          "w1_call": 0.0,
+          "w1_put": -0.36,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 2.81,
+          "mth_put": -69.44,
+          "fri_call": 0.1,
+          "fri_put": -49.97
+        },
+        {
+          "strike": 36600.0,
+          "call_gex": 1.34,
+          "put_gex": -47.77,
+          "net_gex": -46.43,
+          "vex": 3.32,
+          "gex_plus": -43.11,
+          "w1_call": 0.0,
+          "w1_put": -0.09,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.27,
+          "mth_put": -20.31,
+          "fri_call": 0.07,
+          "fri_put": -27.36
+        },
+        {
+          "strike": 36700.0,
+          "call_gex": 1.71,
+          "put_gex": -44.4,
+          "net_gex": -42.69,
+          "vex": 2.77,
+          "gex_plus": -39.93,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.71,
+          "mth_put": -18.79,
+          "fri_call": 0.0,
+          "fri_put": -25.61
+        },
+        {
+          "strike": 36800.0,
+          "call_gex": 2.44,
+          "put_gex": -132.7,
+          "net_gex": -130.26,
+          "vex": 7.61,
+          "gex_plus": -122.65,
+          "w1_call": 0.0,
+          "w1_put": -0.47,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 2.44,
+          "mth_put": -36.88,
+          "fri_call": 0.0,
+          "fri_put": -95.35
+        },
+        {
+          "strike": 36900.0,
+          "call_gex": 0.99,
+          "put_gex": -60.14,
+          "net_gex": -59.15,
+          "vex": 3.08,
+          "gex_plus": -56.07,
+          "w1_call": 0.29,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.7,
+          "mth_put": -8.51,
+          "fri_call": 0.0,
+          "fri_put": -51.63
+        },
+        {
+          "strike": 37000.0,
+          "call_gex": 24.66,
+          "put_gex": -660.24,
+          "net_gex": -635.58,
+          "vex": 28.67,
+          "gex_plus": -606.92,
+          "w1_call": 0.0,
+          "w1_put": -0.97,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 21.44,
+          "mth_put": -179.97,
+          "fri_call": 3.22,
+          "fri_put": -479.3
+        },
+        {
+          "strike": 37100.0,
+          "call_gex": 2.74,
+          "put_gex": -137.69,
+          "net_gex": -134.95,
+          "vex": 5.19,
+          "gex_plus": -129.76,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.61,
+          "mth_put": -36.95,
+          "fri_call": 1.13,
+          "fri_put": -100.73
+        },
+        {
+          "strike": 37200.0,
+          "call_gex": 2.16,
+          "put_gex": -80.26,
+          "net_gex": -78.1,
+          "vex": 2.5,
+          "gex_plus": -75.6,
+          "w1_call": 0.0,
+          "w1_put": -0.1,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.49,
+          "mth_put": -13.39,
+          "fri_call": 0.67,
+          "fri_put": -66.77
+        },
+        {
+          "strike": 37300.0,
+          "call_gex": 2.07,
+          "put_gex": -100.38,
+          "net_gex": -98.31,
+          "vex": 2.5,
+          "gex_plus": -95.8,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.91,
+          "mth_put": -12.84,
+          "fri_call": 1.17,
+          "fri_put": -87.54
+        },
+        {
+          "strike": 37400.0,
+          "call_gex": 2.42,
+          "put_gex": -173.57,
+          "net_gex": -171.15,
+          "vex": 3.25,
+          "gex_plus": -167.9,
+          "w1_call": 0.0,
+          "w1_put": -0.4,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.99,
+          "mth_put": -14.53,
+          "fri_call": 0.43,
+          "fri_put": -158.65
+        },
+        {
+          "strike": 37500.0,
+          "call_gex": 41.35,
+          "put_gex": -396.58,
+          "net_gex": -355.23,
+          "vex": 4.41,
+          "gex_plus": -350.82,
+          "w1_call": 0.0,
+          "w1_put": -0.5,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 31.94,
+          "mth_put": -53.24,
+          "fri_call": 9.41,
+          "fri_put": -342.84
+        },
+        {
+          "strike": 37550.0,
+          "call_gex": 0.0,
+          "put_gex": -8.61,
+          "net_gex": -8.61,
+          "vex": 0.07,
+          "gex_plus": -8.53,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.0,
+          "mth_put": -2.32,
+          "fri_call": 0.0,
+          "fri_put": -6.28
+        },
+        {
+          "strike": 37600.0,
+          "call_gex": 4.69,
+          "put_gex": -141.38,
+          "net_gex": -136.69,
+          "vex": 0.75,
+          "gex_plus": -135.94,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.24,
+          "mth_put": -35.39,
+          "fri_call": 3.45,
+          "fri_put": -105.99
+        },
+        {
+          "strike": 37650.0,
+          "call_gex": 1.5,
+          "put_gex": -18.67,
+          "net_gex": -17.17,
+          "vex": 0.04,
+          "gex_plus": -17.13,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.0,
+          "mth_put": -1.71,
+          "fri_call": 1.5,
+          "fri_put": -16.96
+        },
+        {
+          "strike": 37700.0,
+          "call_gex": 8.0,
+          "put_gex": -170.47,
+          "net_gex": -162.47,
+          "vex": -0.12,
+          "gex_plus": -162.59,
+          "w1_call": 0.0,
+          "w1_put": -0.2,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 2.49,
+          "mth_put": -16.04,
+          "fri_call": 5.51,
+          "fri_put": -154.23
+        },
+        {
+          "strike": 37750.0,
+          "call_gex": 0.5,
+          "put_gex": -51.25,
+          "net_gex": -50.75,
+          "vex": -0.2,
+          "gex_plus": -50.95,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.0,
+          "mth_put": -1.87,
+          "fri_call": 0.5,
+          "fri_put": -49.38
+        },
+        {
+          "strike": 37800.0,
+          "call_gex": 27.32,
+          "put_gex": -245.65,
+          "net_gex": -218.33,
+          "vex": -1.58,
+          "gex_plus": -219.91,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 2.18,
+          "mth_put": -18.37,
+          "fri_call": 25.14,
+          "fri_put": -227.28
+        },
+        {
+          "strike": 37850.0,
+          "call_gex": 25.13,
+          "put_gex": -38.81,
+          "net_gex": -13.68,
+          "vex": -0.14,
+          "gex_plus": -13.82,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.47,
+          "mth_put": -1.09,
+          "fri_call": 24.66,
+          "fri_put": -37.72
+        },
+        {
+          "strike": 37900.0,
+          "call_gex": 2253.94,
+          "put_gex": -118.32,
+          "net_gex": 2135.62,
+          "vex": 30.17,
+          "gex_plus": 2165.79,
+          "w1_call": 0.1,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 559.16,
+          "mth_put": -25.61,
+          "fri_call": 1694.68,
+          "fri_put": -92.71
+        },
+        {
+          "strike": 37950.0,
+          "call_gex": 22.73,
+          "put_gex": -100.21,
+          "net_gex": -77.48,
+          "vex": -1.31,
+          "gex_plus": -78.79,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.0,
+          "mth_put": -2.94,
+          "fri_call": 22.73,
+          "fri_put": -97.27
+        },
+        {
           "strike": 38000.0,
-          "call_gex": 863.88,
-          "put_gex": -852.42,
-          "net_gex": 11.46,
-          "vex": 0.85,
-          "gex_plus": 12.31,
+          "call_gex": 865.81,
+          "put_gex": -853.3,
+          "net_gex": 12.51,
+          "vex": 0.87,
+          "gex_plus": 13.38,
           "w1_call": 0.1,
           "w1_put": -1.92,
           "w2_call": 0.0,
           "w2_put": -0.0,
-          "mth_call": 542.28,
-          "mth_put": -246.7,
+          "mth_call": 544.21,
+          "mth_put": -247.58,
           "fri_call": 321.5,
           "fri_put": -603.8
         },
         {
           "strike": 38050.0,
           "call_gex": 5.8,
-          "put_gex": -90.54,
-          "net_gex": -84.74,
+          "put_gex": -90.55,
+          "net_gex": -84.75,
           "vex": -1.98,
-          "gex_plus": -86.72,
+          "gex_plus": -86.73,
           "w1_call": 0.0,
           "w1_put": -0.0,
           "w2_call": 0.0,
           "w2_put": -0.0,
           "mth_call": 0.0,
-          "mth_put": -3.52,
+          "mth_put": -3.53,
           "fri_call": 5.8,
           "fri_put": -87.02
         },
         {
           "strike": 38100.0,
-          "call_gex": 1419.41,
-          "put_gex": -115.89,
-          "net_gex": 1303.52,
+          "call_gex": 1419.44,
+          "put_gex": -115.94,
+          "net_gex": 1303.5,
           "vex": 34.62,
-          "gex_plus": 1338.14,
+          "gex_plus": 1338.12,
           "w1_call": 0.2,
           "w1_put": -0.0,
           "w2_call": 0.0,
           "w2_put": -0.0,
-          "mth_call": 8.68,
-          "mth_put": -13.41,
+          "mth_call": 8.71,
+          "mth_put": -13.45,
           "fri_call": 1410.52,
           "fri_put": -102.48
-        },
-        {
-          "strike": 38150.0,
-          "call_gex": 24.12,
-          "put_gex": -87.95,
-          "net_gex": -63.82,
-          "vex": -1.91,
-          "gex_plus": -65.74,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 0.3,
-          "mth_put": -4.39,
-          "fri_call": 23.82,
-          "fri_put": -83.56
-        },
-        {
-          "strike": 38200.0,
-          "call_gex": 1171.65,
-          "put_gex": -150.86,
-          "net_gex": 1020.79,
-          "vex": 34.1,
-          "gex_plus": 1054.89,
-          "w1_call": 0.0,
-          "w1_put": -0.1,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 197.06,
-          "mth_put": -14.45,
-          "fri_call": 974.58,
-          "fri_put": -136.31
-        },
-        {
-          "strike": 38250.0,
-          "call_gex": 21.22,
-          "put_gex": -37.25,
-          "net_gex": -16.03,
-          "vex": -0.59,
-          "gex_plus": -16.62,
-          "w1_call": 0.0,
-          "w1_put": -0.1,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 0.15,
-          "mth_put": -2.24,
-          "fri_call": 21.07,
-          "fri_put": -34.91
-        },
-        {
-          "strike": 38300.0,
-          "call_gex": 44.75,
-          "put_gex": -82.18,
-          "net_gex": -37.43,
-          "vex": -1.5,
-          "gex_plus": -38.93,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 3.26,
-          "mth_put": -12.46,
-          "fri_call": 41.48,
-          "fri_put": -69.72
-        },
-        {
-          "strike": 38350.0,
-          "call_gex": 2.65,
-          "put_gex": -36.5,
-          "net_gex": -33.85,
-          "vex": -1.45,
-          "gex_plus": -35.3,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 0.29,
-          "mth_put": -3.24,
-          "fri_call": 2.36,
-          "fri_put": -33.27
-        },
-        {
-          "strike": 38400.0,
-          "call_gex": 14.52,
-          "put_gex": -83.16,
-          "net_gex": -68.63,
-          "vex": -3.18,
-          "gex_plus": -71.81,
-          "w1_call": 0.1,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 1.89,
-          "mth_put": -15.3,
-          "fri_call": 12.53,
-          "fri_put": -67.85
-        },
-        {
-          "strike": 38450.0,
-          "call_gex": 6.07,
-          "put_gex": -39.56,
-          "net_gex": -33.48,
-          "vex": -1.65,
-          "gex_plus": -35.13,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 0.14,
-          "mth_put": -4.19,
-          "fri_call": 5.93,
-          "fri_put": -35.37
-        },
-        {
-          "strike": 38500.0,
-          "call_gex": 62.94,
-          "put_gex": -275.35,
-          "net_gex": -212.41,
-          "vex": -11.3,
-          "gex_plus": -223.71,
-          "w1_call": 0.59,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 21.85,
-          "mth_put": -114.11,
-          "fri_call": 40.5,
-          "fri_put": -161.24
-        },
-        {
-          "strike": 38550.0,
-          "call_gex": 21.78,
-          "put_gex": -14.71,
-          "net_gex": 7.06,
-          "vex": 0.39,
-          "gex_plus": 7.45,
-          "w1_call": 0.0,
-          "w1_put": -0.2,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 0.99,
-          "mth_put": -2.54,
-          "fri_call": 20.79,
-          "fri_put": -11.97
-        },
-        {
-          "strike": 38600.0,
-          "call_gex": 108.43,
-          "put_gex": -89.7,
-          "net_gex": 18.73,
-          "vex": 1.21,
-          "gex_plus": 19.94,
-          "w1_call": 0.1,
-          "w1_put": -0.1,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 71.02,
-          "mth_put": -17.02,
-          "fri_call": 37.31,
-          "fri_put": -72.58
-        },
-        {
-          "strike": 38650.0,
-          "call_gex": 12.65,
-          "put_gex": -45.7,
-          "net_gex": -33.06,
-          "vex": -2.08,
-          "gex_plus": -35.14,
-          "w1_call": 0.1,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 1.52,
-          "mth_put": -18.19,
-          "fri_call": 11.03,
-          "fri_put": -27.52
-        },
-        {
-          "strike": 38700.0,
-          "call_gex": 50.2,
-          "put_gex": -47.96,
-          "net_gex": 2.23,
-          "vex": 0.2,
-          "gex_plus": 2.43,
-          "w1_call": 0.1,
-          "w1_put": -0.87,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 36.3,
-          "mth_put": -8.97,
-          "fri_call": 13.8,
-          "fri_put": -38.12
-        },
-        {
-          "strike": 38750.0,
-          "call_gex": 11.11,
-          "put_gex": -15.55,
-          "net_gex": -4.45,
-          "vex": -0.3,
-          "gex_plus": -4.74,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 4.16,
-          "mth_put": -0.8,
-          "fri_call": 6.95,
-          "fri_put": -14.75
-        },
-        {
-          "strike": 38800.0,
-          "call_gex": 41.53,
-          "put_gex": -94.7,
-          "net_gex": -53.17,
-          "vex": -3.9,
-          "gex_plus": -57.07,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 26.81,
-          "mth_put": -74.63,
-          "fri_call": 14.72,
-          "fri_put": -20.08
-        },
-        {
-          "strike": 38850.0,
-          "call_gex": 7.33,
-          "put_gex": -9.97,
-          "net_gex": -2.63,
-          "vex": -0.2,
-          "gex_plus": -2.83,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 2.6,
-          "mth_put": -2.73,
-          "fri_call": 4.73,
-          "fri_put": -7.24
-        },
-        {
-          "strike": 38900.0,
-          "call_gex": 152.25,
-          "put_gex": -61.0,
-          "net_gex": 91.25,
-          "vex": 7.04,
-          "gex_plus": 98.29,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 5.12,
-          "mth_put": -31.99,
-          "fri_call": 147.13,
-          "fri_put": -29.01
-        },
-        {
-          "strike": 38950.0,
-          "call_gex": 8.11,
-          "put_gex": -10.18,
-          "net_gex": -2.06,
-          "vex": -0.17,
-          "gex_plus": -2.23,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 3.15,
-          "mth_put": -4.4,
-          "fri_call": 4.97,
-          "fri_put": -5.77
-        },
-        {
-          "strike": 39000.0,
-          "call_gex": 79.14,
-          "put_gex": -151.06,
-          "net_gex": -71.92,
-          "vex": -6.21,
-          "gex_plus": -78.13,
-          "w1_call": 0.09,
-          "w1_put": -11.16,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 49.96,
-          "mth_put": -100.04,
-          "fri_call": 29.09,
-          "fri_put": -39.86
-        },
-        {
-          "strike": 39050.0,
-          "call_gex": 5.2,
-          "put_gex": -5.59,
-          "net_gex": -0.39,
-          "vex": -0.03,
-          "gex_plus": -0.42,
-          "w1_call": 0.0,
-          "w1_put": -0.09,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 1.82,
-          "mth_put": -1.7,
-          "fri_call": 3.38,
-          "fri_put": -3.8
-        },
-        {
-          "strike": 39100.0,
-          "call_gex": 16.48,
-          "put_gex": -14.61,
-          "net_gex": 1.86,
-          "vex": 0.16,
-          "gex_plus": 2.03,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 7.63,
-          "mth_put": -9.41,
-          "fri_call": 8.85,
-          "fri_put": -5.2
-        },
-        {
-          "strike": 39150.0,
-          "call_gex": 5.85,
-          "put_gex": -5.1,
-          "net_gex": 0.74,
-          "vex": 0.07,
-          "gex_plus": 0.81,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 3.51,
-          "mth_put": -3.27,
-          "fri_call": 2.34,
-          "fri_put": -1.83
-        },
-        {
-          "strike": 39200.0,
-          "call_gex": 11.72,
-          "put_gex": -10.32,
-          "net_gex": 1.4,
-          "vex": 0.13,
-          "gex_plus": 1.54,
-          "w1_call": 0.36,
-          "w1_put": -0.09,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 6.76,
-          "mth_put": -7.9,
-          "fri_call": 4.61,
-          "fri_put": -2.33
-        },
-        {
-          "strike": 39250.0,
-          "call_gex": 9.07,
-          "put_gex": -2.82,
-          "net_gex": 6.25,
-          "vex": 0.63,
-          "gex_plus": 6.88,
-          "w1_call": 0.09,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 3.14,
-          "mth_put": -1.91,
-          "fri_call": 5.84,
-          "fri_put": -0.92
-        },
-        {
-          "strike": 39300.0,
-          "call_gex": 9.26,
-          "put_gex": -12.99,
-          "net_gex": -3.73,
-          "vex": -0.4,
-          "gex_plus": -4.12,
-          "w1_call": 0.09,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 5.93,
-          "mth_put": -11.42,
-          "fri_call": 3.25,
-          "fri_put": -1.57
-        },
-        {
-          "strike": 39350.0,
-          "call_gex": 4.47,
-          "put_gex": -3.05,
-          "net_gex": 1.42,
-          "vex": 0.15,
-          "gex_plus": 1.58,
-          "w1_call": 0.09,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 3.44,
-          "mth_put": -2.47,
-          "fri_call": 0.95,
-          "fri_put": -0.58
-        },
-        {
-          "strike": 39400.0,
-          "call_gex": 10.26,
-          "put_gex": -7.47,
-          "net_gex": 2.78,
-          "vex": 0.31,
-          "gex_plus": 3.09,
-          "w1_call": 0.0,
-          "w1_put": -0.17,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 7.98,
-          "mth_put": -6.4,
-          "fri_call": 2.28,
-          "fri_put": -0.9
-        },
-        {
-          "strike": 39450.0,
-          "call_gex": 3.53,
-          "put_gex": -0.76,
-          "net_gex": 2.77,
-          "vex": 0.32,
-          "gex_plus": 3.09,
-          "w1_call": 0.0,
-          "w1_put": -0.09,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 2.87,
-          "mth_put": -0.41,
-          "fri_call": 0.66,
-          "fri_put": -0.27
-        },
-        {
-          "strike": 39500.0,
-          "call_gex": 20.58,
-          "put_gex": -13.67,
-          "net_gex": 6.91,
-          "vex": 0.8,
-          "gex_plus": 7.72,
-          "w1_call": 0.17,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 15.31,
-          "mth_put": -13.01,
-          "fri_call": 5.1,
-          "fri_put": -0.66
-        },
-        {
-          "strike": 39550.0,
-          "call_gex": 2.75,
-          "put_gex": -0.39,
-          "net_gex": 2.36,
-          "vex": 0.28,
-          "gex_plus": 2.64,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 2.34,
-          "mth_put": -0.29,
-          "fri_call": 0.41,
-          "fri_put": -0.1
-        },
-        {
-          "strike": 39600.0,
-          "call_gex": 7.46,
-          "put_gex": -6.17,
-          "net_gex": 1.3,
-          "vex": 0.16,
-          "gex_plus": 1.45,
-          "w1_call": 0.08,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 6.47,
-          "mth_put": -5.81,
-          "fri_call": 0.91,
-          "fri_put": -0.36
-        },
-        {
-          "strike": 39650.0,
-          "call_gex": 1.83,
-          "put_gex": -0.13,
-          "net_gex": 1.7,
-          "vex": 0.22,
-          "gex_plus": 1.91,
-          "w1_call": 0.33,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 1.21,
-          "mth_put": -0.09,
-          "fri_call": 0.29,
-          "fri_put": -0.04
-        },
-        {
-          "strike": 39700.0,
-          "call_gex": 8.7,
-          "put_gex": -4.27,
-          "net_gex": 4.44,
-          "vex": 0.57,
-          "gex_plus": 5.01,
-          "w1_call": 0.08,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 5.24,
-          "mth_put": -4.06,
-          "fri_call": 3.39,
-          "fri_put": -0.2
-        },
-        {
-          "strike": 39750.0,
-          "call_gex": 2.09,
-          "put_gex": -0.21,
-          "net_gex": 1.87,
-          "vex": 0.25,
-          "gex_plus": 2.12,
-          "w1_call": 0.16,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 1.76,
-          "mth_put": -0.18,
-          "fri_call": 0.17,
-          "fri_put": -0.04
-        },
-        {
-          "strike": 39800.0,
-          "call_gex": 5.93,
-          "put_gex": -11.3,
-          "net_gex": -5.38,
-          "vex": -0.73,
-          "gex_plus": -6.11,
-          "w1_call": 0.08,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 4.87,
-          "mth_put": -11.19,
-          "fri_call": 0.98,
-          "fri_put": -0.11
         }
       ],
       "weekly_gex": [
+        {
+          "strike": 36300.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 36400.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 36500.0,
+          "call_gex": 0.0,
+          "put_gex": -0.36,
+          "net_gex": -0.36
+        },
+        {
+          "strike": 36600.0,
+          "call_gex": 0.0,
+          "put_gex": -0.09,
+          "net_gex": -0.09
+        },
+        {
+          "strike": 36700.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 36800.0,
+          "call_gex": 0.0,
+          "put_gex": -0.47,
+          "net_gex": -0.47
+        },
+        {
+          "strike": 36900.0,
+          "call_gex": 0.29,
+          "put_gex": -0.0,
+          "net_gex": 0.29
+        },
+        {
+          "strike": 37000.0,
+          "call_gex": 0.0,
+          "put_gex": -0.97,
+          "net_gex": -0.97
+        },
+        {
+          "strike": 37100.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37200.0,
+          "call_gex": 0.0,
+          "put_gex": -0.1,
+          "net_gex": -0.1
+        },
+        {
+          "strike": 37300.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37400.0,
+          "call_gex": 0.0,
+          "put_gex": -0.4,
+          "net_gex": -0.4
+        },
+        {
+          "strike": 37500.0,
+          "call_gex": 0.0,
+          "put_gex": -0.5,
+          "net_gex": -0.5
+        },
+        {
+          "strike": 37550.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37600.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37650.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37700.0,
+          "call_gex": 0.0,
+          "put_gex": -0.2,
+          "net_gex": -0.2
+        },
+        {
+          "strike": 37750.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37800.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37850.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37900.0,
+          "call_gex": 0.1,
+          "put_gex": -0.0,
+          "net_gex": 0.1
+        },
+        {
+          "strike": 37950.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
         {
           "strike": 38000.0,
           "call_gex": 0.1,
@@ -13393,213 +8558,141 @@ window.GEX_EMBEDDED_DATA = {
           "call_gex": 0.2,
           "put_gex": -0.0,
           "net_gex": 0.2
-        },
-        {
-          "strike": 38150.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38200.0,
-          "call_gex": 0.0,
-          "put_gex": -0.1,
-          "net_gex": -0.1
-        },
-        {
-          "strike": 38250.0,
-          "call_gex": 0.0,
-          "put_gex": -0.1,
-          "net_gex": -0.1
-        },
-        {
-          "strike": 38300.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38350.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38400.0,
-          "call_gex": 0.1,
-          "put_gex": -0.0,
-          "net_gex": 0.1
-        },
-        {
-          "strike": 38450.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38500.0,
-          "call_gex": 0.59,
-          "put_gex": -0.0,
-          "net_gex": 0.59
-        },
-        {
-          "strike": 38550.0,
-          "call_gex": 0.0,
-          "put_gex": -0.2,
-          "net_gex": -0.2
-        },
-        {
-          "strike": 38600.0,
-          "call_gex": 0.1,
-          "put_gex": -0.1,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38650.0,
-          "call_gex": 0.1,
-          "put_gex": -0.0,
-          "net_gex": 0.1
-        },
-        {
-          "strike": 38700.0,
-          "call_gex": 0.1,
-          "put_gex": -0.87,
-          "net_gex": -0.77
-        },
-        {
-          "strike": 38750.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38800.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38850.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38900.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38950.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 39000.0,
-          "call_gex": 0.09,
-          "put_gex": -11.16,
-          "net_gex": -11.07
-        },
-        {
-          "strike": 39050.0,
-          "call_gex": 0.0,
-          "put_gex": -0.09,
-          "net_gex": -0.09
-        },
-        {
-          "strike": 39100.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 39150.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 39200.0,
-          "call_gex": 0.36,
-          "put_gex": -0.09,
-          "net_gex": 0.27
-        },
-        {
-          "strike": 39250.0,
-          "call_gex": 0.09,
-          "put_gex": -0.0,
-          "net_gex": 0.09
-        },
-        {
-          "strike": 39300.0,
-          "call_gex": 0.09,
-          "put_gex": -0.0,
-          "net_gex": 0.09
-        },
-        {
-          "strike": 39350.0,
-          "call_gex": 0.09,
-          "put_gex": -0.0,
-          "net_gex": 0.09
-        },
-        {
-          "strike": 39400.0,
-          "call_gex": 0.0,
-          "put_gex": -0.17,
-          "net_gex": -0.17
-        },
-        {
-          "strike": 39450.0,
-          "call_gex": 0.0,
-          "put_gex": -0.09,
-          "net_gex": -0.09
-        },
-        {
-          "strike": 39500.0,
-          "call_gex": 0.17,
-          "put_gex": -0.0,
-          "net_gex": 0.17
-        },
-        {
-          "strike": 39550.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 39600.0,
-          "call_gex": 0.08,
-          "put_gex": -0.0,
-          "net_gex": 0.08
-        },
-        {
-          "strike": 39650.0,
-          "call_gex": 0.33,
-          "put_gex": -0.0,
-          "net_gex": 0.33
-        },
-        {
-          "strike": 39700.0,
-          "call_gex": 0.08,
-          "put_gex": -0.0,
-          "net_gex": 0.08
-        },
-        {
-          "strike": 39750.0,
-          "call_gex": 0.16,
-          "put_gex": -0.0,
-          "net_gex": 0.16
-        },
-        {
-          "strike": 39800.0,
-          "call_gex": 0.08,
-          "put_gex": -0.0,
-          "net_gex": 0.08
         }
       ],
       "friday_gex": [
+        {
+          "strike": 36300.0,
+          "call_gex": 0.0,
+          "put_gex": -4.62,
+          "net_gex": -4.62
+        },
+        {
+          "strike": 36400.0,
+          "call_gex": 0.03,
+          "put_gex": -7.41,
+          "net_gex": -7.37
+        },
+        {
+          "strike": 36500.0,
+          "call_gex": 0.1,
+          "put_gex": -49.97,
+          "net_gex": -49.87
+        },
+        {
+          "strike": 36600.0,
+          "call_gex": 0.07,
+          "put_gex": -27.36,
+          "net_gex": -27.29
+        },
+        {
+          "strike": 36700.0,
+          "call_gex": 0.0,
+          "put_gex": -25.61,
+          "net_gex": -25.61
+        },
+        {
+          "strike": 36800.0,
+          "call_gex": 0.0,
+          "put_gex": -95.35,
+          "net_gex": -95.35
+        },
+        {
+          "strike": 36900.0,
+          "call_gex": 0.0,
+          "put_gex": -51.63,
+          "net_gex": -51.63
+        },
+        {
+          "strike": 37000.0,
+          "call_gex": 3.22,
+          "put_gex": -479.3,
+          "net_gex": -476.08
+        },
+        {
+          "strike": 37100.0,
+          "call_gex": 1.13,
+          "put_gex": -100.73,
+          "net_gex": -99.6
+        },
+        {
+          "strike": 37200.0,
+          "call_gex": 0.67,
+          "put_gex": -66.77,
+          "net_gex": -66.1
+        },
+        {
+          "strike": 37300.0,
+          "call_gex": 1.17,
+          "put_gex": -87.54,
+          "net_gex": -86.37
+        },
+        {
+          "strike": 37400.0,
+          "call_gex": 0.43,
+          "put_gex": -158.65,
+          "net_gex": -158.21
+        },
+        {
+          "strike": 37500.0,
+          "call_gex": 9.41,
+          "put_gex": -342.84,
+          "net_gex": -333.43
+        },
+        {
+          "strike": 37550.0,
+          "call_gex": 0.0,
+          "put_gex": -6.28,
+          "net_gex": -6.28
+        },
+        {
+          "strike": 37600.0,
+          "call_gex": 3.45,
+          "put_gex": -105.99,
+          "net_gex": -102.54
+        },
+        {
+          "strike": 37650.0,
+          "call_gex": 1.5,
+          "put_gex": -16.96,
+          "net_gex": -15.46
+        },
+        {
+          "strike": 37700.0,
+          "call_gex": 5.51,
+          "put_gex": -154.23,
+          "net_gex": -148.72
+        },
+        {
+          "strike": 37750.0,
+          "call_gex": 0.5,
+          "put_gex": -49.38,
+          "net_gex": -48.88
+        },
+        {
+          "strike": 37800.0,
+          "call_gex": 25.14,
+          "put_gex": -227.28,
+          "net_gex": -202.14
+        },
+        {
+          "strike": 37850.0,
+          "call_gex": 24.66,
+          "put_gex": -37.72,
+          "net_gex": -13.06
+        },
+        {
+          "strike": 37900.0,
+          "call_gex": 1694.68,
+          "put_gex": -92.71,
+          "net_gex": 1601.97
+        },
+        {
+          "strike": 37950.0,
+          "call_gex": 22.73,
+          "put_gex": -97.27,
+          "net_gex": -74.54
+        },
         {
           "strike": 38000.0,
           "call_gex": 321.5,
@@ -13617,1733 +8710,1055 @@ window.GEX_EMBEDDED_DATA = {
           "call_gex": 1410.52,
           "put_gex": -102.48,
           "net_gex": 1308.04
-        },
-        {
-          "strike": 38150.0,
-          "call_gex": 23.82,
-          "put_gex": -83.56,
-          "net_gex": -59.73
-        },
-        {
-          "strike": 38200.0,
-          "call_gex": 974.58,
-          "put_gex": -136.31,
-          "net_gex": 838.28
-        },
-        {
-          "strike": 38250.0,
-          "call_gex": 21.07,
-          "put_gex": -34.91,
-          "net_gex": -13.84
-        },
-        {
-          "strike": 38300.0,
-          "call_gex": 41.48,
-          "put_gex": -69.72,
-          "net_gex": -28.23
-        },
-        {
-          "strike": 38350.0,
-          "call_gex": 2.36,
-          "put_gex": -33.27,
-          "net_gex": -30.91
-        },
-        {
-          "strike": 38400.0,
-          "call_gex": 12.53,
-          "put_gex": -67.85,
-          "net_gex": -55.32
-        },
-        {
-          "strike": 38450.0,
-          "call_gex": 5.93,
-          "put_gex": -35.37,
-          "net_gex": -29.44
-        },
-        {
-          "strike": 38500.0,
-          "call_gex": 40.5,
-          "put_gex": -161.24,
-          "net_gex": -120.74
-        },
-        {
-          "strike": 38550.0,
-          "call_gex": 20.79,
-          "put_gex": -11.97,
-          "net_gex": 8.81
-        },
-        {
-          "strike": 38600.0,
-          "call_gex": 37.31,
-          "put_gex": -72.58,
-          "net_gex": -35.27
-        },
-        {
-          "strike": 38650.0,
-          "call_gex": 11.03,
-          "put_gex": -27.52,
-          "net_gex": -16.49
-        },
-        {
-          "strike": 38700.0,
-          "call_gex": 13.8,
-          "put_gex": -38.12,
-          "net_gex": -24.32
-        },
-        {
-          "strike": 38750.0,
-          "call_gex": 6.95,
-          "put_gex": -14.75,
-          "net_gex": -7.8
-        },
-        {
-          "strike": 38800.0,
-          "call_gex": 14.72,
-          "put_gex": -20.08,
-          "net_gex": -5.36
-        },
-        {
-          "strike": 38850.0,
-          "call_gex": 4.73,
-          "put_gex": -7.24,
-          "net_gex": -2.5
-        },
-        {
-          "strike": 38900.0,
-          "call_gex": 147.13,
-          "put_gex": -29.01,
-          "net_gex": 118.12
-        },
-        {
-          "strike": 38950.0,
-          "call_gex": 4.97,
-          "put_gex": -5.77,
-          "net_gex": -0.8
-        },
-        {
-          "strike": 39000.0,
-          "call_gex": 29.09,
-          "put_gex": -39.86,
-          "net_gex": -10.77
-        },
-        {
-          "strike": 39050.0,
-          "call_gex": 3.38,
-          "put_gex": -3.8,
-          "net_gex": -0.42
-        },
-        {
-          "strike": 39100.0,
-          "call_gex": 8.85,
-          "put_gex": -5.2,
-          "net_gex": 3.65
-        },
-        {
-          "strike": 39150.0,
-          "call_gex": 2.34,
-          "put_gex": -1.83,
-          "net_gex": 0.51
-        },
-        {
-          "strike": 39200.0,
-          "call_gex": 4.61,
-          "put_gex": -2.33,
-          "net_gex": 2.28
-        },
-        {
-          "strike": 39250.0,
-          "call_gex": 5.84,
-          "put_gex": -0.92,
-          "net_gex": 4.93
-        },
-        {
-          "strike": 39300.0,
-          "call_gex": 3.25,
-          "put_gex": -1.57,
-          "net_gex": 1.67
-        },
-        {
-          "strike": 39350.0,
-          "call_gex": 0.95,
-          "put_gex": -0.58,
-          "net_gex": 0.37
-        },
-        {
-          "strike": 39400.0,
-          "call_gex": 2.28,
-          "put_gex": -0.9,
-          "net_gex": 1.38
-        },
-        {
-          "strike": 39450.0,
-          "call_gex": 0.66,
-          "put_gex": -0.27,
-          "net_gex": 0.4
-        },
-        {
-          "strike": 39500.0,
-          "call_gex": 5.1,
-          "put_gex": -0.66,
-          "net_gex": 4.44
-        },
-        {
-          "strike": 39550.0,
-          "call_gex": 0.41,
-          "put_gex": -0.1,
-          "net_gex": 0.31
-        },
-        {
-          "strike": 39600.0,
-          "call_gex": 0.91,
-          "put_gex": -0.36,
-          "net_gex": 0.55
-        },
-        {
-          "strike": 39650.0,
-          "call_gex": 0.29,
-          "put_gex": -0.04,
-          "net_gex": 0.25
-        },
-        {
-          "strike": 39700.0,
-          "call_gex": 3.39,
-          "put_gex": -0.2,
-          "net_gex": 3.18
-        },
-        {
-          "strike": 39750.0,
-          "call_gex": 0.17,
-          "put_gex": -0.04,
-          "net_gex": 0.13
-        },
-        {
-          "strike": 39800.0,
-          "call_gex": 0.98,
-          "put_gex": -0.11,
-          "net_gex": 0.87
         }
       ],
       "monthly_gex": [
         {
+          "strike": 36300.0,
+          "call_gex": 3.25,
+          "put_gex": -11.9,
+          "net_gex": -8.64
+        },
+        {
+          "strike": 36400.0,
+          "call_gex": 2.35,
+          "put_gex": -21.0,
+          "net_gex": -18.65
+        },
+        {
+          "strike": 36500.0,
+          "call_gex": 2.81,
+          "put_gex": -69.44,
+          "net_gex": -66.63
+        },
+        {
+          "strike": 36600.0,
+          "call_gex": 1.27,
+          "put_gex": -20.31,
+          "net_gex": -19.05
+        },
+        {
+          "strike": 36700.0,
+          "call_gex": 1.71,
+          "put_gex": -18.79,
+          "net_gex": -17.09
+        },
+        {
+          "strike": 36800.0,
+          "call_gex": 2.44,
+          "put_gex": -36.88,
+          "net_gex": -34.44
+        },
+        {
+          "strike": 36900.0,
+          "call_gex": 0.7,
+          "put_gex": -8.51,
+          "net_gex": -7.81
+        },
+        {
+          "strike": 37000.0,
+          "call_gex": 21.44,
+          "put_gex": -179.97,
+          "net_gex": -158.53
+        },
+        {
+          "strike": 37100.0,
+          "call_gex": 1.61,
+          "put_gex": -36.95,
+          "net_gex": -35.35
+        },
+        {
+          "strike": 37200.0,
+          "call_gex": 1.49,
+          "put_gex": -13.39,
+          "net_gex": -11.9
+        },
+        {
+          "strike": 37300.0,
+          "call_gex": 0.91,
+          "put_gex": -12.84,
+          "net_gex": -11.93
+        },
+        {
+          "strike": 37400.0,
+          "call_gex": 1.99,
+          "put_gex": -14.53,
+          "net_gex": -12.54
+        },
+        {
+          "strike": 37500.0,
+          "call_gex": 31.94,
+          "put_gex": -53.24,
+          "net_gex": -21.29
+        },
+        {
+          "strike": 37550.0,
+          "call_gex": 0.0,
+          "put_gex": -2.32,
+          "net_gex": -2.32
+        },
+        {
+          "strike": 37600.0,
+          "call_gex": 1.24,
+          "put_gex": -35.39,
+          "net_gex": -34.15
+        },
+        {
+          "strike": 37650.0,
+          "call_gex": 0.0,
+          "put_gex": -1.71,
+          "net_gex": -1.71
+        },
+        {
+          "strike": 37700.0,
+          "call_gex": 2.49,
+          "put_gex": -16.04,
+          "net_gex": -13.54
+        },
+        {
+          "strike": 37750.0,
+          "call_gex": 0.0,
+          "put_gex": -1.87,
+          "net_gex": -1.87
+        },
+        {
+          "strike": 37800.0,
+          "call_gex": 2.18,
+          "put_gex": -18.37,
+          "net_gex": -16.19
+        },
+        {
+          "strike": 37850.0,
+          "call_gex": 0.47,
+          "put_gex": -1.09,
+          "net_gex": -0.62
+        },
+        {
+          "strike": 37900.0,
+          "call_gex": 559.16,
+          "put_gex": -25.61,
+          "net_gex": 533.55
+        },
+        {
+          "strike": 37950.0,
+          "call_gex": 0.0,
+          "put_gex": -2.94,
+          "net_gex": -2.94
+        },
+        {
           "strike": 38000.0,
-          "call_gex": 542.28,
-          "put_gex": -246.7,
-          "net_gex": 295.58
+          "call_gex": 544.21,
+          "put_gex": -247.58,
+          "net_gex": 296.63
         },
         {
           "strike": 38050.0,
           "call_gex": 0.0,
-          "put_gex": -3.52,
-          "net_gex": -3.52
+          "put_gex": -3.53,
+          "net_gex": -3.53
         },
         {
           "strike": 38100.0,
-          "call_gex": 8.68,
-          "put_gex": -13.41,
-          "net_gex": -4.72
+          "call_gex": 8.71,
+          "put_gex": -13.45,
+          "net_gex": -4.74
+        }
+      ]
+    },
+    {
+      "id": "t0_day",
+      "label": "🔥 T日盤 (Live)",
+      "date_display": "12/11 (五) ☀️",
+      "full_name": "12/11 (五) T日盤 (Live 即時動態)",
+      "spot_price": 37156.8,
+      "two_price": 292.05,
+      "txf_price": 37085.0,
+      "zero_gamma_level": 37850.3,
+      "gex_plus_flip": 37850.3,
+      "call_wall_strike": 37900.0,
+      "zero_gamma_is_estimate": false,
+      "gex_plus_flip_is_estimate": false,
+      "put_wall_strike": 37000.0,
+      "max_pain_strike": 38350.0,
+      "shift_vs_prev": -610.0,
+      "pc_ratio": 104.05,
+      "margin_maint_market": null,
+      "margin_maint_stock": null,
+      "margin_maint_published": false,
+      "margin_maint_is_estimated": true,
+      "margin_balance_billion": 4334.03,
+      "taifex_vix": 40.57,
+      "us_vix": 26.23,
+      "has_snapshot": true,
+      "margin_bal_1d_chg_pct": null,
+      "margin_bal_Nd_chg_pct": null,
+      "margin_bal_n_days": 0,
+      "total_gex": [
+        {
+          "strike": 36300.0,
+          "call_gex": 3.91,
+          "put_gex": -46.46,
+          "net_gex": -42.55,
+          "vex": 2.41,
+          "gex_plus": -40.14,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 3.91,
+          "mth_put": -14.28,
+          "fri_call": 0.0,
+          "fri_put": -32.18
         },
         {
-          "strike": 38150.0,
-          "call_gex": 0.3,
-          "put_gex": -4.39,
-          "net_gex": -4.09
+          "strike": 36400.0,
+          "call_gex": 2.96,
+          "put_gex": -68.06,
+          "net_gex": -65.1,
+          "vex": 3.24,
+          "gex_plus": -61.86,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 2.77,
+          "mth_put": -24.78,
+          "fri_call": 0.19,
+          "fri_put": -43.28
         },
         {
-          "strike": 38200.0,
-          "call_gex": 197.06,
-          "put_gex": -14.45,
-          "net_gex": 182.61
+          "strike": 36500.0,
+          "call_gex": 3.74,
+          "put_gex": -326.04,
+          "net_gex": -322.3,
+          "vex": 13.93,
+          "gex_plus": -308.37,
+          "w1_call": 0.0,
+          "w1_put": -0.38,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 3.26,
+          "mth_put": -80.56,
+          "fri_call": 0.48,
+          "fri_put": -245.1
         },
         {
-          "strike": 38250.0,
-          "call_gex": 0.15,
-          "put_gex": -2.24,
-          "net_gex": -2.09
+          "strike": 36600.0,
+          "call_gex": 1.74,
+          "put_gex": -135.99,
+          "net_gex": -134.24,
+          "vex": 4.92,
+          "gex_plus": -129.33,
+          "w1_call": 0.0,
+          "w1_put": -0.1,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.45,
+          "mth_put": -23.17,
+          "fri_call": 0.3,
+          "fri_put": -112.72
         },
         {
-          "strike": 38300.0,
-          "call_gex": 3.26,
-          "put_gex": -12.46,
-          "net_gex": -9.2
+          "strike": 36700.0,
+          "call_gex": 1.92,
+          "put_gex": -109.72,
+          "net_gex": -107.81,
+          "vex": 3.22,
+          "gex_plus": -104.59,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.92,
+          "mth_put": -21.08,
+          "fri_call": 0.0,
+          "fri_put": -88.64
         },
         {
-          "strike": 38350.0,
+          "strike": 36800.0,
+          "call_gex": 2.69,
+          "put_gex": -318.63,
+          "net_gex": -315.94,
+          "vex": 7.36,
+          "gex_plus": -308.58,
+          "w1_call": 0.0,
+          "w1_put": -0.49,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 2.69,
+          "mth_put": -40.68,
+          "fri_call": 0.0,
+          "fri_put": -277.46
+        },
+        {
+          "strike": 36900.0,
+          "call_gex": 1.05,
+          "put_gex": -135.59,
+          "net_gex": -134.54,
+          "vex": 2.25,
+          "gex_plus": -132.28,
+          "w1_call": 0.3,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.76,
+          "mth_put": -9.23,
+          "fri_call": 0.0,
+          "fri_put": -126.36
+        },
+        {
+          "strike": 37000.0,
+          "call_gex": 29.5,
+          "put_gex": -1180.07,
+          "net_gex": -1150.58,
+          "vex": 11.37,
+          "gex_plus": -1139.21,
+          "w1_call": 0.0,
+          "w1_put": -1.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 22.87,
+          "mth_put": -191.98,
+          "fri_call": 6.62,
+          "fri_put": -987.1
+        },
+        {
+          "strike": 37100.0,
+          "call_gex": 3.65,
+          "put_gex": -213.42,
+          "net_gex": -209.77,
+          "vex": 0.66,
+          "gex_plus": -209.1,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.69,
+          "mth_put": -38.77,
+          "fri_call": 1.96,
+          "fri_put": -174.65
+        },
+        {
+          "strike": 37200.0,
+          "call_gex": 2.52,
+          "put_gex": -111.42,
+          "net_gex": -108.9,
+          "vex": -0.36,
+          "gex_plus": -109.26,
+          "w1_call": 0.0,
+          "w1_put": -0.1,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.54,
+          "mth_put": -13.82,
+          "fri_call": 0.98,
+          "fri_put": -97.5
+        },
+        {
+          "strike": 37300.0,
+          "call_gex": 2.36,
+          "put_gex": -120.75,
+          "net_gex": -118.39,
+          "vex": -1.18,
+          "gex_plus": -119.57,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.92,
+          "mth_put": -13.03,
+          "fri_call": 1.44,
+          "fri_put": -107.72
+        },
+        {
+          "strike": 37400.0,
+          "call_gex": 2.44,
+          "put_gex": -179.47,
+          "net_gex": -177.03,
+          "vex": -2.92,
+          "gex_plus": -179.95,
+          "w1_call": 0.0,
+          "w1_put": -0.4,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.98,
+          "mth_put": -14.5,
+          "fri_call": 0.45,
+          "fri_put": -164.56
+        },
+        {
+          "strike": 37500.0,
+          "call_gex": 39.59,
+          "put_gex": -352.71,
+          "net_gex": -313.12,
+          "vex": -7.21,
+          "gex_plus": -320.33,
+          "w1_call": 0.0,
+          "w1_put": -0.5,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 31.36,
+          "mth_put": -52.27,
+          "fri_call": 8.23,
+          "fri_put": -299.94
+        },
+        {
+          "strike": 37550.0,
+          "call_gex": 0.0,
+          "put_gex": -7.31,
+          "net_gex": -7.31,
+          "vex": -0.2,
+          "gex_plus": -7.51,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.0,
+          "mth_put": -2.26,
+          "fri_call": 0.0,
+          "fri_put": -5.05
+        },
+        {
+          "strike": 37600.0,
+          "call_gex": 3.75,
+          "put_gex": -112.43,
+          "net_gex": -108.68,
+          "vex": -3.27,
+          "gex_plus": -111.95,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.2,
+          "mth_put": -34.19,
+          "fri_call": 2.55,
+          "fri_put": -78.24
+        },
+        {
+          "strike": 37650.0,
+          "call_gex": 1.01,
+          "put_gex": -13.14,
+          "net_gex": -12.13,
+          "vex": -0.4,
+          "gex_plus": -12.53,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.0,
+          "mth_put": -1.64,
+          "fri_call": 1.01,
+          "fri_put": -11.5
+        },
+        {
+          "strike": 37700.0,
+          "call_gex": 5.8,
+          "put_gex": -111.55,
+          "net_gex": -105.75,
+          "vex": -3.84,
+          "gex_plus": -109.58,
+          "w1_call": 0.0,
+          "w1_put": -0.2,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 2.37,
+          "mth_put": -15.24,
+          "fri_call": 3.43,
+          "fri_put": -96.11
+        },
+        {
+          "strike": 37750.0,
           "call_gex": 0.29,
-          "put_gex": -3.24,
-          "net_gex": -2.94
+          "put_gex": -30.04,
+          "net_gex": -29.75,
+          "vex": -1.17,
+          "gex_plus": -30.93,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.0,
+          "mth_put": -1.76,
+          "fri_call": 0.29,
+          "fri_put": -28.28
         },
         {
-          "strike": 38400.0,
-          "call_gex": 1.89,
-          "put_gex": -15.3,
-          "net_gex": -13.41
+          "strike": 37800.0,
+          "call_gex": 15.27,
+          "put_gex": -136.79,
+          "net_gex": -121.52,
+          "vex": -5.2,
+          "gex_plus": -126.72,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 2.04,
+          "mth_put": -17.17,
+          "fri_call": 13.23,
+          "fri_put": -119.62
         },
         {
-          "strike": 38450.0,
-          "call_gex": 0.14,
-          "put_gex": -4.19,
-          "net_gex": -4.04
+          "strike": 37850.0,
+          "call_gex": 12.36,
+          "put_gex": -19.25,
+          "net_gex": -6.89,
+          "vex": -0.32,
+          "gex_plus": -7.21,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.43,
+          "mth_put": -1.01,
+          "fri_call": 11.93,
+          "fri_put": -18.24
         },
         {
-          "strike": 38500.0,
-          "call_gex": 21.85,
-          "put_gex": -114.11,
-          "net_gex": -92.26
+          "strike": 37900.0,
+          "call_gex": 1267.94,
+          "put_gex": -64.78,
+          "net_gex": 1203.16,
+          "vex": 60.04,
+          "gex_plus": 1263.2,
+          "w1_call": 0.1,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 514.26,
+          "mth_put": -23.55,
+          "fri_call": 753.58,
+          "fri_put": -41.23
         },
         {
-          "strike": 38550.0,
-          "call_gex": 0.99,
-          "put_gex": -2.54,
-          "net_gex": -1.55
+          "strike": 37950.0,
+          "call_gex": 9.29,
+          "put_gex": -42.45,
+          "net_gex": -33.16,
+          "vex": -1.74,
+          "gex_plus": -34.9,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.0,
+          "mth_put": -2.68,
+          "fri_call": 9.29,
+          "fri_put": -39.76
         },
         {
-          "strike": 38600.0,
-          "call_gex": 71.02,
-          "put_gex": -17.02,
-          "net_gex": 54.0
+          "strike": 38000.0,
+          "call_gex": 613.38,
+          "put_gex": -452.82,
+          "net_gex": 160.56,
+          "vex": 9.47,
+          "gex_plus": 170.04,
+          "w1_call": 0.1,
+          "w1_put": -1.84,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 492.44,
+          "mth_put": -224.03,
+          "fri_call": 120.85,
+          "fri_put": -226.96
         },
         {
-          "strike": 38650.0,
-          "call_gex": 1.52,
-          "put_gex": -18.19,
-          "net_gex": -16.67
+          "strike": 38050.0,
+          "call_gex": 2.01,
+          "put_gex": -33.25,
+          "net_gex": -31.24,
+          "vex": -1.84,
+          "gex_plus": -33.09,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.0,
+          "mth_put": -3.17,
+          "fri_call": 2.01,
+          "fri_put": -30.08
         },
         {
-          "strike": 38700.0,
-          "call_gex": 36.3,
-          "put_gex": -8.97,
-          "net_gex": 27.32
+          "strike": 38100.0,
+          "call_gex": 456.32,
+          "put_gex": -44.55,
+          "net_gex": 411.76,
+          "vex": 25.53,
+          "gex_plus": 437.29,
+          "w1_call": 0.19,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 7.76,
+          "mth_put": -11.98,
+          "fri_call": 448.37,
+          "fri_put": -32.58
+        }
+      ],
+      "weekly_gex": [
+        {
+          "strike": 36300.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
         },
         {
-          "strike": 38750.0,
-          "call_gex": 4.16,
-          "put_gex": -0.8,
-          "net_gex": 3.35
+          "strike": 36400.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
         },
         {
-          "strike": 38800.0,
-          "call_gex": 26.81,
-          "put_gex": -74.63,
-          "net_gex": -47.81
+          "strike": 36500.0,
+          "call_gex": 0.0,
+          "put_gex": -0.38,
+          "net_gex": -0.38
         },
         {
-          "strike": 38850.0,
-          "call_gex": 2.6,
-          "put_gex": -2.73,
-          "net_gex": -0.13
+          "strike": 36600.0,
+          "call_gex": 0.0,
+          "put_gex": -0.1,
+          "net_gex": -0.1
         },
         {
-          "strike": 38900.0,
-          "call_gex": 5.12,
-          "put_gex": -31.99,
-          "net_gex": -26.88
+          "strike": 36700.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
         },
         {
-          "strike": 38950.0,
-          "call_gex": 3.15,
-          "put_gex": -4.4,
-          "net_gex": -1.26
+          "strike": 36800.0,
+          "call_gex": 0.0,
+          "put_gex": -0.49,
+          "net_gex": -0.49
         },
         {
-          "strike": 39000.0,
-          "call_gex": 49.96,
-          "put_gex": -100.04,
-          "net_gex": -50.08
+          "strike": 36900.0,
+          "call_gex": 0.3,
+          "put_gex": -0.0,
+          "net_gex": 0.3
         },
         {
-          "strike": 39050.0,
-          "call_gex": 1.82,
-          "put_gex": -1.7,
-          "net_gex": 0.12
+          "strike": 37000.0,
+          "call_gex": 0.0,
+          "put_gex": -1.0,
+          "net_gex": -1.0
         },
         {
-          "strike": 39100.0,
-          "call_gex": 7.63,
-          "put_gex": -9.41,
-          "net_gex": -1.79
+          "strike": 37100.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
         },
         {
-          "strike": 39150.0,
-          "call_gex": 3.51,
-          "put_gex": -3.27,
-          "net_gex": 0.23
+          "strike": 37200.0,
+          "call_gex": 0.0,
+          "put_gex": -0.1,
+          "net_gex": -0.1
         },
         {
-          "strike": 39200.0,
-          "call_gex": 6.76,
-          "put_gex": -7.9,
-          "net_gex": -1.15
+          "strike": 37300.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
         },
         {
-          "strike": 39250.0,
-          "call_gex": 3.14,
-          "put_gex": -1.91,
-          "net_gex": 1.23
+          "strike": 37400.0,
+          "call_gex": 0.0,
+          "put_gex": -0.4,
+          "net_gex": -0.4
         },
         {
-          "strike": 39300.0,
-          "call_gex": 5.93,
-          "put_gex": -11.42,
-          "net_gex": -5.49
+          "strike": 37500.0,
+          "call_gex": 0.0,
+          "put_gex": -0.5,
+          "net_gex": -0.5
         },
         {
-          "strike": 39350.0,
-          "call_gex": 3.44,
-          "put_gex": -2.47,
-          "net_gex": 0.97
+          "strike": 37550.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
         },
         {
-          "strike": 39400.0,
-          "call_gex": 7.98,
-          "put_gex": -6.4,
-          "net_gex": 1.57
+          "strike": 37600.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
         },
         {
-          "strike": 39450.0,
-          "call_gex": 2.87,
-          "put_gex": -0.41,
-          "net_gex": 2.46
+          "strike": 37650.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
         },
         {
-          "strike": 39500.0,
-          "call_gex": 15.31,
-          "put_gex": -13.01,
-          "net_gex": 2.3
+          "strike": 37700.0,
+          "call_gex": 0.0,
+          "put_gex": -0.2,
+          "net_gex": -0.2
         },
         {
-          "strike": 39550.0,
-          "call_gex": 2.34,
-          "put_gex": -0.29,
-          "net_gex": 2.05
+          "strike": 37750.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
         },
         {
-          "strike": 39600.0,
-          "call_gex": 6.47,
-          "put_gex": -5.81,
-          "net_gex": 0.67
+          "strike": 37800.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
         },
         {
-          "strike": 39650.0,
-          "call_gex": 1.21,
-          "put_gex": -0.09,
-          "net_gex": 1.11
+          "strike": 37850.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
         },
         {
-          "strike": 39700.0,
-          "call_gex": 5.24,
-          "put_gex": -4.06,
-          "net_gex": 1.17
+          "strike": 37900.0,
+          "call_gex": 0.1,
+          "put_gex": -0.0,
+          "net_gex": 0.1
         },
         {
-          "strike": 39750.0,
-          "call_gex": 1.76,
-          "put_gex": -0.18,
-          "net_gex": 1.58
+          "strike": 37950.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
         },
         {
-          "strike": 39800.0,
-          "call_gex": 4.87,
-          "put_gex": -11.19,
+          "strike": 38000.0,
+          "call_gex": 0.1,
+          "put_gex": -1.84,
+          "net_gex": -1.74
+        },
+        {
+          "strike": 38050.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 38100.0,
+          "call_gex": 0.19,
+          "put_gex": -0.0,
+          "net_gex": 0.19
+        }
+      ],
+      "friday_gex": [
+        {
+          "strike": 36300.0,
+          "call_gex": 0.0,
+          "put_gex": -32.18,
+          "net_gex": -32.18
+        },
+        {
+          "strike": 36400.0,
+          "call_gex": 0.19,
+          "put_gex": -43.28,
+          "net_gex": -43.09
+        },
+        {
+          "strike": 36500.0,
+          "call_gex": 0.48,
+          "put_gex": -245.1,
+          "net_gex": -244.62
+        },
+        {
+          "strike": 36600.0,
+          "call_gex": 0.3,
+          "put_gex": -112.72,
+          "net_gex": -112.42
+        },
+        {
+          "strike": 36700.0,
+          "call_gex": 0.0,
+          "put_gex": -88.64,
+          "net_gex": -88.64
+        },
+        {
+          "strike": 36800.0,
+          "call_gex": 0.0,
+          "put_gex": -277.46,
+          "net_gex": -277.46
+        },
+        {
+          "strike": 36900.0,
+          "call_gex": 0.0,
+          "put_gex": -126.36,
+          "net_gex": -126.36
+        },
+        {
+          "strike": 37000.0,
+          "call_gex": 6.62,
+          "put_gex": -987.1,
+          "net_gex": -980.48
+        },
+        {
+          "strike": 37100.0,
+          "call_gex": 1.96,
+          "put_gex": -174.65,
+          "net_gex": -172.68
+        },
+        {
+          "strike": 37200.0,
+          "call_gex": 0.98,
+          "put_gex": -97.5,
+          "net_gex": -96.52
+        },
+        {
+          "strike": 37300.0,
+          "call_gex": 1.44,
+          "put_gex": -107.72,
+          "net_gex": -106.28
+        },
+        {
+          "strike": 37400.0,
+          "call_gex": 0.45,
+          "put_gex": -164.56,
+          "net_gex": -164.11
+        },
+        {
+          "strike": 37500.0,
+          "call_gex": 8.23,
+          "put_gex": -299.94,
+          "net_gex": -291.71
+        },
+        {
+          "strike": 37550.0,
+          "call_gex": 0.0,
+          "put_gex": -5.05,
+          "net_gex": -5.05
+        },
+        {
+          "strike": 37600.0,
+          "call_gex": 2.55,
+          "put_gex": -78.24,
+          "net_gex": -75.69
+        },
+        {
+          "strike": 37650.0,
+          "call_gex": 1.01,
+          "put_gex": -11.5,
+          "net_gex": -10.49
+        },
+        {
+          "strike": 37700.0,
+          "call_gex": 3.43,
+          "put_gex": -96.11,
+          "net_gex": -92.68
+        },
+        {
+          "strike": 37750.0,
+          "call_gex": 0.29,
+          "put_gex": -28.28,
+          "net_gex": -27.99
+        },
+        {
+          "strike": 37800.0,
+          "call_gex": 13.23,
+          "put_gex": -119.62,
+          "net_gex": -106.38
+        },
+        {
+          "strike": 37850.0,
+          "call_gex": 11.93,
+          "put_gex": -18.24,
           "net_gex": -6.32
+        },
+        {
+          "strike": 37900.0,
+          "call_gex": 753.58,
+          "put_gex": -41.23,
+          "net_gex": 712.36
+        },
+        {
+          "strike": 37950.0,
+          "call_gex": 9.29,
+          "put_gex": -39.76,
+          "net_gex": -30.47
+        },
+        {
+          "strike": 38000.0,
+          "call_gex": 120.85,
+          "put_gex": -226.96,
+          "net_gex": -106.11
+        },
+        {
+          "strike": 38050.0,
+          "call_gex": 2.01,
+          "put_gex": -30.08,
+          "net_gex": -28.07
+        },
+        {
+          "strike": 38100.0,
+          "call_gex": 448.37,
+          "put_gex": -32.58,
+          "net_gex": 415.79
+        }
+      ],
+      "monthly_gex": [
+        {
+          "strike": 36300.0,
+          "call_gex": 3.91,
+          "put_gex": -14.28,
+          "net_gex": -10.37
+        },
+        {
+          "strike": 36400.0,
+          "call_gex": 2.77,
+          "put_gex": -24.78,
+          "net_gex": -22.01
+        },
+        {
+          "strike": 36500.0,
+          "call_gex": 3.26,
+          "put_gex": -80.56,
+          "net_gex": -77.3
+        },
+        {
+          "strike": 36600.0,
+          "call_gex": 1.45,
+          "put_gex": -23.17,
+          "net_gex": -21.72
+        },
+        {
+          "strike": 36700.0,
+          "call_gex": 1.92,
+          "put_gex": -21.08,
+          "net_gex": -19.16
+        },
+        {
+          "strike": 36800.0,
+          "call_gex": 2.69,
+          "put_gex": -40.68,
+          "net_gex": -37.99
+        },
+        {
+          "strike": 36900.0,
+          "call_gex": 0.76,
+          "put_gex": -9.23,
+          "net_gex": -8.47
+        },
+        {
+          "strike": 37000.0,
+          "call_gex": 22.87,
+          "put_gex": -191.98,
+          "net_gex": -169.1
+        },
+        {
+          "strike": 37100.0,
+          "call_gex": 1.69,
+          "put_gex": -38.77,
+          "net_gex": -37.08
+        },
+        {
+          "strike": 37200.0,
+          "call_gex": 1.54,
+          "put_gex": -13.82,
+          "net_gex": -12.28
+        },
+        {
+          "strike": 37300.0,
+          "call_gex": 0.92,
+          "put_gex": -13.03,
+          "net_gex": -12.11
+        },
+        {
+          "strike": 37400.0,
+          "call_gex": 1.98,
+          "put_gex": -14.5,
+          "net_gex": -12.52
+        },
+        {
+          "strike": 37500.0,
+          "call_gex": 31.36,
+          "put_gex": -52.27,
+          "net_gex": -20.91
+        },
+        {
+          "strike": 37550.0,
+          "call_gex": 0.0,
+          "put_gex": -2.26,
+          "net_gex": -2.26
+        },
+        {
+          "strike": 37600.0,
+          "call_gex": 1.2,
+          "put_gex": -34.19,
+          "net_gex": -32.99
+        },
+        {
+          "strike": 37650.0,
+          "call_gex": 0.0,
+          "put_gex": -1.64,
+          "net_gex": -1.64
+        },
+        {
+          "strike": 37700.0,
+          "call_gex": 2.37,
+          "put_gex": -15.24,
+          "net_gex": -12.87
+        },
+        {
+          "strike": 37750.0,
+          "call_gex": 0.0,
+          "put_gex": -1.76,
+          "net_gex": -1.76
+        },
+        {
+          "strike": 37800.0,
+          "call_gex": 2.04,
+          "put_gex": -17.17,
+          "net_gex": -15.13
+        },
+        {
+          "strike": 37850.0,
+          "call_gex": 0.43,
+          "put_gex": -1.01,
+          "net_gex": -0.58
+        },
+        {
+          "strike": 37900.0,
+          "call_gex": 514.26,
+          "put_gex": -23.55,
+          "net_gex": 490.71
+        },
+        {
+          "strike": 37950.0,
+          "call_gex": 0.0,
+          "put_gex": -2.68,
+          "net_gex": -2.68
+        },
+        {
+          "strike": 38000.0,
+          "call_gex": 492.44,
+          "put_gex": -224.03,
+          "net_gex": 268.41
+        },
+        {
+          "strike": 38050.0,
+          "call_gex": 0.0,
+          "put_gex": -3.17,
+          "net_gex": -3.17
+        },
+        {
+          "strike": 38100.0,
+          "call_gex": 7.76,
+          "put_gex": -11.98,
+          "net_gex": -4.22
         }
       ]
     }
   ],
   "history_6_sessions": [
     {
-      "id": "t2_day",
-      "label": "T-2 日盤",
-      "date_display": "12/8 (二) ☀️",
-      "full_name": "12/8 (二) T-2 日盤",
-      "spot_price": 38907.18,
-      "two_price": 302.71,
-      "txf_price": 38940.0,
-      "zero_gamma_level": 38578.8,
-      "gex_plus_flip": 38578.6,
-      "call_wall_strike": 39000.0,
-      "put_wall_strike": 38000.0,
-      "max_pain_strike": 40000.0,
-      "shift_vs_prev": 406.0,
-      "pc_ratio": 123.84,
-      "margin_maint_market": null,
-      "margin_maint_stock": null,
-      "margin_maint_published": true,
-      "margin_balance_billion": null,
-      "taifex_vix": 46.11,
-      "us_vix": 23.26,
-      "has_snapshot": true,
-      "total_gex": [
-        {
-          "strike": 38000.0,
-          "call_gex": 604.3,
-          "put_gex": -432.51,
-          "net_gex": 171.78,
-          "vex": -9.38,
-          "gex_plus": 162.4,
-          "w1_call": 0.1,
-          "w1_put": -1.86,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 494.73,
-          "mth_put": -225.07,
-          "fri_call": 109.47,
-          "fri_put": -205.58
-        },
-        {
-          "strike": 38050.0,
-          "call_gex": 2.38,
-          "put_gex": -38.9,
-          "net_gex": -36.53,
-          "vex": 1.99,
-          "gex_plus": -34.54,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 0.0,
-          "mth_put": -3.27,
-          "fri_call": 2.38,
-          "fri_put": -35.63
-        },
-        {
-          "strike": 38100.0,
-          "call_gex": 702.96,
-          "put_gex": -63.14,
-          "net_gex": 639.82,
-          "vex": -32.93,
-          "gex_plus": 606.9,
-          "w1_call": 0.2,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 8.21,
-          "mth_put": -12.67,
-          "fri_call": 694.55,
-          "fri_put": -50.46
-        },
-        {
-          "strike": 38150.0,
-          "call_gex": 14.39,
-          "put_gex": -53.69,
-          "net_gex": -39.29,
-          "vex": 1.89,
-          "gex_plus": -37.41,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 0.29,
-          "mth_put": -4.23,
-          "fri_call": 14.1,
-          "fri_put": -49.46
-        },
-        {
-          "strike": 38200.0,
-          "call_gex": 886.31,
-          "put_gex": -111.22,
-          "net_gex": 775.09,
-          "vex": -34.48,
-          "gex_plus": 740.61,
-          "w1_call": 0.0,
-          "w1_put": -0.1,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 192.97,
-          "mth_put": -14.15,
-          "fri_call": 693.34,
-          "fri_put": -96.97
-        },
-        {
-          "strike": 38250.0,
-          "call_gex": 18.16,
-          "put_gex": -32.18,
-          "net_gex": -14.02,
-          "vex": 0.58,
-          "gex_plus": -13.44,
-          "w1_call": 0.0,
-          "w1_put": -0.1,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 0.15,
-          "mth_put": -2.23,
-          "fri_call": 18.01,
-          "fri_put": -29.84
-        },
-        {
-          "strike": 38300.0,
-          "call_gex": 45.91,
-          "put_gex": -84.23,
-          "net_gex": -38.32,
-          "vex": 1.46,
-          "gex_plus": -36.86,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 3.31,
-          "mth_put": -12.64,
-          "fri_call": 42.6,
-          "fri_put": -71.59
-        },
-        {
-          "strike": 38350.0,
-          "call_gex": 3.21,
-          "put_gex": -44.37,
-          "net_gex": -41.16,
-          "vex": 1.45,
-          "gex_plus": -39.71,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 0.3,
-          "mth_put": -3.34,
-          "fri_call": 2.91,
-          "fri_put": -41.03
-        },
-        {
-          "strike": 38400.0,
-          "call_gex": 20.65,
-          "put_gex": -116.55,
-          "net_gex": -95.91,
-          "vex": 3.05,
-          "gex_plus": -92.85,
-          "w1_call": 0.1,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 1.99,
-          "mth_put": -16.08,
-          "fri_call": 18.55,
-          "fri_put": -100.47
-        },
-        {
-          "strike": 38450.0,
-          "call_gex": 10.7,
-          "put_gex": -67.35,
-          "net_gex": -56.65,
-          "vex": 1.63,
-          "gex_plus": -55.02,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 0.15,
-          "mth_put": -4.48,
-          "fri_call": 10.54,
-          "fri_put": -62.87
-        },
-        {
-          "strike": 38500.0,
-          "call_gex": 110.79,
-          "put_gex": -468.13,
-          "net_gex": -357.35,
-          "vex": 8.97,
-          "gex_plus": -348.37,
-          "w1_call": 0.62,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 23.78,
-          "mth_put": -124.16,
-          "fri_call": 86.4,
-          "fri_put": -343.97
-        },
-        {
-          "strike": 38550.0,
-          "call_gex": 54.3,
-          "put_gex": -33.67,
-          "net_gex": 20.63,
-          "vex": -0.47,
-          "gex_plus": 20.16,
-          "w1_call": 0.0,
-          "w1_put": -0.21,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 1.09,
-          "mth_put": -2.81,
-          "fri_call": 53.21,
-          "fri_put": -30.65
-        },
-        {
-          "strike": 38600.0,
-          "call_gex": 194.7,
-          "put_gex": -242.15,
-          "net_gex": -47.45,
-          "vex": 1.05,
-          "gex_plus": -46.4,
-          "w1_call": 0.1,
-          "w1_put": -0.1,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 80.03,
-          "mth_put": -19.18,
-          "fri_call": 114.56,
-          "fri_put": -222.86
-        },
-        {
-          "strike": 38650.0,
-          "call_gex": 42.47,
-          "put_gex": -122.19,
-          "net_gex": -79.72,
-          "vex": 1.24,
-          "gex_plus": -78.47,
-          "w1_call": 0.1,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 1.74,
-          "mth_put": -20.85,
-          "fri_call": 40.63,
-          "fri_put": -101.33
-        },
-        {
-          "strike": 38700.0,
-          "call_gex": 103.4,
-          "put_gex": -179.71,
-          "net_gex": -76.32,
-          "vex": 1.05,
-          "gex_plus": -75.27,
-          "w1_call": 0.1,
-          "w1_put": -0.94,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 42.35,
-          "mth_put": -10.47,
-          "fri_call": 60.94,
-          "fri_put": -168.31
-        },
-        {
-          "strike": 38750.0,
-          "call_gex": 41.73,
-          "put_gex": -79.01,
-          "net_gex": -37.29,
-          "vex": 0.37,
-          "gex_plus": -36.92,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 4.93,
-          "mth_put": -0.95,
-          "fri_call": 36.79,
-          "fri_put": -78.06
-        },
-        {
-          "strike": 38800.0,
-          "call_gex": 125.75,
-          "put_gex": -217.51,
-          "net_gex": -91.76,
-          "vex": 0.48,
-          "gex_plus": -91.28,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 32.39,
-          "mth_put": -90.16,
-          "fri_call": 93.35,
-          "fri_put": -127.35
-        },
-        {
-          "strike": 38850.0,
-          "call_gex": 39.17,
-          "put_gex": -58.35,
-          "net_gex": -19.17,
-          "vex": 0.06,
-          "gex_plus": -19.11,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 3.2,
-          "mth_put": -3.36,
-          "fri_call": 35.97,
-          "fri_put": -54.99
-        },
-        {
-          "strike": 38900.0,
-          "call_gex": 1345.78,
-          "put_gex": -304.07,
-          "net_gex": 1041.71,
-          "vex": -0.31,
-          "gex_plus": 1041.4,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 6.4,
-          "mth_put": -40.02,
-          "fri_call": 1339.38,
-          "fri_put": -264.05
-        },
-        {
-          "strike": 38950.0,
-          "call_gex": 58.16,
-          "put_gex": -68.53,
-          "net_gex": -10.37,
-          "vex": -0.03,
-          "gex_plus": -10.4,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 4.0,
-          "mth_put": -5.61,
-          "fri_call": 54.16,
-          "fri_put": -62.93
-        },
-        {
-          "strike": 39000.0,
-          "call_gex": 444.53,
-          "put_gex": -662.38,
-          "net_gex": -217.85,
-          "vex": -1.53,
-          "gex_plus": -219.38,
-          "w1_call": 0.1,
-          "w1_put": -12.55,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 64.69,
-          "mth_put": -129.54,
-          "fri_call": 379.74,
-          "fri_put": -520.28
-        },
-        {
-          "strike": 39050.0,
-          "call_gex": 55.19,
-          "put_gex": -61.67,
-          "net_gex": -6.48,
-          "vex": -0.06,
-          "gex_plus": -6.54,
-          "w1_call": 0.0,
-          "w1_put": -0.1,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 2.4,
-          "mth_put": -2.24,
-          "fri_call": 52.79,
-          "fri_put": -59.33
-        },
-        {
-          "strike": 39100.0,
-          "call_gex": 175.69,
-          "put_gex": -109.84,
-          "net_gex": 65.85,
-          "vex": 0.81,
-          "gex_plus": 66.67,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 10.22,
-          "mth_put": -12.62,
-          "fri_call": 165.47,
-          "fri_put": -97.22
-        },
-        {
-          "strike": 39150.0,
-          "call_gex": 57.15,
-          "put_gex": -45.4,
-          "net_gex": 11.74,
-          "vex": 0.18,
-          "gex_plus": 11.93,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 4.78,
-          "mth_put": -4.46,
-          "fri_call": 52.37,
-          "fri_put": -40.94
-        },
-        {
-          "strike": 39200.0,
-          "call_gex": 133.07,
-          "put_gex": -73.39,
-          "net_gex": 59.68,
-          "vex": 1.11,
-          "gex_plus": 60.79,
-          "w1_call": 0.42,
-          "w1_put": -0.1,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 9.37,
-          "mth_put": -10.96,
-          "fri_call": 123.28,
-          "fri_put": -62.33
-        },
-        {
-          "strike": 39250.0,
-          "call_gex": 191.57,
-          "put_gex": -32.04,
-          "net_gex": 159.53,
-          "vex": 3.49,
-          "gex_plus": 163.02,
-          "w1_call": 0.1,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 4.43,
-          "mth_put": -2.69,
-          "fri_call": 187.03,
-          "fri_put": -29.35
-        },
-        {
-          "strike": 39300.0,
-          "call_gex": 132.9,
-          "put_gex": -76.66,
-          "net_gex": 56.23,
-          "vex": 1.39,
-          "gex_plus": 57.62,
-          "w1_call": 0.1,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 8.51,
-          "mth_put": -16.39,
-          "fri_call": 124.28,
-          "fri_put": -60.27
-        },
-        {
-          "strike": 39350.0,
-          "call_gex": 48.6,
-          "put_gex": -30.24,
-          "net_gex": 18.36,
-          "vex": 0.52,
-          "gex_plus": 18.88,
-          "w1_call": 0.1,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 5.02,
-          "mth_put": -3.61,
-          "fri_call": 43.47,
-          "fri_put": -26.63
-        },
-        {
-          "strike": 39400.0,
-          "call_gex": 136.44,
-          "put_gex": -58.82,
-          "net_gex": 77.62,
-          "vex": 2.43,
-          "gex_plus": 80.05,
-          "w1_call": 0.0,
-          "w1_put": -0.21,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 11.85,
-          "mth_put": -9.51,
-          "fri_call": 124.59,
-          "fri_put": -49.1
-        },
-        {
-          "strike": 39450.0,
-          "call_gex": 47.57,
-          "put_gex": -18.09,
-          "net_gex": 29.49,
-          "vex": 1.02,
-          "gex_plus": 30.51,
-          "w1_call": 0.0,
-          "w1_put": -0.1,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 4.34,
-          "mth_put": -0.62,
-          "fri_call": 43.23,
-          "fri_put": -17.36
-        },
-        {
-          "strike": 39500.0,
-          "call_gex": 421.96,
-          "put_gex": -71.51,
-          "net_gex": 350.46,
-          "vex": 13.15,
-          "gex_plus": 363.61,
-          "w1_call": 0.21,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 23.54,
-          "mth_put": -20.0,
-          "fri_call": 398.22,
-          "fri_put": -51.5
-        },
-        {
-          "strike": 39550.0,
-          "call_gex": 41.64,
-          "put_gex": -9.95,
-          "net_gex": 31.69,
-          "vex": 1.29,
-          "gex_plus": 32.98,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 3.66,
-          "mth_put": -0.46,
-          "fri_call": 37.98,
-          "fri_put": -9.49
-        },
-        {
-          "strike": 39600.0,
-          "call_gex": 111.42,
-          "put_gex": -49.54,
-          "net_gex": 61.88,
-          "vex": 2.71,
-          "gex_plus": 64.59,
-          "w1_call": 0.1,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 10.29,
-          "mth_put": -9.23,
-          "fri_call": 101.03,
-          "fri_put": -40.31
-        },
-        {
-          "strike": 39650.0,
-          "call_gex": 41.14,
-          "put_gex": -5.12,
-          "net_gex": 36.02,
-          "vex": 1.69,
-          "gex_plus": 37.71,
-          "w1_call": 0.41,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 1.95,
-          "mth_put": -0.15,
-          "fri_call": 38.78,
-          "fri_put": -4.97
-        },
-        {
-          "strike": 39700.0,
-          "call_gex": 545.86,
-          "put_gex": -38.93,
-          "net_gex": 506.93,
-          "vex": 25.32,
-          "gex_plus": 532.25,
-          "w1_call": 0.1,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 8.62,
-          "mth_put": -6.69,
-          "fri_call": 537.14,
-          "fri_put": -32.25
-        },
-        {
-          "strike": 39750.0,
-          "call_gex": 34.9,
-          "put_gex": -7.1,
-          "net_gex": 27.8,
-          "vex": 1.48,
-          "gex_plus": 29.28,
-          "w1_call": 0.2,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 2.94,
-          "mth_put": -0.29,
-          "fri_call": 31.76,
-          "fri_put": -6.8
-        },
-        {
-          "strike": 39800.0,
-          "call_gex": 229.02,
-          "put_gex": -44.31,
-          "net_gex": 184.71,
-          "vex": 10.35,
-          "gex_plus": 195.06,
-          "w1_call": 0.1,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 8.29,
-          "mth_put": -19.05,
-          "fri_call": 220.63,
-          "fri_put": -25.26
-        }
-      ],
-      "weekly_gex": [
-        {
-          "strike": 38000.0,
-          "call_gex": 0.1,
-          "put_gex": -1.86,
-          "net_gex": -1.76
-        },
-        {
-          "strike": 38050.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38100.0,
-          "call_gex": 0.2,
-          "put_gex": -0.0,
-          "net_gex": 0.2
-        },
-        {
-          "strike": 38150.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38200.0,
-          "call_gex": 0.0,
-          "put_gex": -0.1,
-          "net_gex": -0.1
-        },
-        {
-          "strike": 38250.0,
-          "call_gex": 0.0,
-          "put_gex": -0.1,
-          "net_gex": -0.1
-        },
-        {
-          "strike": 38300.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38350.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38400.0,
-          "call_gex": 0.1,
-          "put_gex": -0.0,
-          "net_gex": 0.1
-        },
-        {
-          "strike": 38450.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38500.0,
-          "call_gex": 0.62,
-          "put_gex": -0.0,
-          "net_gex": 0.62
-        },
-        {
-          "strike": 38550.0,
-          "call_gex": 0.0,
-          "put_gex": -0.21,
-          "net_gex": -0.21
-        },
-        {
-          "strike": 38600.0,
-          "call_gex": 0.1,
-          "put_gex": -0.1,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38650.0,
-          "call_gex": 0.1,
-          "put_gex": -0.0,
-          "net_gex": 0.1
-        },
-        {
-          "strike": 38700.0,
-          "call_gex": 0.1,
-          "put_gex": -0.94,
-          "net_gex": -0.83
-        },
-        {
-          "strike": 38750.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38800.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38850.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38900.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38950.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 39000.0,
-          "call_gex": 0.1,
-          "put_gex": -12.55,
-          "net_gex": -12.45
-        },
-        {
-          "strike": 39050.0,
-          "call_gex": 0.0,
-          "put_gex": -0.1,
-          "net_gex": -0.1
-        },
-        {
-          "strike": 39100.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 39150.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 39200.0,
-          "call_gex": 0.42,
-          "put_gex": -0.1,
-          "net_gex": 0.31
-        },
-        {
-          "strike": 39250.0,
-          "call_gex": 0.1,
-          "put_gex": -0.0,
-          "net_gex": 0.1
-        },
-        {
-          "strike": 39300.0,
-          "call_gex": 0.1,
-          "put_gex": -0.0,
-          "net_gex": 0.1
-        },
-        {
-          "strike": 39350.0,
-          "call_gex": 0.1,
-          "put_gex": -0.0,
-          "net_gex": 0.1
-        },
-        {
-          "strike": 39400.0,
-          "call_gex": 0.0,
-          "put_gex": -0.21,
-          "net_gex": -0.21
-        },
-        {
-          "strike": 39450.0,
-          "call_gex": 0.0,
-          "put_gex": -0.1,
-          "net_gex": -0.1
-        },
-        {
-          "strike": 39500.0,
-          "call_gex": 0.21,
-          "put_gex": -0.0,
-          "net_gex": 0.21
-        },
-        {
-          "strike": 39550.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 39600.0,
-          "call_gex": 0.1,
-          "put_gex": -0.0,
-          "net_gex": 0.1
-        },
-        {
-          "strike": 39650.0,
-          "call_gex": 0.41,
-          "put_gex": -0.0,
-          "net_gex": 0.41
-        },
-        {
-          "strike": 39700.0,
-          "call_gex": 0.1,
-          "put_gex": -0.0,
-          "net_gex": 0.1
-        },
-        {
-          "strike": 39750.0,
-          "call_gex": 0.2,
-          "put_gex": -0.0,
-          "net_gex": 0.2
-        },
-        {
-          "strike": 39800.0,
-          "call_gex": 0.1,
-          "put_gex": -0.0,
-          "net_gex": 0.1
-        }
-      ],
-      "friday_gex": [
-        {
-          "strike": 38000.0,
-          "call_gex": 109.47,
-          "put_gex": -205.58,
-          "net_gex": -96.12
-        },
-        {
-          "strike": 38050.0,
-          "call_gex": 2.38,
-          "put_gex": -35.63,
-          "net_gex": -33.26
-        },
-        {
-          "strike": 38100.0,
-          "call_gex": 694.55,
-          "put_gex": -50.46,
-          "net_gex": 644.09
-        },
-        {
-          "strike": 38150.0,
-          "call_gex": 14.1,
-          "put_gex": -49.46,
-          "net_gex": -35.36
-        },
-        {
-          "strike": 38200.0,
-          "call_gex": 693.34,
-          "put_gex": -96.97,
-          "net_gex": 596.37
-        },
-        {
-          "strike": 38250.0,
-          "call_gex": 18.01,
-          "put_gex": -29.84,
-          "net_gex": -11.83
-        },
-        {
-          "strike": 38300.0,
-          "call_gex": 42.6,
-          "put_gex": -71.59,
-          "net_gex": -28.99
-        },
-        {
-          "strike": 38350.0,
-          "call_gex": 2.91,
-          "put_gex": -41.03,
-          "net_gex": -38.12
-        },
-        {
-          "strike": 38400.0,
-          "call_gex": 18.55,
-          "put_gex": -100.47,
-          "net_gex": -81.92
-        },
-        {
-          "strike": 38450.0,
-          "call_gex": 10.54,
-          "put_gex": -62.87,
-          "net_gex": -52.33
-        },
-        {
-          "strike": 38500.0,
-          "call_gex": 86.4,
-          "put_gex": -343.97,
-          "net_gex": -257.58
-        },
-        {
-          "strike": 38550.0,
-          "call_gex": 53.21,
-          "put_gex": -30.65,
-          "net_gex": 22.56
-        },
-        {
-          "strike": 38600.0,
-          "call_gex": 114.56,
-          "put_gex": -222.86,
-          "net_gex": -108.3
-        },
-        {
-          "strike": 38650.0,
-          "call_gex": 40.63,
-          "put_gex": -101.33,
-          "net_gex": -60.71
-        },
-        {
-          "strike": 38700.0,
-          "call_gex": 60.94,
-          "put_gex": -168.31,
-          "net_gex": -107.37
-        },
-        {
-          "strike": 38750.0,
-          "call_gex": 36.79,
-          "put_gex": -78.06,
-          "net_gex": -41.27
-        },
-        {
-          "strike": 38800.0,
-          "call_gex": 93.35,
-          "put_gex": -127.35,
-          "net_gex": -33.99
-        },
-        {
-          "strike": 38850.0,
-          "call_gex": 35.97,
-          "put_gex": -54.99,
-          "net_gex": -19.01
-        },
-        {
-          "strike": 38900.0,
-          "call_gex": 1339.38,
-          "put_gex": -264.05,
-          "net_gex": 1075.33
-        },
-        {
-          "strike": 38950.0,
-          "call_gex": 54.16,
-          "put_gex": -62.93,
-          "net_gex": -8.77
-        },
-        {
-          "strike": 39000.0,
-          "call_gex": 379.74,
-          "put_gex": -520.28,
-          "net_gex": -140.55
-        },
-        {
-          "strike": 39050.0,
-          "call_gex": 52.79,
-          "put_gex": -59.33,
-          "net_gex": -6.54
-        },
-        {
-          "strike": 39100.0,
-          "call_gex": 165.47,
-          "put_gex": -97.22,
-          "net_gex": 68.25
-        },
-        {
-          "strike": 39150.0,
-          "call_gex": 52.37,
-          "put_gex": -40.94,
-          "net_gex": 11.43
-        },
-        {
-          "strike": 39200.0,
-          "call_gex": 123.28,
-          "put_gex": -62.33,
-          "net_gex": 60.95
-        },
-        {
-          "strike": 39250.0,
-          "call_gex": 187.03,
-          "put_gex": -29.35,
-          "net_gex": 157.68
-        },
-        {
-          "strike": 39300.0,
-          "call_gex": 124.28,
-          "put_gex": -60.27,
-          "net_gex": 64.01
-        },
-        {
-          "strike": 39350.0,
-          "call_gex": 43.47,
-          "put_gex": -26.63,
-          "net_gex": 16.84
-        },
-        {
-          "strike": 39400.0,
-          "call_gex": 124.59,
-          "put_gex": -49.1,
-          "net_gex": 75.49
-        },
-        {
-          "strike": 39450.0,
-          "call_gex": 43.23,
-          "put_gex": -17.36,
-          "net_gex": 25.87
-        },
-        {
-          "strike": 39500.0,
-          "call_gex": 398.22,
-          "put_gex": -51.5,
-          "net_gex": 346.71
-        },
-        {
-          "strike": 39550.0,
-          "call_gex": 37.98,
-          "put_gex": -9.49,
-          "net_gex": 28.48
-        },
-        {
-          "strike": 39600.0,
-          "call_gex": 101.03,
-          "put_gex": -40.31,
-          "net_gex": 60.72
-        },
-        {
-          "strike": 39650.0,
-          "call_gex": 38.78,
-          "put_gex": -4.97,
-          "net_gex": 33.81
-        },
-        {
-          "strike": 39700.0,
-          "call_gex": 537.14,
-          "put_gex": -32.25,
-          "net_gex": 504.89
-        },
-        {
-          "strike": 39750.0,
-          "call_gex": 31.76,
-          "put_gex": -6.8,
-          "net_gex": 24.95
-        },
-        {
-          "strike": 39800.0,
-          "call_gex": 220.63,
-          "put_gex": -25.26,
-          "net_gex": 195.37
-        }
-      ],
-      "monthly_gex": [
-        {
-          "strike": 38000.0,
-          "call_gex": 494.73,
-          "put_gex": -225.07,
-          "net_gex": 269.66
-        },
-        {
-          "strike": 38050.0,
-          "call_gex": 0.0,
-          "put_gex": -3.27,
-          "net_gex": -3.27
-        },
-        {
-          "strike": 38100.0,
-          "call_gex": 8.21,
-          "put_gex": -12.67,
-          "net_gex": -4.46
-        },
-        {
-          "strike": 38150.0,
-          "call_gex": 0.29,
-          "put_gex": -4.23,
-          "net_gex": -3.94
-        },
-        {
-          "strike": 38200.0,
-          "call_gex": 192.97,
-          "put_gex": -14.15,
-          "net_gex": 178.82
-        },
-        {
-          "strike": 38250.0,
-          "call_gex": 0.15,
-          "put_gex": -2.23,
-          "net_gex": -2.09
-        },
-        {
-          "strike": 38300.0,
-          "call_gex": 3.31,
-          "put_gex": -12.64,
-          "net_gex": -9.33
-        },
-        {
-          "strike": 38350.0,
-          "call_gex": 0.3,
-          "put_gex": -3.34,
-          "net_gex": -3.04
-        },
-        {
-          "strike": 38400.0,
-          "call_gex": 1.99,
-          "put_gex": -16.08,
-          "net_gex": -14.09
-        },
-        {
-          "strike": 38450.0,
-          "call_gex": 0.15,
-          "put_gex": -4.48,
-          "net_gex": -4.32
-        },
-        {
-          "strike": 38500.0,
-          "call_gex": 23.78,
-          "put_gex": -124.16,
-          "net_gex": -100.39
-        },
-        {
-          "strike": 38550.0,
-          "call_gex": 1.09,
-          "put_gex": -2.81,
-          "net_gex": -1.72
-        },
-        {
-          "strike": 38600.0,
-          "call_gex": 80.03,
-          "put_gex": -19.18,
-          "net_gex": 60.85
-        },
-        {
-          "strike": 38650.0,
-          "call_gex": 1.74,
-          "put_gex": -20.85,
-          "net_gex": -19.12
-        },
-        {
-          "strike": 38700.0,
-          "call_gex": 42.35,
-          "put_gex": -10.47,
-          "net_gex": 31.88
-        },
-        {
-          "strike": 38750.0,
-          "call_gex": 4.93,
-          "put_gex": -0.95,
-          "net_gex": 3.98
-        },
-        {
-          "strike": 38800.0,
-          "call_gex": 32.39,
-          "put_gex": -90.16,
-          "net_gex": -57.77
-        },
-        {
-          "strike": 38850.0,
-          "call_gex": 3.2,
-          "put_gex": -3.36,
-          "net_gex": -0.16
-        },
-        {
-          "strike": 38900.0,
-          "call_gex": 6.4,
-          "put_gex": -40.02,
-          "net_gex": -33.62
-        },
-        {
-          "strike": 38950.0,
-          "call_gex": 4.0,
-          "put_gex": -5.61,
-          "net_gex": -1.6
-        },
-        {
-          "strike": 39000.0,
-          "call_gex": 64.69,
-          "put_gex": -129.54,
-          "net_gex": -64.85
-        },
-        {
-          "strike": 39050.0,
-          "call_gex": 2.4,
-          "put_gex": -2.24,
-          "net_gex": 0.16
-        },
-        {
-          "strike": 39100.0,
-          "call_gex": 10.22,
-          "put_gex": -12.62,
-          "net_gex": -2.4
-        },
-        {
-          "strike": 39150.0,
-          "call_gex": 4.78,
-          "put_gex": -4.46,
-          "net_gex": 0.32
-        },
-        {
-          "strike": 39200.0,
-          "call_gex": 9.37,
-          "put_gex": -10.96,
-          "net_gex": -1.59
-        },
-        {
-          "strike": 39250.0,
-          "call_gex": 4.43,
-          "put_gex": -2.69,
-          "net_gex": 1.74
-        },
-        {
-          "strike": 39300.0,
-          "call_gex": 8.51,
-          "put_gex": -16.39,
-          "net_gex": -7.88
-        },
-        {
-          "strike": 39350.0,
-          "call_gex": 5.02,
-          "put_gex": -3.61,
-          "net_gex": 1.41
-        },
-        {
-          "strike": 39400.0,
-          "call_gex": 11.85,
-          "put_gex": -9.51,
-          "net_gex": 2.34
-        },
-        {
-          "strike": 39450.0,
-          "call_gex": 4.34,
-          "put_gex": -0.62,
-          "net_gex": 3.72
-        },
-        {
-          "strike": 39500.0,
-          "call_gex": 23.54,
-          "put_gex": -20.0,
-          "net_gex": 3.54
-        },
-        {
-          "strike": 39550.0,
-          "call_gex": 3.66,
-          "put_gex": -0.46,
-          "net_gex": 3.21
-        },
-        {
-          "strike": 39600.0,
-          "call_gex": 10.29,
-          "put_gex": -9.23,
-          "net_gex": 1.06
-        },
-        {
-          "strike": 39650.0,
-          "call_gex": 1.95,
-          "put_gex": -0.15,
-          "net_gex": 1.8
-        },
-        {
-          "strike": 39700.0,
-          "call_gex": 8.62,
-          "put_gex": -6.69,
-          "net_gex": 1.93
-        },
-        {
-          "strike": 39750.0,
-          "call_gex": 2.94,
-          "put_gex": -0.29,
-          "net_gex": 2.65
-        },
-        {
-          "strike": 39800.0,
-          "call_gex": 8.29,
-          "put_gex": -19.05,
-          "net_gex": -10.76
-        }
-      ]
-    },
-    {
-      "id": "t1_night",
-      "label": "T-1 夜盤",
+      "id": "t2_night",
+      "label": "T-2 夜盤",
       "date_display": "12/9 (三) 🌙",
-      "full_name": "12/9 (三) T-1 夜盤 (05:00 定案版)",
+      "full_name": "12/9 (三) T-2 夜盤 (05:00 定案版)",
       "spot_price": 38976.81,
       "two_price": 304.39,
       "txf_price": 38942.0,
@@ -15363,599 +9778,539 @@ window.GEX_EMBEDDED_DATA = {
       "has_snapshot": true,
       "total_gex": [
         {
+          "strike": 36300.0,
+          "call_gex": 1.51,
+          "put_gex": -5.52,
+          "net_gex": -4.01,
+          "vex": 0.69,
+          "gex_plus": -3.32,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.51,
+          "mth_put": -5.52,
+          "fri_call": 0.0,
+          "fri_put": -0.0
+        },
+        {
+          "strike": 36400.0,
+          "call_gex": 1.13,
+          "put_gex": -10.15,
+          "net_gex": -9.01,
+          "vex": 1.5,
+          "gex_plus": -7.52,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.13,
+          "mth_put": -10.14,
+          "fri_call": 0.0,
+          "fri_put": -0.0
+        },
+        {
+          "strike": 36500.0,
+          "call_gex": 1.41,
+          "put_gex": -35.2,
+          "net_gex": -33.78,
+          "vex": 5.39,
+          "gex_plus": -28.4,
+          "w1_call": 0.0,
+          "w1_put": -0.27,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.41,
+          "mth_put": -34.89,
+          "fri_call": 0.0,
+          "fri_put": -0.04
+        },
+        {
+          "strike": 36600.0,
+          "call_gex": 0.66,
+          "put_gex": -10.71,
+          "net_gex": -10.05,
+          "vex": 1.53,
+          "gex_plus": -8.52,
+          "w1_call": 0.0,
+          "w1_put": -0.07,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.66,
+          "mth_put": -10.62,
+          "fri_call": 0.0,
+          "fri_put": -0.03
+        },
+        {
+          "strike": 36700.0,
+          "call_gex": 0.93,
+          "put_gex": -10.25,
+          "net_gex": -9.33,
+          "vex": 1.36,
+          "gex_plus": -7.96,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.93,
+          "mth_put": -10.21,
+          "fri_call": 0.0,
+          "fri_put": -0.04
+        },
+        {
+          "strike": 36800.0,
+          "call_gex": 1.38,
+          "put_gex": -21.44,
+          "net_gex": -20.06,
+          "vex": 2.79,
+          "gex_plus": -17.27,
+          "w1_call": 0.0,
+          "w1_put": -0.38,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.38,
+          "mth_put": -20.84,
+          "fri_call": 0.0,
+          "fri_put": -0.23
+        },
+        {
+          "strike": 36900.0,
+          "call_gex": 0.64,
+          "put_gex": -5.18,
+          "net_gex": -4.54,
+          "vex": 0.6,
+          "gex_plus": -3.94,
+          "w1_call": 0.23,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.41,
+          "mth_put": -5.0,
+          "fri_call": 0.0,
+          "fri_put": -0.19
+        },
+        {
+          "strike": 37000.0,
+          "call_gex": 13.11,
+          "put_gex": -113.28,
+          "net_gex": -100.17,
+          "vex": 12.62,
+          "gex_plus": -87.55,
+          "w1_call": 0.0,
+          "w1_put": -0.79,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 13.09,
+          "mth_put": -109.91,
+          "fri_call": 0.02,
+          "fri_put": -2.58
+        },
+        {
+          "strike": 37100.0,
+          "call_gex": 1.03,
+          "put_gex": -24.27,
+          "net_gex": -23.24,
+          "vex": 2.77,
+          "gex_plus": -20.46,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.02,
+          "mth_put": -23.46,
+          "fri_call": 0.01,
+          "fri_put": -0.81
+        },
+        {
+          "strike": 37200.0,
+          "call_gex": 0.99,
+          "put_gex": -9.72,
+          "net_gex": -8.73,
+          "vex": 0.98,
+          "gex_plus": -7.74,
+          "w1_call": 0.0,
+          "w1_put": -0.08,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.98,
+          "mth_put": -8.83,
+          "fri_call": 0.01,
+          "fri_put": -0.8
+        },
+        {
+          "strike": 37300.0,
+          "call_gex": 0.64,
+          "put_gex": -10.36,
+          "net_gex": -9.72,
+          "vex": 1.03,
+          "gex_plus": -8.69,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.62,
+          "mth_put": -8.81,
+          "fri_call": 0.02,
+          "fri_put": -1.56
+        },
+        {
+          "strike": 37400.0,
+          "call_gex": 1.43,
+          "put_gex": -14.9,
+          "net_gex": -13.48,
+          "vex": 1.35,
+          "gex_plus": -12.13,
+          "w1_call": 0.0,
+          "w1_put": -0.35,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.42,
+          "mth_put": -10.35,
+          "fri_call": 0.01,
+          "fri_put": -4.2
+        },
+        {
+          "strike": 37500.0,
+          "call_gex": 24.02,
+          "put_gex": -53.35,
+          "net_gex": -29.33,
+          "vex": 2.75,
+          "gex_plus": -26.58,
+          "w1_call": 0.0,
+          "w1_put": -0.45,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 23.65,
+          "mth_put": -39.41,
+          "fri_call": 0.37,
+          "fri_put": -13.49
+        },
+        {
+          "strike": 37550.0,
+          "call_gex": 0.0,
+          "put_gex": -2.05,
+          "net_gex": -2.05,
+          "vex": 0.18,
+          "gex_plus": -1.87,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.0,
+          "mth_put": -1.75,
+          "fri_call": 0.0,
+          "fri_put": -0.3
+        },
+        {
+          "strike": 37600.0,
+          "call_gex": 1.16,
+          "put_gex": -33.42,
+          "net_gex": -32.26,
+          "vex": 2.8,
+          "gex_plus": -29.46,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.96,
+          "mth_put": -27.22,
+          "fri_call": 0.2,
+          "fri_put": -6.19
+        },
+        {
+          "strike": 37650.0,
+          "call_gex": 0.11,
+          "put_gex": -2.55,
+          "net_gex": -2.44,
+          "vex": 0.2,
+          "gex_plus": -2.24,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.0,
+          "mth_put": -1.34,
+          "fri_call": 0.11,
+          "fri_put": -1.21
+        },
+        {
+          "strike": 37700.0,
+          "call_gex": 2.47,
+          "put_gex": -26.36,
+          "net_gex": -23.89,
+          "vex": 1.93,
+          "gex_plus": -21.96,
+          "w1_call": 0.0,
+          "w1_put": -0.19,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.99,
+          "mth_put": -12.81,
+          "fri_call": 0.48,
+          "fri_put": -13.36
+        },
+        {
+          "strike": 37750.0,
+          "call_gex": 0.05,
+          "put_gex": -6.73,
+          "net_gex": -6.68,
+          "vex": 0.52,
+          "gex_plus": -6.15,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.0,
+          "mth_put": -1.52,
+          "fri_call": 0.05,
+          "fri_put": -5.21
+        },
+        {
+          "strike": 37800.0,
+          "call_gex": 5.03,
+          "put_gex": -44.4,
+          "net_gex": -39.37,
+          "vex": 2.94,
+          "gex_plus": -36.43,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.81,
+          "mth_put": -15.25,
+          "fri_call": 3.23,
+          "fri_put": -29.16
+        },
+        {
+          "strike": 37850.0,
+          "call_gex": 4.24,
+          "put_gex": -6.81,
+          "net_gex": -2.56,
+          "vex": 0.18,
+          "gex_plus": -2.38,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.39,
+          "mth_put": -0.92,
+          "fri_call": 3.85,
+          "fri_put": -5.89
+        },
+        {
+          "strike": 37900.0,
+          "call_gex": 803.84,
+          "put_gex": -39.67,
+          "net_gex": 764.17,
+          "vex": -51.61,
+          "gex_plus": 712.56,
+          "w1_call": 0.1,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 482.05,
+          "mth_put": -22.08,
+          "fri_call": 321.69,
+          "fri_put": -17.6
+        },
+        {
+          "strike": 37950.0,
+          "call_gex": 5.25,
+          "put_gex": -25.04,
+          "net_gex": -19.79,
+          "vex": 1.29,
+          "gex_plus": -18.5,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.0,
+          "mth_put": -2.58,
+          "fri_call": 5.25,
+          "fri_put": -22.45
+        },
+        {
           "strike": 38000.0,
-          "call_gex": 576.26,
-          "put_gex": -392.34,
-          "net_gex": 183.91,
-          "vex": -10.9,
-          "gex_plus": 173.01,
+          "call_gex": 577.55,
+          "put_gex": -392.93,
+          "net_gex": 184.61,
+          "vex": -10.95,
+          "gex_plus": 173.66,
           "w1_call": 0.1,
           "w1_put": -1.85,
           "w2_call": 0.0,
           "w2_put": -0.0,
-          "mth_call": 485.95,
-          "mth_put": -221.07,
+          "mth_call": 487.24,
+          "mth_put": -221.66,
           "fri_call": 90.21,
           "fri_put": -169.42
         },
         {
           "strike": 38050.0,
           "call_gex": 1.98,
-          "put_gex": -32.89,
-          "net_gex": -30.91,
+          "put_gex": -32.9,
+          "net_gex": -30.92,
           "vex": 1.82,
-          "gex_plus": -29.09,
+          "gex_plus": -29.1,
           "w1_call": 0.0,
           "w1_put": -0.0,
           "w2_call": 0.0,
           "w2_put": -0.0,
           "mth_call": 0.0,
-          "mth_put": -3.21,
+          "mth_put": -3.22,
           "fri_call": 1.98,
           "fri_put": -29.67
         },
         {
           "strike": 38100.0,
-          "call_gex": 592.71,
-          "put_gex": -54.93,
-          "net_gex": 537.78,
-          "vex": -30.05,
-          "gex_plus": 507.73,
+          "call_gex": 592.74,
+          "put_gex": -54.97,
+          "net_gex": 537.77,
+          "vex": -30.04,
+          "gex_plus": 507.72,
           "w1_call": 0.2,
           "w1_put": -0.0,
           "w2_call": 0.0,
           "w2_put": -0.0,
-          "mth_call": 8.08,
-          "mth_put": -12.47,
+          "mth_call": 8.1,
+          "mth_put": -12.51,
           "fri_call": 584.44,
           "fri_put": -42.46
-        },
-        {
-          "strike": 38150.0,
-          "call_gex": 12.28,
-          "put_gex": -46.22,
-          "net_gex": -33.94,
-          "vex": 1.78,
-          "gex_plus": -32.16,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 0.29,
-          "mth_put": -4.16,
-          "fri_call": 11.99,
-          "fri_put": -42.05
-        },
-        {
-          "strike": 38200.0,
-          "call_gex": 785.98,
-          "put_gex": -97.37,
-          "net_gex": 688.61,
-          "vex": -33.63,
-          "gex_plus": 654.98,
-          "w1_call": 0.0,
-          "w1_put": -0.1,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 190.3,
-          "mth_put": -13.96,
-          "fri_call": 595.68,
-          "fri_put": -83.31
-        },
-        {
-          "strike": 38250.0,
-          "call_gex": 15.78,
-          "put_gex": -28.21,
-          "net_gex": -12.43,
-          "vex": 0.57,
-          "gex_plus": -11.86,
-          "w1_call": 0.0,
-          "w1_put": -0.1,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 0.15,
-          "mth_put": -2.21,
-          "fri_call": 15.64,
-          "fri_put": -25.9
-        },
-        {
-          "strike": 38300.0,
-          "call_gex": 40.64,
-          "put_gex": -75.28,
-          "net_gex": -34.65,
-          "vex": 1.47,
-          "gex_plus": -33.18,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 3.27,
-          "mth_put": -12.49,
-          "fri_call": 37.37,
-          "fri_put": -62.8
-        },
-        {
-          "strike": 38350.0,
-          "call_gex": 2.88,
-          "put_gex": -39.66,
-          "net_gex": -36.79,
-          "vex": 1.46,
-          "gex_plus": -35.33,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 0.3,
-          "mth_put": -3.3,
-          "fri_call": 2.58,
-          "fri_put": -36.36
-        },
-        {
-          "strike": 38400.0,
-          "call_gex": 18.69,
-          "put_gex": -105.89,
-          "net_gex": -87.2,
-          "vex": 3.16,
-          "gex_plus": -84.05,
-          "w1_call": 0.1,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 1.97,
-          "mth_put": -15.92,
-          "fri_call": 16.61,
-          "fri_put": -89.97
-        },
-        {
-          "strike": 38450.0,
-          "call_gex": 9.69,
-          "put_gex": -61.32,
-          "net_gex": -51.63,
-          "vex": 1.71,
-          "gex_plus": -49.92,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 0.15,
-          "mth_put": -4.44,
-          "fri_call": 9.54,
-          "fri_put": -56.89
-        },
-        {
-          "strike": 38500.0,
-          "call_gex": 103.18,
-          "put_gex": -437.61,
-          "net_gex": -334.43,
-          "vex": 9.86,
-          "gex_plus": -324.57,
-          "w1_call": 0.62,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 23.59,
-          "mth_put": -123.18,
-          "fri_call": 78.98,
-          "fri_put": -314.43
-        },
-        {
-          "strike": 38550.0,
-          "call_gex": 50.23,
-          "put_gex": -31.31,
-          "net_gex": 18.92,
-          "vex": -0.51,
-          "gex_plus": 18.41,
-          "w1_call": 0.0,
-          "w1_put": -0.21,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 1.09,
-          "mth_put": -2.8,
-          "fri_call": 49.14,
-          "fri_put": -28.31
-        },
-        {
-          "strike": 38600.0,
-          "call_gex": 186.56,
-          "put_gex": -227.13,
-          "net_gex": -40.57,
-          "vex": 1.09,
-          "gex_plus": -39.48,
-          "w1_call": 0.1,
-          "w1_put": -0.1,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 79.55,
-          "mth_put": -19.07,
-          "fri_call": 106.9,
-          "fri_put": -207.96
-        },
-        {
-          "strike": 38650.0,
-          "call_gex": 40.13,
-          "put_gex": -116.28,
-          "net_gex": -76.15,
-          "vex": 1.52,
-          "gex_plus": -74.62,
-          "w1_call": 0.1,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 1.73,
-          "mth_put": -20.75,
-          "fri_call": 38.3,
-          "fri_put": -95.53
-        },
-        {
-          "strike": 38700.0,
-          "call_gex": 100.33,
-          "put_gex": -171.67,
-          "net_gex": -71.34,
-          "vex": 1.3,
-          "gex_plus": -70.04,
-          "w1_call": 0.1,
-          "w1_put": -0.93,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 42.18,
-          "mth_put": -10.43,
-          "fri_call": 58.04,
-          "fri_put": -160.31
-        },
-        {
-          "strike": 38750.0,
-          "call_gex": 40.32,
-          "put_gex": -76.07,
-          "net_gex": -35.74,
-          "vex": 0.51,
-          "gex_plus": -35.23,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 4.92,
-          "mth_put": -0.95,
-          "fri_call": 35.4,
-          "fri_put": -75.11
-        },
-        {
-          "strike": 38800.0,
-          "call_gex": 123.08,
-          "put_gex": -213.78,
-          "net_gex": -90.69,
-          "vex": 0.87,
-          "gex_plus": -89.82,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 32.33,
-          "mth_put": -89.97,
-          "fri_call": 90.75,
-          "fri_put": -123.8
-        },
-        {
-          "strike": 38850.0,
-          "call_gex": 38.53,
-          "put_gex": -57.36,
-          "net_gex": -18.83,
-          "vex": 0.15,
-          "gex_plus": -18.69,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 3.19,
-          "mth_put": -3.35,
-          "fri_call": 35.33,
-          "fri_put": -54.01
-        },
-        {
-          "strike": 38900.0,
-          "call_gex": 1335.35,
-          "put_gex": -302.01,
-          "net_gex": 1033.34,
-          "vex": -4.86,
-          "gex_plus": 1028.48,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 6.4,
-          "mth_put": -40.02,
-          "fri_call": 1328.94,
-          "fri_put": -261.99
-        },
-        {
-          "strike": 38950.0,
-          "call_gex": 58.29,
-          "put_gex": -68.68,
-          "net_gex": -10.39,
-          "vex": 0.01,
-          "gex_plus": -10.38,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 4.01,
-          "mth_put": -5.61,
-          "fri_call": 54.29,
-          "fri_put": -63.07
-        },
-        {
-          "strike": 39000.0,
-          "call_gex": 449.44,
-          "put_gex": -669.2,
-          "net_gex": -219.76,
-          "vex": -0.58,
-          "gex_plus": -220.33,
-          "w1_call": 0.1,
-          "w1_put": -12.57,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 64.81,
-          "mth_put": -129.78,
-          "fri_call": 384.53,
-          "fri_put": -526.85
-        },
-        {
-          "strike": 39050.0,
-          "call_gex": 56.41,
-          "put_gex": -63.04,
-          "net_gex": -6.63,
-          "vex": -0.03,
-          "gex_plus": -6.66,
-          "w1_call": 0.0,
-          "w1_put": -0.1,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 2.41,
-          "mth_put": -2.25,
-          "fri_call": 54.0,
-          "fri_put": -60.69
-        },
-        {
-          "strike": 39100.0,
-          "call_gex": 181.25,
-          "put_gex": -113.13,
-          "net_gex": 68.12,
-          "vex": 0.54,
-          "gex_plus": 68.66,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 10.26,
-          "mth_put": -12.67,
-          "fri_call": 170.99,
-          "fri_put": -100.46
-        },
-        {
-          "strike": 39150.0,
-          "call_gex": 59.47,
-          "put_gex": -47.22,
-          "net_gex": 12.25,
-          "vex": 0.14,
-          "gex_plus": 12.38,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 4.8,
-          "mth_put": -4.48,
-          "fri_call": 54.67,
-          "fri_put": -42.74
-        },
-        {
-          "strike": 39200.0,
-          "call_gex": 139.85,
-          "put_gex": -76.86,
-          "net_gex": 62.99,
-          "vex": 0.9,
-          "gex_plus": 63.89,
-          "w1_call": 0.42,
-          "w1_put": -0.1,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 9.43,
-          "mth_put": -11.03,
-          "fri_call": 130.0,
-          "fri_put": -65.73
-        },
-        {
-          "strike": 39250.0,
-          "call_gex": 203.8,
-          "put_gex": -33.97,
-          "net_gex": 169.83,
-          "vex": 2.97,
-          "gex_plus": 172.8,
-          "w1_call": 0.1,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 4.46,
-          "mth_put": -2.71,
-          "fri_call": 199.23,
-          "fri_put": -31.26
-        },
-        {
-          "strike": 39300.0,
-          "call_gex": 142.42,
-          "put_gex": -81.37,
-          "net_gex": 61.04,
-          "vex": 1.24,
-          "gex_plus": 62.28,
-          "w1_call": 0.1,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 8.58,
-          "mth_put": -16.52,
-          "fri_call": 133.73,
-          "fri_put": -64.85
-        },
-        {
-          "strike": 39350.0,
-          "call_gex": 52.42,
-          "put_gex": -32.59,
-          "net_gex": 19.83,
-          "vex": 0.47,
-          "gex_plus": 20.31,
-          "w1_call": 0.1,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 5.06,
-          "mth_put": -3.64,
-          "fri_call": 47.25,
-          "fri_put": -28.95
-        },
-        {
-          "strike": 39400.0,
-          "call_gex": 148.76,
-          "put_gex": -63.73,
-          "net_gex": 85.03,
-          "vex": 2.29,
-          "gex_plus": 87.32,
-          "w1_call": 0.0,
-          "w1_put": -0.21,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 11.97,
-          "mth_put": -9.6,
-          "fri_call": 136.79,
-          "fri_put": -53.91
-        },
-        {
-          "strike": 39450.0,
-          "call_gex": 52.33,
-          "put_gex": -19.99,
-          "net_gex": 32.35,
-          "vex": 0.98,
-          "gex_plus": 33.33,
-          "w1_call": 0.0,
-          "w1_put": -0.1,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 4.38,
-          "mth_put": -0.63,
-          "fri_call": 47.95,
-          "fri_put": -19.26
-        },
-        {
-          "strike": 39500.0,
-          "call_gex": 470.13,
-          "put_gex": -77.93,
-          "net_gex": 392.2,
-          "vex": 12.99,
-          "gex_plus": 405.18,
-          "w1_call": 0.21,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 23.81,
-          "mth_put": -20.23,
-          "fri_call": 446.11,
-          "fri_put": -57.7
-        },
-        {
-          "strike": 39550.0,
-          "call_gex": 46.68,
-          "put_gex": -11.21,
-          "net_gex": 35.48,
-          "vex": 1.29,
-          "gex_plus": 36.77,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 3.71,
-          "mth_put": -0.46,
-          "fri_call": 42.97,
-          "fri_put": -10.74
-        },
-        {
-          "strike": 39600.0,
-          "call_gex": 126.01,
-          "put_gex": -55.43,
-          "net_gex": 70.58,
-          "vex": 2.78,
-          "gex_plus": 73.36,
-          "w1_call": 0.1,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 10.43,
-          "mth_put": -9.36,
-          "fri_call": 115.47,
-          "fri_put": -46.07
-        },
-        {
-          "strike": 39650.0,
-          "call_gex": 47.16,
-          "put_gex": -5.88,
-          "net_gex": 41.27,
-          "vex": 1.76,
-          "gex_plus": 43.03,
-          "w1_call": 0.41,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 1.98,
-          "mth_put": -0.15,
-          "fri_call": 44.77,
-          "fri_put": -5.73
-        },
-        {
-          "strike": 39700.0,
-          "call_gex": 635.18,
-          "put_gex": -44.39,
-          "net_gex": 590.79,
-          "vex": 26.91,
-          "gex_plus": 617.7,
-          "w1_call": 0.1,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 8.75,
-          "mth_put": -6.79,
-          "fri_call": 626.33,
-          "fri_put": -37.6
-        },
-        {
-          "strike": 39750.0,
-          "call_gex": 40.59,
-          "put_gex": -8.31,
-          "net_gex": 32.28,
-          "vex": 1.58,
-          "gex_plus": 33.86,
-          "w1_call": 0.2,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 2.99,
-          "mth_put": -0.3,
-          "fri_call": 37.4,
-          "fri_put": -8.01
-        },
-        {
-          "strike": 39800.0,
-          "call_gex": 270.98,
-          "put_gex": -49.43,
-          "net_gex": 221.56,
-          "vex": 11.44,
-          "gex_plus": 233.0,
-          "w1_call": 0.1,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 8.43,
-          "mth_put": -19.38,
-          "fri_call": 262.45,
-          "fri_put": -30.05
         }
       ],
       "weekly_gex": [
+        {
+          "strike": 36300.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 36400.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 36500.0,
+          "call_gex": 0.0,
+          "put_gex": -0.27,
+          "net_gex": -0.27
+        },
+        {
+          "strike": 36600.0,
+          "call_gex": 0.0,
+          "put_gex": -0.07,
+          "net_gex": -0.07
+        },
+        {
+          "strike": 36700.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 36800.0,
+          "call_gex": 0.0,
+          "put_gex": -0.38,
+          "net_gex": -0.38
+        },
+        {
+          "strike": 36900.0,
+          "call_gex": 0.23,
+          "put_gex": -0.0,
+          "net_gex": 0.23
+        },
+        {
+          "strike": 37000.0,
+          "call_gex": 0.0,
+          "put_gex": -0.79,
+          "net_gex": -0.79
+        },
+        {
+          "strike": 37100.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37200.0,
+          "call_gex": 0.0,
+          "put_gex": -0.08,
+          "net_gex": -0.08
+        },
+        {
+          "strike": 37300.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37400.0,
+          "call_gex": 0.0,
+          "put_gex": -0.35,
+          "net_gex": -0.35
+        },
+        {
+          "strike": 37500.0,
+          "call_gex": 0.0,
+          "put_gex": -0.45,
+          "net_gex": -0.45
+        },
+        {
+          "strike": 37550.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37600.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37650.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37700.0,
+          "call_gex": 0.0,
+          "put_gex": -0.19,
+          "net_gex": -0.19
+        },
+        {
+          "strike": 37750.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37800.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37850.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37900.0,
+          "call_gex": 0.1,
+          "put_gex": -0.0,
+          "net_gex": 0.1
+        },
+        {
+          "strike": 37950.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
         {
           "strike": 38000.0,
           "call_gex": 0.1,
@@ -15973,213 +10328,141 @@ window.GEX_EMBEDDED_DATA = {
           "call_gex": 0.2,
           "put_gex": -0.0,
           "net_gex": 0.2
-        },
-        {
-          "strike": 38150.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38200.0,
-          "call_gex": 0.0,
-          "put_gex": -0.1,
-          "net_gex": -0.1
-        },
-        {
-          "strike": 38250.0,
-          "call_gex": 0.0,
-          "put_gex": -0.1,
-          "net_gex": -0.1
-        },
-        {
-          "strike": 38300.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38350.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38400.0,
-          "call_gex": 0.1,
-          "put_gex": -0.0,
-          "net_gex": 0.1
-        },
-        {
-          "strike": 38450.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38500.0,
-          "call_gex": 0.62,
-          "put_gex": -0.0,
-          "net_gex": 0.62
-        },
-        {
-          "strike": 38550.0,
-          "call_gex": 0.0,
-          "put_gex": -0.21,
-          "net_gex": -0.21
-        },
-        {
-          "strike": 38600.0,
-          "call_gex": 0.1,
-          "put_gex": -0.1,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38650.0,
-          "call_gex": 0.1,
-          "put_gex": -0.0,
-          "net_gex": 0.1
-        },
-        {
-          "strike": 38700.0,
-          "call_gex": 0.1,
-          "put_gex": -0.93,
-          "net_gex": -0.83
-        },
-        {
-          "strike": 38750.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38800.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38850.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38900.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38950.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 39000.0,
-          "call_gex": 0.1,
-          "put_gex": -12.57,
-          "net_gex": -12.46
-        },
-        {
-          "strike": 39050.0,
-          "call_gex": 0.0,
-          "put_gex": -0.1,
-          "net_gex": -0.1
-        },
-        {
-          "strike": 39100.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 39150.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 39200.0,
-          "call_gex": 0.42,
-          "put_gex": -0.1,
-          "net_gex": 0.31
-        },
-        {
-          "strike": 39250.0,
-          "call_gex": 0.1,
-          "put_gex": -0.0,
-          "net_gex": 0.1
-        },
-        {
-          "strike": 39300.0,
-          "call_gex": 0.1,
-          "put_gex": -0.0,
-          "net_gex": 0.1
-        },
-        {
-          "strike": 39350.0,
-          "call_gex": 0.1,
-          "put_gex": -0.0,
-          "net_gex": 0.1
-        },
-        {
-          "strike": 39400.0,
-          "call_gex": 0.0,
-          "put_gex": -0.21,
-          "net_gex": -0.21
-        },
-        {
-          "strike": 39450.0,
-          "call_gex": 0.0,
-          "put_gex": -0.1,
-          "net_gex": -0.1
-        },
-        {
-          "strike": 39500.0,
-          "call_gex": 0.21,
-          "put_gex": -0.0,
-          "net_gex": 0.21
-        },
-        {
-          "strike": 39550.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 39600.0,
-          "call_gex": 0.1,
-          "put_gex": -0.0,
-          "net_gex": 0.1
-        },
-        {
-          "strike": 39650.0,
-          "call_gex": 0.41,
-          "put_gex": -0.0,
-          "net_gex": 0.41
-        },
-        {
-          "strike": 39700.0,
-          "call_gex": 0.1,
-          "put_gex": -0.0,
-          "net_gex": 0.1
-        },
-        {
-          "strike": 39750.0,
-          "call_gex": 0.2,
-          "put_gex": -0.0,
-          "net_gex": 0.2
-        },
-        {
-          "strike": 39800.0,
-          "call_gex": 0.1,
-          "put_gex": -0.0,
-          "net_gex": 0.1
         }
       ],
       "friday_gex": [
+        {
+          "strike": 36300.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": -0.0
+        },
+        {
+          "strike": 36400.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": -0.0
+        },
+        {
+          "strike": 36500.0,
+          "call_gex": 0.0,
+          "put_gex": -0.04,
+          "net_gex": -0.04
+        },
+        {
+          "strike": 36600.0,
+          "call_gex": 0.0,
+          "put_gex": -0.03,
+          "net_gex": -0.03
+        },
+        {
+          "strike": 36700.0,
+          "call_gex": 0.0,
+          "put_gex": -0.04,
+          "net_gex": -0.04
+        },
+        {
+          "strike": 36800.0,
+          "call_gex": 0.0,
+          "put_gex": -0.23,
+          "net_gex": -0.23
+        },
+        {
+          "strike": 36900.0,
+          "call_gex": 0.0,
+          "put_gex": -0.19,
+          "net_gex": -0.19
+        },
+        {
+          "strike": 37000.0,
+          "call_gex": 0.02,
+          "put_gex": -2.58,
+          "net_gex": -2.56
+        },
+        {
+          "strike": 37100.0,
+          "call_gex": 0.01,
+          "put_gex": -0.81,
+          "net_gex": -0.8
+        },
+        {
+          "strike": 37200.0,
+          "call_gex": 0.01,
+          "put_gex": -0.8,
+          "net_gex": -0.79
+        },
+        {
+          "strike": 37300.0,
+          "call_gex": 0.02,
+          "put_gex": -1.56,
+          "net_gex": -1.54
+        },
+        {
+          "strike": 37400.0,
+          "call_gex": 0.01,
+          "put_gex": -4.2,
+          "net_gex": -4.19
+        },
+        {
+          "strike": 37500.0,
+          "call_gex": 0.37,
+          "put_gex": -13.49,
+          "net_gex": -13.12
+        },
+        {
+          "strike": 37550.0,
+          "call_gex": 0.0,
+          "put_gex": -0.3,
+          "net_gex": -0.3
+        },
+        {
+          "strike": 37600.0,
+          "call_gex": 0.2,
+          "put_gex": -6.19,
+          "net_gex": -5.99
+        },
+        {
+          "strike": 37650.0,
+          "call_gex": 0.11,
+          "put_gex": -1.21,
+          "net_gex": -1.1
+        },
+        {
+          "strike": 37700.0,
+          "call_gex": 0.48,
+          "put_gex": -13.36,
+          "net_gex": -12.88
+        },
+        {
+          "strike": 37750.0,
+          "call_gex": 0.05,
+          "put_gex": -5.21,
+          "net_gex": -5.15
+        },
+        {
+          "strike": 37800.0,
+          "call_gex": 3.23,
+          "put_gex": -29.16,
+          "net_gex": -25.93
+        },
+        {
+          "strike": 37850.0,
+          "call_gex": 3.85,
+          "put_gex": -5.89,
+          "net_gex": -2.04
+        },
+        {
+          "strike": 37900.0,
+          "call_gex": 321.69,
+          "put_gex": -17.6,
+          "net_gex": 304.1
+        },
+        {
+          "strike": 37950.0,
+          "call_gex": 5.25,
+          "put_gex": -22.45,
+          "net_gex": -17.21
+        },
         {
           "strike": 38000.0,
           "call_gex": 90.21,
@@ -16197,442 +10480,166 @@ window.GEX_EMBEDDED_DATA = {
           "call_gex": 584.44,
           "put_gex": -42.46,
           "net_gex": 541.97
-        },
-        {
-          "strike": 38150.0,
-          "call_gex": 11.99,
-          "put_gex": -42.05,
-          "net_gex": -30.06
-        },
-        {
-          "strike": 38200.0,
-          "call_gex": 595.68,
-          "put_gex": -83.31,
-          "net_gex": 512.37
-        },
-        {
-          "strike": 38250.0,
-          "call_gex": 15.64,
-          "put_gex": -25.9,
-          "net_gex": -10.27
-        },
-        {
-          "strike": 38300.0,
-          "call_gex": 37.37,
-          "put_gex": -62.8,
-          "net_gex": -25.43
-        },
-        {
-          "strike": 38350.0,
-          "call_gex": 2.58,
-          "put_gex": -36.36,
-          "net_gex": -33.78
-        },
-        {
-          "strike": 38400.0,
-          "call_gex": 16.61,
-          "put_gex": -89.97,
-          "net_gex": -73.35
-        },
-        {
-          "strike": 38450.0,
-          "call_gex": 9.54,
-          "put_gex": -56.89,
-          "net_gex": -47.35
-        },
-        {
-          "strike": 38500.0,
-          "call_gex": 78.98,
-          "put_gex": -314.43,
-          "net_gex": -235.46
-        },
-        {
-          "strike": 38550.0,
-          "call_gex": 49.14,
-          "put_gex": -28.31,
-          "net_gex": 20.84
-        },
-        {
-          "strike": 38600.0,
-          "call_gex": 106.9,
-          "put_gex": -207.96,
-          "net_gex": -101.05
-        },
-        {
-          "strike": 38650.0,
-          "call_gex": 38.3,
-          "put_gex": -95.53,
-          "net_gex": -57.23
-        },
-        {
-          "strike": 38700.0,
-          "call_gex": 58.04,
-          "put_gex": -160.31,
-          "net_gex": -102.26
-        },
-        {
-          "strike": 38750.0,
-          "call_gex": 35.4,
-          "put_gex": -75.11,
-          "net_gex": -39.71
-        },
-        {
-          "strike": 38800.0,
-          "call_gex": 90.75,
-          "put_gex": -123.8,
-          "net_gex": -33.05
-        },
-        {
-          "strike": 38850.0,
-          "call_gex": 35.33,
-          "put_gex": -54.01,
-          "net_gex": -18.68
-        },
-        {
-          "strike": 38900.0,
-          "call_gex": 1328.94,
-          "put_gex": -261.99,
-          "net_gex": 1066.95
-        },
-        {
-          "strike": 38950.0,
-          "call_gex": 54.29,
-          "put_gex": -63.07,
-          "net_gex": -8.79
-        },
-        {
-          "strike": 39000.0,
-          "call_gex": 384.53,
-          "put_gex": -526.85,
-          "net_gex": -142.32
-        },
-        {
-          "strike": 39050.0,
-          "call_gex": 54.0,
-          "put_gex": -60.69,
-          "net_gex": -6.69
-        },
-        {
-          "strike": 39100.0,
-          "call_gex": 170.99,
-          "put_gex": -100.46,
-          "net_gex": 70.53
-        },
-        {
-          "strike": 39150.0,
-          "call_gex": 54.67,
-          "put_gex": -42.74,
-          "net_gex": 11.93
-        },
-        {
-          "strike": 39200.0,
-          "call_gex": 130.0,
-          "put_gex": -65.73,
-          "net_gex": 64.28
-        },
-        {
-          "strike": 39250.0,
-          "call_gex": 199.23,
-          "put_gex": -31.26,
-          "net_gex": 167.97
-        },
-        {
-          "strike": 39300.0,
-          "call_gex": 133.73,
-          "put_gex": -64.85,
-          "net_gex": 68.88
-        },
-        {
-          "strike": 39350.0,
-          "call_gex": 47.25,
-          "put_gex": -28.95,
-          "net_gex": 18.31
-        },
-        {
-          "strike": 39400.0,
-          "call_gex": 136.79,
-          "put_gex": -53.91,
-          "net_gex": 82.88
-        },
-        {
-          "strike": 39450.0,
-          "call_gex": 47.95,
-          "put_gex": -19.26,
-          "net_gex": 28.69
-        },
-        {
-          "strike": 39500.0,
-          "call_gex": 446.11,
-          "put_gex": -57.7,
-          "net_gex": 388.41
-        },
-        {
-          "strike": 39550.0,
-          "call_gex": 42.97,
-          "put_gex": -10.74,
-          "net_gex": 32.23
-        },
-        {
-          "strike": 39600.0,
-          "call_gex": 115.47,
-          "put_gex": -46.07,
-          "net_gex": 69.4
-        },
-        {
-          "strike": 39650.0,
-          "call_gex": 44.77,
-          "put_gex": -5.73,
-          "net_gex": 39.03
-        },
-        {
-          "strike": 39700.0,
-          "call_gex": 626.33,
-          "put_gex": -37.6,
-          "net_gex": 588.73
-        },
-        {
-          "strike": 39750.0,
-          "call_gex": 37.4,
-          "put_gex": -8.01,
-          "net_gex": 29.39
-        },
-        {
-          "strike": 39800.0,
-          "call_gex": 262.45,
-          "put_gex": -30.05,
-          "net_gex": 232.4
         }
       ],
       "monthly_gex": [
         {
+          "strike": 36300.0,
+          "call_gex": 1.51,
+          "put_gex": -5.52,
+          "net_gex": -4.01
+        },
+        {
+          "strike": 36400.0,
+          "call_gex": 1.13,
+          "put_gex": -10.14,
+          "net_gex": -9.01
+        },
+        {
+          "strike": 36500.0,
+          "call_gex": 1.41,
+          "put_gex": -34.89,
+          "net_gex": -33.48
+        },
+        {
+          "strike": 36600.0,
+          "call_gex": 0.66,
+          "put_gex": -10.62,
+          "net_gex": -9.95
+        },
+        {
+          "strike": 36700.0,
+          "call_gex": 0.93,
+          "put_gex": -10.21,
+          "net_gex": -9.28
+        },
+        {
+          "strike": 36800.0,
+          "call_gex": 1.38,
+          "put_gex": -20.84,
+          "net_gex": -19.46
+        },
+        {
+          "strike": 36900.0,
+          "call_gex": 0.41,
+          "put_gex": -5.0,
+          "net_gex": -4.59
+        },
+        {
+          "strike": 37000.0,
+          "call_gex": 13.09,
+          "put_gex": -109.91,
+          "net_gex": -96.81
+        },
+        {
+          "strike": 37100.0,
+          "call_gex": 1.02,
+          "put_gex": -23.46,
+          "net_gex": -22.44
+        },
+        {
+          "strike": 37200.0,
+          "call_gex": 0.98,
+          "put_gex": -8.83,
+          "net_gex": -7.85
+        },
+        {
+          "strike": 37300.0,
+          "call_gex": 0.62,
+          "put_gex": -8.81,
+          "net_gex": -8.18
+        },
+        {
+          "strike": 37400.0,
+          "call_gex": 1.42,
+          "put_gex": -10.35,
+          "net_gex": -8.93
+        },
+        {
+          "strike": 37500.0,
+          "call_gex": 23.65,
+          "put_gex": -39.41,
+          "net_gex": -15.77
+        },
+        {
+          "strike": 37550.0,
+          "call_gex": 0.0,
+          "put_gex": -1.75,
+          "net_gex": -1.75
+        },
+        {
+          "strike": 37600.0,
+          "call_gex": 0.96,
+          "put_gex": -27.22,
+          "net_gex": -26.27
+        },
+        {
+          "strike": 37650.0,
+          "call_gex": 0.0,
+          "put_gex": -1.34,
+          "net_gex": -1.34
+        },
+        {
+          "strike": 37700.0,
+          "call_gex": 1.99,
+          "put_gex": -12.81,
+          "net_gex": -10.82
+        },
+        {
+          "strike": 37750.0,
+          "call_gex": 0.0,
+          "put_gex": -1.52,
+          "net_gex": -1.52
+        },
+        {
+          "strike": 37800.0,
+          "call_gex": 1.81,
+          "put_gex": -15.25,
+          "net_gex": -13.44
+        },
+        {
+          "strike": 37850.0,
+          "call_gex": 0.39,
+          "put_gex": -0.92,
+          "net_gex": -0.53
+        },
+        {
+          "strike": 37900.0,
+          "call_gex": 482.05,
+          "put_gex": -22.08,
+          "net_gex": 459.98
+        },
+        {
+          "strike": 37950.0,
+          "call_gex": 0.0,
+          "put_gex": -2.58,
+          "net_gex": -2.58
+        },
+        {
           "strike": 38000.0,
-          "call_gex": 485.95,
-          "put_gex": -221.07,
-          "net_gex": 264.88
+          "call_gex": 487.24,
+          "put_gex": -221.66,
+          "net_gex": 265.58
         },
         {
           "strike": 38050.0,
           "call_gex": 0.0,
-          "put_gex": -3.21,
-          "net_gex": -3.21
+          "put_gex": -3.22,
+          "net_gex": -3.22
         },
         {
           "strike": 38100.0,
-          "call_gex": 8.08,
-          "put_gex": -12.47,
-          "net_gex": -4.39
-        },
-        {
-          "strike": 38150.0,
-          "call_gex": 0.29,
-          "put_gex": -4.16,
-          "net_gex": -3.88
-        },
-        {
-          "strike": 38200.0,
-          "call_gex": 190.3,
-          "put_gex": -13.96,
-          "net_gex": 176.35
-        },
-        {
-          "strike": 38250.0,
-          "call_gex": 0.15,
-          "put_gex": -2.21,
-          "net_gex": -2.06
-        },
-        {
-          "strike": 38300.0,
-          "call_gex": 3.27,
-          "put_gex": -12.49,
-          "net_gex": -9.22
-        },
-        {
-          "strike": 38350.0,
-          "call_gex": 0.3,
-          "put_gex": -3.3,
-          "net_gex": -3.0
-        },
-        {
-          "strike": 38400.0,
-          "call_gex": 1.97,
-          "put_gex": -15.92,
-          "net_gex": -13.95
-        },
-        {
-          "strike": 38450.0,
-          "call_gex": 0.15,
-          "put_gex": -4.44,
-          "net_gex": -4.28
-        },
-        {
-          "strike": 38500.0,
-          "call_gex": 23.59,
-          "put_gex": -123.18,
-          "net_gex": -99.59
-        },
-        {
-          "strike": 38550.0,
-          "call_gex": 1.09,
-          "put_gex": -2.8,
-          "net_gex": -1.71
-        },
-        {
-          "strike": 38600.0,
-          "call_gex": 79.55,
-          "put_gex": -19.07,
-          "net_gex": 60.48
-        },
-        {
-          "strike": 38650.0,
-          "call_gex": 1.73,
-          "put_gex": -20.75,
-          "net_gex": -19.02
-        },
-        {
-          "strike": 38700.0,
-          "call_gex": 42.18,
-          "put_gex": -10.43,
-          "net_gex": 31.76
-        },
-        {
-          "strike": 38750.0,
-          "call_gex": 4.92,
-          "put_gex": -0.95,
-          "net_gex": 3.97
-        },
-        {
-          "strike": 38800.0,
-          "call_gex": 32.33,
-          "put_gex": -89.97,
-          "net_gex": -57.65
-        },
-        {
-          "strike": 38850.0,
-          "call_gex": 3.19,
-          "put_gex": -3.35,
-          "net_gex": -0.16
-        },
-        {
-          "strike": 38900.0,
-          "call_gex": 6.4,
-          "put_gex": -40.02,
-          "net_gex": -33.61
-        },
-        {
-          "strike": 38950.0,
-          "call_gex": 4.01,
-          "put_gex": -5.61,
-          "net_gex": -1.6
-        },
-        {
-          "strike": 39000.0,
-          "call_gex": 64.81,
-          "put_gex": -129.78,
-          "net_gex": -64.97
-        },
-        {
-          "strike": 39050.0,
-          "call_gex": 2.41,
-          "put_gex": -2.25,
-          "net_gex": 0.16
-        },
-        {
-          "strike": 39100.0,
-          "call_gex": 10.26,
-          "put_gex": -12.67,
-          "net_gex": -2.41
-        },
-        {
-          "strike": 39150.0,
-          "call_gex": 4.8,
-          "put_gex": -4.48,
-          "net_gex": 0.32
-        },
-        {
-          "strike": 39200.0,
-          "call_gex": 9.43,
-          "put_gex": -11.03,
-          "net_gex": -1.6
-        },
-        {
-          "strike": 39250.0,
-          "call_gex": 4.46,
-          "put_gex": -2.71,
-          "net_gex": 1.75
-        },
-        {
-          "strike": 39300.0,
-          "call_gex": 8.58,
-          "put_gex": -16.52,
-          "net_gex": -7.94
-        },
-        {
-          "strike": 39350.0,
-          "call_gex": 5.06,
-          "put_gex": -3.64,
-          "net_gex": 1.42
-        },
-        {
-          "strike": 39400.0,
-          "call_gex": 11.97,
-          "put_gex": -9.6,
-          "net_gex": 2.36
-        },
-        {
-          "strike": 39450.0,
-          "call_gex": 4.38,
-          "put_gex": -0.63,
-          "net_gex": 3.76
-        },
-        {
-          "strike": 39500.0,
-          "call_gex": 23.81,
-          "put_gex": -20.23,
-          "net_gex": 3.58
-        },
-        {
-          "strike": 39550.0,
-          "call_gex": 3.71,
-          "put_gex": -0.46,
-          "net_gex": 3.25
-        },
-        {
-          "strike": 39600.0,
-          "call_gex": 10.43,
-          "put_gex": -9.36,
-          "net_gex": 1.07
-        },
-        {
-          "strike": 39650.0,
-          "call_gex": 1.98,
-          "put_gex": -0.15,
-          "net_gex": 1.83
-        },
-        {
-          "strike": 39700.0,
-          "call_gex": 8.75,
-          "put_gex": -6.79,
-          "net_gex": 1.96
-        },
-        {
-          "strike": 39750.0,
-          "call_gex": 2.99,
-          "put_gex": -0.3,
-          "net_gex": 2.69
-        },
-        {
-          "strike": 39800.0,
-          "call_gex": 8.43,
-          "put_gex": -19.38,
-          "net_gex": -10.95
+          "call_gex": 8.1,
+          "put_gex": -12.51,
+          "net_gex": -4.41
         }
       ]
     },
     {
-      "id": "t1_day",
-      "label": "T-1 日盤",
+      "id": "t2_day",
+      "label": "T-2 日盤",
       "date_display": "12/9 (三) ☀️",
-      "full_name": "12/9 (三) T-1 日盤",
+      "full_name": "12/9 (三) T-2 日盤",
       "spot_price": 38633.29,
       "two_price": 302.13,
       "txf_price": 38633.0,
@@ -16652,604 +10659,544 @@ window.GEX_EMBEDDED_DATA = {
       "has_snapshot": true,
       "total_gex": [
         {
-          "strike": 38000.0,
-          "call_gex": 728.74,
-          "put_gex": -624.62,
-          "net_gex": 104.12,
-          "vex": -3.61,
-          "gex_plus": 100.51,
-          "w1_call": 0.1,
-          "w1_put": -1.9,
+          "strike": 36300.0,
+          "call_gex": 1.94,
+          "put_gex": -7.11,
+          "net_gex": -5.17,
+          "vex": 0.78,
+          "gex_plus": -4.39,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
           "w2_call": 0.0,
           "w2_put": -0.0,
-          "mth_call": 524.0,
-          "mth_put": -238.38,
+          "mth_call": 1.94,
+          "mth_put": -7.09,
+          "fri_call": 0.0,
+          "fri_put": -0.02
+        },
+        {
+          "strike": 36400.0,
+          "call_gex": 1.44,
+          "put_gex": -12.93,
+          "net_gex": -11.49,
+          "vex": 1.66,
+          "gex_plus": -9.83,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.44,
+          "mth_put": -12.89,
+          "fri_call": 0.0,
+          "fri_put": -0.04
+        },
+        {
+          "strike": 36500.0,
+          "call_gex": 1.78,
+          "put_gex": -44.56,
+          "net_gex": -42.78,
+          "vex": 5.89,
+          "gex_plus": -36.89,
+          "w1_call": 0.0,
+          "w1_put": -0.3,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.78,
+          "mth_put": -43.86,
+          "fri_call": 0.0,
+          "fri_put": -0.39
+        },
+        {
+          "strike": 36600.0,
+          "call_gex": 0.83,
+          "put_gex": -13.58,
+          "net_gex": -12.75,
+          "vex": 1.67,
+          "gex_plus": -11.08,
+          "w1_call": 0.0,
+          "w1_put": -0.08,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.83,
+          "mth_put": -13.21,
+          "fri_call": 0.0,
+          "fri_put": -0.29
+        },
+        {
+          "strike": 36700.0,
+          "call_gex": 1.14,
+          "put_gex": -12.94,
+          "net_gex": -11.8,
+          "vex": 1.47,
+          "gex_plus": -10.33,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.14,
+          "mth_put": -12.58,
+          "fri_call": 0.0,
+          "fri_put": -0.37
+        },
+        {
+          "strike": 36800.0,
+          "call_gex": 1.68,
+          "put_gex": -27.64,
+          "net_gex": -25.96,
+          "vex": 3.05,
+          "gex_plus": -22.91,
+          "w1_call": 0.0,
+          "w1_put": -0.41,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.68,
+          "mth_put": -25.4,
+          "fri_call": 0.0,
+          "fri_put": -1.83
+        },
+        {
+          "strike": 36900.0,
+          "call_gex": 0.74,
+          "put_gex": -7.36,
+          "net_gex": -6.62,
+          "vex": 0.74,
+          "gex_plus": -5.88,
+          "w1_call": 0.25,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.49,
+          "mth_put": -6.03,
+          "fri_call": 0.0,
+          "fri_put": -1.34
+        },
+        {
+          "strike": 37000.0,
+          "call_gex": 15.75,
+          "put_gex": -148.73,
+          "net_gex": -132.98,
+          "vex": 13.88,
+          "gex_plus": -119.11,
+          "w1_call": 0.0,
+          "w1_put": -0.85,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 15.63,
+          "mth_put": -131.22,
+          "fri_call": 0.11,
+          "fri_put": -16.65
+        },
+        {
+          "strike": 37100.0,
+          "call_gex": 1.26,
+          "put_gex": -32.42,
+          "net_gex": -31.16,
+          "vex": 3.05,
+          "gex_plus": -28.12,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.21,
+          "mth_put": -27.72,
+          "fri_call": 0.05,
+          "fri_put": -4.7
+        },
+        {
+          "strike": 37200.0,
+          "call_gex": 1.19,
+          "put_gex": -14.6,
+          "net_gex": -13.41,
+          "vex": 1.23,
+          "gex_plus": -12.18,
+          "w1_call": 0.0,
+          "w1_put": -0.09,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.15,
+          "mth_put": -10.33,
+          "fri_call": 0.04,
+          "fri_put": -4.18
+        },
+        {
+          "strike": 37300.0,
+          "call_gex": 0.82,
+          "put_gex": -17.53,
+          "net_gex": -16.71,
+          "vex": 1.42,
+          "gex_plus": -15.29,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.72,
+          "mth_put": -10.2,
+          "fri_call": 0.1,
+          "fri_put": -7.34
+        },
+        {
+          "strike": 37400.0,
+          "call_gex": 1.67,
+          "put_gex": -30.04,
+          "net_gex": -28.37,
+          "vex": 2.24,
+          "gex_plus": -26.13,
+          "w1_call": 0.0,
+          "w1_put": -0.37,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.62,
+          "mth_put": -11.86,
+          "fri_call": 0.05,
+          "fri_put": -17.8
+        },
+        {
+          "strike": 37500.0,
+          "call_gex": 28.24,
+          "put_gex": -96.67,
+          "net_gex": -68.42,
+          "vex": 4.97,
+          "gex_plus": -63.46,
+          "w1_call": 0.0,
+          "w1_put": -0.47,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 26.83,
+          "mth_put": -44.72,
+          "fri_call": 1.41,
+          "fri_put": -51.48
+        },
+        {
+          "strike": 37550.0,
+          "call_gex": 0.0,
+          "put_gex": -3.07,
+          "net_gex": -3.07,
+          "vex": 0.21,
+          "gex_plus": -2.86,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.0,
+          "mth_put": -1.98,
+          "fri_call": 0.0,
+          "fri_put": -1.09
+        },
+        {
+          "strike": 37600.0,
+          "call_gex": 1.77,
+          "put_gex": -51.85,
+          "net_gex": -50.09,
+          "vex": 3.27,
+          "gex_plus": -46.82,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.07,
+          "mth_put": -30.58,
+          "fri_call": 0.69,
+          "fri_put": -21.28
+        },
+        {
+          "strike": 37650.0,
+          "call_gex": 0.35,
+          "put_gex": -5.43,
+          "net_gex": -5.09,
+          "vex": 0.32,
+          "gex_plus": -4.77,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.0,
+          "mth_put": -1.5,
+          "fri_call": 0.35,
+          "fri_put": -3.94
+        },
+        {
+          "strike": 37700.0,
+          "call_gex": 3.69,
+          "put_gex": -55.81,
+          "net_gex": -52.11,
+          "vex": 3.1,
+          "gex_plus": -49.01,
+          "w1_call": 0.0,
+          "w1_put": -0.19,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 2.21,
+          "mth_put": -14.25,
+          "fri_call": 1.48,
+          "fri_put": -41.36
+        },
+        {
+          "strike": 37750.0,
+          "call_gex": 0.15,
+          "put_gex": -16.99,
+          "net_gex": -16.83,
+          "vex": 0.95,
+          "gex_plus": -15.88,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.0,
+          "mth_put": -1.68,
+          "fri_call": 0.15,
+          "fri_put": -15.3
+        },
+        {
+          "strike": 37800.0,
+          "call_gex": 10.99,
+          "put_gex": -98.15,
+          "net_gex": -87.16,
+          "vex": 4.63,
+          "gex_plus": -82.53,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.99,
+          "mth_put": -16.78,
+          "fri_call": 9.0,
+          "fri_put": -81.37
+        },
+        {
+          "strike": 37850.0,
+          "call_gex": 10.63,
+          "put_gex": -16.61,
+          "net_gex": -5.98,
+          "vex": 0.3,
+          "gex_plus": -5.68,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.43,
+          "mth_put": -1.01,
+          "fri_call": 10.2,
+          "fri_put": -15.6
+        },
+        {
+          "strike": 37900.0,
+          "call_gex": 1334.73,
+          "put_gex": -68.33,
+          "net_gex": 1266.39,
+          "vex": -58.46,
+          "gex_plus": 1207.93,
+          "w1_call": 0.1,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 525.33,
+          "mth_put": -24.06,
+          "fri_call": 809.3,
+          "fri_put": -44.27
+        },
+        {
+          "strike": 37950.0,
+          "call_gex": 12.53,
+          "put_gex": -56.43,
+          "net_gex": -43.9,
+          "vex": 1.92,
+          "gex_plus": -41.99,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.0,
+          "mth_put": -2.8,
+          "fri_call": 12.53,
+          "fri_put": -53.63
+        },
+        {
+          "strike": 38000.0,
+          "call_gex": 730.44,
+          "put_gex": -625.39,
+          "net_gex": 105.04,
+          "vex": -3.66,
+          "gex_plus": 101.39,
+          "w1_call": 0.1,
+          "w1_put": -1.91,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 525.69,
+          "mth_put": -239.15,
           "fri_call": 204.64,
           "fri_put": -384.33
         },
         {
           "strike": 38050.0,
           "call_gex": 4.26,
-          "put_gex": -67.38,
-          "net_gex": -63.12,
-          "vex": 2.34,
-          "gex_plus": -60.77,
+          "put_gex": -67.39,
+          "net_gex": -63.13,
+          "vex": 2.35,
+          "gex_plus": -60.78,
           "w1_call": 0.0,
           "w1_put": -0.0,
           "w2_call": 0.0,
           "w2_put": -0.0,
           "mth_call": 0.0,
-          "mth_put": -3.45,
+          "mth_put": -3.46,
           "fri_call": 4.26,
           "fri_put": -63.93
         },
         {
           "strike": 38100.0,
-          "call_gex": 1204.63,
-          "put_gex": -100.2,
-          "net_gex": 1104.43,
+          "call_gex": 1204.65,
+          "put_gex": -100.24,
+          "net_gex": 1104.41,
           "vex": -37.6,
-          "gex_plus": 1066.83,
+          "gex_plus": 1066.82,
           "w1_call": 0.2,
           "w1_put": -0.0,
           "w2_call": 0.0,
           "w2_put": -0.0,
-          "mth_call": 8.62,
-          "mth_put": -13.32,
+          "mth_call": 8.65,
+          "mth_put": -13.36,
           "fri_call": 1195.8,
           "fri_put": -86.88
-        },
-        {
-          "strike": 38150.0,
-          "call_gex": 23.6,
-          "put_gex": -86.15,
-          "net_gex": -62.55,
-          "vex": 1.92,
-          "gex_plus": -60.63,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 0.31,
-          "mth_put": -4.42,
-          "fri_call": 23.3,
-          "fri_put": -81.73
-        },
-        {
-          "strike": 38200.0,
-          "call_gex": 1300.78,
-          "put_gex": -168.65,
-          "net_gex": 1132.13,
-          "vex": -30.82,
-          "gex_plus": 1101.32,
-          "w1_call": 0.0,
-          "w1_put": -0.1,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 201.18,
-          "mth_put": -14.75,
-          "fri_call": 1099.6,
-          "fri_put": -153.79
-        },
-        {
-          "strike": 38250.0,
-          "call_gex": 27.57,
-          "put_gex": -47.85,
-          "net_gex": -20.27,
-          "vex": 0.49,
-          "gex_plus": -19.79,
-          "w1_call": 0.0,
-          "w1_put": -0.1,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 0.15,
-          "mth_put": -2.32,
-          "fri_call": 27.42,
-          "fri_put": -45.43
-        },
-        {
-          "strike": 38300.0,
-          "call_gex": 65.67,
-          "put_gex": -117.68,
-          "net_gex": -52.01,
-          "vex": 1.08,
-          "gex_plus": -50.93,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 3.42,
-          "mth_put": -13.07,
-          "fri_call": 62.25,
-          "fri_put": -104.61
-        },
-        {
-          "strike": 38350.0,
-          "call_gex": 4.39,
-          "put_gex": -60.99,
-          "net_gex": -56.6,
-          "vex": 1.01,
-          "gex_plus": -55.59,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 0.31,
-          "mth_put": -3.44,
-          "fri_call": 4.08,
-          "fri_put": -57.55
-        },
-        {
-          "strike": 38400.0,
-          "call_gex": 27.13,
-          "put_gex": -151.8,
-          "net_gex": -124.67,
-          "vex": 1.8,
-          "gex_plus": -122.86,
-          "w1_call": 0.1,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 2.04,
-          "mth_put": -16.5,
-          "fri_call": 24.98,
-          "fri_put": -135.29
-        },
-        {
-          "strike": 38450.0,
-          "call_gex": 13.79,
-          "put_gex": -85.86,
-          "net_gex": -72.07,
-          "vex": 0.82,
-          "gex_plus": -71.25,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 0.16,
-          "mth_put": -4.58,
-          "fri_call": 13.63,
-          "fri_put": -81.28
-        },
-        {
-          "strike": 38500.0,
-          "call_gex": 132.06,
-          "put_gex": -553.37,
-          "net_gex": -421.31,
-          "vex": 3.28,
-          "gex_plus": -418.03,
-          "w1_call": 0.62,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 24.21,
-          "mth_put": -126.43,
-          "fri_call": 107.23,
-          "fri_put": -426.94
-        },
-        {
-          "strike": 38550.0,
-          "call_gex": 64.52,
-          "put_gex": -39.59,
-          "net_gex": 24.93,
-          "vex": -0.13,
-          "gex_plus": 24.8,
-          "w1_call": 0.0,
-          "w1_put": -0.21,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 1.11,
-          "mth_put": -2.85,
-          "fri_call": 63.41,
-          "fri_put": -36.52
-        },
-        {
-          "strike": 38600.0,
-          "call_gex": 212.06,
-          "put_gex": -274.5,
-          "net_gex": -62.45,
-          "vex": 0.25,
-          "gex_plus": -62.2,
-          "w1_call": 0.1,
-          "w1_put": -0.1,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 80.86,
-          "mth_put": -19.38,
-          "fri_call": 131.09,
-          "fri_put": -255.02
-        },
-        {
-          "strike": 38650.0,
-          "call_gex": 46.49,
-          "put_gex": -132.33,
-          "net_gex": -85.84,
-          "vex": -0.15,
-          "gex_plus": -85.99,
-          "w1_call": 0.1,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 1.75,
-          "mth_put": -20.99,
-          "fri_call": 44.64,
-          "fri_put": -111.35
-        },
-        {
-          "strike": 38700.0,
-          "call_gex": 106.87,
-          "put_gex": -189.03,
-          "net_gex": -82.16,
-          "vex": -0.3,
-          "gex_plus": -82.47,
-          "w1_call": 0.1,
-          "w1_put": -0.93,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 42.46,
-          "mth_put": -10.5,
-          "fri_call": 64.3,
-          "fri_put": -177.6
-        },
-        {
-          "strike": 38750.0,
-          "call_gex": 42.21,
-          "put_gex": -80.06,
-          "net_gex": -37.85,
-          "vex": -0.28,
-          "gex_plus": -38.13,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 4.93,
-          "mth_put": -0.95,
-          "fri_call": 37.28,
-          "fri_put": -79.1
-        },
-        {
-          "strike": 38800.0,
-          "call_gex": 123.08,
-          "put_gex": -213.63,
-          "net_gex": -90.55,
-          "vex": -1.1,
-          "gex_plus": -91.65,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 32.23,
-          "mth_put": -89.69,
-          "fri_call": 90.85,
-          "fri_put": -123.94
-        },
-        {
-          "strike": 38850.0,
-          "call_gex": 36.8,
-          "put_gex": -54.73,
-          "net_gex": -17.93,
-          "vex": -0.25,
-          "gex_plus": -18.18,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 3.17,
-          "mth_put": -3.33,
-          "fri_call": 33.63,
-          "fri_put": -51.4
-        },
-        {
-          "strike": 38900.0,
-          "call_gex": 1208.85,
-          "put_gex": -276.58,
-          "net_gex": 932.27,
-          "vex": 15.95,
-          "gex_plus": 948.23,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 6.32,
-          "mth_put": -39.5,
-          "fri_call": 1202.53,
-          "fri_put": -237.07
-        },
-        {
-          "strike": 38950.0,
-          "call_gex": 50.64,
-          "put_gex": -59.78,
-          "net_gex": -9.14,
-          "vex": -0.19,
-          "gex_plus": -9.33,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 3.94,
-          "mth_put": -5.51,
-          "fri_call": 46.71,
-          "fri_put": -54.27
-        },
-        {
-          "strike": 39000.0,
-          "call_gex": 378.05,
-          "put_gex": -570.33,
-          "net_gex": -192.28,
-          "vex": -4.72,
-          "gex_plus": -197.0,
-          "w1_call": 0.1,
-          "w1_put": -12.42,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 63.37,
-          "mth_put": -126.89,
-          "fri_call": 314.58,
-          "fri_put": -431.02
-        },
-        {
-          "strike": 39050.0,
-          "call_gex": 44.35,
-          "put_gex": -49.5,
-          "net_gex": -5.15,
-          "vex": -0.14,
-          "gex_plus": -5.29,
-          "w1_call": 0.0,
-          "w1_put": -0.1,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 2.34,
-          "mth_put": -2.19,
-          "fri_call": 42.01,
-          "fri_put": -47.21
-        },
-        {
-          "strike": 39100.0,
-          "call_gex": 136.45,
-          "put_gex": -86.59,
-          "net_gex": 49.85,
-          "vex": 1.48,
-          "gex_plus": 51.33,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 9.94,
-          "mth_put": -12.27,
-          "fri_call": 126.51,
-          "fri_put": -74.33
-        },
-        {
-          "strike": 39150.0,
-          "call_gex": 43.1,
-          "put_gex": -34.39,
-          "net_gex": 8.7,
-          "vex": 0.29,
-          "gex_plus": 8.99,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 4.63,
-          "mth_put": -4.32,
-          "fri_call": 38.47,
-          "fri_put": -30.07
-        },
-        {
-          "strike": 39200.0,
-          "call_gex": 96.46,
-          "put_gex": -54.66,
-          "net_gex": 41.79,
-          "vex": 1.51,
-          "gex_plus": 43.3,
-          "w1_call": 0.41,
-          "w1_put": -0.1,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 9.04,
-          "mth_put": -10.58,
-          "fri_call": 87.0,
-          "fri_put": -43.99
-        },
-        {
-          "strike": 39250.0,
-          "call_gex": 131.19,
-          "put_gex": -22.49,
-          "net_gex": 108.7,
-          "vex": 4.27,
-          "gex_plus": 112.98,
-          "w1_call": 0.1,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 4.26,
-          "mth_put": -2.59,
-          "fri_call": 126.83,
-          "fri_put": -19.9
-        },
-        {
-          "strike": 39300.0,
-          "call_gex": 89.23,
-          "put_gex": -54.96,
-          "net_gex": 34.27,
-          "vex": 1.44,
-          "gex_plus": 35.71,
-          "w1_call": 0.1,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 8.15,
-          "mth_put": -15.69,
-          "fri_call": 80.98,
-          "fri_put": -39.27
-        },
-        {
-          "strike": 39350.0,
-          "call_gex": 32.11,
-          "put_gex": -20.12,
-          "net_gex": 11.99,
-          "vex": 0.55,
-          "gex_plus": 12.54,
-          "w1_call": 0.1,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 4.79,
-          "mth_put": -3.44,
-          "fri_call": 27.22,
-          "fri_put": -16.68
-        },
-        {
-          "strike": 39400.0,
-          "call_gex": 86.23,
-          "put_gex": -38.78,
-          "net_gex": 47.44,
-          "vex": 2.31,
-          "gex_plus": 49.75,
-          "w1_call": 0.0,
-          "w1_put": -0.2,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 11.26,
-          "mth_put": -9.04,
-          "fri_call": 74.97,
-          "fri_put": -29.55
-        },
-        {
-          "strike": 39450.0,
-          "call_gex": 29.11,
-          "put_gex": -10.73,
-          "net_gex": 18.38,
-          "vex": 0.96,
-          "gex_plus": 19.34,
-          "w1_call": 0.0,
-          "w1_put": -0.1,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 4.11,
-          "mth_put": -0.59,
-          "fri_call": 25.0,
-          "fri_put": -10.04
-        },
-        {
-          "strike": 39500.0,
-          "call_gex": 243.72,
-          "put_gex": -47.48,
-          "net_gex": 196.24,
-          "vex": 10.78,
-          "gex_plus": 207.02,
-          "w1_call": 0.2,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 22.19,
-          "mth_put": -18.85,
-          "fri_call": 221.33,
-          "fri_put": -28.63
-        },
-        {
-          "strike": 39550.0,
-          "call_gex": 23.73,
-          "put_gex": -5.5,
-          "net_gex": 18.23,
-          "vex": 1.06,
-          "gex_plus": 19.29,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 3.44,
-          "mth_put": -0.43,
-          "fri_call": 20.29,
-          "fri_put": -5.07
-        },
-        {
-          "strike": 39600.0,
-          "call_gex": 61.6,
-          "put_gex": -29.33,
-          "net_gex": 32.27,
-          "vex": 1.98,
-          "gex_plus": 34.24,
-          "w1_call": 0.1,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 9.63,
-          "mth_put": -8.64,
-          "fri_call": 51.87,
-          "fri_put": -20.7
-        },
-        {
-          "strike": 39650.0,
-          "call_gex": 21.35,
-          "put_gex": -2.59,
-          "net_gex": 18.76,
-          "vex": 1.21,
-          "gex_plus": 19.97,
-          "w1_call": 0.4,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 1.82,
-          "mth_put": -0.14,
-          "fri_call": 19.14,
-          "fri_put": -2.45
-        },
-        {
-          "strike": 39700.0,
-          "call_gex": 262.94,
-          "put_gex": -21.51,
-          "net_gex": 241.44,
-          "vex": 16.27,
-          "gex_plus": 257.7,
-          "w1_call": 0.1,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 8.0,
-          "mth_put": -6.21,
-          "fri_call": 254.84,
-          "fri_put": -15.3
-        },
-        {
-          "strike": 39750.0,
-          "call_gex": 17.4,
-          "put_gex": -3.38,
-          "net_gex": 14.02,
-          "vex": 0.99,
-          "gex_plus": 15.02,
-          "w1_call": 0.2,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 2.72,
-          "mth_put": -0.27,
-          "fri_call": 14.48,
-          "fri_put": -3.1
-        },
-        {
-          "strike": 39800.0,
-          "call_gex": 104.48,
-          "put_gex": -28.63,
-          "net_gex": 75.85,
-          "vex": 5.56,
-          "gex_plus": 81.41,
-          "w1_call": 0.1,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 7.64,
-          "mth_put": -17.55,
-          "fri_call": 96.74,
-          "fri_put": -11.08
         }
       ],
       "weekly_gex": [
         {
+          "strike": 36300.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 36400.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 36500.0,
+          "call_gex": 0.0,
+          "put_gex": -0.3,
+          "net_gex": -0.3
+        },
+        {
+          "strike": 36600.0,
+          "call_gex": 0.0,
+          "put_gex": -0.08,
+          "net_gex": -0.08
+        },
+        {
+          "strike": 36700.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 36800.0,
+          "call_gex": 0.0,
+          "put_gex": -0.41,
+          "net_gex": -0.41
+        },
+        {
+          "strike": 36900.0,
+          "call_gex": 0.25,
+          "put_gex": -0.0,
+          "net_gex": 0.25
+        },
+        {
+          "strike": 37000.0,
+          "call_gex": 0.0,
+          "put_gex": -0.85,
+          "net_gex": -0.85
+        },
+        {
+          "strike": 37100.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37200.0,
+          "call_gex": 0.0,
+          "put_gex": -0.09,
+          "net_gex": -0.09
+        },
+        {
+          "strike": 37300.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37400.0,
+          "call_gex": 0.0,
+          "put_gex": -0.37,
+          "net_gex": -0.37
+        },
+        {
+          "strike": 37500.0,
+          "call_gex": 0.0,
+          "put_gex": -0.47,
+          "net_gex": -0.47
+        },
+        {
+          "strike": 37550.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37600.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37650.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37700.0,
+          "call_gex": 0.0,
+          "put_gex": -0.19,
+          "net_gex": -0.19
+        },
+        {
+          "strike": 37750.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37800.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37850.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37900.0,
+          "call_gex": 0.1,
+          "put_gex": -0.0,
+          "net_gex": 0.1
+        },
+        {
+          "strike": 37950.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
           "strike": 38000.0,
           "call_gex": 0.1,
-          "put_gex": -1.9,
-          "net_gex": -1.8
+          "put_gex": -1.91,
+          "net_gex": -1.81
         },
         {
           "strike": 38050.0,
@@ -17262,213 +11209,141 @@ window.GEX_EMBEDDED_DATA = {
           "call_gex": 0.2,
           "put_gex": -0.0,
           "net_gex": 0.2
-        },
-        {
-          "strike": 38150.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38200.0,
-          "call_gex": 0.0,
-          "put_gex": -0.1,
-          "net_gex": -0.1
-        },
-        {
-          "strike": 38250.0,
-          "call_gex": 0.0,
-          "put_gex": -0.1,
-          "net_gex": -0.1
-        },
-        {
-          "strike": 38300.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38350.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38400.0,
-          "call_gex": 0.1,
-          "put_gex": -0.0,
-          "net_gex": 0.1
-        },
-        {
-          "strike": 38450.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38500.0,
-          "call_gex": 0.62,
-          "put_gex": -0.0,
-          "net_gex": 0.62
-        },
-        {
-          "strike": 38550.0,
-          "call_gex": 0.0,
-          "put_gex": -0.21,
-          "net_gex": -0.21
-        },
-        {
-          "strike": 38600.0,
-          "call_gex": 0.1,
-          "put_gex": -0.1,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38650.0,
-          "call_gex": 0.1,
-          "put_gex": -0.0,
-          "net_gex": 0.1
-        },
-        {
-          "strike": 38700.0,
-          "call_gex": 0.1,
-          "put_gex": -0.93,
-          "net_gex": -0.83
-        },
-        {
-          "strike": 38750.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38800.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38850.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38900.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38950.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 39000.0,
-          "call_gex": 0.1,
-          "put_gex": -12.42,
-          "net_gex": -12.32
-        },
-        {
-          "strike": 39050.0,
-          "call_gex": 0.0,
-          "put_gex": -0.1,
-          "net_gex": -0.1
-        },
-        {
-          "strike": 39100.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 39150.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 39200.0,
-          "call_gex": 0.41,
-          "put_gex": -0.1,
-          "net_gex": 0.31
-        },
-        {
-          "strike": 39250.0,
-          "call_gex": 0.1,
-          "put_gex": -0.0,
-          "net_gex": 0.1
-        },
-        {
-          "strike": 39300.0,
-          "call_gex": 0.1,
-          "put_gex": -0.0,
-          "net_gex": 0.1
-        },
-        {
-          "strike": 39350.0,
-          "call_gex": 0.1,
-          "put_gex": -0.0,
-          "net_gex": 0.1
-        },
-        {
-          "strike": 39400.0,
-          "call_gex": 0.0,
-          "put_gex": -0.2,
-          "net_gex": -0.2
-        },
-        {
-          "strike": 39450.0,
-          "call_gex": 0.0,
-          "put_gex": -0.1,
-          "net_gex": -0.1
-        },
-        {
-          "strike": 39500.0,
-          "call_gex": 0.2,
-          "put_gex": -0.0,
-          "net_gex": 0.2
-        },
-        {
-          "strike": 39550.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 39600.0,
-          "call_gex": 0.1,
-          "put_gex": -0.0,
-          "net_gex": 0.1
-        },
-        {
-          "strike": 39650.0,
-          "call_gex": 0.4,
-          "put_gex": -0.0,
-          "net_gex": 0.4
-        },
-        {
-          "strike": 39700.0,
-          "call_gex": 0.1,
-          "put_gex": -0.0,
-          "net_gex": 0.1
-        },
-        {
-          "strike": 39750.0,
-          "call_gex": 0.2,
-          "put_gex": -0.0,
-          "net_gex": 0.2
-        },
-        {
-          "strike": 39800.0,
-          "call_gex": 0.1,
-          "put_gex": -0.0,
-          "net_gex": 0.1
         }
       ],
       "friday_gex": [
+        {
+          "strike": 36300.0,
+          "call_gex": 0.0,
+          "put_gex": -0.02,
+          "net_gex": -0.02
+        },
+        {
+          "strike": 36400.0,
+          "call_gex": 0.0,
+          "put_gex": -0.04,
+          "net_gex": -0.04
+        },
+        {
+          "strike": 36500.0,
+          "call_gex": 0.0,
+          "put_gex": -0.39,
+          "net_gex": -0.39
+        },
+        {
+          "strike": 36600.0,
+          "call_gex": 0.0,
+          "put_gex": -0.29,
+          "net_gex": -0.29
+        },
+        {
+          "strike": 36700.0,
+          "call_gex": 0.0,
+          "put_gex": -0.37,
+          "net_gex": -0.37
+        },
+        {
+          "strike": 36800.0,
+          "call_gex": 0.0,
+          "put_gex": -1.83,
+          "net_gex": -1.83
+        },
+        {
+          "strike": 36900.0,
+          "call_gex": 0.0,
+          "put_gex": -1.34,
+          "net_gex": -1.34
+        },
+        {
+          "strike": 37000.0,
+          "call_gex": 0.11,
+          "put_gex": -16.65,
+          "net_gex": -16.54
+        },
+        {
+          "strike": 37100.0,
+          "call_gex": 0.05,
+          "put_gex": -4.7,
+          "net_gex": -4.64
+        },
+        {
+          "strike": 37200.0,
+          "call_gex": 0.04,
+          "put_gex": -4.18,
+          "net_gex": -4.13
+        },
+        {
+          "strike": 37300.0,
+          "call_gex": 0.1,
+          "put_gex": -7.34,
+          "net_gex": -7.24
+        },
+        {
+          "strike": 37400.0,
+          "call_gex": 0.05,
+          "put_gex": -17.8,
+          "net_gex": -17.75
+        },
+        {
+          "strike": 37500.0,
+          "call_gex": 1.41,
+          "put_gex": -51.48,
+          "net_gex": -50.07
+        },
+        {
+          "strike": 37550.0,
+          "call_gex": 0.0,
+          "put_gex": -1.09,
+          "net_gex": -1.09
+        },
+        {
+          "strike": 37600.0,
+          "call_gex": 0.69,
+          "put_gex": -21.28,
+          "net_gex": -20.58
+        },
+        {
+          "strike": 37650.0,
+          "call_gex": 0.35,
+          "put_gex": -3.94,
+          "net_gex": -3.59
+        },
+        {
+          "strike": 37700.0,
+          "call_gex": 1.48,
+          "put_gex": -41.36,
+          "net_gex": -39.89
+        },
+        {
+          "strike": 37750.0,
+          "call_gex": 0.15,
+          "put_gex": -15.3,
+          "net_gex": -15.15
+        },
+        {
+          "strike": 37800.0,
+          "call_gex": 9.0,
+          "put_gex": -81.37,
+          "net_gex": -72.37
+        },
+        {
+          "strike": 37850.0,
+          "call_gex": 10.2,
+          "put_gex": -15.6,
+          "net_gex": -5.4
+        },
+        {
+          "strike": 37900.0,
+          "call_gex": 809.3,
+          "put_gex": -44.27,
+          "net_gex": 765.03
+        },
+        {
+          "strike": 37950.0,
+          "call_gex": 12.53,
+          "put_gex": -53.63,
+          "net_gex": -41.1
+        },
         {
           "strike": 38000.0,
           "call_gex": 204.64,
@@ -17486,442 +11361,166 @@ window.GEX_EMBEDDED_DATA = {
           "call_gex": 1195.8,
           "put_gex": -86.88,
           "net_gex": 1108.92
-        },
-        {
-          "strike": 38150.0,
-          "call_gex": 23.3,
-          "put_gex": -81.73,
-          "net_gex": -58.43
-        },
-        {
-          "strike": 38200.0,
-          "call_gex": 1099.6,
-          "put_gex": -153.79,
-          "net_gex": 945.81
-        },
-        {
-          "strike": 38250.0,
-          "call_gex": 27.42,
-          "put_gex": -45.43,
-          "net_gex": -18.01
-        },
-        {
-          "strike": 38300.0,
-          "call_gex": 62.25,
-          "put_gex": -104.61,
-          "net_gex": -42.36
-        },
-        {
-          "strike": 38350.0,
-          "call_gex": 4.08,
-          "put_gex": -57.55,
-          "net_gex": -53.47
-        },
-        {
-          "strike": 38400.0,
-          "call_gex": 24.98,
-          "put_gex": -135.29,
-          "net_gex": -110.31
-        },
-        {
-          "strike": 38450.0,
-          "call_gex": 13.63,
-          "put_gex": -81.28,
-          "net_gex": -67.65
-        },
-        {
-          "strike": 38500.0,
-          "call_gex": 107.23,
-          "put_gex": -426.94,
-          "net_gex": -319.7
-        },
-        {
-          "strike": 38550.0,
-          "call_gex": 63.41,
-          "put_gex": -36.52,
-          "net_gex": 26.89
-        },
-        {
-          "strike": 38600.0,
-          "call_gex": 131.09,
-          "put_gex": -255.02,
-          "net_gex": -123.93
-        },
-        {
-          "strike": 38650.0,
-          "call_gex": 44.64,
-          "put_gex": -111.35,
-          "net_gex": -66.7
-        },
-        {
-          "strike": 38700.0,
-          "call_gex": 64.3,
-          "put_gex": -177.6,
-          "net_gex": -113.29
-        },
-        {
-          "strike": 38750.0,
-          "call_gex": 37.28,
-          "put_gex": -79.1,
-          "net_gex": -41.82
-        },
-        {
-          "strike": 38800.0,
-          "call_gex": 90.85,
-          "put_gex": -123.94,
-          "net_gex": -33.08
-        },
-        {
-          "strike": 38850.0,
-          "call_gex": 33.63,
-          "put_gex": -51.4,
-          "net_gex": -17.77
-        },
-        {
-          "strike": 38900.0,
-          "call_gex": 1202.53,
-          "put_gex": -237.07,
-          "net_gex": 965.46
-        },
-        {
-          "strike": 38950.0,
-          "call_gex": 46.71,
-          "put_gex": -54.27,
-          "net_gex": -7.56
-        },
-        {
-          "strike": 39000.0,
-          "call_gex": 314.58,
-          "put_gex": -431.02,
-          "net_gex": -116.43
-        },
-        {
-          "strike": 39050.0,
-          "call_gex": 42.01,
-          "put_gex": -47.21,
-          "net_gex": -5.2
-        },
-        {
-          "strike": 39100.0,
-          "call_gex": 126.51,
-          "put_gex": -74.33,
-          "net_gex": 52.18
-        },
-        {
-          "strike": 39150.0,
-          "call_gex": 38.47,
-          "put_gex": -30.07,
-          "net_gex": 8.39
-        },
-        {
-          "strike": 39200.0,
-          "call_gex": 87.0,
-          "put_gex": -43.99,
-          "net_gex": 43.02
-        },
-        {
-          "strike": 39250.0,
-          "call_gex": 126.83,
-          "put_gex": -19.9,
-          "net_gex": 106.93
-        },
-        {
-          "strike": 39300.0,
-          "call_gex": 80.98,
-          "put_gex": -39.27,
-          "net_gex": 41.71
-        },
-        {
-          "strike": 39350.0,
-          "call_gex": 27.22,
-          "put_gex": -16.68,
-          "net_gex": 10.55
-        },
-        {
-          "strike": 39400.0,
-          "call_gex": 74.97,
-          "put_gex": -29.55,
-          "net_gex": 45.42
-        },
-        {
-          "strike": 39450.0,
-          "call_gex": 25.0,
-          "put_gex": -10.04,
-          "net_gex": 14.96
-        },
-        {
-          "strike": 39500.0,
-          "call_gex": 221.33,
-          "put_gex": -28.63,
-          "net_gex": 192.7
-        },
-        {
-          "strike": 39550.0,
-          "call_gex": 20.29,
-          "put_gex": -5.07,
-          "net_gex": 15.21
-        },
-        {
-          "strike": 39600.0,
-          "call_gex": 51.87,
-          "put_gex": -20.7,
-          "net_gex": 31.18
-        },
-        {
-          "strike": 39650.0,
-          "call_gex": 19.14,
-          "put_gex": -2.45,
-          "net_gex": 16.69
-        },
-        {
-          "strike": 39700.0,
-          "call_gex": 254.84,
-          "put_gex": -15.3,
-          "net_gex": 239.54
-        },
-        {
-          "strike": 39750.0,
-          "call_gex": 14.48,
-          "put_gex": -3.1,
-          "net_gex": 11.38
-        },
-        {
-          "strike": 39800.0,
-          "call_gex": 96.74,
-          "put_gex": -11.08,
-          "net_gex": 85.67
         }
       ],
       "monthly_gex": [
         {
+          "strike": 36300.0,
+          "call_gex": 1.94,
+          "put_gex": -7.09,
+          "net_gex": -5.15
+        },
+        {
+          "strike": 36400.0,
+          "call_gex": 1.44,
+          "put_gex": -12.89,
+          "net_gex": -11.45
+        },
+        {
+          "strike": 36500.0,
+          "call_gex": 1.78,
+          "put_gex": -43.86,
+          "net_gex": -42.09
+        },
+        {
+          "strike": 36600.0,
+          "call_gex": 0.83,
+          "put_gex": -13.21,
+          "net_gex": -12.38
+        },
+        {
+          "strike": 36700.0,
+          "call_gex": 1.14,
+          "put_gex": -12.58,
+          "net_gex": -11.43
+        },
+        {
+          "strike": 36800.0,
+          "call_gex": 1.68,
+          "put_gex": -25.4,
+          "net_gex": -23.72
+        },
+        {
+          "strike": 36900.0,
+          "call_gex": 0.49,
+          "put_gex": -6.03,
+          "net_gex": -5.53
+        },
+        {
+          "strike": 37000.0,
+          "call_gex": 15.63,
+          "put_gex": -131.22,
+          "net_gex": -115.59
+        },
+        {
+          "strike": 37100.0,
+          "call_gex": 1.21,
+          "put_gex": -27.72,
+          "net_gex": -26.52
+        },
+        {
+          "strike": 37200.0,
+          "call_gex": 1.15,
+          "put_gex": -10.33,
+          "net_gex": -9.19
+        },
+        {
+          "strike": 37300.0,
+          "call_gex": 0.72,
+          "put_gex": -10.2,
+          "net_gex": -9.48
+        },
+        {
+          "strike": 37400.0,
+          "call_gex": 1.62,
+          "put_gex": -11.86,
+          "net_gex": -10.24
+        },
+        {
+          "strike": 37500.0,
+          "call_gex": 26.83,
+          "put_gex": -44.72,
+          "net_gex": -17.89
+        },
+        {
+          "strike": 37550.0,
+          "call_gex": 0.0,
+          "put_gex": -1.98,
+          "net_gex": -1.98
+        },
+        {
+          "strike": 37600.0,
+          "call_gex": 1.07,
+          "put_gex": -30.58,
+          "net_gex": -29.5
+        },
+        {
+          "strike": 37650.0,
+          "call_gex": 0.0,
+          "put_gex": -1.5,
+          "net_gex": -1.5
+        },
+        {
+          "strike": 37700.0,
+          "call_gex": 2.21,
+          "put_gex": -14.25,
+          "net_gex": -12.03
+        },
+        {
+          "strike": 37750.0,
+          "call_gex": 0.0,
+          "put_gex": -1.68,
+          "net_gex": -1.68
+        },
+        {
+          "strike": 37800.0,
+          "call_gex": 1.99,
+          "put_gex": -16.78,
+          "net_gex": -14.79
+        },
+        {
+          "strike": 37850.0,
+          "call_gex": 0.43,
+          "put_gex": -1.01,
+          "net_gex": -0.58
+        },
+        {
+          "strike": 37900.0,
+          "call_gex": 525.33,
+          "put_gex": -24.06,
+          "net_gex": 501.27
+        },
+        {
+          "strike": 37950.0,
+          "call_gex": 0.0,
+          "put_gex": -2.8,
+          "net_gex": -2.8
+        },
+        {
           "strike": 38000.0,
-          "call_gex": 524.0,
-          "put_gex": -238.38,
-          "net_gex": 285.61
+          "call_gex": 525.69,
+          "put_gex": -239.15,
+          "net_gex": 286.54
         },
         {
           "strike": 38050.0,
           "call_gex": 0.0,
-          "put_gex": -3.45,
-          "net_gex": -3.45
+          "put_gex": -3.46,
+          "net_gex": -3.46
         },
         {
           "strike": 38100.0,
-          "call_gex": 8.62,
-          "put_gex": -13.32,
-          "net_gex": -4.69
-        },
-        {
-          "strike": 38150.0,
-          "call_gex": 0.31,
-          "put_gex": -4.42,
-          "net_gex": -4.12
-        },
-        {
-          "strike": 38200.0,
-          "call_gex": 201.18,
-          "put_gex": -14.75,
-          "net_gex": 186.43
-        },
-        {
-          "strike": 38250.0,
-          "call_gex": 0.15,
-          "put_gex": -2.32,
-          "net_gex": -2.17
-        },
-        {
-          "strike": 38300.0,
-          "call_gex": 3.42,
-          "put_gex": -13.07,
-          "net_gex": -9.65
-        },
-        {
-          "strike": 38350.0,
-          "call_gex": 0.31,
-          "put_gex": -3.44,
-          "net_gex": -3.13
-        },
-        {
-          "strike": 38400.0,
-          "call_gex": 2.04,
-          "put_gex": -16.5,
-          "net_gex": -14.46
-        },
-        {
-          "strike": 38450.0,
-          "call_gex": 0.16,
-          "put_gex": -4.58,
-          "net_gex": -4.42
-        },
-        {
-          "strike": 38500.0,
-          "call_gex": 24.21,
-          "put_gex": -126.43,
-          "net_gex": -102.22
-        },
-        {
-          "strike": 38550.0,
-          "call_gex": 1.11,
-          "put_gex": -2.85,
-          "net_gex": -1.74
-        },
-        {
-          "strike": 38600.0,
-          "call_gex": 80.86,
-          "put_gex": -19.38,
-          "net_gex": 61.48
-        },
-        {
-          "strike": 38650.0,
-          "call_gex": 1.75,
-          "put_gex": -20.99,
-          "net_gex": -19.24
-        },
-        {
-          "strike": 38700.0,
-          "call_gex": 42.46,
-          "put_gex": -10.5,
-          "net_gex": 31.96
-        },
-        {
-          "strike": 38750.0,
-          "call_gex": 4.93,
-          "put_gex": -0.95,
-          "net_gex": 3.97
-        },
-        {
-          "strike": 38800.0,
-          "call_gex": 32.23,
-          "put_gex": -89.69,
-          "net_gex": -57.47
-        },
-        {
-          "strike": 38850.0,
-          "call_gex": 3.17,
-          "put_gex": -3.33,
-          "net_gex": -0.16
-        },
-        {
-          "strike": 38900.0,
-          "call_gex": 6.32,
-          "put_gex": -39.5,
-          "net_gex": -33.18
-        },
-        {
-          "strike": 38950.0,
-          "call_gex": 3.94,
-          "put_gex": -5.51,
-          "net_gex": -1.57
-        },
-        {
-          "strike": 39000.0,
-          "call_gex": 63.37,
-          "put_gex": -126.89,
-          "net_gex": -63.52
-        },
-        {
-          "strike": 39050.0,
-          "call_gex": 2.34,
-          "put_gex": -2.19,
-          "net_gex": 0.16
-        },
-        {
-          "strike": 39100.0,
-          "call_gex": 9.94,
-          "put_gex": -12.27,
-          "net_gex": -2.33
-        },
-        {
-          "strike": 39150.0,
-          "call_gex": 4.63,
-          "put_gex": -4.32,
-          "net_gex": 0.31
-        },
-        {
-          "strike": 39200.0,
-          "call_gex": 9.04,
-          "put_gex": -10.58,
-          "net_gex": -1.53
-        },
-        {
-          "strike": 39250.0,
-          "call_gex": 4.26,
-          "put_gex": -2.59,
-          "net_gex": 1.67
-        },
-        {
-          "strike": 39300.0,
-          "call_gex": 8.15,
-          "put_gex": -15.69,
-          "net_gex": -7.54
-        },
-        {
-          "strike": 39350.0,
-          "call_gex": 4.79,
-          "put_gex": -3.44,
-          "net_gex": 1.35
-        },
-        {
-          "strike": 39400.0,
-          "call_gex": 11.26,
-          "put_gex": -9.04,
-          "net_gex": 2.22
-        },
-        {
-          "strike": 39450.0,
-          "call_gex": 4.11,
-          "put_gex": -0.59,
-          "net_gex": 3.52
-        },
-        {
-          "strike": 39500.0,
-          "call_gex": 22.19,
-          "put_gex": -18.85,
-          "net_gex": 3.34
-        },
-        {
-          "strike": 39550.0,
-          "call_gex": 3.44,
-          "put_gex": -0.43,
-          "net_gex": 3.01
-        },
-        {
-          "strike": 39600.0,
-          "call_gex": 9.63,
-          "put_gex": -8.64,
-          "net_gex": 0.99
-        },
-        {
-          "strike": 39650.0,
-          "call_gex": 1.82,
-          "put_gex": -0.14,
-          "net_gex": 1.68
-        },
-        {
-          "strike": 39700.0,
-          "call_gex": 8.0,
-          "put_gex": -6.21,
-          "net_gex": 1.79
-        },
-        {
-          "strike": 39750.0,
-          "call_gex": 2.72,
-          "put_gex": -0.27,
-          "net_gex": 2.45
-        },
-        {
-          "strike": 39800.0,
-          "call_gex": 7.64,
-          "put_gex": -17.55,
-          "net_gex": -9.92
+          "call_gex": 8.65,
+          "put_gex": -13.36,
+          "net_gex": -4.71
         }
       ]
     },
     {
-      "id": "t0_night_pre",
-      "label": "T 夜盤",
+      "id": "t1_night",
+      "label": "T-1 夜盤",
       "date_display": "12/10 (四) 🌙",
-      "full_name": "12/10 (四) T 夜盤 (05:00 定案版)",
+      "full_name": "12/10 (四) T-1 夜盤 (05:00 定案版)",
       "spot_price": 38633.29,
       "two_price": 302.13,
       "txf_price": 39695.0,
@@ -17941,604 +11540,544 @@ window.GEX_EMBEDDED_DATA = {
       "has_snapshot": true,
       "total_gex": [
         {
-          "strike": 38000.0,
-          "call_gex": 728.74,
-          "put_gex": -624.62,
-          "net_gex": 104.12,
-          "vex": -3.61,
-          "gex_plus": 100.51,
-          "w1_call": 0.1,
-          "w1_put": -1.9,
+          "strike": 36300.0,
+          "call_gex": 1.94,
+          "put_gex": -7.11,
+          "net_gex": -5.17,
+          "vex": 0.78,
+          "gex_plus": -4.39,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
           "w2_call": 0.0,
           "w2_put": -0.0,
-          "mth_call": 524.0,
-          "mth_put": -238.38,
+          "mth_call": 1.94,
+          "mth_put": -7.09,
+          "fri_call": 0.0,
+          "fri_put": -0.02
+        },
+        {
+          "strike": 36400.0,
+          "call_gex": 1.44,
+          "put_gex": -12.93,
+          "net_gex": -11.49,
+          "vex": 1.66,
+          "gex_plus": -9.83,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.44,
+          "mth_put": -12.89,
+          "fri_call": 0.0,
+          "fri_put": -0.04
+        },
+        {
+          "strike": 36500.0,
+          "call_gex": 1.78,
+          "put_gex": -44.56,
+          "net_gex": -42.78,
+          "vex": 5.89,
+          "gex_plus": -36.89,
+          "w1_call": 0.0,
+          "w1_put": -0.3,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.78,
+          "mth_put": -43.86,
+          "fri_call": 0.0,
+          "fri_put": -0.39
+        },
+        {
+          "strike": 36600.0,
+          "call_gex": 0.83,
+          "put_gex": -13.58,
+          "net_gex": -12.75,
+          "vex": 1.67,
+          "gex_plus": -11.08,
+          "w1_call": 0.0,
+          "w1_put": -0.08,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.83,
+          "mth_put": -13.21,
+          "fri_call": 0.0,
+          "fri_put": -0.29
+        },
+        {
+          "strike": 36700.0,
+          "call_gex": 1.14,
+          "put_gex": -12.94,
+          "net_gex": -11.8,
+          "vex": 1.47,
+          "gex_plus": -10.33,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.14,
+          "mth_put": -12.58,
+          "fri_call": 0.0,
+          "fri_put": -0.37
+        },
+        {
+          "strike": 36800.0,
+          "call_gex": 1.68,
+          "put_gex": -27.64,
+          "net_gex": -25.96,
+          "vex": 3.05,
+          "gex_plus": -22.91,
+          "w1_call": 0.0,
+          "w1_put": -0.41,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.68,
+          "mth_put": -25.4,
+          "fri_call": 0.0,
+          "fri_put": -1.83
+        },
+        {
+          "strike": 36900.0,
+          "call_gex": 0.74,
+          "put_gex": -7.36,
+          "net_gex": -6.62,
+          "vex": 0.74,
+          "gex_plus": -5.88,
+          "w1_call": 0.25,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.49,
+          "mth_put": -6.03,
+          "fri_call": 0.0,
+          "fri_put": -1.34
+        },
+        {
+          "strike": 37000.0,
+          "call_gex": 15.75,
+          "put_gex": -148.73,
+          "net_gex": -132.98,
+          "vex": 13.88,
+          "gex_plus": -119.11,
+          "w1_call": 0.0,
+          "w1_put": -0.85,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 15.63,
+          "mth_put": -131.22,
+          "fri_call": 0.11,
+          "fri_put": -16.65
+        },
+        {
+          "strike": 37100.0,
+          "call_gex": 1.26,
+          "put_gex": -32.42,
+          "net_gex": -31.16,
+          "vex": 3.05,
+          "gex_plus": -28.12,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.21,
+          "mth_put": -27.72,
+          "fri_call": 0.05,
+          "fri_put": -4.7
+        },
+        {
+          "strike": 37200.0,
+          "call_gex": 1.19,
+          "put_gex": -14.6,
+          "net_gex": -13.41,
+          "vex": 1.23,
+          "gex_plus": -12.18,
+          "w1_call": 0.0,
+          "w1_put": -0.09,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.15,
+          "mth_put": -10.33,
+          "fri_call": 0.04,
+          "fri_put": -4.18
+        },
+        {
+          "strike": 37300.0,
+          "call_gex": 0.82,
+          "put_gex": -17.53,
+          "net_gex": -16.71,
+          "vex": 1.42,
+          "gex_plus": -15.29,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.72,
+          "mth_put": -10.2,
+          "fri_call": 0.1,
+          "fri_put": -7.34
+        },
+        {
+          "strike": 37400.0,
+          "call_gex": 1.67,
+          "put_gex": -30.04,
+          "net_gex": -28.37,
+          "vex": 2.24,
+          "gex_plus": -26.13,
+          "w1_call": 0.0,
+          "w1_put": -0.37,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.62,
+          "mth_put": -11.86,
+          "fri_call": 0.05,
+          "fri_put": -17.8
+        },
+        {
+          "strike": 37500.0,
+          "call_gex": 28.24,
+          "put_gex": -96.67,
+          "net_gex": -68.42,
+          "vex": 4.97,
+          "gex_plus": -63.46,
+          "w1_call": 0.0,
+          "w1_put": -0.47,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 26.83,
+          "mth_put": -44.72,
+          "fri_call": 1.41,
+          "fri_put": -51.48
+        },
+        {
+          "strike": 37550.0,
+          "call_gex": 0.0,
+          "put_gex": -3.07,
+          "net_gex": -3.07,
+          "vex": 0.21,
+          "gex_plus": -2.86,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.0,
+          "mth_put": -1.98,
+          "fri_call": 0.0,
+          "fri_put": -1.09
+        },
+        {
+          "strike": 37600.0,
+          "call_gex": 1.77,
+          "put_gex": -51.85,
+          "net_gex": -50.09,
+          "vex": 3.27,
+          "gex_plus": -46.82,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.07,
+          "mth_put": -30.58,
+          "fri_call": 0.69,
+          "fri_put": -21.28
+        },
+        {
+          "strike": 37650.0,
+          "call_gex": 0.35,
+          "put_gex": -5.43,
+          "net_gex": -5.09,
+          "vex": 0.32,
+          "gex_plus": -4.77,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.0,
+          "mth_put": -1.5,
+          "fri_call": 0.35,
+          "fri_put": -3.94
+        },
+        {
+          "strike": 37700.0,
+          "call_gex": 3.69,
+          "put_gex": -55.81,
+          "net_gex": -52.11,
+          "vex": 3.1,
+          "gex_plus": -49.01,
+          "w1_call": 0.0,
+          "w1_put": -0.19,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 2.21,
+          "mth_put": -14.25,
+          "fri_call": 1.48,
+          "fri_put": -41.36
+        },
+        {
+          "strike": 37750.0,
+          "call_gex": 0.15,
+          "put_gex": -16.99,
+          "net_gex": -16.83,
+          "vex": 0.95,
+          "gex_plus": -15.88,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.0,
+          "mth_put": -1.68,
+          "fri_call": 0.15,
+          "fri_put": -15.3
+        },
+        {
+          "strike": 37800.0,
+          "call_gex": 10.99,
+          "put_gex": -98.15,
+          "net_gex": -87.16,
+          "vex": 4.63,
+          "gex_plus": -82.53,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.99,
+          "mth_put": -16.78,
+          "fri_call": 9.0,
+          "fri_put": -81.37
+        },
+        {
+          "strike": 37850.0,
+          "call_gex": 10.63,
+          "put_gex": -16.61,
+          "net_gex": -5.98,
+          "vex": 0.3,
+          "gex_plus": -5.68,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.43,
+          "mth_put": -1.01,
+          "fri_call": 10.2,
+          "fri_put": -15.6
+        },
+        {
+          "strike": 37900.0,
+          "call_gex": 1334.73,
+          "put_gex": -68.33,
+          "net_gex": 1266.39,
+          "vex": -58.46,
+          "gex_plus": 1207.93,
+          "w1_call": 0.1,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 525.33,
+          "mth_put": -24.06,
+          "fri_call": 809.3,
+          "fri_put": -44.27
+        },
+        {
+          "strike": 37950.0,
+          "call_gex": 12.53,
+          "put_gex": -56.43,
+          "net_gex": -43.9,
+          "vex": 1.92,
+          "gex_plus": -41.99,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.0,
+          "mth_put": -2.8,
+          "fri_call": 12.53,
+          "fri_put": -53.63
+        },
+        {
+          "strike": 38000.0,
+          "call_gex": 730.44,
+          "put_gex": -625.39,
+          "net_gex": 105.04,
+          "vex": -3.66,
+          "gex_plus": 101.39,
+          "w1_call": 0.1,
+          "w1_put": -1.91,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 525.69,
+          "mth_put": -239.15,
           "fri_call": 204.64,
           "fri_put": -384.33
         },
         {
           "strike": 38050.0,
           "call_gex": 4.26,
-          "put_gex": -67.38,
-          "net_gex": -63.12,
-          "vex": 2.34,
-          "gex_plus": -60.77,
+          "put_gex": -67.39,
+          "net_gex": -63.13,
+          "vex": 2.35,
+          "gex_plus": -60.78,
           "w1_call": 0.0,
           "w1_put": -0.0,
           "w2_call": 0.0,
           "w2_put": -0.0,
           "mth_call": 0.0,
-          "mth_put": -3.45,
+          "mth_put": -3.46,
           "fri_call": 4.26,
           "fri_put": -63.93
         },
         {
           "strike": 38100.0,
-          "call_gex": 1204.63,
-          "put_gex": -100.2,
-          "net_gex": 1104.43,
+          "call_gex": 1204.65,
+          "put_gex": -100.24,
+          "net_gex": 1104.41,
           "vex": -37.6,
-          "gex_plus": 1066.83,
+          "gex_plus": 1066.82,
           "w1_call": 0.2,
           "w1_put": -0.0,
           "w2_call": 0.0,
           "w2_put": -0.0,
-          "mth_call": 8.62,
-          "mth_put": -13.32,
+          "mth_call": 8.65,
+          "mth_put": -13.36,
           "fri_call": 1195.8,
           "fri_put": -86.88
-        },
-        {
-          "strike": 38150.0,
-          "call_gex": 23.6,
-          "put_gex": -86.15,
-          "net_gex": -62.55,
-          "vex": 1.92,
-          "gex_plus": -60.63,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 0.31,
-          "mth_put": -4.42,
-          "fri_call": 23.3,
-          "fri_put": -81.73
-        },
-        {
-          "strike": 38200.0,
-          "call_gex": 1300.78,
-          "put_gex": -168.65,
-          "net_gex": 1132.13,
-          "vex": -30.82,
-          "gex_plus": 1101.32,
-          "w1_call": 0.0,
-          "w1_put": -0.1,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 201.18,
-          "mth_put": -14.75,
-          "fri_call": 1099.6,
-          "fri_put": -153.79
-        },
-        {
-          "strike": 38250.0,
-          "call_gex": 27.57,
-          "put_gex": -47.85,
-          "net_gex": -20.27,
-          "vex": 0.49,
-          "gex_plus": -19.79,
-          "w1_call": 0.0,
-          "w1_put": -0.1,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 0.15,
-          "mth_put": -2.32,
-          "fri_call": 27.42,
-          "fri_put": -45.43
-        },
-        {
-          "strike": 38300.0,
-          "call_gex": 65.67,
-          "put_gex": -117.68,
-          "net_gex": -52.01,
-          "vex": 1.08,
-          "gex_plus": -50.93,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 3.42,
-          "mth_put": -13.07,
-          "fri_call": 62.25,
-          "fri_put": -104.61
-        },
-        {
-          "strike": 38350.0,
-          "call_gex": 4.39,
-          "put_gex": -60.99,
-          "net_gex": -56.6,
-          "vex": 1.01,
-          "gex_plus": -55.59,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 0.31,
-          "mth_put": -3.44,
-          "fri_call": 4.08,
-          "fri_put": -57.55
-        },
-        {
-          "strike": 38400.0,
-          "call_gex": 27.13,
-          "put_gex": -151.8,
-          "net_gex": -124.67,
-          "vex": 1.8,
-          "gex_plus": -122.86,
-          "w1_call": 0.1,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 2.04,
-          "mth_put": -16.5,
-          "fri_call": 24.98,
-          "fri_put": -135.29
-        },
-        {
-          "strike": 38450.0,
-          "call_gex": 13.79,
-          "put_gex": -85.86,
-          "net_gex": -72.07,
-          "vex": 0.82,
-          "gex_plus": -71.25,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 0.16,
-          "mth_put": -4.58,
-          "fri_call": 13.63,
-          "fri_put": -81.28
-        },
-        {
-          "strike": 38500.0,
-          "call_gex": 132.06,
-          "put_gex": -553.37,
-          "net_gex": -421.31,
-          "vex": 3.28,
-          "gex_plus": -418.03,
-          "w1_call": 0.62,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 24.21,
-          "mth_put": -126.43,
-          "fri_call": 107.23,
-          "fri_put": -426.94
-        },
-        {
-          "strike": 38550.0,
-          "call_gex": 64.52,
-          "put_gex": -39.59,
-          "net_gex": 24.93,
-          "vex": -0.13,
-          "gex_plus": 24.8,
-          "w1_call": 0.0,
-          "w1_put": -0.21,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 1.11,
-          "mth_put": -2.85,
-          "fri_call": 63.41,
-          "fri_put": -36.52
-        },
-        {
-          "strike": 38600.0,
-          "call_gex": 212.06,
-          "put_gex": -274.5,
-          "net_gex": -62.45,
-          "vex": 0.25,
-          "gex_plus": -62.2,
-          "w1_call": 0.1,
-          "w1_put": -0.1,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 80.86,
-          "mth_put": -19.38,
-          "fri_call": 131.09,
-          "fri_put": -255.02
-        },
-        {
-          "strike": 38650.0,
-          "call_gex": 46.49,
-          "put_gex": -132.33,
-          "net_gex": -85.84,
-          "vex": -0.15,
-          "gex_plus": -85.99,
-          "w1_call": 0.1,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 1.75,
-          "mth_put": -20.99,
-          "fri_call": 44.64,
-          "fri_put": -111.35
-        },
-        {
-          "strike": 38700.0,
-          "call_gex": 106.87,
-          "put_gex": -189.03,
-          "net_gex": -82.16,
-          "vex": -0.3,
-          "gex_plus": -82.47,
-          "w1_call": 0.1,
-          "w1_put": -0.93,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 42.46,
-          "mth_put": -10.5,
-          "fri_call": 64.3,
-          "fri_put": -177.6
-        },
-        {
-          "strike": 38750.0,
-          "call_gex": 42.21,
-          "put_gex": -80.06,
-          "net_gex": -37.85,
-          "vex": -0.28,
-          "gex_plus": -38.13,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 4.93,
-          "mth_put": -0.95,
-          "fri_call": 37.28,
-          "fri_put": -79.1
-        },
-        {
-          "strike": 38800.0,
-          "call_gex": 123.08,
-          "put_gex": -213.63,
-          "net_gex": -90.55,
-          "vex": -1.1,
-          "gex_plus": -91.65,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 32.23,
-          "mth_put": -89.69,
-          "fri_call": 90.85,
-          "fri_put": -123.94
-        },
-        {
-          "strike": 38850.0,
-          "call_gex": 36.8,
-          "put_gex": -54.73,
-          "net_gex": -17.93,
-          "vex": -0.25,
-          "gex_plus": -18.18,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 3.17,
-          "mth_put": -3.33,
-          "fri_call": 33.63,
-          "fri_put": -51.4
-        },
-        {
-          "strike": 38900.0,
-          "call_gex": 1208.85,
-          "put_gex": -276.58,
-          "net_gex": 932.27,
-          "vex": 15.95,
-          "gex_plus": 948.23,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 6.32,
-          "mth_put": -39.5,
-          "fri_call": 1202.53,
-          "fri_put": -237.07
-        },
-        {
-          "strike": 38950.0,
-          "call_gex": 50.64,
-          "put_gex": -59.78,
-          "net_gex": -9.14,
-          "vex": -0.19,
-          "gex_plus": -9.33,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 3.94,
-          "mth_put": -5.51,
-          "fri_call": 46.71,
-          "fri_put": -54.27
-        },
-        {
-          "strike": 39000.0,
-          "call_gex": 378.05,
-          "put_gex": -570.33,
-          "net_gex": -192.28,
-          "vex": -4.72,
-          "gex_plus": -197.0,
-          "w1_call": 0.1,
-          "w1_put": -12.42,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 63.37,
-          "mth_put": -126.89,
-          "fri_call": 314.58,
-          "fri_put": -431.02
-        },
-        {
-          "strike": 39050.0,
-          "call_gex": 44.35,
-          "put_gex": -49.5,
-          "net_gex": -5.15,
-          "vex": -0.14,
-          "gex_plus": -5.29,
-          "w1_call": 0.0,
-          "w1_put": -0.1,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 2.34,
-          "mth_put": -2.19,
-          "fri_call": 42.01,
-          "fri_put": -47.21
-        },
-        {
-          "strike": 39100.0,
-          "call_gex": 136.45,
-          "put_gex": -86.59,
-          "net_gex": 49.85,
-          "vex": 1.48,
-          "gex_plus": 51.33,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 9.94,
-          "mth_put": -12.27,
-          "fri_call": 126.51,
-          "fri_put": -74.33
-        },
-        {
-          "strike": 39150.0,
-          "call_gex": 43.1,
-          "put_gex": -34.39,
-          "net_gex": 8.7,
-          "vex": 0.29,
-          "gex_plus": 8.99,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 4.63,
-          "mth_put": -4.32,
-          "fri_call": 38.47,
-          "fri_put": -30.07
-        },
-        {
-          "strike": 39200.0,
-          "call_gex": 96.46,
-          "put_gex": -54.66,
-          "net_gex": 41.79,
-          "vex": 1.51,
-          "gex_plus": 43.3,
-          "w1_call": 0.41,
-          "w1_put": -0.1,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 9.04,
-          "mth_put": -10.58,
-          "fri_call": 87.0,
-          "fri_put": -43.99
-        },
-        {
-          "strike": 39250.0,
-          "call_gex": 131.19,
-          "put_gex": -22.49,
-          "net_gex": 108.7,
-          "vex": 4.27,
-          "gex_plus": 112.98,
-          "w1_call": 0.1,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 4.26,
-          "mth_put": -2.59,
-          "fri_call": 126.83,
-          "fri_put": -19.9
-        },
-        {
-          "strike": 39300.0,
-          "call_gex": 89.23,
-          "put_gex": -54.96,
-          "net_gex": 34.27,
-          "vex": 1.44,
-          "gex_plus": 35.71,
-          "w1_call": 0.1,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 8.15,
-          "mth_put": -15.69,
-          "fri_call": 80.98,
-          "fri_put": -39.27
-        },
-        {
-          "strike": 39350.0,
-          "call_gex": 32.11,
-          "put_gex": -20.12,
-          "net_gex": 11.99,
-          "vex": 0.55,
-          "gex_plus": 12.54,
-          "w1_call": 0.1,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 4.79,
-          "mth_put": -3.44,
-          "fri_call": 27.22,
-          "fri_put": -16.68
-        },
-        {
-          "strike": 39400.0,
-          "call_gex": 86.23,
-          "put_gex": -38.78,
-          "net_gex": 47.44,
-          "vex": 2.31,
-          "gex_plus": 49.75,
-          "w1_call": 0.0,
-          "w1_put": -0.2,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 11.26,
-          "mth_put": -9.04,
-          "fri_call": 74.97,
-          "fri_put": -29.55
-        },
-        {
-          "strike": 39450.0,
-          "call_gex": 29.11,
-          "put_gex": -10.73,
-          "net_gex": 18.38,
-          "vex": 0.96,
-          "gex_plus": 19.34,
-          "w1_call": 0.0,
-          "w1_put": -0.1,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 4.11,
-          "mth_put": -0.59,
-          "fri_call": 25.0,
-          "fri_put": -10.04
-        },
-        {
-          "strike": 39500.0,
-          "call_gex": 243.72,
-          "put_gex": -47.48,
-          "net_gex": 196.24,
-          "vex": 10.78,
-          "gex_plus": 207.02,
-          "w1_call": 0.2,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 22.19,
-          "mth_put": -18.85,
-          "fri_call": 221.33,
-          "fri_put": -28.63
-        },
-        {
-          "strike": 39550.0,
-          "call_gex": 23.73,
-          "put_gex": -5.5,
-          "net_gex": 18.23,
-          "vex": 1.06,
-          "gex_plus": 19.29,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 3.44,
-          "mth_put": -0.43,
-          "fri_call": 20.29,
-          "fri_put": -5.07
-        },
-        {
-          "strike": 39600.0,
-          "call_gex": 61.6,
-          "put_gex": -29.33,
-          "net_gex": 32.27,
-          "vex": 1.98,
-          "gex_plus": 34.24,
-          "w1_call": 0.1,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 9.63,
-          "mth_put": -8.64,
-          "fri_call": 51.87,
-          "fri_put": -20.7
-        },
-        {
-          "strike": 39650.0,
-          "call_gex": 21.35,
-          "put_gex": -2.59,
-          "net_gex": 18.76,
-          "vex": 1.21,
-          "gex_plus": 19.97,
-          "w1_call": 0.4,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 1.82,
-          "mth_put": -0.14,
-          "fri_call": 19.14,
-          "fri_put": -2.45
-        },
-        {
-          "strike": 39700.0,
-          "call_gex": 262.94,
-          "put_gex": -21.51,
-          "net_gex": 241.44,
-          "vex": 16.27,
-          "gex_plus": 257.7,
-          "w1_call": 0.1,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 8.0,
-          "mth_put": -6.21,
-          "fri_call": 254.84,
-          "fri_put": -15.3
-        },
-        {
-          "strike": 39750.0,
-          "call_gex": 17.4,
-          "put_gex": -3.38,
-          "net_gex": 14.02,
-          "vex": 0.99,
-          "gex_plus": 15.02,
-          "w1_call": 0.2,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 2.72,
-          "mth_put": -0.27,
-          "fri_call": 14.48,
-          "fri_put": -3.1
-        },
-        {
-          "strike": 39800.0,
-          "call_gex": 104.48,
-          "put_gex": -28.63,
-          "net_gex": 75.85,
-          "vex": 5.56,
-          "gex_plus": 81.41,
-          "w1_call": 0.1,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 7.64,
-          "mth_put": -17.55,
-          "fri_call": 96.74,
-          "fri_put": -11.08
         }
       ],
       "weekly_gex": [
         {
+          "strike": 36300.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 36400.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 36500.0,
+          "call_gex": 0.0,
+          "put_gex": -0.3,
+          "net_gex": -0.3
+        },
+        {
+          "strike": 36600.0,
+          "call_gex": 0.0,
+          "put_gex": -0.08,
+          "net_gex": -0.08
+        },
+        {
+          "strike": 36700.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 36800.0,
+          "call_gex": 0.0,
+          "put_gex": -0.41,
+          "net_gex": -0.41
+        },
+        {
+          "strike": 36900.0,
+          "call_gex": 0.25,
+          "put_gex": -0.0,
+          "net_gex": 0.25
+        },
+        {
+          "strike": 37000.0,
+          "call_gex": 0.0,
+          "put_gex": -0.85,
+          "net_gex": -0.85
+        },
+        {
+          "strike": 37100.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37200.0,
+          "call_gex": 0.0,
+          "put_gex": -0.09,
+          "net_gex": -0.09
+        },
+        {
+          "strike": 37300.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37400.0,
+          "call_gex": 0.0,
+          "put_gex": -0.37,
+          "net_gex": -0.37
+        },
+        {
+          "strike": 37500.0,
+          "call_gex": 0.0,
+          "put_gex": -0.47,
+          "net_gex": -0.47
+        },
+        {
+          "strike": 37550.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37600.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37650.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37700.0,
+          "call_gex": 0.0,
+          "put_gex": -0.19,
+          "net_gex": -0.19
+        },
+        {
+          "strike": 37750.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37800.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37850.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37900.0,
+          "call_gex": 0.1,
+          "put_gex": -0.0,
+          "net_gex": 0.1
+        },
+        {
+          "strike": 37950.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
           "strike": 38000.0,
           "call_gex": 0.1,
-          "put_gex": -1.9,
-          "net_gex": -1.8
+          "put_gex": -1.91,
+          "net_gex": -1.81
         },
         {
           "strike": 38050.0,
@@ -18551,213 +12090,141 @@ window.GEX_EMBEDDED_DATA = {
           "call_gex": 0.2,
           "put_gex": -0.0,
           "net_gex": 0.2
-        },
-        {
-          "strike": 38150.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38200.0,
-          "call_gex": 0.0,
-          "put_gex": -0.1,
-          "net_gex": -0.1
-        },
-        {
-          "strike": 38250.0,
-          "call_gex": 0.0,
-          "put_gex": -0.1,
-          "net_gex": -0.1
-        },
-        {
-          "strike": 38300.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38350.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38400.0,
-          "call_gex": 0.1,
-          "put_gex": -0.0,
-          "net_gex": 0.1
-        },
-        {
-          "strike": 38450.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38500.0,
-          "call_gex": 0.62,
-          "put_gex": -0.0,
-          "net_gex": 0.62
-        },
-        {
-          "strike": 38550.0,
-          "call_gex": 0.0,
-          "put_gex": -0.21,
-          "net_gex": -0.21
-        },
-        {
-          "strike": 38600.0,
-          "call_gex": 0.1,
-          "put_gex": -0.1,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38650.0,
-          "call_gex": 0.1,
-          "put_gex": -0.0,
-          "net_gex": 0.1
-        },
-        {
-          "strike": 38700.0,
-          "call_gex": 0.1,
-          "put_gex": -0.93,
-          "net_gex": -0.83
-        },
-        {
-          "strike": 38750.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38800.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38850.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38900.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38950.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 39000.0,
-          "call_gex": 0.1,
-          "put_gex": -12.42,
-          "net_gex": -12.32
-        },
-        {
-          "strike": 39050.0,
-          "call_gex": 0.0,
-          "put_gex": -0.1,
-          "net_gex": -0.1
-        },
-        {
-          "strike": 39100.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 39150.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 39200.0,
-          "call_gex": 0.41,
-          "put_gex": -0.1,
-          "net_gex": 0.31
-        },
-        {
-          "strike": 39250.0,
-          "call_gex": 0.1,
-          "put_gex": -0.0,
-          "net_gex": 0.1
-        },
-        {
-          "strike": 39300.0,
-          "call_gex": 0.1,
-          "put_gex": -0.0,
-          "net_gex": 0.1
-        },
-        {
-          "strike": 39350.0,
-          "call_gex": 0.1,
-          "put_gex": -0.0,
-          "net_gex": 0.1
-        },
-        {
-          "strike": 39400.0,
-          "call_gex": 0.0,
-          "put_gex": -0.2,
-          "net_gex": -0.2
-        },
-        {
-          "strike": 39450.0,
-          "call_gex": 0.0,
-          "put_gex": -0.1,
-          "net_gex": -0.1
-        },
-        {
-          "strike": 39500.0,
-          "call_gex": 0.2,
-          "put_gex": -0.0,
-          "net_gex": 0.2
-        },
-        {
-          "strike": 39550.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 39600.0,
-          "call_gex": 0.1,
-          "put_gex": -0.0,
-          "net_gex": 0.1
-        },
-        {
-          "strike": 39650.0,
-          "call_gex": 0.4,
-          "put_gex": -0.0,
-          "net_gex": 0.4
-        },
-        {
-          "strike": 39700.0,
-          "call_gex": 0.1,
-          "put_gex": -0.0,
-          "net_gex": 0.1
-        },
-        {
-          "strike": 39750.0,
-          "call_gex": 0.2,
-          "put_gex": -0.0,
-          "net_gex": 0.2
-        },
-        {
-          "strike": 39800.0,
-          "call_gex": 0.1,
-          "put_gex": -0.0,
-          "net_gex": 0.1
         }
       ],
       "friday_gex": [
+        {
+          "strike": 36300.0,
+          "call_gex": 0.0,
+          "put_gex": -0.02,
+          "net_gex": -0.02
+        },
+        {
+          "strike": 36400.0,
+          "call_gex": 0.0,
+          "put_gex": -0.04,
+          "net_gex": -0.04
+        },
+        {
+          "strike": 36500.0,
+          "call_gex": 0.0,
+          "put_gex": -0.39,
+          "net_gex": -0.39
+        },
+        {
+          "strike": 36600.0,
+          "call_gex": 0.0,
+          "put_gex": -0.29,
+          "net_gex": -0.29
+        },
+        {
+          "strike": 36700.0,
+          "call_gex": 0.0,
+          "put_gex": -0.37,
+          "net_gex": -0.37
+        },
+        {
+          "strike": 36800.0,
+          "call_gex": 0.0,
+          "put_gex": -1.83,
+          "net_gex": -1.83
+        },
+        {
+          "strike": 36900.0,
+          "call_gex": 0.0,
+          "put_gex": -1.34,
+          "net_gex": -1.34
+        },
+        {
+          "strike": 37000.0,
+          "call_gex": 0.11,
+          "put_gex": -16.65,
+          "net_gex": -16.54
+        },
+        {
+          "strike": 37100.0,
+          "call_gex": 0.05,
+          "put_gex": -4.7,
+          "net_gex": -4.64
+        },
+        {
+          "strike": 37200.0,
+          "call_gex": 0.04,
+          "put_gex": -4.18,
+          "net_gex": -4.13
+        },
+        {
+          "strike": 37300.0,
+          "call_gex": 0.1,
+          "put_gex": -7.34,
+          "net_gex": -7.24
+        },
+        {
+          "strike": 37400.0,
+          "call_gex": 0.05,
+          "put_gex": -17.8,
+          "net_gex": -17.75
+        },
+        {
+          "strike": 37500.0,
+          "call_gex": 1.41,
+          "put_gex": -51.48,
+          "net_gex": -50.07
+        },
+        {
+          "strike": 37550.0,
+          "call_gex": 0.0,
+          "put_gex": -1.09,
+          "net_gex": -1.09
+        },
+        {
+          "strike": 37600.0,
+          "call_gex": 0.69,
+          "put_gex": -21.28,
+          "net_gex": -20.58
+        },
+        {
+          "strike": 37650.0,
+          "call_gex": 0.35,
+          "put_gex": -3.94,
+          "net_gex": -3.59
+        },
+        {
+          "strike": 37700.0,
+          "call_gex": 1.48,
+          "put_gex": -41.36,
+          "net_gex": -39.89
+        },
+        {
+          "strike": 37750.0,
+          "call_gex": 0.15,
+          "put_gex": -15.3,
+          "net_gex": -15.15
+        },
+        {
+          "strike": 37800.0,
+          "call_gex": 9.0,
+          "put_gex": -81.37,
+          "net_gex": -72.37
+        },
+        {
+          "strike": 37850.0,
+          "call_gex": 10.2,
+          "put_gex": -15.6,
+          "net_gex": -5.4
+        },
+        {
+          "strike": 37900.0,
+          "call_gex": 809.3,
+          "put_gex": -44.27,
+          "net_gex": 765.03
+        },
+        {
+          "strike": 37950.0,
+          "call_gex": 12.53,
+          "put_gex": -53.63,
+          "net_gex": -41.1
+        },
         {
           "strike": 38000.0,
           "call_gex": 204.64,
@@ -18775,1065 +12242,723 @@ window.GEX_EMBEDDED_DATA = {
           "call_gex": 1195.8,
           "put_gex": -86.88,
           "net_gex": 1108.92
-        },
-        {
-          "strike": 38150.0,
-          "call_gex": 23.3,
-          "put_gex": -81.73,
-          "net_gex": -58.43
-        },
-        {
-          "strike": 38200.0,
-          "call_gex": 1099.6,
-          "put_gex": -153.79,
-          "net_gex": 945.81
-        },
-        {
-          "strike": 38250.0,
-          "call_gex": 27.42,
-          "put_gex": -45.43,
-          "net_gex": -18.01
-        },
-        {
-          "strike": 38300.0,
-          "call_gex": 62.25,
-          "put_gex": -104.61,
-          "net_gex": -42.36
-        },
-        {
-          "strike": 38350.0,
-          "call_gex": 4.08,
-          "put_gex": -57.55,
-          "net_gex": -53.47
-        },
-        {
-          "strike": 38400.0,
-          "call_gex": 24.98,
-          "put_gex": -135.29,
-          "net_gex": -110.31
-        },
-        {
-          "strike": 38450.0,
-          "call_gex": 13.63,
-          "put_gex": -81.28,
-          "net_gex": -67.65
-        },
-        {
-          "strike": 38500.0,
-          "call_gex": 107.23,
-          "put_gex": -426.94,
-          "net_gex": -319.7
-        },
-        {
-          "strike": 38550.0,
-          "call_gex": 63.41,
-          "put_gex": -36.52,
-          "net_gex": 26.89
-        },
-        {
-          "strike": 38600.0,
-          "call_gex": 131.09,
-          "put_gex": -255.02,
-          "net_gex": -123.93
-        },
-        {
-          "strike": 38650.0,
-          "call_gex": 44.64,
-          "put_gex": -111.35,
-          "net_gex": -66.7
-        },
-        {
-          "strike": 38700.0,
-          "call_gex": 64.3,
-          "put_gex": -177.6,
-          "net_gex": -113.29
-        },
-        {
-          "strike": 38750.0,
-          "call_gex": 37.28,
-          "put_gex": -79.1,
-          "net_gex": -41.82
-        },
-        {
-          "strike": 38800.0,
-          "call_gex": 90.85,
-          "put_gex": -123.94,
-          "net_gex": -33.08
-        },
-        {
-          "strike": 38850.0,
-          "call_gex": 33.63,
-          "put_gex": -51.4,
-          "net_gex": -17.77
-        },
-        {
-          "strike": 38900.0,
-          "call_gex": 1202.53,
-          "put_gex": -237.07,
-          "net_gex": 965.46
-        },
-        {
-          "strike": 38950.0,
-          "call_gex": 46.71,
-          "put_gex": -54.27,
-          "net_gex": -7.56
-        },
-        {
-          "strike": 39000.0,
-          "call_gex": 314.58,
-          "put_gex": -431.02,
-          "net_gex": -116.43
-        },
-        {
-          "strike": 39050.0,
-          "call_gex": 42.01,
-          "put_gex": -47.21,
-          "net_gex": -5.2
-        },
-        {
-          "strike": 39100.0,
-          "call_gex": 126.51,
-          "put_gex": -74.33,
-          "net_gex": 52.18
-        },
-        {
-          "strike": 39150.0,
-          "call_gex": 38.47,
-          "put_gex": -30.07,
-          "net_gex": 8.39
-        },
-        {
-          "strike": 39200.0,
-          "call_gex": 87.0,
-          "put_gex": -43.99,
-          "net_gex": 43.02
-        },
-        {
-          "strike": 39250.0,
-          "call_gex": 126.83,
-          "put_gex": -19.9,
-          "net_gex": 106.93
-        },
-        {
-          "strike": 39300.0,
-          "call_gex": 80.98,
-          "put_gex": -39.27,
-          "net_gex": 41.71
-        },
-        {
-          "strike": 39350.0,
-          "call_gex": 27.22,
-          "put_gex": -16.68,
-          "net_gex": 10.55
-        },
-        {
-          "strike": 39400.0,
-          "call_gex": 74.97,
-          "put_gex": -29.55,
-          "net_gex": 45.42
-        },
-        {
-          "strike": 39450.0,
-          "call_gex": 25.0,
-          "put_gex": -10.04,
-          "net_gex": 14.96
-        },
-        {
-          "strike": 39500.0,
-          "call_gex": 221.33,
-          "put_gex": -28.63,
-          "net_gex": 192.7
-        },
-        {
-          "strike": 39550.0,
-          "call_gex": 20.29,
-          "put_gex": -5.07,
-          "net_gex": 15.21
-        },
-        {
-          "strike": 39600.0,
-          "call_gex": 51.87,
-          "put_gex": -20.7,
-          "net_gex": 31.18
-        },
-        {
-          "strike": 39650.0,
-          "call_gex": 19.14,
-          "put_gex": -2.45,
-          "net_gex": 16.69
-        },
-        {
-          "strike": 39700.0,
-          "call_gex": 254.84,
-          "put_gex": -15.3,
-          "net_gex": 239.54
-        },
-        {
-          "strike": 39750.0,
-          "call_gex": 14.48,
-          "put_gex": -3.1,
-          "net_gex": 11.38
-        },
-        {
-          "strike": 39800.0,
-          "call_gex": 96.74,
-          "put_gex": -11.08,
-          "net_gex": 85.67
         }
       ],
       "monthly_gex": [
         {
+          "strike": 36300.0,
+          "call_gex": 1.94,
+          "put_gex": -7.09,
+          "net_gex": -5.15
+        },
+        {
+          "strike": 36400.0,
+          "call_gex": 1.44,
+          "put_gex": -12.89,
+          "net_gex": -11.45
+        },
+        {
+          "strike": 36500.0,
+          "call_gex": 1.78,
+          "put_gex": -43.86,
+          "net_gex": -42.09
+        },
+        {
+          "strike": 36600.0,
+          "call_gex": 0.83,
+          "put_gex": -13.21,
+          "net_gex": -12.38
+        },
+        {
+          "strike": 36700.0,
+          "call_gex": 1.14,
+          "put_gex": -12.58,
+          "net_gex": -11.43
+        },
+        {
+          "strike": 36800.0,
+          "call_gex": 1.68,
+          "put_gex": -25.4,
+          "net_gex": -23.72
+        },
+        {
+          "strike": 36900.0,
+          "call_gex": 0.49,
+          "put_gex": -6.03,
+          "net_gex": -5.53
+        },
+        {
+          "strike": 37000.0,
+          "call_gex": 15.63,
+          "put_gex": -131.22,
+          "net_gex": -115.59
+        },
+        {
+          "strike": 37100.0,
+          "call_gex": 1.21,
+          "put_gex": -27.72,
+          "net_gex": -26.52
+        },
+        {
+          "strike": 37200.0,
+          "call_gex": 1.15,
+          "put_gex": -10.33,
+          "net_gex": -9.19
+        },
+        {
+          "strike": 37300.0,
+          "call_gex": 0.72,
+          "put_gex": -10.2,
+          "net_gex": -9.48
+        },
+        {
+          "strike": 37400.0,
+          "call_gex": 1.62,
+          "put_gex": -11.86,
+          "net_gex": -10.24
+        },
+        {
+          "strike": 37500.0,
+          "call_gex": 26.83,
+          "put_gex": -44.72,
+          "net_gex": -17.89
+        },
+        {
+          "strike": 37550.0,
+          "call_gex": 0.0,
+          "put_gex": -1.98,
+          "net_gex": -1.98
+        },
+        {
+          "strike": 37600.0,
+          "call_gex": 1.07,
+          "put_gex": -30.58,
+          "net_gex": -29.5
+        },
+        {
+          "strike": 37650.0,
+          "call_gex": 0.0,
+          "put_gex": -1.5,
+          "net_gex": -1.5
+        },
+        {
+          "strike": 37700.0,
+          "call_gex": 2.21,
+          "put_gex": -14.25,
+          "net_gex": -12.03
+        },
+        {
+          "strike": 37750.0,
+          "call_gex": 0.0,
+          "put_gex": -1.68,
+          "net_gex": -1.68
+        },
+        {
+          "strike": 37800.0,
+          "call_gex": 1.99,
+          "put_gex": -16.78,
+          "net_gex": -14.79
+        },
+        {
+          "strike": 37850.0,
+          "call_gex": 0.43,
+          "put_gex": -1.01,
+          "net_gex": -0.58
+        },
+        {
+          "strike": 37900.0,
+          "call_gex": 525.33,
+          "put_gex": -24.06,
+          "net_gex": 501.27
+        },
+        {
+          "strike": 37950.0,
+          "call_gex": 0.0,
+          "put_gex": -2.8,
+          "net_gex": -2.8
+        },
+        {
           "strike": 38000.0,
-          "call_gex": 524.0,
-          "put_gex": -238.38,
-          "net_gex": 285.61
+          "call_gex": 525.69,
+          "put_gex": -239.15,
+          "net_gex": 286.54
         },
         {
           "strike": 38050.0,
           "call_gex": 0.0,
-          "put_gex": -3.45,
-          "net_gex": -3.45
+          "put_gex": -3.46,
+          "net_gex": -3.46
         },
         {
           "strike": 38100.0,
-          "call_gex": 8.62,
-          "put_gex": -13.32,
-          "net_gex": -4.69
-        },
-        {
-          "strike": 38150.0,
-          "call_gex": 0.31,
-          "put_gex": -4.42,
-          "net_gex": -4.12
-        },
-        {
-          "strike": 38200.0,
-          "call_gex": 201.18,
-          "put_gex": -14.75,
-          "net_gex": 186.43
-        },
-        {
-          "strike": 38250.0,
-          "call_gex": 0.15,
-          "put_gex": -2.32,
-          "net_gex": -2.17
-        },
-        {
-          "strike": 38300.0,
-          "call_gex": 3.42,
-          "put_gex": -13.07,
-          "net_gex": -9.65
-        },
-        {
-          "strike": 38350.0,
-          "call_gex": 0.31,
-          "put_gex": -3.44,
-          "net_gex": -3.13
-        },
-        {
-          "strike": 38400.0,
-          "call_gex": 2.04,
-          "put_gex": -16.5,
-          "net_gex": -14.46
-        },
-        {
-          "strike": 38450.0,
-          "call_gex": 0.16,
-          "put_gex": -4.58,
-          "net_gex": -4.42
-        },
-        {
-          "strike": 38500.0,
-          "call_gex": 24.21,
-          "put_gex": -126.43,
-          "net_gex": -102.22
-        },
-        {
-          "strike": 38550.0,
-          "call_gex": 1.11,
-          "put_gex": -2.85,
-          "net_gex": -1.74
-        },
-        {
-          "strike": 38600.0,
-          "call_gex": 80.86,
-          "put_gex": -19.38,
-          "net_gex": 61.48
-        },
-        {
-          "strike": 38650.0,
-          "call_gex": 1.75,
-          "put_gex": -20.99,
-          "net_gex": -19.24
-        },
-        {
-          "strike": 38700.0,
-          "call_gex": 42.46,
-          "put_gex": -10.5,
-          "net_gex": 31.96
-        },
-        {
-          "strike": 38750.0,
-          "call_gex": 4.93,
-          "put_gex": -0.95,
-          "net_gex": 3.97
-        },
-        {
-          "strike": 38800.0,
-          "call_gex": 32.23,
-          "put_gex": -89.69,
-          "net_gex": -57.47
-        },
-        {
-          "strike": 38850.0,
-          "call_gex": 3.17,
-          "put_gex": -3.33,
-          "net_gex": -0.16
-        },
-        {
-          "strike": 38900.0,
-          "call_gex": 6.32,
-          "put_gex": -39.5,
-          "net_gex": -33.18
-        },
-        {
-          "strike": 38950.0,
-          "call_gex": 3.94,
-          "put_gex": -5.51,
-          "net_gex": -1.57
-        },
-        {
-          "strike": 39000.0,
-          "call_gex": 63.37,
-          "put_gex": -126.89,
-          "net_gex": -63.52
-        },
-        {
-          "strike": 39050.0,
-          "call_gex": 2.34,
-          "put_gex": -2.19,
-          "net_gex": 0.16
-        },
-        {
-          "strike": 39100.0,
-          "call_gex": 9.94,
-          "put_gex": -12.27,
-          "net_gex": -2.33
-        },
-        {
-          "strike": 39150.0,
-          "call_gex": 4.63,
-          "put_gex": -4.32,
-          "net_gex": 0.31
-        },
-        {
-          "strike": 39200.0,
-          "call_gex": 9.04,
-          "put_gex": -10.58,
-          "net_gex": -1.53
-        },
-        {
-          "strike": 39250.0,
-          "call_gex": 4.26,
-          "put_gex": -2.59,
-          "net_gex": 1.67
-        },
-        {
-          "strike": 39300.0,
-          "call_gex": 8.15,
-          "put_gex": -15.69,
-          "net_gex": -7.54
-        },
-        {
-          "strike": 39350.0,
-          "call_gex": 4.79,
-          "put_gex": -3.44,
-          "net_gex": 1.35
-        },
-        {
-          "strike": 39400.0,
-          "call_gex": 11.26,
-          "put_gex": -9.04,
-          "net_gex": 2.22
-        },
-        {
-          "strike": 39450.0,
-          "call_gex": 4.11,
-          "put_gex": -0.59,
-          "net_gex": 3.52
-        },
-        {
-          "strike": 39500.0,
-          "call_gex": 22.19,
-          "put_gex": -18.85,
-          "net_gex": 3.34
-        },
-        {
-          "strike": 39550.0,
-          "call_gex": 3.44,
-          "put_gex": -0.43,
-          "net_gex": 3.01
-        },
-        {
-          "strike": 39600.0,
-          "call_gex": 9.63,
-          "put_gex": -8.64,
-          "net_gex": 0.99
-        },
-        {
-          "strike": 39650.0,
-          "call_gex": 1.82,
-          "put_gex": -0.14,
-          "net_gex": 1.68
-        },
-        {
-          "strike": 39700.0,
-          "call_gex": 8.0,
-          "put_gex": -6.21,
-          "net_gex": 1.79
-        },
-        {
-          "strike": 39750.0,
-          "call_gex": 2.72,
-          "put_gex": -0.27,
-          "net_gex": 2.45
-        },
-        {
-          "strike": 39800.0,
-          "call_gex": 7.64,
-          "put_gex": -17.55,
-          "net_gex": -9.92
+          "call_gex": 8.65,
+          "put_gex": -13.36,
+          "net_gex": -4.71
         }
       ]
     },
     {
-      "id": "t0_day",
-      "label": "☀️ 日盤 (定案)",
+      "id": "t1_day",
+      "label": "T-1 日盤",
       "date_display": "12/10 (四) ☀️",
-      "full_name": "12/10 (四) 日盤 (定案版)",
-      "spot_price": 38880.12,
-      "two_price": 310.27,
-      "txf_price": 38930.0,
-      "zero_gamma_level": 38041.8,
-      "gex_plus_flip": 38041.8,
-      "call_wall_strike": 39700.0,
-      "zero_gamma_is_estimate": false,
-      "gex_plus_flip_is_estimate": false,
-      "put_wall_strike": 38500.0,
-      "max_pain_strike": 38350.0,
-      "shift_vs_prev": -765.0,
-      "pc_ratio": 54.83,
+      "full_name": "12/10 (四) T-1 日盤",
+      "spot_price": 39122.8,
+      "two_price": 311.36,
+      "txf_price": 39104.0,
+      "zero_gamma_level": 38246.8,
+      "gex_plus_flip": 38246.8,
+      "call_wall_strike": 40000.0,
+      "put_wall_strike": 39000.0,
+      "max_pain_strike": 38100.0,
+      "shift_vs_prev": -591.0,
+      "pc_ratio": 55.97,
       "margin_maint_market": null,
       "margin_maint_stock": null,
       "margin_maint_published": true,
-      "margin_maint_is_estimated": true,
-      "margin_balance_billion": 4334.03,
-      "taifex_vix": 40.57,
-      "us_vix": 26.23,
+      "margin_balance_billion": null,
+      "taifex_vix": 42.59,
+      "us_vix": 20.73,
       "has_snapshot": true,
-      "margin_bal_1d_chg_pct": null,
-      "margin_bal_Nd_chg_pct": null,
-      "margin_bal_n_days": 0,
       "total_gex": [
         {
-          "strike": 38000.0,
-          "call_gex": 615.68,
-          "put_gex": -449.24,
-          "net_gex": 166.45,
-          "vex": -8.78,
-          "gex_plus": 157.67,
-          "w1_call": 0.1,
-          "w1_put": -1.87,
+          "strike": 36300.0,
+          "call_gex": 1.35,
+          "put_gex": -4.92,
+          "net_gex": -3.57,
+          "vex": 0.65,
+          "gex_plus": -2.92,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
           "w2_call": 0.0,
           "w2_put": -0.0,
-          "mth_call": 498.01,
-          "mth_put": -226.56,
-          "fri_call": 117.57,
-          "fri_put": -220.81
+          "mth_call": 1.35,
+          "mth_put": -4.92,
+          "fri_call": 0.0,
+          "fri_put": -0.0
         },
         {
-          "strike": 38050.0,
-          "call_gex": 2.54,
-          "put_gex": -41.41,
-          "net_gex": -38.87,
-          "vex": 2.05,
-          "gex_plus": -36.82,
+          "strike": 36400.0,
+          "call_gex": 1.01,
+          "put_gex": -9.08,
+          "net_gex": -8.06,
+          "vex": 1.41,
+          "gex_plus": -6.65,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.01,
+          "mth_put": -9.08,
+          "fri_call": 0.0,
+          "fri_put": -0.0
+        },
+        {
+          "strike": 36500.0,
+          "call_gex": 1.27,
+          "put_gex": -31.63,
+          "net_gex": -30.36,
+          "vex": 5.12,
+          "gex_plus": -25.24,
+          "w1_call": 0.0,
+          "w1_put": -0.26,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.27,
+          "mth_put": -31.36,
+          "fri_call": 0.0,
+          "fri_put": -0.01
+        },
+        {
+          "strike": 36600.0,
+          "call_gex": 0.6,
+          "put_gex": -9.66,
+          "net_gex": -9.06,
+          "vex": 1.47,
+          "gex_plus": -7.59,
+          "w1_call": 0.0,
+          "w1_put": -0.07,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.6,
+          "mth_put": -9.58,
+          "fri_call": 0.0,
+          "fri_put": -0.01
+        },
+        {
+          "strike": 36700.0,
+          "call_gex": 0.84,
+          "put_gex": -9.27,
+          "net_gex": -8.43,
+          "vex": 1.31,
+          "gex_plus": -7.12,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.84,
+          "mth_put": -9.26,
+          "fri_call": 0.0,
+          "fri_put": -0.01
+        },
+        {
+          "strike": 36800.0,
+          "call_gex": 1.26,
+          "put_gex": -19.42,
+          "net_gex": -18.17,
+          "vex": 2.7,
+          "gex_plus": -15.47,
+          "w1_call": 0.0,
+          "w1_put": -0.36,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.26,
+          "mth_put": -18.98,
+          "fri_call": 0.0,
+          "fri_put": -0.09
+        },
+        {
+          "strike": 36900.0,
+          "call_gex": 0.6,
+          "put_gex": -4.64,
+          "net_gex": -4.05,
+          "vex": 0.57,
+          "gex_plus": -3.47,
+          "w1_call": 0.22,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.37,
+          "mth_put": -4.57,
+          "fri_call": 0.0,
+          "fri_put": -0.07
+        },
+        {
+          "strike": 37000.0,
+          "call_gex": 12.04,
+          "put_gex": -102.78,
+          "net_gex": -90.74,
+          "vex": 12.26,
+          "gex_plus": -78.48,
+          "w1_call": 0.0,
+          "w1_put": -0.77,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 12.03,
+          "mth_put": -100.96,
+          "fri_call": 0.01,
+          "fri_put": -1.06
+        },
+        {
+          "strike": 37100.0,
+          "call_gex": 0.94,
+          "put_gex": -21.99,
+          "net_gex": -21.04,
+          "vex": 2.7,
+          "gex_plus": -18.34,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.94,
+          "mth_put": -21.64,
+          "fri_call": 0.0,
+          "fri_put": -0.35
+        },
+        {
+          "strike": 37200.0,
+          "call_gex": 0.91,
+          "put_gex": -8.62,
+          "net_gex": -7.71,
+          "vex": 0.94,
+          "gex_plus": -6.77,
+          "w1_call": 0.0,
+          "w1_put": -0.08,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.91,
+          "mth_put": -8.19,
+          "fri_call": 0.0,
+          "fri_put": -0.36
+        },
+        {
+          "strike": 37300.0,
+          "call_gex": 0.59,
+          "put_gex": -8.92,
+          "net_gex": -8.34,
+          "vex": 0.96,
+          "gex_plus": -7.37,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.58,
+          "mth_put": -8.19,
+          "fri_call": 0.01,
+          "fri_put": -0.73
+        },
+        {
+          "strike": 37400.0,
+          "call_gex": 1.33,
+          "put_gex": -12.07,
+          "net_gex": -10.74,
+          "vex": 1.17,
+          "gex_plus": -9.57,
+          "w1_call": 0.0,
+          "w1_put": -0.34,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.32,
+          "mth_put": -9.67,
+          "fri_call": 0.01,
+          "fri_put": -2.06
+        },
+        {
+          "strike": 37500.0,
+          "call_gex": 22.38,
+          "put_gex": -44.33,
+          "net_gex": -21.95,
+          "vex": 2.25,
+          "gex_plus": -19.69,
+          "w1_call": 0.0,
+          "w1_put": -0.44,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 22.2,
+          "mth_put": -36.99,
+          "fri_call": 0.19,
+          "fri_put": -6.9
+        },
+        {
+          "strike": 37550.0,
+          "call_gex": 0.0,
+          "put_gex": -1.81,
+          "net_gex": -1.81,
+          "vex": 0.18,
+          "gex_plus": -1.63,
           "w1_call": 0.0,
           "w1_put": -0.0,
           "w2_call": 0.0,
           "w2_put": -0.0,
           "mth_call": 0.0,
-          "mth_put": -3.29,
-          "fri_call": 2.54,
-          "fri_put": -38.12
+          "mth_put": -1.65,
+          "fri_call": 0.0,
+          "fri_put": -0.16
+        },
+        {
+          "strike": 37600.0,
+          "call_gex": 1.01,
+          "put_gex": -28.97,
+          "net_gex": -27.96,
+          "vex": 2.68,
+          "gex_plus": -25.29,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.9,
+          "mth_put": -25.66,
+          "fri_call": 0.11,
+          "fri_put": -3.31
+        },
+        {
+          "strike": 37650.0,
+          "call_gex": 0.06,
+          "put_gex": -1.93,
+          "net_gex": -1.87,
+          "vex": 0.17,
+          "gex_plus": -1.69,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.0,
+          "mth_put": -1.27,
+          "fri_call": 0.06,
+          "fri_put": -0.66
+        },
+        {
+          "strike": 37700.0,
+          "call_gex": 2.15,
+          "put_gex": -19.78,
+          "net_gex": -17.63,
+          "vex": 1.58,
+          "gex_plus": -16.04,
+          "w1_call": 0.0,
+          "w1_put": -0.18,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.88,
+          "mth_put": -12.13,
+          "fri_call": 0.27,
+          "fri_put": -7.47
+        },
+        {
+          "strike": 37750.0,
+          "call_gex": 0.03,
+          "put_gex": -4.42,
+          "net_gex": -4.39,
+          "vex": 0.38,
+          "gex_plus": -4.01,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.0,
+          "mth_put": -1.44,
+          "fri_call": 0.03,
+          "fri_put": -2.97
+        },
+        {
+          "strike": 37800.0,
+          "call_gex": 3.6,
+          "put_gex": -31.52,
+          "net_gex": -27.92,
+          "vex": 2.33,
+          "gex_plus": -25.59,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.72,
+          "mth_put": -14.49,
+          "fri_call": 1.88,
+          "fri_put": -17.03
+        },
+        {
+          "strike": 37850.0,
+          "call_gex": 2.67,
+          "put_gex": -4.39,
+          "net_gex": -1.72,
+          "vex": 0.14,
+          "gex_plus": -1.58,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.38,
+          "mth_put": -0.88,
+          "fri_call": 2.3,
+          "fri_put": -3.51
+        },
+        {
+          "strike": 37900.0,
+          "call_gex": 656.58,
+          "put_gex": -31.81,
+          "net_gex": 624.77,
+          "vex": -47.82,
+          "gex_plus": 576.95,
+          "w1_call": 0.09,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 460.19,
+          "mth_put": -21.07,
+          "fri_call": 196.29,
+          "fri_put": -10.74
+        },
+        {
+          "strike": 37950.0,
+          "call_gex": 3.27,
+          "put_gex": -16.47,
+          "net_gex": -13.2,
+          "vex": 0.98,
+          "gex_plus": -12.22,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.0,
+          "mth_put": -2.47,
+          "fri_call": 3.27,
+          "fri_put": -14.0
+        },
+        {
+          "strike": 38000.0,
+          "call_gex": 524.72,
+          "put_gex": -322.32,
+          "net_gex": 202.4,
+          "vex": -13.95,
+          "gex_plus": 188.45,
+          "w1_call": 0.1,
+          "w1_put": -1.82,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 467.12,
+          "mth_put": -212.51,
+          "fri_call": 57.5,
+          "fri_put": -107.99
+        },
+        {
+          "strike": 38050.0,
+          "call_gex": 1.29,
+          "put_gex": -22.43,
+          "net_gex": -21.14,
+          "vex": 1.44,
+          "gex_plus": -19.7,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.0,
+          "mth_put": -3.1,
+          "fri_call": 1.29,
+          "fri_put": -19.33
         },
         {
           "strike": 38100.0,
-          "call_gex": 748.42,
-          "put_gex": -66.51,
-          "net_gex": 681.91,
-          "vex": -33.92,
-          "gex_plus": 647.99,
-          "w1_call": 0.2,
+          "call_gex": 397.13,
+          "put_gex": -40.31,
+          "net_gex": 356.81,
+          "vex": -23.23,
+          "gex_plus": 333.59,
+          "w1_call": 0.19,
           "w1_put": -0.0,
           "w2_call": 0.0,
           "w2_put": -0.0,
-          "mth_call": 8.26,
-          "mth_put": -12.75,
-          "fri_call": 739.96,
-          "fri_put": -53.76
-        },
-        {
-          "strike": 38150.0,
-          "call_gex": 15.25,
-          "put_gex": -56.73,
-          "net_gex": -41.48,
-          "vex": 1.92,
-          "gex_plus": -39.56,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 0.29,
-          "mth_put": -4.25,
-          "fri_call": 14.96,
-          "fri_put": -52.48
-        },
-        {
-          "strike": 38200.0,
-          "call_gex": 926.67,
-          "put_gex": -116.8,
-          "net_gex": 809.87,
-          "vex": -34.66,
-          "gex_plus": 775.21,
-          "w1_call": 0.0,
-          "w1_put": -0.1,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 193.95,
-          "mth_put": -14.22,
-          "fri_call": 732.73,
-          "fri_put": -102.48
-        },
-        {
-          "strike": 38250.0,
-          "call_gex": 19.11,
-          "put_gex": -33.75,
-          "net_gex": -14.65,
-          "vex": 0.58,
-          "gex_plus": -14.07,
-          "w1_call": 0.0,
-          "w1_put": -0.1,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 0.15,
-          "mth_put": -2.25,
-          "fri_call": 18.96,
-          "fri_put": -31.41
-        },
-        {
-          "strike": 38300.0,
-          "call_gex": 47.98,
-          "put_gex": -87.74,
-          "net_gex": -39.76,
-          "vex": 1.44,
-          "gex_plus": -38.32,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 3.32,
-          "mth_put": -12.69,
-          "fri_call": 44.66,
-          "fri_put": -75.05
-        },
-        {
-          "strike": 38350.0,
-          "call_gex": 3.34,
-          "put_gex": -46.19,
-          "net_gex": -42.85,
-          "vex": 1.43,
-          "gex_plus": -41.42,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 0.3,
-          "mth_put": -3.35,
-          "fri_call": 3.04,
-          "fri_put": -42.84
-        },
-        {
-          "strike": 38400.0,
-          "call_gex": 21.39,
-          "put_gex": -120.62,
-          "net_gex": -99.22,
-          "vex": 2.99,
-          "gex_plus": -96.24,
-          "w1_call": 0.1,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 2.0,
-          "mth_put": -16.14,
-          "fri_call": 19.29,
-          "fri_put": -104.48
-        },
-        {
-          "strike": 38450.0,
-          "call_gex": 11.07,
-          "put_gex": -69.61,
-          "net_gex": -58.54,
-          "vex": 1.58,
-          "gex_plus": -56.95,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 0.15,
-          "mth_put": -4.49,
-          "fri_call": 10.92,
-          "fri_put": -65.12
-        },
-        {
-          "strike": 38500.0,
-          "call_gex": 113.58,
-          "put_gex": -479.34,
-          "net_gex": -365.76,
-          "vex": 8.56,
-          "gex_plus": -357.2,
-          "w1_call": 0.62,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 23.84,
-          "mth_put": -124.5,
-          "fri_call": 89.12,
-          "fri_put": -354.84
-        },
-        {
-          "strike": 38550.0,
-          "call_gex": 55.77,
-          "put_gex": -34.52,
-          "net_gex": 21.25,
-          "vex": -0.45,
-          "gex_plus": 20.8,
-          "w1_call": 0.0,
-          "w1_put": -0.21,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 1.1,
-          "mth_put": -2.82,
-          "fri_call": 54.67,
-          "fri_put": -31.49
-        },
-        {
-          "strike": 38600.0,
-          "call_gex": 197.53,
-          "put_gex": -247.39,
-          "net_gex": -49.86,
-          "vex": 1.01,
-          "gex_plus": -48.85,
-          "w1_call": 0.1,
-          "w1_put": -0.1,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 80.19,
-          "mth_put": -19.22,
-          "fri_call": 117.24,
-          "fri_put": -228.07
-        },
-        {
-          "strike": 38650.0,
-          "call_gex": 43.25,
-          "put_gex": -124.17,
-          "net_gex": -80.92,
-          "vex": 1.13,
-          "gex_plus": -79.79,
-          "w1_call": 0.1,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 1.74,
-          "mth_put": -20.89,
-          "fri_call": 41.41,
-          "fri_put": -103.29
-        },
-        {
-          "strike": 38700.0,
-          "call_gex": 104.37,
-          "put_gex": -182.29,
-          "net_gex": -77.91,
-          "vex": 0.94,
-          "gex_plus": -76.98,
-          "w1_call": 0.1,
-          "w1_put": -0.94,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 42.4,
-          "mth_put": -10.48,
-          "fri_call": 61.87,
-          "fri_put": -170.87
-        },
-        {
-          "strike": 38750.0,
-          "call_gex": 42.14,
-          "put_gex": -79.89,
-          "net_gex": -37.75,
-          "vex": 0.31,
-          "gex_plus": -37.44,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 4.94,
-          "mth_put": -0.96,
-          "fri_call": 37.2,
-          "fri_put": -78.93
-        },
-        {
-          "strike": 38800.0,
-          "call_gex": 126.43,
-          "put_gex": -218.46,
-          "net_gex": -92.03,
-          "vex": 0.32,
-          "gex_plus": -91.7,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 32.41,
-          "mth_put": -90.2,
-          "fri_call": 94.02,
-          "fri_put": -128.26
-        },
-        {
-          "strike": 38850.0,
-          "call_gex": 39.29,
-          "put_gex": -58.52,
-          "net_gex": -19.24,
-          "vex": 0.03,
-          "gex_plus": -19.2,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 3.2,
-          "mth_put": -3.36,
-          "fri_call": 36.09,
-          "fri_put": -55.16
-        },
-        {
-          "strike": 38900.0,
-          "call_gex": 1344.73,
-          "put_gex": -303.85,
-          "net_gex": 1040.88,
-          "vex": 1.48,
-          "gex_plus": 1042.35,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 6.4,
-          "mth_put": -40.01,
-          "fri_call": 1338.32,
-          "fri_put": -263.84
-        },
-        {
-          "strike": 38950.0,
-          "call_gex": 57.9,
-          "put_gex": -68.23,
-          "net_gex": -10.33,
-          "vex": -0.05,
-          "gex_plus": -10.38,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 4.0,
-          "mth_put": -5.6,
-          "fri_call": 53.9,
-          "fri_put": -62.63
-        },
-        {
-          "strike": 39000.0,
-          "call_gex": 441.17,
-          "put_gex": -657.72,
-          "net_gex": -216.55,
-          "vex": -1.9,
-          "gex_plus": -218.45,
-          "w1_call": 0.1,
-          "w1_put": -12.54,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 64.62,
-          "mth_put": -129.4,
-          "fri_call": 376.44,
-          "fri_put": -515.77
-        },
-        {
-          "strike": 39050.0,
-          "call_gex": 54.52,
-          "put_gex": -60.92,
-          "net_gex": -6.4,
-          "vex": -0.07,
-          "gex_plus": -6.47,
-          "w1_call": 0.0,
-          "w1_put": -0.1,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 2.4,
-          "mth_put": -2.24,
-          "fri_call": 52.13,
-          "fri_put": -58.58
-        },
-        {
-          "strike": 39100.0,
-          "call_gex": 172.94,
-          "put_gex": -108.21,
-          "net_gex": 64.73,
-          "vex": 0.91,
-          "gex_plus": 65.64,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 10.2,
-          "mth_put": -12.6,
-          "fri_call": 162.74,
-          "fri_put": -95.62
-        },
-        {
-          "strike": 39150.0,
-          "call_gex": 56.07,
-          "put_gex": -44.56,
-          "net_gex": 11.51,
-          "vex": 0.2,
-          "gex_plus": 11.71,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 4.77,
-          "mth_put": -4.45,
-          "fri_call": 51.3,
-          "fri_put": -40.11
-        },
-        {
-          "strike": 39200.0,
-          "call_gex": 130.06,
-          "put_gex": -71.86,
-          "net_gex": 58.2,
-          "vex": 1.19,
-          "gex_plus": 59.39,
-          "w1_call": 0.42,
-          "w1_put": -0.1,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 9.35,
-          "mth_put": -10.93,
-          "fri_call": 120.29,
-          "fri_put": -60.82
-        },
-        {
-          "strike": 39250.0,
-          "call_gex": 186.31,
-          "put_gex": -31.21,
-          "net_gex": 155.1,
-          "vex": 3.66,
-          "gex_plus": 158.76,
-          "w1_call": 0.1,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 4.42,
-          "mth_put": -2.68,
-          "fri_call": 181.79,
-          "fri_put": -28.52
-        },
-        {
-          "strike": 39300.0,
-          "call_gex": 128.91,
-          "put_gex": -74.69,
-          "net_gex": 54.22,
-          "vex": 1.43,
-          "gex_plus": 55.65,
-          "w1_call": 0.1,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 8.48,
-          "mth_put": -16.34,
-          "fri_call": 120.32,
-          "fri_put": -58.35
-        },
-        {
-          "strike": 39350.0,
-          "call_gex": 47.03,
-          "put_gex": -29.28,
-          "net_gex": 17.75,
-          "vex": 0.53,
-          "gex_plus": 18.28,
-          "w1_call": 0.1,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 5.0,
-          "mth_put": -3.59,
-          "fri_call": 41.92,
-          "fri_put": -25.68
-        },
-        {
-          "strike": 39400.0,
-          "call_gex": 131.48,
-          "put_gex": -56.85,
-          "net_gex": 74.63,
-          "vex": 2.46,
-          "gex_plus": 77.1,
-          "w1_call": 0.0,
-          "w1_put": -0.21,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 11.8,
-          "mth_put": -9.47,
-          "fri_call": 119.68,
-          "fri_put": -47.17
-        },
-        {
-          "strike": 39450.0,
-          "call_gex": 45.69,
-          "put_gex": -17.33,
-          "net_gex": 28.35,
-          "vex": 1.03,
-          "gex_plus": 29.39,
-          "w1_call": 0.0,
-          "w1_put": -0.1,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 4.32,
-          "mth_put": -0.62,
-          "fri_call": 41.37,
-          "fri_put": -16.61
-        },
-        {
-          "strike": 39500.0,
-          "call_gex": 403.18,
-          "put_gex": -68.99,
-          "net_gex": 334.18,
-          "vex": 13.11,
-          "gex_plus": 347.3,
-          "w1_call": 0.21,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 23.43,
-          "mth_put": -19.9,
-          "fri_call": 379.55,
-          "fri_put": -49.09
-        },
-        {
-          "strike": 39550.0,
-          "call_gex": 39.7,
-          "put_gex": -9.47,
-          "net_gex": 30.23,
-          "vex": 1.29,
-          "gex_plus": 31.52,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 3.64,
-          "mth_put": -0.46,
-          "fri_call": 36.05,
-          "fri_put": -9.01
-        },
-        {
-          "strike": 39600.0,
-          "call_gex": 105.88,
-          "put_gex": -47.3,
-          "net_gex": 58.58,
-          "vex": 2.67,
-          "gex_plus": 61.24,
-          "w1_call": 0.1,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 10.24,
-          "mth_put": -9.18,
-          "fri_call": 95.54,
-          "fri_put": -38.12
-        },
-        {
-          "strike": 39650.0,
-          "call_gex": 38.88,
-          "put_gex": -4.83,
-          "net_gex": 34.05,
-          "vex": 1.66,
-          "gex_plus": 35.71,
-          "w1_call": 0.41,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 1.94,
-          "mth_put": -0.15,
-          "fri_call": 36.53,
-          "fri_put": -4.68
-        },
-        {
-          "strike": 39700.0,
-          "call_gex": 512.7,
-          "put_gex": -36.9,
-          "net_gex": 475.8,
-          "vex": 24.59,
-          "gex_plus": 500.39,
-          "w1_call": 0.1,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 8.56,
-          "mth_put": -6.64,
-          "fri_call": 504.04,
-          "fri_put": -30.26
-        },
-        {
-          "strike": 39750.0,
-          "call_gex": 32.81,
-          "put_gex": -6.65,
-          "net_gex": 26.15,
-          "vex": 1.44,
-          "gex_plus": 27.59,
-          "w1_call": 0.2,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 2.92,
-          "mth_put": -0.29,
-          "fri_call": 29.68,
-          "fri_put": -6.36
-        },
-        {
-          "strike": 39800.0,
-          "call_gex": 213.76,
-          "put_gex": -42.43,
-          "net_gex": 171.33,
-          "vex": 9.89,
-          "gex_plus": 181.22,
-          "w1_call": 0.1,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 8.23,
-          "mth_put": -18.91,
-          "fri_call": 205.43,
-          "fri_put": -23.52
+          "mth_call": 7.8,
+          "mth_put": -12.04,
+          "fri_call": 389.13,
+          "fri_put": -28.27
         }
       ],
       "weekly_gex": [
         {
+          "strike": 36300.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 36400.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 36500.0,
+          "call_gex": 0.0,
+          "put_gex": -0.26,
+          "net_gex": -0.26
+        },
+        {
+          "strike": 36600.0,
+          "call_gex": 0.0,
+          "put_gex": -0.07,
+          "net_gex": -0.07
+        },
+        {
+          "strike": 36700.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 36800.0,
+          "call_gex": 0.0,
+          "put_gex": -0.36,
+          "net_gex": -0.36
+        },
+        {
+          "strike": 36900.0,
+          "call_gex": 0.22,
+          "put_gex": -0.0,
+          "net_gex": 0.22
+        },
+        {
+          "strike": 37000.0,
+          "call_gex": 0.0,
+          "put_gex": -0.77,
+          "net_gex": -0.77
+        },
+        {
+          "strike": 37100.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37200.0,
+          "call_gex": 0.0,
+          "put_gex": -0.08,
+          "net_gex": -0.08
+        },
+        {
+          "strike": 37300.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37400.0,
+          "call_gex": 0.0,
+          "put_gex": -0.34,
+          "net_gex": -0.34
+        },
+        {
+          "strike": 37500.0,
+          "call_gex": 0.0,
+          "put_gex": -0.44,
+          "net_gex": -0.44
+        },
+        {
+          "strike": 37550.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37600.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37650.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37700.0,
+          "call_gex": 0.0,
+          "put_gex": -0.18,
+          "net_gex": -0.18
+        },
+        {
+          "strike": 37750.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37800.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37850.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37900.0,
+          "call_gex": 0.09,
+          "put_gex": -0.0,
+          "net_gex": 0.09
+        },
+        {
+          "strike": 37950.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
           "strike": 38000.0,
           "call_gex": 0.1,
-          "put_gex": -1.87,
-          "net_gex": -1.77
+          "put_gex": -1.82,
+          "net_gex": -1.72
         },
         {
           "strike": 38050.0,
@@ -19843,671 +12968,323 @@ window.GEX_EMBEDDED_DATA = {
         },
         {
           "strike": 38100.0,
-          "call_gex": 0.2,
+          "call_gex": 0.19,
           "put_gex": -0.0,
-          "net_gex": 0.2
-        },
-        {
-          "strike": 38150.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38200.0,
-          "call_gex": 0.0,
-          "put_gex": -0.1,
-          "net_gex": -0.1
-        },
-        {
-          "strike": 38250.0,
-          "call_gex": 0.0,
-          "put_gex": -0.1,
-          "net_gex": -0.1
-        },
-        {
-          "strike": 38300.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38350.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38400.0,
-          "call_gex": 0.1,
-          "put_gex": -0.0,
-          "net_gex": 0.1
-        },
-        {
-          "strike": 38450.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38500.0,
-          "call_gex": 0.62,
-          "put_gex": -0.0,
-          "net_gex": 0.62
-        },
-        {
-          "strike": 38550.0,
-          "call_gex": 0.0,
-          "put_gex": -0.21,
-          "net_gex": -0.21
-        },
-        {
-          "strike": 38600.0,
-          "call_gex": 0.1,
-          "put_gex": -0.1,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38650.0,
-          "call_gex": 0.1,
-          "put_gex": -0.0,
-          "net_gex": 0.1
-        },
-        {
-          "strike": 38700.0,
-          "call_gex": 0.1,
-          "put_gex": -0.94,
-          "net_gex": -0.83
-        },
-        {
-          "strike": 38750.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38800.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38850.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38900.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38950.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 39000.0,
-          "call_gex": 0.1,
-          "put_gex": -12.54,
-          "net_gex": -12.44
-        },
-        {
-          "strike": 39050.0,
-          "call_gex": 0.0,
-          "put_gex": -0.1,
-          "net_gex": -0.1
-        },
-        {
-          "strike": 39100.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 39150.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 39200.0,
-          "call_gex": 0.42,
-          "put_gex": -0.1,
-          "net_gex": 0.31
-        },
-        {
-          "strike": 39250.0,
-          "call_gex": 0.1,
-          "put_gex": -0.0,
-          "net_gex": 0.1
-        },
-        {
-          "strike": 39300.0,
-          "call_gex": 0.1,
-          "put_gex": -0.0,
-          "net_gex": 0.1
-        },
-        {
-          "strike": 39350.0,
-          "call_gex": 0.1,
-          "put_gex": -0.0,
-          "net_gex": 0.1
-        },
-        {
-          "strike": 39400.0,
-          "call_gex": 0.0,
-          "put_gex": -0.21,
-          "net_gex": -0.21
-        },
-        {
-          "strike": 39450.0,
-          "call_gex": 0.0,
-          "put_gex": -0.1,
-          "net_gex": -0.1
-        },
-        {
-          "strike": 39500.0,
-          "call_gex": 0.21,
-          "put_gex": -0.0,
-          "net_gex": 0.21
-        },
-        {
-          "strike": 39550.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 39600.0,
-          "call_gex": 0.1,
-          "put_gex": -0.0,
-          "net_gex": 0.1
-        },
-        {
-          "strike": 39650.0,
-          "call_gex": 0.41,
-          "put_gex": -0.0,
-          "net_gex": 0.41
-        },
-        {
-          "strike": 39700.0,
-          "call_gex": 0.1,
-          "put_gex": -0.0,
-          "net_gex": 0.1
-        },
-        {
-          "strike": 39750.0,
-          "call_gex": 0.2,
-          "put_gex": -0.0,
-          "net_gex": 0.2
-        },
-        {
-          "strike": 39800.0,
-          "call_gex": 0.1,
-          "put_gex": -0.0,
-          "net_gex": 0.1
+          "net_gex": 0.19
         }
       ],
       "friday_gex": [
         {
+          "strike": 36300.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": -0.0
+        },
+        {
+          "strike": 36400.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": -0.0
+        },
+        {
+          "strike": 36500.0,
+          "call_gex": 0.0,
+          "put_gex": -0.01,
+          "net_gex": -0.01
+        },
+        {
+          "strike": 36600.0,
+          "call_gex": 0.0,
+          "put_gex": -0.01,
+          "net_gex": -0.01
+        },
+        {
+          "strike": 36700.0,
+          "call_gex": 0.0,
+          "put_gex": -0.01,
+          "net_gex": -0.01
+        },
+        {
+          "strike": 36800.0,
+          "call_gex": 0.0,
+          "put_gex": -0.09,
+          "net_gex": -0.09
+        },
+        {
+          "strike": 36900.0,
+          "call_gex": 0.0,
+          "put_gex": -0.07,
+          "net_gex": -0.07
+        },
+        {
+          "strike": 37000.0,
+          "call_gex": 0.01,
+          "put_gex": -1.06,
+          "net_gex": -1.05
+        },
+        {
+          "strike": 37100.0,
+          "call_gex": 0.0,
+          "put_gex": -0.35,
+          "net_gex": -0.34
+        },
+        {
+          "strike": 37200.0,
+          "call_gex": 0.0,
+          "put_gex": -0.36,
+          "net_gex": -0.35
+        },
+        {
+          "strike": 37300.0,
+          "call_gex": 0.01,
+          "put_gex": -0.73,
+          "net_gex": -0.72
+        },
+        {
+          "strike": 37400.0,
+          "call_gex": 0.01,
+          "put_gex": -2.06,
+          "net_gex": -2.05
+        },
+        {
+          "strike": 37500.0,
+          "call_gex": 0.19,
+          "put_gex": -6.9,
+          "net_gex": -6.71
+        },
+        {
+          "strike": 37550.0,
+          "call_gex": 0.0,
+          "put_gex": -0.16,
+          "net_gex": -0.16
+        },
+        {
+          "strike": 37600.0,
+          "call_gex": 0.11,
+          "put_gex": -3.31,
+          "net_gex": -3.2
+        },
+        {
+          "strike": 37650.0,
+          "call_gex": 0.06,
+          "put_gex": -0.66,
+          "net_gex": -0.6
+        },
+        {
+          "strike": 37700.0,
+          "call_gex": 0.27,
+          "put_gex": -7.47,
+          "net_gex": -7.2
+        },
+        {
+          "strike": 37750.0,
+          "call_gex": 0.03,
+          "put_gex": -2.97,
+          "net_gex": -2.94
+        },
+        {
+          "strike": 37800.0,
+          "call_gex": 1.88,
+          "put_gex": -17.03,
+          "net_gex": -15.14
+        },
+        {
+          "strike": 37850.0,
+          "call_gex": 2.3,
+          "put_gex": -3.51,
+          "net_gex": -1.22
+        },
+        {
+          "strike": 37900.0,
+          "call_gex": 196.29,
+          "put_gex": -10.74,
+          "net_gex": 185.55
+        },
+        {
+          "strike": 37950.0,
+          "call_gex": 3.27,
+          "put_gex": -14.0,
+          "net_gex": -10.73
+        },
+        {
           "strike": 38000.0,
-          "call_gex": 117.57,
-          "put_gex": -220.81,
-          "net_gex": -103.23
+          "call_gex": 57.5,
+          "put_gex": -107.99,
+          "net_gex": -50.49
         },
         {
           "strike": 38050.0,
-          "call_gex": 2.54,
-          "put_gex": -38.12,
-          "net_gex": -35.58
+          "call_gex": 1.29,
+          "put_gex": -19.33,
+          "net_gex": -18.04
         },
         {
           "strike": 38100.0,
-          "call_gex": 739.96,
-          "put_gex": -53.76,
-          "net_gex": 686.2
-        },
-        {
-          "strike": 38150.0,
-          "call_gex": 14.96,
-          "put_gex": -52.48,
-          "net_gex": -37.52
-        },
-        {
-          "strike": 38200.0,
-          "call_gex": 732.73,
-          "put_gex": -102.48,
-          "net_gex": 630.25
-        },
-        {
-          "strike": 38250.0,
-          "call_gex": 18.96,
-          "put_gex": -31.41,
-          "net_gex": -12.45
-        },
-        {
-          "strike": 38300.0,
-          "call_gex": 44.66,
-          "put_gex": -75.05,
-          "net_gex": -30.39
-        },
-        {
-          "strike": 38350.0,
-          "call_gex": 3.04,
-          "put_gex": -42.84,
-          "net_gex": -39.8
-        },
-        {
-          "strike": 38400.0,
-          "call_gex": 19.29,
-          "put_gex": -104.48,
-          "net_gex": -85.19
-        },
-        {
-          "strike": 38450.0,
-          "call_gex": 10.92,
-          "put_gex": -65.12,
-          "net_gex": -54.2
-        },
-        {
-          "strike": 38500.0,
-          "call_gex": 89.12,
-          "put_gex": -354.84,
-          "net_gex": -265.72
-        },
-        {
-          "strike": 38550.0,
-          "call_gex": 54.67,
-          "put_gex": -31.49,
-          "net_gex": 23.18
-        },
-        {
-          "strike": 38600.0,
-          "call_gex": 117.24,
-          "put_gex": -228.07,
-          "net_gex": -110.83
-        },
-        {
-          "strike": 38650.0,
-          "call_gex": 41.41,
-          "put_gex": -103.29,
-          "net_gex": -61.88
-        },
-        {
-          "strike": 38700.0,
-          "call_gex": 61.87,
-          "put_gex": -170.87,
-          "net_gex": -109.0
-        },
-        {
-          "strike": 38750.0,
-          "call_gex": 37.2,
-          "put_gex": -78.93,
-          "net_gex": -41.73
-        },
-        {
-          "strike": 38800.0,
-          "call_gex": 94.02,
-          "put_gex": -128.26,
-          "net_gex": -34.24
-        },
-        {
-          "strike": 38850.0,
-          "call_gex": 36.09,
-          "put_gex": -55.16,
-          "net_gex": -19.08
-        },
-        {
-          "strike": 38900.0,
-          "call_gex": 1338.32,
-          "put_gex": -263.84,
-          "net_gex": 1074.48
-        },
-        {
-          "strike": 38950.0,
-          "call_gex": 53.9,
-          "put_gex": -62.63,
-          "net_gex": -8.73
-        },
-        {
-          "strike": 39000.0,
-          "call_gex": 376.44,
-          "put_gex": -515.77,
-          "net_gex": -139.33
-        },
-        {
-          "strike": 39050.0,
-          "call_gex": 52.13,
-          "put_gex": -58.58,
-          "net_gex": -6.45
-        },
-        {
-          "strike": 39100.0,
-          "call_gex": 162.74,
-          "put_gex": -95.62,
-          "net_gex": 67.12
-        },
-        {
-          "strike": 39150.0,
-          "call_gex": 51.3,
-          "put_gex": -40.11,
-          "net_gex": 11.19
-        },
-        {
-          "strike": 39200.0,
-          "call_gex": 120.29,
-          "put_gex": -60.82,
-          "net_gex": 59.48
-        },
-        {
-          "strike": 39250.0,
-          "call_gex": 181.79,
-          "put_gex": -28.52,
-          "net_gex": 153.26
-        },
-        {
-          "strike": 39300.0,
-          "call_gex": 120.32,
-          "put_gex": -58.35,
-          "net_gex": 61.97
-        },
-        {
-          "strike": 39350.0,
-          "call_gex": 41.92,
-          "put_gex": -25.68,
-          "net_gex": 16.24
-        },
-        {
-          "strike": 39400.0,
-          "call_gex": 119.68,
-          "put_gex": -47.17,
-          "net_gex": 72.51
-        },
-        {
-          "strike": 39450.0,
-          "call_gex": 41.37,
-          "put_gex": -16.61,
-          "net_gex": 24.76
-        },
-        {
-          "strike": 39500.0,
-          "call_gex": 379.55,
-          "put_gex": -49.09,
-          "net_gex": 330.46
-        },
-        {
-          "strike": 39550.0,
-          "call_gex": 36.05,
-          "put_gex": -9.01,
-          "net_gex": 27.04
-        },
-        {
-          "strike": 39600.0,
-          "call_gex": 95.54,
-          "put_gex": -38.12,
-          "net_gex": 57.42
-        },
-        {
-          "strike": 39650.0,
-          "call_gex": 36.53,
-          "put_gex": -4.68,
-          "net_gex": 31.85
-        },
-        {
-          "strike": 39700.0,
-          "call_gex": 504.04,
-          "put_gex": -30.26,
-          "net_gex": 473.78
-        },
-        {
-          "strike": 39750.0,
-          "call_gex": 29.68,
-          "put_gex": -6.36,
-          "net_gex": 23.32
-        },
-        {
-          "strike": 39800.0,
-          "call_gex": 205.43,
-          "put_gex": -23.52,
-          "net_gex": 181.92
+          "call_gex": 389.13,
+          "put_gex": -28.27,
+          "net_gex": 360.86
         }
       ],
       "monthly_gex": [
         {
+          "strike": 36300.0,
+          "call_gex": 1.35,
+          "put_gex": -4.92,
+          "net_gex": -3.57
+        },
+        {
+          "strike": 36400.0,
+          "call_gex": 1.01,
+          "put_gex": -9.08,
+          "net_gex": -8.06
+        },
+        {
+          "strike": 36500.0,
+          "call_gex": 1.27,
+          "put_gex": -31.36,
+          "net_gex": -30.09
+        },
+        {
+          "strike": 36600.0,
+          "call_gex": 0.6,
+          "put_gex": -9.58,
+          "net_gex": -8.98
+        },
+        {
+          "strike": 36700.0,
+          "call_gex": 0.84,
+          "put_gex": -9.26,
+          "net_gex": -8.42
+        },
+        {
+          "strike": 36800.0,
+          "call_gex": 1.26,
+          "put_gex": -18.98,
+          "net_gex": -17.72
+        },
+        {
+          "strike": 36900.0,
+          "call_gex": 0.37,
+          "put_gex": -4.57,
+          "net_gex": -4.2
+        },
+        {
+          "strike": 37000.0,
+          "call_gex": 12.03,
+          "put_gex": -100.96,
+          "net_gex": -88.93
+        },
+        {
+          "strike": 37100.0,
+          "call_gex": 0.94,
+          "put_gex": -21.64,
+          "net_gex": -20.7
+        },
+        {
+          "strike": 37200.0,
+          "call_gex": 0.91,
+          "put_gex": -8.19,
+          "net_gex": -7.28
+        },
+        {
+          "strike": 37300.0,
+          "call_gex": 0.58,
+          "put_gex": -8.19,
+          "net_gex": -7.62
+        },
+        {
+          "strike": 37400.0,
+          "call_gex": 1.32,
+          "put_gex": -9.67,
+          "net_gex": -8.35
+        },
+        {
+          "strike": 37500.0,
+          "call_gex": 22.2,
+          "put_gex": -36.99,
+          "net_gex": -14.8
+        },
+        {
+          "strike": 37550.0,
+          "call_gex": 0.0,
+          "put_gex": -1.65,
+          "net_gex": -1.65
+        },
+        {
+          "strike": 37600.0,
+          "call_gex": 0.9,
+          "put_gex": -25.66,
+          "net_gex": -24.76
+        },
+        {
+          "strike": 37650.0,
+          "call_gex": 0.0,
+          "put_gex": -1.27,
+          "net_gex": -1.27
+        },
+        {
+          "strike": 37700.0,
+          "call_gex": 1.88,
+          "put_gex": -12.13,
+          "net_gex": -10.25
+        },
+        {
+          "strike": 37750.0,
+          "call_gex": 0.0,
+          "put_gex": -1.44,
+          "net_gex": -1.44
+        },
+        {
+          "strike": 37800.0,
+          "call_gex": 1.72,
+          "put_gex": -14.49,
+          "net_gex": -12.77
+        },
+        {
+          "strike": 37850.0,
+          "call_gex": 0.38,
+          "put_gex": -0.88,
+          "net_gex": -0.5
+        },
+        {
+          "strike": 37900.0,
+          "call_gex": 460.19,
+          "put_gex": -21.07,
+          "net_gex": 439.12
+        },
+        {
+          "strike": 37950.0,
+          "call_gex": 0.0,
+          "put_gex": -2.47,
+          "net_gex": -2.47
+        },
+        {
           "strike": 38000.0,
-          "call_gex": 498.01,
-          "put_gex": -226.56,
-          "net_gex": 271.45
+          "call_gex": 467.12,
+          "put_gex": -212.51,
+          "net_gex": 254.61
         },
         {
           "strike": 38050.0,
           "call_gex": 0.0,
-          "put_gex": -3.29,
-          "net_gex": -3.29
+          "put_gex": -3.1,
+          "net_gex": -3.1
         },
         {
           "strike": 38100.0,
-          "call_gex": 8.26,
-          "put_gex": -12.75,
-          "net_gex": -4.49
-        },
-        {
-          "strike": 38150.0,
-          "call_gex": 0.29,
-          "put_gex": -4.25,
-          "net_gex": -3.96
-        },
-        {
-          "strike": 38200.0,
-          "call_gex": 193.95,
-          "put_gex": -14.22,
-          "net_gex": 179.72
-        },
-        {
-          "strike": 38250.0,
-          "call_gex": 0.15,
-          "put_gex": -2.25,
-          "net_gex": -2.1
-        },
-        {
-          "strike": 38300.0,
-          "call_gex": 3.32,
-          "put_gex": -12.69,
-          "net_gex": -9.37
-        },
-        {
-          "strike": 38350.0,
-          "call_gex": 0.3,
-          "put_gex": -3.35,
-          "net_gex": -3.05
-        },
-        {
-          "strike": 38400.0,
-          "call_gex": 2.0,
-          "put_gex": -16.14,
-          "net_gex": -14.14
-        },
-        {
-          "strike": 38450.0,
-          "call_gex": 0.15,
-          "put_gex": -4.49,
-          "net_gex": -4.33
-        },
-        {
-          "strike": 38500.0,
-          "call_gex": 23.84,
-          "put_gex": -124.5,
-          "net_gex": -100.66
-        },
-        {
-          "strike": 38550.0,
-          "call_gex": 1.1,
-          "put_gex": -2.82,
-          "net_gex": -1.72
-        },
-        {
-          "strike": 38600.0,
-          "call_gex": 80.19,
-          "put_gex": -19.22,
-          "net_gex": 60.97
-        },
-        {
-          "strike": 38650.0,
-          "call_gex": 1.74,
-          "put_gex": -20.89,
-          "net_gex": -19.15
-        },
-        {
-          "strike": 38700.0,
-          "call_gex": 42.4,
-          "put_gex": -10.48,
-          "net_gex": 31.92
-        },
-        {
-          "strike": 38750.0,
-          "call_gex": 4.94,
-          "put_gex": -0.96,
-          "net_gex": 3.98
-        },
-        {
-          "strike": 38800.0,
-          "call_gex": 32.41,
-          "put_gex": -90.2,
-          "net_gex": -57.79
-        },
-        {
-          "strike": 38850.0,
-          "call_gex": 3.2,
-          "put_gex": -3.36,
-          "net_gex": -0.16
-        },
-        {
-          "strike": 38900.0,
-          "call_gex": 6.4,
-          "put_gex": -40.01,
-          "net_gex": -33.6
-        },
-        {
-          "strike": 38950.0,
-          "call_gex": 4.0,
-          "put_gex": -5.6,
-          "net_gex": -1.6
-        },
-        {
-          "strike": 39000.0,
-          "call_gex": 64.62,
-          "put_gex": -129.4,
-          "net_gex": -64.78
-        },
-        {
-          "strike": 39050.0,
-          "call_gex": 2.4,
-          "put_gex": -2.24,
-          "net_gex": 0.16
-        },
-        {
-          "strike": 39100.0,
-          "call_gex": 10.2,
-          "put_gex": -12.6,
-          "net_gex": -2.39
-        },
-        {
-          "strike": 39150.0,
-          "call_gex": 4.77,
-          "put_gex": -4.45,
-          "net_gex": 0.32
-        },
-        {
-          "strike": 39200.0,
-          "call_gex": 9.35,
-          "put_gex": -10.93,
-          "net_gex": -1.58
-        },
-        {
-          "strike": 39250.0,
-          "call_gex": 4.42,
-          "put_gex": -2.68,
-          "net_gex": 1.74
-        },
-        {
-          "strike": 39300.0,
-          "call_gex": 8.48,
-          "put_gex": -16.34,
-          "net_gex": -7.85
-        },
-        {
-          "strike": 39350.0,
-          "call_gex": 5.0,
-          "put_gex": -3.59,
-          "net_gex": 1.41
-        },
-        {
-          "strike": 39400.0,
-          "call_gex": 11.8,
-          "put_gex": -9.47,
-          "net_gex": 2.33
-        },
-        {
-          "strike": 39450.0,
-          "call_gex": 4.32,
-          "put_gex": -0.62,
-          "net_gex": 3.7
-        },
-        {
-          "strike": 39500.0,
-          "call_gex": 23.43,
-          "put_gex": -19.9,
-          "net_gex": 3.52
-        },
-        {
-          "strike": 39550.0,
-          "call_gex": 3.64,
-          "put_gex": -0.46,
-          "net_gex": 3.19
-        },
-        {
-          "strike": 39600.0,
-          "call_gex": 10.24,
-          "put_gex": -9.18,
-          "net_gex": 1.05
-        },
-        {
-          "strike": 39650.0,
-          "call_gex": 1.94,
-          "put_gex": -0.15,
-          "net_gex": 1.79
-        },
-        {
-          "strike": 39700.0,
-          "call_gex": 8.56,
-          "put_gex": -6.64,
-          "net_gex": 1.92
-        },
-        {
-          "strike": 39750.0,
-          "call_gex": 2.92,
-          "put_gex": -0.29,
-          "net_gex": 2.63
-        },
-        {
-          "strike": 39800.0,
-          "call_gex": 8.23,
-          "put_gex": -18.91,
-          "net_gex": -10.68
+          "call_gex": 7.8,
+          "put_gex": -12.04,
+          "net_gex": -4.24
         }
       ]
     },
     {
       "id": "t0_night",
-      "label": "🌙 夜盤 (05:00 定案)",
+      "label": "🌙 T夜盤 (05:00 定案)",
       "date_display": "12/11 (五) 🌙",
-      "full_name": "12/11 (五) 夜盤 (05:00 定案版)",
+      "full_name": "12/11 (五) T夜盤 (05:00 定案版)",
       "spot_price": 37695.0,
-      "two_price": 310.27,
+      "two_price": 292.05,
       "txf_price": 37695.0,
       "zero_gamma_level": 37850.3,
       "gex_plus_flip": 37850.3,
@@ -20516,8 +13293,8 @@ window.GEX_EMBEDDED_DATA = {
       "call_wall_strike": 37900.0,
       "put_wall_strike": 37000.0,
       "max_pain_strike": 38350.0,
-      "shift_vs_prev": -1235.0,
-      "pc_ratio": 54.83,
+      "shift_vs_prev": -1409.0,
+      "pc_ratio": 104.05,
       "margin_maint_market": null,
       "margin_maint_stock": null,
       "margin_maint_published": false,
@@ -20531,599 +13308,539 @@ window.GEX_EMBEDDED_DATA = {
       "margin_bal_n_days": 0,
       "total_gex": [
         {
+          "strike": 36300.0,
+          "call_gex": 3.25,
+          "put_gex": -16.52,
+          "net_gex": -13.26,
+          "vex": 1.21,
+          "gex_plus": -12.05,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 3.25,
+          "mth_put": -11.9,
+          "fri_call": 0.0,
+          "fri_put": -4.62
+        },
+        {
+          "strike": 36400.0,
+          "call_gex": 2.38,
+          "put_gex": -28.41,
+          "net_gex": -26.03,
+          "vex": 2.2,
+          "gex_plus": -23.83,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 2.35,
+          "mth_put": -21.0,
+          "fri_call": 0.03,
+          "fri_put": -7.41
+        },
+        {
+          "strike": 36500.0,
+          "call_gex": 2.91,
+          "put_gex": -119.77,
+          "net_gex": -116.86,
+          "vex": 9.11,
+          "gex_plus": -107.75,
+          "w1_call": 0.0,
+          "w1_put": -0.36,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 2.81,
+          "mth_put": -69.44,
+          "fri_call": 0.1,
+          "fri_put": -49.97
+        },
+        {
+          "strike": 36600.0,
+          "call_gex": 1.34,
+          "put_gex": -47.77,
+          "net_gex": -46.43,
+          "vex": 3.32,
+          "gex_plus": -43.11,
+          "w1_call": 0.0,
+          "w1_put": -0.09,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.27,
+          "mth_put": -20.31,
+          "fri_call": 0.07,
+          "fri_put": -27.36
+        },
+        {
+          "strike": 36700.0,
+          "call_gex": 1.71,
+          "put_gex": -44.4,
+          "net_gex": -42.69,
+          "vex": 2.77,
+          "gex_plus": -39.93,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.71,
+          "mth_put": -18.79,
+          "fri_call": 0.0,
+          "fri_put": -25.61
+        },
+        {
+          "strike": 36800.0,
+          "call_gex": 2.44,
+          "put_gex": -132.7,
+          "net_gex": -130.26,
+          "vex": 7.61,
+          "gex_plus": -122.65,
+          "w1_call": 0.0,
+          "w1_put": -0.47,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 2.44,
+          "mth_put": -36.88,
+          "fri_call": 0.0,
+          "fri_put": -95.35
+        },
+        {
+          "strike": 36900.0,
+          "call_gex": 0.99,
+          "put_gex": -60.14,
+          "net_gex": -59.15,
+          "vex": 3.08,
+          "gex_plus": -56.07,
+          "w1_call": 0.29,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.7,
+          "mth_put": -8.51,
+          "fri_call": 0.0,
+          "fri_put": -51.63
+        },
+        {
+          "strike": 37000.0,
+          "call_gex": 24.66,
+          "put_gex": -660.24,
+          "net_gex": -635.58,
+          "vex": 28.67,
+          "gex_plus": -606.92,
+          "w1_call": 0.0,
+          "w1_put": -0.97,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 21.44,
+          "mth_put": -179.97,
+          "fri_call": 3.22,
+          "fri_put": -479.3
+        },
+        {
+          "strike": 37100.0,
+          "call_gex": 2.74,
+          "put_gex": -137.69,
+          "net_gex": -134.95,
+          "vex": 5.19,
+          "gex_plus": -129.76,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.61,
+          "mth_put": -36.95,
+          "fri_call": 1.13,
+          "fri_put": -100.73
+        },
+        {
+          "strike": 37200.0,
+          "call_gex": 2.16,
+          "put_gex": -80.26,
+          "net_gex": -78.1,
+          "vex": 2.5,
+          "gex_plus": -75.6,
+          "w1_call": 0.0,
+          "w1_put": -0.1,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.49,
+          "mth_put": -13.39,
+          "fri_call": 0.67,
+          "fri_put": -66.77
+        },
+        {
+          "strike": 37300.0,
+          "call_gex": 2.07,
+          "put_gex": -100.38,
+          "net_gex": -98.31,
+          "vex": 2.5,
+          "gex_plus": -95.8,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.91,
+          "mth_put": -12.84,
+          "fri_call": 1.17,
+          "fri_put": -87.54
+        },
+        {
+          "strike": 37400.0,
+          "call_gex": 2.42,
+          "put_gex": -173.57,
+          "net_gex": -171.15,
+          "vex": 3.25,
+          "gex_plus": -167.9,
+          "w1_call": 0.0,
+          "w1_put": -0.4,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.99,
+          "mth_put": -14.53,
+          "fri_call": 0.43,
+          "fri_put": -158.65
+        },
+        {
+          "strike": 37500.0,
+          "call_gex": 41.35,
+          "put_gex": -396.58,
+          "net_gex": -355.23,
+          "vex": 4.41,
+          "gex_plus": -350.82,
+          "w1_call": 0.0,
+          "w1_put": -0.5,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 31.94,
+          "mth_put": -53.24,
+          "fri_call": 9.41,
+          "fri_put": -342.84
+        },
+        {
+          "strike": 37550.0,
+          "call_gex": 0.0,
+          "put_gex": -8.61,
+          "net_gex": -8.61,
+          "vex": 0.07,
+          "gex_plus": -8.53,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.0,
+          "mth_put": -2.32,
+          "fri_call": 0.0,
+          "fri_put": -6.28
+        },
+        {
+          "strike": 37600.0,
+          "call_gex": 4.69,
+          "put_gex": -141.38,
+          "net_gex": -136.69,
+          "vex": 0.75,
+          "gex_plus": -135.94,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.24,
+          "mth_put": -35.39,
+          "fri_call": 3.45,
+          "fri_put": -105.99
+        },
+        {
+          "strike": 37650.0,
+          "call_gex": 1.5,
+          "put_gex": -18.67,
+          "net_gex": -17.17,
+          "vex": 0.04,
+          "gex_plus": -17.13,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.0,
+          "mth_put": -1.71,
+          "fri_call": 1.5,
+          "fri_put": -16.96
+        },
+        {
+          "strike": 37700.0,
+          "call_gex": 8.0,
+          "put_gex": -170.47,
+          "net_gex": -162.47,
+          "vex": -0.12,
+          "gex_plus": -162.59,
+          "w1_call": 0.0,
+          "w1_put": -0.2,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 2.49,
+          "mth_put": -16.04,
+          "fri_call": 5.51,
+          "fri_put": -154.23
+        },
+        {
+          "strike": 37750.0,
+          "call_gex": 0.5,
+          "put_gex": -51.25,
+          "net_gex": -50.75,
+          "vex": -0.2,
+          "gex_plus": -50.95,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.0,
+          "mth_put": -1.87,
+          "fri_call": 0.5,
+          "fri_put": -49.38
+        },
+        {
+          "strike": 37800.0,
+          "call_gex": 27.32,
+          "put_gex": -245.65,
+          "net_gex": -218.33,
+          "vex": -1.58,
+          "gex_plus": -219.91,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 2.18,
+          "mth_put": -18.37,
+          "fri_call": 25.14,
+          "fri_put": -227.28
+        },
+        {
+          "strike": 37850.0,
+          "call_gex": 25.13,
+          "put_gex": -38.81,
+          "net_gex": -13.68,
+          "vex": -0.14,
+          "gex_plus": -13.82,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.47,
+          "mth_put": -1.09,
+          "fri_call": 24.66,
+          "fri_put": -37.72
+        },
+        {
+          "strike": 37900.0,
+          "call_gex": 2253.94,
+          "put_gex": -118.32,
+          "net_gex": 2135.62,
+          "vex": 30.17,
+          "gex_plus": 2165.79,
+          "w1_call": 0.1,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 559.16,
+          "mth_put": -25.61,
+          "fri_call": 1694.68,
+          "fri_put": -92.71
+        },
+        {
+          "strike": 37950.0,
+          "call_gex": 22.73,
+          "put_gex": -100.21,
+          "net_gex": -77.48,
+          "vex": -1.31,
+          "gex_plus": -78.79,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.0,
+          "mth_put": -2.94,
+          "fri_call": 22.73,
+          "fri_put": -97.27
+        },
+        {
           "strike": 38000.0,
-          "call_gex": 863.88,
-          "put_gex": -852.42,
-          "net_gex": 11.46,
-          "vex": 0.85,
-          "gex_plus": 12.31,
+          "call_gex": 865.81,
+          "put_gex": -853.3,
+          "net_gex": 12.51,
+          "vex": 0.87,
+          "gex_plus": 13.38,
           "w1_call": 0.1,
           "w1_put": -1.92,
           "w2_call": 0.0,
           "w2_put": -0.0,
-          "mth_call": 542.28,
-          "mth_put": -246.7,
+          "mth_call": 544.21,
+          "mth_put": -247.58,
           "fri_call": 321.5,
           "fri_put": -603.8
         },
         {
           "strike": 38050.0,
           "call_gex": 5.8,
-          "put_gex": -90.54,
-          "net_gex": -84.74,
+          "put_gex": -90.55,
+          "net_gex": -84.75,
           "vex": -1.98,
-          "gex_plus": -86.72,
+          "gex_plus": -86.73,
           "w1_call": 0.0,
           "w1_put": -0.0,
           "w2_call": 0.0,
           "w2_put": -0.0,
           "mth_call": 0.0,
-          "mth_put": -3.52,
+          "mth_put": -3.53,
           "fri_call": 5.8,
           "fri_put": -87.02
         },
         {
           "strike": 38100.0,
-          "call_gex": 1419.41,
-          "put_gex": -115.89,
-          "net_gex": 1303.52,
+          "call_gex": 1419.44,
+          "put_gex": -115.94,
+          "net_gex": 1303.5,
           "vex": 34.62,
-          "gex_plus": 1338.14,
+          "gex_plus": 1338.12,
           "w1_call": 0.2,
           "w1_put": -0.0,
           "w2_call": 0.0,
           "w2_put": -0.0,
-          "mth_call": 8.68,
-          "mth_put": -13.41,
+          "mth_call": 8.71,
+          "mth_put": -13.45,
           "fri_call": 1410.52,
           "fri_put": -102.48
-        },
-        {
-          "strike": 38150.0,
-          "call_gex": 24.12,
-          "put_gex": -87.95,
-          "net_gex": -63.82,
-          "vex": -1.91,
-          "gex_plus": -65.74,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 0.3,
-          "mth_put": -4.39,
-          "fri_call": 23.82,
-          "fri_put": -83.56
-        },
-        {
-          "strike": 38200.0,
-          "call_gex": 1171.65,
-          "put_gex": -150.86,
-          "net_gex": 1020.79,
-          "vex": 34.1,
-          "gex_plus": 1054.89,
-          "w1_call": 0.0,
-          "w1_put": -0.1,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 197.06,
-          "mth_put": -14.45,
-          "fri_call": 974.58,
-          "fri_put": -136.31
-        },
-        {
-          "strike": 38250.0,
-          "call_gex": 21.22,
-          "put_gex": -37.25,
-          "net_gex": -16.03,
-          "vex": -0.59,
-          "gex_plus": -16.62,
-          "w1_call": 0.0,
-          "w1_put": -0.1,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 0.15,
-          "mth_put": -2.24,
-          "fri_call": 21.07,
-          "fri_put": -34.91
-        },
-        {
-          "strike": 38300.0,
-          "call_gex": 44.75,
-          "put_gex": -82.18,
-          "net_gex": -37.43,
-          "vex": -1.5,
-          "gex_plus": -38.93,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 3.26,
-          "mth_put": -12.46,
-          "fri_call": 41.48,
-          "fri_put": -69.72
-        },
-        {
-          "strike": 38350.0,
-          "call_gex": 2.65,
-          "put_gex": -36.5,
-          "net_gex": -33.85,
-          "vex": -1.45,
-          "gex_plus": -35.3,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 0.29,
-          "mth_put": -3.24,
-          "fri_call": 2.36,
-          "fri_put": -33.27
-        },
-        {
-          "strike": 38400.0,
-          "call_gex": 14.52,
-          "put_gex": -83.16,
-          "net_gex": -68.63,
-          "vex": -3.18,
-          "gex_plus": -71.81,
-          "w1_call": 0.1,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 1.89,
-          "mth_put": -15.3,
-          "fri_call": 12.53,
-          "fri_put": -67.85
-        },
-        {
-          "strike": 38450.0,
-          "call_gex": 6.07,
-          "put_gex": -39.56,
-          "net_gex": -33.48,
-          "vex": -1.65,
-          "gex_plus": -35.13,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 0.14,
-          "mth_put": -4.19,
-          "fri_call": 5.93,
-          "fri_put": -35.37
-        },
-        {
-          "strike": 38500.0,
-          "call_gex": 62.94,
-          "put_gex": -275.35,
-          "net_gex": -212.41,
-          "vex": -11.3,
-          "gex_plus": -223.71,
-          "w1_call": 0.59,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 21.85,
-          "mth_put": -114.11,
-          "fri_call": 40.5,
-          "fri_put": -161.24
-        },
-        {
-          "strike": 38550.0,
-          "call_gex": 21.78,
-          "put_gex": -14.71,
-          "net_gex": 7.06,
-          "vex": 0.39,
-          "gex_plus": 7.45,
-          "w1_call": 0.0,
-          "w1_put": -0.2,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 0.99,
-          "mth_put": -2.54,
-          "fri_call": 20.79,
-          "fri_put": -11.97
-        },
-        {
-          "strike": 38600.0,
-          "call_gex": 108.43,
-          "put_gex": -89.7,
-          "net_gex": 18.73,
-          "vex": 1.21,
-          "gex_plus": 19.94,
-          "w1_call": 0.1,
-          "w1_put": -0.1,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 71.02,
-          "mth_put": -17.02,
-          "fri_call": 37.31,
-          "fri_put": -72.58
-        },
-        {
-          "strike": 38650.0,
-          "call_gex": 12.65,
-          "put_gex": -45.7,
-          "net_gex": -33.06,
-          "vex": -2.08,
-          "gex_plus": -35.14,
-          "w1_call": 0.1,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 1.52,
-          "mth_put": -18.19,
-          "fri_call": 11.03,
-          "fri_put": -27.52
-        },
-        {
-          "strike": 38700.0,
-          "call_gex": 50.2,
-          "put_gex": -47.96,
-          "net_gex": 2.23,
-          "vex": 0.2,
-          "gex_plus": 2.43,
-          "w1_call": 0.1,
-          "w1_put": -0.87,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 36.3,
-          "mth_put": -8.97,
-          "fri_call": 13.8,
-          "fri_put": -38.12
-        },
-        {
-          "strike": 38750.0,
-          "call_gex": 11.11,
-          "put_gex": -15.55,
-          "net_gex": -4.45,
-          "vex": -0.3,
-          "gex_plus": -4.74,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 4.16,
-          "mth_put": -0.8,
-          "fri_call": 6.95,
-          "fri_put": -14.75
-        },
-        {
-          "strike": 38800.0,
-          "call_gex": 41.53,
-          "put_gex": -94.7,
-          "net_gex": -53.17,
-          "vex": -3.9,
-          "gex_plus": -57.07,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 26.81,
-          "mth_put": -74.63,
-          "fri_call": 14.72,
-          "fri_put": -20.08
-        },
-        {
-          "strike": 38850.0,
-          "call_gex": 7.33,
-          "put_gex": -9.97,
-          "net_gex": -2.63,
-          "vex": -0.2,
-          "gex_plus": -2.83,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 2.6,
-          "mth_put": -2.73,
-          "fri_call": 4.73,
-          "fri_put": -7.24
-        },
-        {
-          "strike": 38900.0,
-          "call_gex": 152.25,
-          "put_gex": -61.0,
-          "net_gex": 91.25,
-          "vex": 7.04,
-          "gex_plus": 98.29,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 5.12,
-          "mth_put": -31.99,
-          "fri_call": 147.13,
-          "fri_put": -29.01
-        },
-        {
-          "strike": 38950.0,
-          "call_gex": 8.11,
-          "put_gex": -10.18,
-          "net_gex": -2.06,
-          "vex": -0.17,
-          "gex_plus": -2.23,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 3.15,
-          "mth_put": -4.4,
-          "fri_call": 4.97,
-          "fri_put": -5.77
-        },
-        {
-          "strike": 39000.0,
-          "call_gex": 79.14,
-          "put_gex": -151.06,
-          "net_gex": -71.92,
-          "vex": -6.21,
-          "gex_plus": -78.13,
-          "w1_call": 0.09,
-          "w1_put": -11.16,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 49.96,
-          "mth_put": -100.04,
-          "fri_call": 29.09,
-          "fri_put": -39.86
-        },
-        {
-          "strike": 39050.0,
-          "call_gex": 5.2,
-          "put_gex": -5.59,
-          "net_gex": -0.39,
-          "vex": -0.03,
-          "gex_plus": -0.42,
-          "w1_call": 0.0,
-          "w1_put": -0.09,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 1.82,
-          "mth_put": -1.7,
-          "fri_call": 3.38,
-          "fri_put": -3.8
-        },
-        {
-          "strike": 39100.0,
-          "call_gex": 16.48,
-          "put_gex": -14.61,
-          "net_gex": 1.86,
-          "vex": 0.16,
-          "gex_plus": 2.03,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 7.63,
-          "mth_put": -9.41,
-          "fri_call": 8.85,
-          "fri_put": -5.2
-        },
-        {
-          "strike": 39150.0,
-          "call_gex": 5.85,
-          "put_gex": -5.1,
-          "net_gex": 0.74,
-          "vex": 0.07,
-          "gex_plus": 0.81,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 3.51,
-          "mth_put": -3.27,
-          "fri_call": 2.34,
-          "fri_put": -1.83
-        },
-        {
-          "strike": 39200.0,
-          "call_gex": 11.72,
-          "put_gex": -10.32,
-          "net_gex": 1.4,
-          "vex": 0.13,
-          "gex_plus": 1.54,
-          "w1_call": 0.36,
-          "w1_put": -0.09,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 6.76,
-          "mth_put": -7.9,
-          "fri_call": 4.61,
-          "fri_put": -2.33
-        },
-        {
-          "strike": 39250.0,
-          "call_gex": 9.07,
-          "put_gex": -2.82,
-          "net_gex": 6.25,
-          "vex": 0.63,
-          "gex_plus": 6.88,
-          "w1_call": 0.09,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 3.14,
-          "mth_put": -1.91,
-          "fri_call": 5.84,
-          "fri_put": -0.92
-        },
-        {
-          "strike": 39300.0,
-          "call_gex": 9.26,
-          "put_gex": -12.99,
-          "net_gex": -3.73,
-          "vex": -0.4,
-          "gex_plus": -4.12,
-          "w1_call": 0.09,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 5.93,
-          "mth_put": -11.42,
-          "fri_call": 3.25,
-          "fri_put": -1.57
-        },
-        {
-          "strike": 39350.0,
-          "call_gex": 4.47,
-          "put_gex": -3.05,
-          "net_gex": 1.42,
-          "vex": 0.15,
-          "gex_plus": 1.58,
-          "w1_call": 0.09,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 3.44,
-          "mth_put": -2.47,
-          "fri_call": 0.95,
-          "fri_put": -0.58
-        },
-        {
-          "strike": 39400.0,
-          "call_gex": 10.26,
-          "put_gex": -7.47,
-          "net_gex": 2.78,
-          "vex": 0.31,
-          "gex_plus": 3.09,
-          "w1_call": 0.0,
-          "w1_put": -0.17,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 7.98,
-          "mth_put": -6.4,
-          "fri_call": 2.28,
-          "fri_put": -0.9
-        },
-        {
-          "strike": 39450.0,
-          "call_gex": 3.53,
-          "put_gex": -0.76,
-          "net_gex": 2.77,
-          "vex": 0.32,
-          "gex_plus": 3.09,
-          "w1_call": 0.0,
-          "w1_put": -0.09,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 2.87,
-          "mth_put": -0.41,
-          "fri_call": 0.66,
-          "fri_put": -0.27
-        },
-        {
-          "strike": 39500.0,
-          "call_gex": 20.58,
-          "put_gex": -13.67,
-          "net_gex": 6.91,
-          "vex": 0.8,
-          "gex_plus": 7.72,
-          "w1_call": 0.17,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 15.31,
-          "mth_put": -13.01,
-          "fri_call": 5.1,
-          "fri_put": -0.66
-        },
-        {
-          "strike": 39550.0,
-          "call_gex": 2.75,
-          "put_gex": -0.39,
-          "net_gex": 2.36,
-          "vex": 0.28,
-          "gex_plus": 2.64,
-          "w1_call": 0.0,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 2.34,
-          "mth_put": -0.29,
-          "fri_call": 0.41,
-          "fri_put": -0.1
-        },
-        {
-          "strike": 39600.0,
-          "call_gex": 7.46,
-          "put_gex": -6.17,
-          "net_gex": 1.3,
-          "vex": 0.16,
-          "gex_plus": 1.45,
-          "w1_call": 0.08,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 6.47,
-          "mth_put": -5.81,
-          "fri_call": 0.91,
-          "fri_put": -0.36
-        },
-        {
-          "strike": 39650.0,
-          "call_gex": 1.83,
-          "put_gex": -0.13,
-          "net_gex": 1.7,
-          "vex": 0.22,
-          "gex_plus": 1.91,
-          "w1_call": 0.33,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 1.21,
-          "mth_put": -0.09,
-          "fri_call": 0.29,
-          "fri_put": -0.04
-        },
-        {
-          "strike": 39700.0,
-          "call_gex": 8.7,
-          "put_gex": -4.27,
-          "net_gex": 4.44,
-          "vex": 0.57,
-          "gex_plus": 5.01,
-          "w1_call": 0.08,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 5.24,
-          "mth_put": -4.06,
-          "fri_call": 3.39,
-          "fri_put": -0.2
-        },
-        {
-          "strike": 39750.0,
-          "call_gex": 2.09,
-          "put_gex": -0.21,
-          "net_gex": 1.87,
-          "vex": 0.25,
-          "gex_plus": 2.12,
-          "w1_call": 0.16,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 1.76,
-          "mth_put": -0.18,
-          "fri_call": 0.17,
-          "fri_put": -0.04
-        },
-        {
-          "strike": 39800.0,
-          "call_gex": 5.93,
-          "put_gex": -11.3,
-          "net_gex": -5.38,
-          "vex": -0.73,
-          "gex_plus": -6.11,
-          "w1_call": 0.08,
-          "w1_put": -0.0,
-          "w2_call": 0.0,
-          "w2_put": -0.0,
-          "mth_call": 4.87,
-          "mth_put": -11.19,
-          "fri_call": 0.98,
-          "fri_put": -0.11
         }
       ],
       "weekly_gex": [
+        {
+          "strike": 36300.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 36400.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 36500.0,
+          "call_gex": 0.0,
+          "put_gex": -0.36,
+          "net_gex": -0.36
+        },
+        {
+          "strike": 36600.0,
+          "call_gex": 0.0,
+          "put_gex": -0.09,
+          "net_gex": -0.09
+        },
+        {
+          "strike": 36700.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 36800.0,
+          "call_gex": 0.0,
+          "put_gex": -0.47,
+          "net_gex": -0.47
+        },
+        {
+          "strike": 36900.0,
+          "call_gex": 0.29,
+          "put_gex": -0.0,
+          "net_gex": 0.29
+        },
+        {
+          "strike": 37000.0,
+          "call_gex": 0.0,
+          "put_gex": -0.97,
+          "net_gex": -0.97
+        },
+        {
+          "strike": 37100.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37200.0,
+          "call_gex": 0.0,
+          "put_gex": -0.1,
+          "net_gex": -0.1
+        },
+        {
+          "strike": 37300.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37400.0,
+          "call_gex": 0.0,
+          "put_gex": -0.4,
+          "net_gex": -0.4
+        },
+        {
+          "strike": 37500.0,
+          "call_gex": 0.0,
+          "put_gex": -0.5,
+          "net_gex": -0.5
+        },
+        {
+          "strike": 37550.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37600.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37650.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37700.0,
+          "call_gex": 0.0,
+          "put_gex": -0.2,
+          "net_gex": -0.2
+        },
+        {
+          "strike": 37750.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37800.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37850.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 37900.0,
+          "call_gex": 0.1,
+          "put_gex": -0.0,
+          "net_gex": 0.1
+        },
+        {
+          "strike": 37950.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
         {
           "strike": 38000.0,
           "call_gex": 0.1,
@@ -21141,213 +13858,141 @@ window.GEX_EMBEDDED_DATA = {
           "call_gex": 0.2,
           "put_gex": -0.0,
           "net_gex": 0.2
-        },
-        {
-          "strike": 38150.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38200.0,
-          "call_gex": 0.0,
-          "put_gex": -0.1,
-          "net_gex": -0.1
-        },
-        {
-          "strike": 38250.0,
-          "call_gex": 0.0,
-          "put_gex": -0.1,
-          "net_gex": -0.1
-        },
-        {
-          "strike": 38300.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38350.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38400.0,
-          "call_gex": 0.1,
-          "put_gex": -0.0,
-          "net_gex": 0.1
-        },
-        {
-          "strike": 38450.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38500.0,
-          "call_gex": 0.59,
-          "put_gex": -0.0,
-          "net_gex": 0.59
-        },
-        {
-          "strike": 38550.0,
-          "call_gex": 0.0,
-          "put_gex": -0.2,
-          "net_gex": -0.2
-        },
-        {
-          "strike": 38600.0,
-          "call_gex": 0.1,
-          "put_gex": -0.1,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38650.0,
-          "call_gex": 0.1,
-          "put_gex": -0.0,
-          "net_gex": 0.1
-        },
-        {
-          "strike": 38700.0,
-          "call_gex": 0.1,
-          "put_gex": -0.87,
-          "net_gex": -0.77
-        },
-        {
-          "strike": 38750.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38800.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38850.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38900.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 38950.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 39000.0,
-          "call_gex": 0.09,
-          "put_gex": -11.16,
-          "net_gex": -11.07
-        },
-        {
-          "strike": 39050.0,
-          "call_gex": 0.0,
-          "put_gex": -0.09,
-          "net_gex": -0.09
-        },
-        {
-          "strike": 39100.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 39150.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 39200.0,
-          "call_gex": 0.36,
-          "put_gex": -0.09,
-          "net_gex": 0.27
-        },
-        {
-          "strike": 39250.0,
-          "call_gex": 0.09,
-          "put_gex": -0.0,
-          "net_gex": 0.09
-        },
-        {
-          "strike": 39300.0,
-          "call_gex": 0.09,
-          "put_gex": -0.0,
-          "net_gex": 0.09
-        },
-        {
-          "strike": 39350.0,
-          "call_gex": 0.09,
-          "put_gex": -0.0,
-          "net_gex": 0.09
-        },
-        {
-          "strike": 39400.0,
-          "call_gex": 0.0,
-          "put_gex": -0.17,
-          "net_gex": -0.17
-        },
-        {
-          "strike": 39450.0,
-          "call_gex": 0.0,
-          "put_gex": -0.09,
-          "net_gex": -0.09
-        },
-        {
-          "strike": 39500.0,
-          "call_gex": 0.17,
-          "put_gex": -0.0,
-          "net_gex": 0.17
-        },
-        {
-          "strike": 39550.0,
-          "call_gex": 0.0,
-          "put_gex": -0.0,
-          "net_gex": 0.0
-        },
-        {
-          "strike": 39600.0,
-          "call_gex": 0.08,
-          "put_gex": -0.0,
-          "net_gex": 0.08
-        },
-        {
-          "strike": 39650.0,
-          "call_gex": 0.33,
-          "put_gex": -0.0,
-          "net_gex": 0.33
-        },
-        {
-          "strike": 39700.0,
-          "call_gex": 0.08,
-          "put_gex": -0.0,
-          "net_gex": 0.08
-        },
-        {
-          "strike": 39750.0,
-          "call_gex": 0.16,
-          "put_gex": -0.0,
-          "net_gex": 0.16
-        },
-        {
-          "strike": 39800.0,
-          "call_gex": 0.08,
-          "put_gex": -0.0,
-          "net_gex": 0.08
         }
       ],
       "friday_gex": [
+        {
+          "strike": 36300.0,
+          "call_gex": 0.0,
+          "put_gex": -4.62,
+          "net_gex": -4.62
+        },
+        {
+          "strike": 36400.0,
+          "call_gex": 0.03,
+          "put_gex": -7.41,
+          "net_gex": -7.37
+        },
+        {
+          "strike": 36500.0,
+          "call_gex": 0.1,
+          "put_gex": -49.97,
+          "net_gex": -49.87
+        },
+        {
+          "strike": 36600.0,
+          "call_gex": 0.07,
+          "put_gex": -27.36,
+          "net_gex": -27.29
+        },
+        {
+          "strike": 36700.0,
+          "call_gex": 0.0,
+          "put_gex": -25.61,
+          "net_gex": -25.61
+        },
+        {
+          "strike": 36800.0,
+          "call_gex": 0.0,
+          "put_gex": -95.35,
+          "net_gex": -95.35
+        },
+        {
+          "strike": 36900.0,
+          "call_gex": 0.0,
+          "put_gex": -51.63,
+          "net_gex": -51.63
+        },
+        {
+          "strike": 37000.0,
+          "call_gex": 3.22,
+          "put_gex": -479.3,
+          "net_gex": -476.08
+        },
+        {
+          "strike": 37100.0,
+          "call_gex": 1.13,
+          "put_gex": -100.73,
+          "net_gex": -99.6
+        },
+        {
+          "strike": 37200.0,
+          "call_gex": 0.67,
+          "put_gex": -66.77,
+          "net_gex": -66.1
+        },
+        {
+          "strike": 37300.0,
+          "call_gex": 1.17,
+          "put_gex": -87.54,
+          "net_gex": -86.37
+        },
+        {
+          "strike": 37400.0,
+          "call_gex": 0.43,
+          "put_gex": -158.65,
+          "net_gex": -158.21
+        },
+        {
+          "strike": 37500.0,
+          "call_gex": 9.41,
+          "put_gex": -342.84,
+          "net_gex": -333.43
+        },
+        {
+          "strike": 37550.0,
+          "call_gex": 0.0,
+          "put_gex": -6.28,
+          "net_gex": -6.28
+        },
+        {
+          "strike": 37600.0,
+          "call_gex": 3.45,
+          "put_gex": -105.99,
+          "net_gex": -102.54
+        },
+        {
+          "strike": 37650.0,
+          "call_gex": 1.5,
+          "put_gex": -16.96,
+          "net_gex": -15.46
+        },
+        {
+          "strike": 37700.0,
+          "call_gex": 5.51,
+          "put_gex": -154.23,
+          "net_gex": -148.72
+        },
+        {
+          "strike": 37750.0,
+          "call_gex": 0.5,
+          "put_gex": -49.38,
+          "net_gex": -48.88
+        },
+        {
+          "strike": 37800.0,
+          "call_gex": 25.14,
+          "put_gex": -227.28,
+          "net_gex": -202.14
+        },
+        {
+          "strike": 37850.0,
+          "call_gex": 24.66,
+          "put_gex": -37.72,
+          "net_gex": -13.06
+        },
+        {
+          "strike": 37900.0,
+          "call_gex": 1694.68,
+          "put_gex": -92.71,
+          "net_gex": 1601.97
+        },
+        {
+          "strike": 37950.0,
+          "call_gex": 22.73,
+          "put_gex": -97.27,
+          "net_gex": -74.54
+        },
         {
           "strike": 38000.0,
           "call_gex": 321.5,
@@ -21365,434 +14010,1045 @@ window.GEX_EMBEDDED_DATA = {
           "call_gex": 1410.52,
           "put_gex": -102.48,
           "net_gex": 1308.04
-        },
-        {
-          "strike": 38150.0,
-          "call_gex": 23.82,
-          "put_gex": -83.56,
-          "net_gex": -59.73
-        },
-        {
-          "strike": 38200.0,
-          "call_gex": 974.58,
-          "put_gex": -136.31,
-          "net_gex": 838.28
-        },
-        {
-          "strike": 38250.0,
-          "call_gex": 21.07,
-          "put_gex": -34.91,
-          "net_gex": -13.84
-        },
-        {
-          "strike": 38300.0,
-          "call_gex": 41.48,
-          "put_gex": -69.72,
-          "net_gex": -28.23
-        },
-        {
-          "strike": 38350.0,
-          "call_gex": 2.36,
-          "put_gex": -33.27,
-          "net_gex": -30.91
-        },
-        {
-          "strike": 38400.0,
-          "call_gex": 12.53,
-          "put_gex": -67.85,
-          "net_gex": -55.32
-        },
-        {
-          "strike": 38450.0,
-          "call_gex": 5.93,
-          "put_gex": -35.37,
-          "net_gex": -29.44
-        },
-        {
-          "strike": 38500.0,
-          "call_gex": 40.5,
-          "put_gex": -161.24,
-          "net_gex": -120.74
-        },
-        {
-          "strike": 38550.0,
-          "call_gex": 20.79,
-          "put_gex": -11.97,
-          "net_gex": 8.81
-        },
-        {
-          "strike": 38600.0,
-          "call_gex": 37.31,
-          "put_gex": -72.58,
-          "net_gex": -35.27
-        },
-        {
-          "strike": 38650.0,
-          "call_gex": 11.03,
-          "put_gex": -27.52,
-          "net_gex": -16.49
-        },
-        {
-          "strike": 38700.0,
-          "call_gex": 13.8,
-          "put_gex": -38.12,
-          "net_gex": -24.32
-        },
-        {
-          "strike": 38750.0,
-          "call_gex": 6.95,
-          "put_gex": -14.75,
-          "net_gex": -7.8
-        },
-        {
-          "strike": 38800.0,
-          "call_gex": 14.72,
-          "put_gex": -20.08,
-          "net_gex": -5.36
-        },
-        {
-          "strike": 38850.0,
-          "call_gex": 4.73,
-          "put_gex": -7.24,
-          "net_gex": -2.5
-        },
-        {
-          "strike": 38900.0,
-          "call_gex": 147.13,
-          "put_gex": -29.01,
-          "net_gex": 118.12
-        },
-        {
-          "strike": 38950.0,
-          "call_gex": 4.97,
-          "put_gex": -5.77,
-          "net_gex": -0.8
-        },
-        {
-          "strike": 39000.0,
-          "call_gex": 29.09,
-          "put_gex": -39.86,
-          "net_gex": -10.77
-        },
-        {
-          "strike": 39050.0,
-          "call_gex": 3.38,
-          "put_gex": -3.8,
-          "net_gex": -0.42
-        },
-        {
-          "strike": 39100.0,
-          "call_gex": 8.85,
-          "put_gex": -5.2,
-          "net_gex": 3.65
-        },
-        {
-          "strike": 39150.0,
-          "call_gex": 2.34,
-          "put_gex": -1.83,
-          "net_gex": 0.51
-        },
-        {
-          "strike": 39200.0,
-          "call_gex": 4.61,
-          "put_gex": -2.33,
-          "net_gex": 2.28
-        },
-        {
-          "strike": 39250.0,
-          "call_gex": 5.84,
-          "put_gex": -0.92,
-          "net_gex": 4.93
-        },
-        {
-          "strike": 39300.0,
-          "call_gex": 3.25,
-          "put_gex": -1.57,
-          "net_gex": 1.67
-        },
-        {
-          "strike": 39350.0,
-          "call_gex": 0.95,
-          "put_gex": -0.58,
-          "net_gex": 0.37
-        },
-        {
-          "strike": 39400.0,
-          "call_gex": 2.28,
-          "put_gex": -0.9,
-          "net_gex": 1.38
-        },
-        {
-          "strike": 39450.0,
-          "call_gex": 0.66,
-          "put_gex": -0.27,
-          "net_gex": 0.4
-        },
-        {
-          "strike": 39500.0,
-          "call_gex": 5.1,
-          "put_gex": -0.66,
-          "net_gex": 4.44
-        },
-        {
-          "strike": 39550.0,
-          "call_gex": 0.41,
-          "put_gex": -0.1,
-          "net_gex": 0.31
-        },
-        {
-          "strike": 39600.0,
-          "call_gex": 0.91,
-          "put_gex": -0.36,
-          "net_gex": 0.55
-        },
-        {
-          "strike": 39650.0,
-          "call_gex": 0.29,
-          "put_gex": -0.04,
-          "net_gex": 0.25
-        },
-        {
-          "strike": 39700.0,
-          "call_gex": 3.39,
-          "put_gex": -0.2,
-          "net_gex": 3.18
-        },
-        {
-          "strike": 39750.0,
-          "call_gex": 0.17,
-          "put_gex": -0.04,
-          "net_gex": 0.13
-        },
-        {
-          "strike": 39800.0,
-          "call_gex": 0.98,
-          "put_gex": -0.11,
-          "net_gex": 0.87
         }
       ],
       "monthly_gex": [
         {
+          "strike": 36300.0,
+          "call_gex": 3.25,
+          "put_gex": -11.9,
+          "net_gex": -8.64
+        },
+        {
+          "strike": 36400.0,
+          "call_gex": 2.35,
+          "put_gex": -21.0,
+          "net_gex": -18.65
+        },
+        {
+          "strike": 36500.0,
+          "call_gex": 2.81,
+          "put_gex": -69.44,
+          "net_gex": -66.63
+        },
+        {
+          "strike": 36600.0,
+          "call_gex": 1.27,
+          "put_gex": -20.31,
+          "net_gex": -19.05
+        },
+        {
+          "strike": 36700.0,
+          "call_gex": 1.71,
+          "put_gex": -18.79,
+          "net_gex": -17.09
+        },
+        {
+          "strike": 36800.0,
+          "call_gex": 2.44,
+          "put_gex": -36.88,
+          "net_gex": -34.44
+        },
+        {
+          "strike": 36900.0,
+          "call_gex": 0.7,
+          "put_gex": -8.51,
+          "net_gex": -7.81
+        },
+        {
+          "strike": 37000.0,
+          "call_gex": 21.44,
+          "put_gex": -179.97,
+          "net_gex": -158.53
+        },
+        {
+          "strike": 37100.0,
+          "call_gex": 1.61,
+          "put_gex": -36.95,
+          "net_gex": -35.35
+        },
+        {
+          "strike": 37200.0,
+          "call_gex": 1.49,
+          "put_gex": -13.39,
+          "net_gex": -11.9
+        },
+        {
+          "strike": 37300.0,
+          "call_gex": 0.91,
+          "put_gex": -12.84,
+          "net_gex": -11.93
+        },
+        {
+          "strike": 37400.0,
+          "call_gex": 1.99,
+          "put_gex": -14.53,
+          "net_gex": -12.54
+        },
+        {
+          "strike": 37500.0,
+          "call_gex": 31.94,
+          "put_gex": -53.24,
+          "net_gex": -21.29
+        },
+        {
+          "strike": 37550.0,
+          "call_gex": 0.0,
+          "put_gex": -2.32,
+          "net_gex": -2.32
+        },
+        {
+          "strike": 37600.0,
+          "call_gex": 1.24,
+          "put_gex": -35.39,
+          "net_gex": -34.15
+        },
+        {
+          "strike": 37650.0,
+          "call_gex": 0.0,
+          "put_gex": -1.71,
+          "net_gex": -1.71
+        },
+        {
+          "strike": 37700.0,
+          "call_gex": 2.49,
+          "put_gex": -16.04,
+          "net_gex": -13.54
+        },
+        {
+          "strike": 37750.0,
+          "call_gex": 0.0,
+          "put_gex": -1.87,
+          "net_gex": -1.87
+        },
+        {
+          "strike": 37800.0,
+          "call_gex": 2.18,
+          "put_gex": -18.37,
+          "net_gex": -16.19
+        },
+        {
+          "strike": 37850.0,
+          "call_gex": 0.47,
+          "put_gex": -1.09,
+          "net_gex": -0.62
+        },
+        {
+          "strike": 37900.0,
+          "call_gex": 559.16,
+          "put_gex": -25.61,
+          "net_gex": 533.55
+        },
+        {
+          "strike": 37950.0,
+          "call_gex": 0.0,
+          "put_gex": -2.94,
+          "net_gex": -2.94
+        },
+        {
           "strike": 38000.0,
-          "call_gex": 542.28,
-          "put_gex": -246.7,
-          "net_gex": 295.58
+          "call_gex": 544.21,
+          "put_gex": -247.58,
+          "net_gex": 296.63
         },
         {
           "strike": 38050.0,
           "call_gex": 0.0,
-          "put_gex": -3.52,
-          "net_gex": -3.52
+          "put_gex": -3.53,
+          "net_gex": -3.53
         },
         {
           "strike": 38100.0,
-          "call_gex": 8.68,
-          "put_gex": -13.41,
-          "net_gex": -4.72
+          "call_gex": 8.71,
+          "put_gex": -13.45,
+          "net_gex": -4.74
+        }
+      ]
+    },
+    {
+      "id": "t0_day",
+      "label": "🔥 T日盤 (Live)",
+      "date_display": "12/11 (五) ☀️",
+      "full_name": "12/11 (五) T日盤 (Live 即時動態)",
+      "spot_price": 37156.8,
+      "two_price": 292.05,
+      "txf_price": 37085.0,
+      "zero_gamma_level": 37850.3,
+      "gex_plus_flip": 37850.3,
+      "call_wall_strike": 37900.0,
+      "zero_gamma_is_estimate": false,
+      "gex_plus_flip_is_estimate": false,
+      "put_wall_strike": 37000.0,
+      "max_pain_strike": 38350.0,
+      "shift_vs_prev": -610.0,
+      "pc_ratio": 104.05,
+      "margin_maint_market": null,
+      "margin_maint_stock": null,
+      "margin_maint_published": false,
+      "margin_maint_is_estimated": true,
+      "margin_balance_billion": 4334.03,
+      "taifex_vix": 40.57,
+      "us_vix": 26.23,
+      "has_snapshot": true,
+      "margin_bal_1d_chg_pct": null,
+      "margin_bal_Nd_chg_pct": null,
+      "margin_bal_n_days": 0,
+      "total_gex": [
+        {
+          "strike": 36300.0,
+          "call_gex": 3.91,
+          "put_gex": -46.46,
+          "net_gex": -42.55,
+          "vex": 2.41,
+          "gex_plus": -40.14,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 3.91,
+          "mth_put": -14.28,
+          "fri_call": 0.0,
+          "fri_put": -32.18
         },
         {
-          "strike": 38150.0,
-          "call_gex": 0.3,
-          "put_gex": -4.39,
-          "net_gex": -4.09
+          "strike": 36400.0,
+          "call_gex": 2.96,
+          "put_gex": -68.06,
+          "net_gex": -65.1,
+          "vex": 3.24,
+          "gex_plus": -61.86,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 2.77,
+          "mth_put": -24.78,
+          "fri_call": 0.19,
+          "fri_put": -43.28
         },
         {
-          "strike": 38200.0,
-          "call_gex": 197.06,
-          "put_gex": -14.45,
-          "net_gex": 182.61
+          "strike": 36500.0,
+          "call_gex": 3.74,
+          "put_gex": -326.04,
+          "net_gex": -322.3,
+          "vex": 13.93,
+          "gex_plus": -308.37,
+          "w1_call": 0.0,
+          "w1_put": -0.38,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 3.26,
+          "mth_put": -80.56,
+          "fri_call": 0.48,
+          "fri_put": -245.1
         },
         {
-          "strike": 38250.0,
-          "call_gex": 0.15,
-          "put_gex": -2.24,
-          "net_gex": -2.09
+          "strike": 36600.0,
+          "call_gex": 1.74,
+          "put_gex": -135.99,
+          "net_gex": -134.24,
+          "vex": 4.92,
+          "gex_plus": -129.33,
+          "w1_call": 0.0,
+          "w1_put": -0.1,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.45,
+          "mth_put": -23.17,
+          "fri_call": 0.3,
+          "fri_put": -112.72
         },
         {
-          "strike": 38300.0,
-          "call_gex": 3.26,
-          "put_gex": -12.46,
-          "net_gex": -9.2
+          "strike": 36700.0,
+          "call_gex": 1.92,
+          "put_gex": -109.72,
+          "net_gex": -107.81,
+          "vex": 3.22,
+          "gex_plus": -104.59,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.92,
+          "mth_put": -21.08,
+          "fri_call": 0.0,
+          "fri_put": -88.64
         },
         {
-          "strike": 38350.0,
+          "strike": 36800.0,
+          "call_gex": 2.69,
+          "put_gex": -318.63,
+          "net_gex": -315.94,
+          "vex": 7.36,
+          "gex_plus": -308.58,
+          "w1_call": 0.0,
+          "w1_put": -0.49,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 2.69,
+          "mth_put": -40.68,
+          "fri_call": 0.0,
+          "fri_put": -277.46
+        },
+        {
+          "strike": 36900.0,
+          "call_gex": 1.05,
+          "put_gex": -135.59,
+          "net_gex": -134.54,
+          "vex": 2.25,
+          "gex_plus": -132.28,
+          "w1_call": 0.3,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.76,
+          "mth_put": -9.23,
+          "fri_call": 0.0,
+          "fri_put": -126.36
+        },
+        {
+          "strike": 37000.0,
+          "call_gex": 29.5,
+          "put_gex": -1180.07,
+          "net_gex": -1150.58,
+          "vex": 11.37,
+          "gex_plus": -1139.21,
+          "w1_call": 0.0,
+          "w1_put": -1.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 22.87,
+          "mth_put": -191.98,
+          "fri_call": 6.62,
+          "fri_put": -987.1
+        },
+        {
+          "strike": 37100.0,
+          "call_gex": 3.65,
+          "put_gex": -213.42,
+          "net_gex": -209.77,
+          "vex": 0.66,
+          "gex_plus": -209.1,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.69,
+          "mth_put": -38.77,
+          "fri_call": 1.96,
+          "fri_put": -174.65
+        },
+        {
+          "strike": 37200.0,
+          "call_gex": 2.52,
+          "put_gex": -111.42,
+          "net_gex": -108.9,
+          "vex": -0.36,
+          "gex_plus": -109.26,
+          "w1_call": 0.0,
+          "w1_put": -0.1,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.54,
+          "mth_put": -13.82,
+          "fri_call": 0.98,
+          "fri_put": -97.5
+        },
+        {
+          "strike": 37300.0,
+          "call_gex": 2.36,
+          "put_gex": -120.75,
+          "net_gex": -118.39,
+          "vex": -1.18,
+          "gex_plus": -119.57,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.92,
+          "mth_put": -13.03,
+          "fri_call": 1.44,
+          "fri_put": -107.72
+        },
+        {
+          "strike": 37400.0,
+          "call_gex": 2.44,
+          "put_gex": -179.47,
+          "net_gex": -177.03,
+          "vex": -2.92,
+          "gex_plus": -179.95,
+          "w1_call": 0.0,
+          "w1_put": -0.4,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.98,
+          "mth_put": -14.5,
+          "fri_call": 0.45,
+          "fri_put": -164.56
+        },
+        {
+          "strike": 37500.0,
+          "call_gex": 39.59,
+          "put_gex": -352.71,
+          "net_gex": -313.12,
+          "vex": -7.21,
+          "gex_plus": -320.33,
+          "w1_call": 0.0,
+          "w1_put": -0.5,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 31.36,
+          "mth_put": -52.27,
+          "fri_call": 8.23,
+          "fri_put": -299.94
+        },
+        {
+          "strike": 37550.0,
+          "call_gex": 0.0,
+          "put_gex": -7.31,
+          "net_gex": -7.31,
+          "vex": -0.2,
+          "gex_plus": -7.51,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.0,
+          "mth_put": -2.26,
+          "fri_call": 0.0,
+          "fri_put": -5.05
+        },
+        {
+          "strike": 37600.0,
+          "call_gex": 3.75,
+          "put_gex": -112.43,
+          "net_gex": -108.68,
+          "vex": -3.27,
+          "gex_plus": -111.95,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 1.2,
+          "mth_put": -34.19,
+          "fri_call": 2.55,
+          "fri_put": -78.24
+        },
+        {
+          "strike": 37650.0,
+          "call_gex": 1.01,
+          "put_gex": -13.14,
+          "net_gex": -12.13,
+          "vex": -0.4,
+          "gex_plus": -12.53,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.0,
+          "mth_put": -1.64,
+          "fri_call": 1.01,
+          "fri_put": -11.5
+        },
+        {
+          "strike": 37700.0,
+          "call_gex": 5.8,
+          "put_gex": -111.55,
+          "net_gex": -105.75,
+          "vex": -3.84,
+          "gex_plus": -109.58,
+          "w1_call": 0.0,
+          "w1_put": -0.2,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 2.37,
+          "mth_put": -15.24,
+          "fri_call": 3.43,
+          "fri_put": -96.11
+        },
+        {
+          "strike": 37750.0,
           "call_gex": 0.29,
-          "put_gex": -3.24,
-          "net_gex": -2.94
+          "put_gex": -30.04,
+          "net_gex": -29.75,
+          "vex": -1.17,
+          "gex_plus": -30.93,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.0,
+          "mth_put": -1.76,
+          "fri_call": 0.29,
+          "fri_put": -28.28
         },
         {
-          "strike": 38400.0,
-          "call_gex": 1.89,
-          "put_gex": -15.3,
-          "net_gex": -13.41
+          "strike": 37800.0,
+          "call_gex": 15.27,
+          "put_gex": -136.79,
+          "net_gex": -121.52,
+          "vex": -5.2,
+          "gex_plus": -126.72,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 2.04,
+          "mth_put": -17.17,
+          "fri_call": 13.23,
+          "fri_put": -119.62
         },
         {
-          "strike": 38450.0,
-          "call_gex": 0.14,
-          "put_gex": -4.19,
-          "net_gex": -4.04
+          "strike": 37850.0,
+          "call_gex": 12.36,
+          "put_gex": -19.25,
+          "net_gex": -6.89,
+          "vex": -0.32,
+          "gex_plus": -7.21,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.43,
+          "mth_put": -1.01,
+          "fri_call": 11.93,
+          "fri_put": -18.24
         },
         {
-          "strike": 38500.0,
-          "call_gex": 21.85,
-          "put_gex": -114.11,
-          "net_gex": -92.26
+          "strike": 37900.0,
+          "call_gex": 1267.94,
+          "put_gex": -64.78,
+          "net_gex": 1203.16,
+          "vex": 60.04,
+          "gex_plus": 1263.2,
+          "w1_call": 0.1,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 514.26,
+          "mth_put": -23.55,
+          "fri_call": 753.58,
+          "fri_put": -41.23
         },
         {
-          "strike": 38550.0,
-          "call_gex": 0.99,
-          "put_gex": -2.54,
-          "net_gex": -1.55
+          "strike": 37950.0,
+          "call_gex": 9.29,
+          "put_gex": -42.45,
+          "net_gex": -33.16,
+          "vex": -1.74,
+          "gex_plus": -34.9,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.0,
+          "mth_put": -2.68,
+          "fri_call": 9.29,
+          "fri_put": -39.76
         },
         {
-          "strike": 38600.0,
-          "call_gex": 71.02,
-          "put_gex": -17.02,
-          "net_gex": 54.0
+          "strike": 38000.0,
+          "call_gex": 613.38,
+          "put_gex": -452.82,
+          "net_gex": 160.56,
+          "vex": 9.47,
+          "gex_plus": 170.04,
+          "w1_call": 0.1,
+          "w1_put": -1.84,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 492.44,
+          "mth_put": -224.03,
+          "fri_call": 120.85,
+          "fri_put": -226.96
         },
         {
-          "strike": 38650.0,
-          "call_gex": 1.52,
-          "put_gex": -18.19,
-          "net_gex": -16.67
+          "strike": 38050.0,
+          "call_gex": 2.01,
+          "put_gex": -33.25,
+          "net_gex": -31.24,
+          "vex": -1.84,
+          "gex_plus": -33.09,
+          "w1_call": 0.0,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 0.0,
+          "mth_put": -3.17,
+          "fri_call": 2.01,
+          "fri_put": -30.08
         },
         {
-          "strike": 38700.0,
-          "call_gex": 36.3,
-          "put_gex": -8.97,
-          "net_gex": 27.32
+          "strike": 38100.0,
+          "call_gex": 456.32,
+          "put_gex": -44.55,
+          "net_gex": 411.76,
+          "vex": 25.53,
+          "gex_plus": 437.29,
+          "w1_call": 0.19,
+          "w1_put": -0.0,
+          "w2_call": 0.0,
+          "w2_put": -0.0,
+          "mth_call": 7.76,
+          "mth_put": -11.98,
+          "fri_call": 448.37,
+          "fri_put": -32.58
+        }
+      ],
+      "weekly_gex": [
+        {
+          "strike": 36300.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
         },
         {
-          "strike": 38750.0,
-          "call_gex": 4.16,
-          "put_gex": -0.8,
-          "net_gex": 3.35
+          "strike": 36400.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
         },
         {
-          "strike": 38800.0,
-          "call_gex": 26.81,
-          "put_gex": -74.63,
-          "net_gex": -47.81
+          "strike": 36500.0,
+          "call_gex": 0.0,
+          "put_gex": -0.38,
+          "net_gex": -0.38
         },
         {
-          "strike": 38850.0,
-          "call_gex": 2.6,
-          "put_gex": -2.73,
-          "net_gex": -0.13
+          "strike": 36600.0,
+          "call_gex": 0.0,
+          "put_gex": -0.1,
+          "net_gex": -0.1
         },
         {
-          "strike": 38900.0,
-          "call_gex": 5.12,
-          "put_gex": -31.99,
-          "net_gex": -26.88
+          "strike": 36700.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
         },
         {
-          "strike": 38950.0,
-          "call_gex": 3.15,
-          "put_gex": -4.4,
-          "net_gex": -1.26
+          "strike": 36800.0,
+          "call_gex": 0.0,
+          "put_gex": -0.49,
+          "net_gex": -0.49
         },
         {
-          "strike": 39000.0,
-          "call_gex": 49.96,
-          "put_gex": -100.04,
-          "net_gex": -50.08
+          "strike": 36900.0,
+          "call_gex": 0.3,
+          "put_gex": -0.0,
+          "net_gex": 0.3
         },
         {
-          "strike": 39050.0,
-          "call_gex": 1.82,
-          "put_gex": -1.7,
-          "net_gex": 0.12
+          "strike": 37000.0,
+          "call_gex": 0.0,
+          "put_gex": -1.0,
+          "net_gex": -1.0
         },
         {
-          "strike": 39100.0,
-          "call_gex": 7.63,
-          "put_gex": -9.41,
-          "net_gex": -1.79
+          "strike": 37100.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
         },
         {
-          "strike": 39150.0,
-          "call_gex": 3.51,
-          "put_gex": -3.27,
-          "net_gex": 0.23
+          "strike": 37200.0,
+          "call_gex": 0.0,
+          "put_gex": -0.1,
+          "net_gex": -0.1
         },
         {
-          "strike": 39200.0,
-          "call_gex": 6.76,
-          "put_gex": -7.9,
-          "net_gex": -1.15
+          "strike": 37300.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
         },
         {
-          "strike": 39250.0,
-          "call_gex": 3.14,
-          "put_gex": -1.91,
-          "net_gex": 1.23
+          "strike": 37400.0,
+          "call_gex": 0.0,
+          "put_gex": -0.4,
+          "net_gex": -0.4
         },
         {
-          "strike": 39300.0,
-          "call_gex": 5.93,
-          "put_gex": -11.42,
-          "net_gex": -5.49
+          "strike": 37500.0,
+          "call_gex": 0.0,
+          "put_gex": -0.5,
+          "net_gex": -0.5
         },
         {
-          "strike": 39350.0,
-          "call_gex": 3.44,
-          "put_gex": -2.47,
-          "net_gex": 0.97
+          "strike": 37550.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
         },
         {
-          "strike": 39400.0,
-          "call_gex": 7.98,
-          "put_gex": -6.4,
-          "net_gex": 1.57
+          "strike": 37600.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
         },
         {
-          "strike": 39450.0,
-          "call_gex": 2.87,
-          "put_gex": -0.41,
-          "net_gex": 2.46
+          "strike": 37650.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
         },
         {
-          "strike": 39500.0,
-          "call_gex": 15.31,
-          "put_gex": -13.01,
-          "net_gex": 2.3
+          "strike": 37700.0,
+          "call_gex": 0.0,
+          "put_gex": -0.2,
+          "net_gex": -0.2
         },
         {
-          "strike": 39550.0,
-          "call_gex": 2.34,
-          "put_gex": -0.29,
-          "net_gex": 2.05
+          "strike": 37750.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
         },
         {
-          "strike": 39600.0,
-          "call_gex": 6.47,
-          "put_gex": -5.81,
-          "net_gex": 0.67
+          "strike": 37800.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
         },
         {
-          "strike": 39650.0,
-          "call_gex": 1.21,
-          "put_gex": -0.09,
-          "net_gex": 1.11
+          "strike": 37850.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
         },
         {
-          "strike": 39700.0,
-          "call_gex": 5.24,
-          "put_gex": -4.06,
-          "net_gex": 1.17
+          "strike": 37900.0,
+          "call_gex": 0.1,
+          "put_gex": -0.0,
+          "net_gex": 0.1
         },
         {
-          "strike": 39750.0,
-          "call_gex": 1.76,
-          "put_gex": -0.18,
-          "net_gex": 1.58
+          "strike": 37950.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
         },
         {
-          "strike": 39800.0,
-          "call_gex": 4.87,
-          "put_gex": -11.19,
+          "strike": 38000.0,
+          "call_gex": 0.1,
+          "put_gex": -1.84,
+          "net_gex": -1.74
+        },
+        {
+          "strike": 38050.0,
+          "call_gex": 0.0,
+          "put_gex": -0.0,
+          "net_gex": 0.0
+        },
+        {
+          "strike": 38100.0,
+          "call_gex": 0.19,
+          "put_gex": -0.0,
+          "net_gex": 0.19
+        }
+      ],
+      "friday_gex": [
+        {
+          "strike": 36300.0,
+          "call_gex": 0.0,
+          "put_gex": -32.18,
+          "net_gex": -32.18
+        },
+        {
+          "strike": 36400.0,
+          "call_gex": 0.19,
+          "put_gex": -43.28,
+          "net_gex": -43.09
+        },
+        {
+          "strike": 36500.0,
+          "call_gex": 0.48,
+          "put_gex": -245.1,
+          "net_gex": -244.62
+        },
+        {
+          "strike": 36600.0,
+          "call_gex": 0.3,
+          "put_gex": -112.72,
+          "net_gex": -112.42
+        },
+        {
+          "strike": 36700.0,
+          "call_gex": 0.0,
+          "put_gex": -88.64,
+          "net_gex": -88.64
+        },
+        {
+          "strike": 36800.0,
+          "call_gex": 0.0,
+          "put_gex": -277.46,
+          "net_gex": -277.46
+        },
+        {
+          "strike": 36900.0,
+          "call_gex": 0.0,
+          "put_gex": -126.36,
+          "net_gex": -126.36
+        },
+        {
+          "strike": 37000.0,
+          "call_gex": 6.62,
+          "put_gex": -987.1,
+          "net_gex": -980.48
+        },
+        {
+          "strike": 37100.0,
+          "call_gex": 1.96,
+          "put_gex": -174.65,
+          "net_gex": -172.68
+        },
+        {
+          "strike": 37200.0,
+          "call_gex": 0.98,
+          "put_gex": -97.5,
+          "net_gex": -96.52
+        },
+        {
+          "strike": 37300.0,
+          "call_gex": 1.44,
+          "put_gex": -107.72,
+          "net_gex": -106.28
+        },
+        {
+          "strike": 37400.0,
+          "call_gex": 0.45,
+          "put_gex": -164.56,
+          "net_gex": -164.11
+        },
+        {
+          "strike": 37500.0,
+          "call_gex": 8.23,
+          "put_gex": -299.94,
+          "net_gex": -291.71
+        },
+        {
+          "strike": 37550.0,
+          "call_gex": 0.0,
+          "put_gex": -5.05,
+          "net_gex": -5.05
+        },
+        {
+          "strike": 37600.0,
+          "call_gex": 2.55,
+          "put_gex": -78.24,
+          "net_gex": -75.69
+        },
+        {
+          "strike": 37650.0,
+          "call_gex": 1.01,
+          "put_gex": -11.5,
+          "net_gex": -10.49
+        },
+        {
+          "strike": 37700.0,
+          "call_gex": 3.43,
+          "put_gex": -96.11,
+          "net_gex": -92.68
+        },
+        {
+          "strike": 37750.0,
+          "call_gex": 0.29,
+          "put_gex": -28.28,
+          "net_gex": -27.99
+        },
+        {
+          "strike": 37800.0,
+          "call_gex": 13.23,
+          "put_gex": -119.62,
+          "net_gex": -106.38
+        },
+        {
+          "strike": 37850.0,
+          "call_gex": 11.93,
+          "put_gex": -18.24,
           "net_gex": -6.32
+        },
+        {
+          "strike": 37900.0,
+          "call_gex": 753.58,
+          "put_gex": -41.23,
+          "net_gex": 712.36
+        },
+        {
+          "strike": 37950.0,
+          "call_gex": 9.29,
+          "put_gex": -39.76,
+          "net_gex": -30.47
+        },
+        {
+          "strike": 38000.0,
+          "call_gex": 120.85,
+          "put_gex": -226.96,
+          "net_gex": -106.11
+        },
+        {
+          "strike": 38050.0,
+          "call_gex": 2.01,
+          "put_gex": -30.08,
+          "net_gex": -28.07
+        },
+        {
+          "strike": 38100.0,
+          "call_gex": 448.37,
+          "put_gex": -32.58,
+          "net_gex": 415.79
+        }
+      ],
+      "monthly_gex": [
+        {
+          "strike": 36300.0,
+          "call_gex": 3.91,
+          "put_gex": -14.28,
+          "net_gex": -10.37
+        },
+        {
+          "strike": 36400.0,
+          "call_gex": 2.77,
+          "put_gex": -24.78,
+          "net_gex": -22.01
+        },
+        {
+          "strike": 36500.0,
+          "call_gex": 3.26,
+          "put_gex": -80.56,
+          "net_gex": -77.3
+        },
+        {
+          "strike": 36600.0,
+          "call_gex": 1.45,
+          "put_gex": -23.17,
+          "net_gex": -21.72
+        },
+        {
+          "strike": 36700.0,
+          "call_gex": 1.92,
+          "put_gex": -21.08,
+          "net_gex": -19.16
+        },
+        {
+          "strike": 36800.0,
+          "call_gex": 2.69,
+          "put_gex": -40.68,
+          "net_gex": -37.99
+        },
+        {
+          "strike": 36900.0,
+          "call_gex": 0.76,
+          "put_gex": -9.23,
+          "net_gex": -8.47
+        },
+        {
+          "strike": 37000.0,
+          "call_gex": 22.87,
+          "put_gex": -191.98,
+          "net_gex": -169.1
+        },
+        {
+          "strike": 37100.0,
+          "call_gex": 1.69,
+          "put_gex": -38.77,
+          "net_gex": -37.08
+        },
+        {
+          "strike": 37200.0,
+          "call_gex": 1.54,
+          "put_gex": -13.82,
+          "net_gex": -12.28
+        },
+        {
+          "strike": 37300.0,
+          "call_gex": 0.92,
+          "put_gex": -13.03,
+          "net_gex": -12.11
+        },
+        {
+          "strike": 37400.0,
+          "call_gex": 1.98,
+          "put_gex": -14.5,
+          "net_gex": -12.52
+        },
+        {
+          "strike": 37500.0,
+          "call_gex": 31.36,
+          "put_gex": -52.27,
+          "net_gex": -20.91
+        },
+        {
+          "strike": 37550.0,
+          "call_gex": 0.0,
+          "put_gex": -2.26,
+          "net_gex": -2.26
+        },
+        {
+          "strike": 37600.0,
+          "call_gex": 1.2,
+          "put_gex": -34.19,
+          "net_gex": -32.99
+        },
+        {
+          "strike": 37650.0,
+          "call_gex": 0.0,
+          "put_gex": -1.64,
+          "net_gex": -1.64
+        },
+        {
+          "strike": 37700.0,
+          "call_gex": 2.37,
+          "put_gex": -15.24,
+          "net_gex": -12.87
+        },
+        {
+          "strike": 37750.0,
+          "call_gex": 0.0,
+          "put_gex": -1.76,
+          "net_gex": -1.76
+        },
+        {
+          "strike": 37800.0,
+          "call_gex": 2.04,
+          "put_gex": -17.17,
+          "net_gex": -15.13
+        },
+        {
+          "strike": 37850.0,
+          "call_gex": 0.43,
+          "put_gex": -1.01,
+          "net_gex": -0.58
+        },
+        {
+          "strike": 37900.0,
+          "call_gex": 514.26,
+          "put_gex": -23.55,
+          "net_gex": 490.71
+        },
+        {
+          "strike": 37950.0,
+          "call_gex": 0.0,
+          "put_gex": -2.68,
+          "net_gex": -2.68
+        },
+        {
+          "strike": 38000.0,
+          "call_gex": 492.44,
+          "put_gex": -224.03,
+          "net_gex": 268.41
+        },
+        {
+          "strike": 38050.0,
+          "call_gex": 0.0,
+          "put_gex": -3.17,
+          "net_gex": -3.17
+        },
+        {
+          "strike": 38100.0,
+          "call_gex": 7.76,
+          "put_gex": -11.98,
+          "net_gex": -4.22
         }
       ]
     }
@@ -21805,7 +15061,64 @@ window.GEX_EMBEDDED_DATA = {
   },
   "institutional_5day_history": [
     {
-      "date": "12/10 (四)",
+      "date": "12/11 (五)",
+      "top5_net": null,
+      "top10_net": null,
+      "top5_spec_net": null,
+      "top10_spec_net": null,
+      "lt_near": {
+        "top5_net": null,
+        "top10_net": null,
+        "top5_spec_net": null,
+        "top10_spec_net": null
+      },
+      "lt_far": {
+        "top5_net": null,
+        "top10_net": null,
+        "top5_spec_net": null,
+        "top10_spec_net": null
+      },
+      "lt_total": {
+        "top5_net": null,
+        "top10_net": null,
+        "top5_spec_net": null,
+        "top10_spec_net": null
+      },
+      "opt_lt_call_top5_net": null,
+      "opt_lt_call_top10_net": null,
+      "opt_lt_call_top5_spec_net": null,
+      "opt_lt_call_top10_spec_net": null,
+      "opt_lt_call_week": null,
+      "opt_lt_call_total": null,
+      "opt_lt_put_top5_net": null,
+      "opt_lt_put_top10_net": null,
+      "opt_lt_put_top5_spec_net": null,
+      "opt_lt_put_top10_spec_net": null,
+      "opt_lt_put_week": null,
+      "opt_lt_put_total": null,
+      "foreign_fut_net": -100001,
+      "trust_fut_net": 99181,
+      "itrust_fut_net": 99181,
+      "dealer_fut_net": -2287,
+      "foreign_stock_net": null,
+      "trust_stock_net": null,
+      "itrust_stock_net": null,
+      "dealer_stock_net": null,
+      "total_stock_net": null,
+      "foreign_opt_net": null,
+      "trust_opt_net": null,
+      "itrust_opt_net": null,
+      "dealer_opt_net": null,
+      "foreign_opt_call_net": null,
+      "foreign_opt_put_net": null,
+      "trust_opt_call_net": null,
+      "trust_opt_put_net": null,
+      "dealer_opt_call_net": null,
+      "dealer_opt_put_net": null,
+      "pc_ratio": 104.05,
+      "has_snapshot": false
+    },
+    {
       "top5_net": 31320,
       "top10_net": 16264,
       "top5_spec_net": 31320,
@@ -21880,6 +15193,7 @@ window.GEX_EMBEDDED_DATA = {
       "dealer_opt_call_net": 5.75,
       "dealer_opt_put_net": 1.48,
       "pc_ratio": 54.83,
+      "date": "12/10 (四)",
       "has_snapshot": true
     },
     {
@@ -22115,95 +15429,27 @@ window.GEX_EMBEDDED_DATA = {
       "pc_ratio": 54.86,
       "date": "12/7 (一)",
       "has_snapshot": true
-    },
-    {
-      "top5_net": 36274,
-      "top10_net": 16697,
-      "top5_spec_net": 36274,
-      "top10_spec_net": 13582,
-      "lt_near": {
-        "top5_net": 38176,
-        "top10_net": 16956,
-        "top5_spec_net": 38176,
-        "top10_spec_net": 15447
-      },
-      "lt_far": {
-        "top5_net": -1902,
-        "top10_net": -259,
-        "top5_spec_net": -1902,
-        "top10_spec_net": -1865
-      },
-      "lt_total": {
-        "top5_net": 36274,
-        "top10_net": 16697,
-        "top5_spec_net": 36274,
-        "top10_spec_net": 13582
-      },
-      "opt_lt_call_top5_net": -6108,
-      "opt_lt_call_top10_net": -6970,
-      "opt_lt_call_top5_spec_net": -6518,
-      "opt_lt_call_top10_spec_net": -4913,
-      "opt_lt_call_week": {
-        "top5_net": -4891,
-        "top10_net": -3823,
-        "top5_spec_net": -6293,
-        "top10_spec_net": -7379
-      },
-      "opt_lt_call_total": {
-        "top5_net": -6108,
-        "top10_net": -6970,
-        "top5_spec_net": -6518,
-        "top10_spec_net": -4913
-      },
-      "opt_lt_put_top5_net": 615,
-      "opt_lt_put_top10_net": 1472,
-      "opt_lt_put_top5_spec_net": -2855,
-      "opt_lt_put_top10_spec_net": -2040,
-      "opt_lt_put_week": {
-        "top5_net": 1856,
-        "top10_net": 1872,
-        "top5_spec_net": -388,
-        "top10_spec_net": -261
-      },
-      "opt_lt_put_total": {
-        "top5_net": 615,
-        "top10_net": 1472,
-        "top5_spec_net": -2855,
-        "top10_spec_net": -2040
-      },
-      "foreign_fut_net": -103586,
-      "trust_fut_net": 101523,
-      "itrust_fut_net": 101523,
-      "dealer_fut_net": -1966,
-      "foreign_stock_net": -412.18,
-      "trust_stock_net": 74.05,
-      "itrust_stock_net": 74.05,
-      "dealer_stock_net": -49.21,
-      "total_stock_net": -387.34,
-      "foreign_opt_net": 5.81,
-      "trust_opt_net": -8.27,
-      "itrust_opt_net": -8.27,
-      "dealer_opt_net": 3.55,
-      "foreign_opt_call_net": 5.35,
-      "foreign_opt_put_net": 0.46,
-      "trust_opt_call_net": -8.3,
-      "trust_opt_put_net": 0.03,
-      "dealer_opt_call_net": 2.59,
-      "dealer_opt_put_net": 0.96,
-      "pc_ratio": 57.9,
-      "date": "12/4 (五)",
-      "has_snapshot": true
     }
   ],
   "night_institutional_5day_history": [
     {
-      "date": "12/10 (四)",
+      "date": "12/11 (五)",
+      "foreign_tx": 1606,
+      "foreign_tx_amt": 123.73,
+      "foreign_mtx": 519,
+      "foreign_micro": -7730,
+      "dealer_tx": 100,
+      "dealer_tx_amt": 7.75,
+      "has_snapshot": true
+    },
+    {
       "foreign_tx": -1610,
       "foreign_tx_amt": -126.57,
       "foreign_mtx": -834,
       "foreign_micro": 640,
       "dealer_tx": 219,
       "dealer_tx_amt": 17.28,
+      "date": "12/10 (四)",
       "has_snapshot": true
     },
     {
@@ -22235,40 +15481,30 @@ window.GEX_EMBEDDED_DATA = {
       "dealer_tx_amt": -15.1,
       "date": "12/7 (一)",
       "has_snapshot": true
-    },
-    {
-      "foreign_tx": -604,
-      "foreign_tx_amt": -51.52,
-      "foreign_mtx": -1546,
-      "foreign_micro": -4398,
-      "dealer_tx": 629,
-      "dealer_tx_amt": 52.25,
-      "date": "12/4 (五)",
-      "has_snapshot": true
     }
   ],
   "institutional_sentiment": {
-    "tag": "📉 顯著加碼加空",
+    "tag": "⚖️ 中性觀望 / 微幅調整",
     "foreign_net_oi": -100001,
-    "daily_change": -2538,
-    "notional_billion": 191.3,
-    "description": "外資單日加碼空單 -2,538 口（約 -191.3 億 TWD 契約金額），防守避險需求上升。"
+    "daily_change": 0,
+    "notional_billion": 0.0,
+    "description": "外資單日微幅變動 +0 口（約 +0.0 億 TWD），法人維持既有防守姿態。"
   },
   "executive_digest": {
-    "futures_summary": "📈 <strong>期貨籌碼動向 (Futures Audit)</strong>：前五大淨部位 <code>+31,320 口</code>、前十大 <code>+16,264 口</code>，特定法人淨部位 <code>+31,320 口</code>。外資台指期未平倉空單 <code>-100,001 口</code>（單日變動 <code>-2,538 口</code>，約合 <code>191.3 億 TWD</code> 契約金額）。📉 顯著加碼加空。",
-    "cash_summary": "💰 <strong>現貨買賣超動向 (Cash Market Audit)</strong>：三大法人現貨合計買賣超 <code>-69.14 億 TWD</code>！其中「外資 <code>-82.98 億</code>」、「投信 <code>+18.43 億</code>」與「自營商 <code>-4.58 億</code>」。",
-    "options_structure": "🎯 <strong>選擇權莊家結構 (Options Matrix)</strong>：外資 Call 買權 <code>+6.06 億</code> 與 Put 賣權 <code>+0.28 億</code>；投信買權 <code>-12.35 億</code>。全場 <strong>Call Wall 天花板</strong> 鎖在 <code>37,900.0 點</code>，<strong>Put Wall 地板</strong> 固守於 <code>37,000.0 點</code>。",
-    "sentiment_audit": "📊 <strong>籌碼體質與散戶比率 (Sentiment Audit)</strong>：小台與微台散戶指標維繫避險運作。全市場 P/C Ratio 站在 <code>54.8%</code> (🟢 偏空看壓)，莊家下檔防守支撐力道尚存。",
-    "settlement_outlook": "🔮 <strong>結算展望與操作指南 (Trading Guide)</strong>：現價 (<code>37,695.0</code>) 處於 Zero Gamma (<code>37,850.3 點</code>) 下方之「負 Gamma 避險助跌區」。留意 <code>37,000.0 點</code> Put Wall 支撐關卡防守，若失守恐引發多頭停損賣壓。"
+    "futures_summary": "📈 <strong>期貨籌碼動向 (Futures Audit)</strong>：大額交易人未平倉數據暫時無法取得。",
+    "cash_summary": "💰 <strong>現貨買賣超動向 (Cash Market Audit)</strong>：三大法人現貨買賣超數據暫時無法取得。",
+    "options_structure": "🎯 <strong>選擇權莊家結構 (Options Matrix)</strong>：法人選擇權買賣權未平倉數據暫時無法取得。",
+    "sentiment_audit": "📊 <strong>籌碼體質與散戶比率 (Sentiment Audit)</strong>：小台與微台散戶指標維繫避險運作。全市場 P/C Ratio 站在 <code>104.0%</code> (🟢 偏空看壓)，莊家下檔防守支撐力道尚存。",
+    "settlement_outlook": "🔮 <strong>結算展望與操作指南 (Trading Guide)</strong>：現價 (<code>37,085.0</code>) 處於 Zero Gamma (<code>37,850.3 點</code>) 下方之「負 Gamma 避險助跌區」。留意 <code>37,000.0 點</code> Put Wall 支撐關卡防守，若失守恐引發多頭停損賣壓。"
   },
   "microstructure_summary": {
-    "session_phase": "NIGHT_SETTLED",
-    "phase_label": "🌙 夜盤 05:00 定案",
-    "active_price": 37695.0,
+    "session_phase": "DAY_LIVE",
+    "phase_label": "🔥 日盤盤中 (Live)",
+    "active_price": 37085.0,
     "regime_label": "🟢 負 Gamma 波動度放大區 (避險引爆)",
     "theme_color": "bear",
-    "flip_dist": 155.3,
-    "full_html": "\n        <p style=\"margin-bottom: 8px; line-height: 1.7; font-size: 0.88rem;\"><span style=\"color: var(--put-color); font-weight: 700;\">⚠️ 警告！標的物價格 (37,695.0) 已跌破 Zero Gamma 轉折點 (37,850.3)</span>，做市商順風追跌殺跌，盤中波動度恐劇烈飆升！</p>\n        <p style=\"margin-bottom: 8px; line-height: 1.7; font-size: 0.88rem;\">📏 <strong>轉折距離位移</strong>：價格距 Gamma 轉折點 (<span style=\"color: var(--primary-accent); font-weight:700;\">37,850.3 點</span>) 相差 <span style=\"color: var(--gold-accent); font-weight:700;\">155.3 點</span>。</p>\n        <p style=\"margin-bottom: 0; line-height: 1.7; font-size: 0.88rem;\">🛑 <strong>Call Wall 賣壓牆</strong>：天花板位於 <span style=\"color: var(--gold-accent); font-weight: 700;\">37,900.0 點</span> (距現價 205 點)。 &nbsp; 🛡️ <strong>Put Wall 支撐牆</strong>：地板位於 <span style=\"color: var(--primary-accent); font-weight: 700;\">37,000.0 點</span> (距現價 695 點)。</p>\n        "
+    "flip_dist": 765.3,
+    "full_html": "\n        <p style=\"margin-bottom: 8px; line-height: 1.7; font-size: 0.88rem;\"><span style=\"color: var(--put-color); font-weight: 700;\">⚠️ 警告！標的物價格 (37,085.0) 已跌破 Zero Gamma 轉折點 (37,850.3)</span>，做市商順風追跌殺跌，盤中波動度恐劇烈飆升！</p>\n        <p style=\"margin-bottom: 8px; line-height: 1.7; font-size: 0.88rem;\">📏 <strong>轉折距離位移</strong>：價格距 Gamma 轉折點 (<span style=\"color: var(--primary-accent); font-weight:700;\">37,850.3 點</span>) 相差 <span style=\"color: var(--gold-accent); font-weight:700;\">765.3 點</span>。</p>\n        <p style=\"margin-bottom: 0; line-height: 1.7; font-size: 0.88rem;\">🛑 <strong>Call Wall 賣壓牆</strong>：天花板位於 <span style=\"color: var(--gold-accent); font-weight: 700;\">37,900.0 點</span> (距現價 815 點)。 &nbsp; 🛡️ <strong>Put Wall 支撐牆</strong>：地板位於 <span style=\"color: var(--primary-accent); font-weight: 700;\">37,000.0 點</span> (距現價 85 點)。</p>\n        "
   },
   "hot_money_digest": {
     "current_fx": {
@@ -22279,10 +15515,10 @@ window.GEX_EMBEDDED_DATA = {
         "pct": -0.03
       },
       "dxy": {
-        "date": "12/10 (四)",
-        "price": 105.7,
-        "change": 1.05,
-        "pct": 1.0
+        "date": "12/11 (五)",
+        "price": 105.63,
+        "change": 0.98,
+        "pct": 0.94
       },
       "usdjpy": {
         "date": "12/10 (四)",
@@ -22382,24 +15618,24 @@ window.GEX_EMBEDDED_DATA = {
           "pct": -0.09
         },
         {
-          "date": "12/10 (四)",
-          "price": 105.7,
-          "change": 1.05,
-          "pct": 1.0
+          "date": "12/11 (五)",
+          "price": 105.63,
+          "change": 0.98,
+          "pct": 0.94
         }
       ]
     },
-    "hot_money_summary_html": "\n    <div class=\"hot-money-card neutral\" style=\"padding: 14px 18px;\">\n        <h4 style=\"margin: 0 0 6px 0; color: var(--gold-accent); font-size: 1.05rem; display: flex; align-items: center; gap: 8px;\">\n            <span>🌐 國際熱錢動向與匯率趨勢解讀 (Hot Money Digest)</span>\n        </h4>\n        <p style=\"margin-bottom: 6px; font-size: 0.95rem; line-height: 1.6;\"><strong>⚖️ <span style=\"color: var(--gold-accent); font-weight: 700;\">台幣盤整觀望 (資金量能平穩)</span></strong></p>\n        <p style=\"font-size: 0.88rem; line-height: 1.65; color: var(--text-main); margin-bottom: 12px;\">美元/台幣移於 <span style=\"color: var(--gold-accent); font-weight: 700;\">33.01</span> 附近（變動微幅）。外資匯入匯出量大致均衡，觀望氛圍較濃。</p>\n        <div style=\"display: flex; gap: 20px; flex-wrap: wrap; font-size: 0.85rem; background: rgba(0,0,0,0.25); padding: 8px 12px; border-radius: 6px;\">\n            <span>💵 <strong>美元指數 (DXY)</strong>: <code>105.7</code> (全球資金吸鐵石)</span>\n            <span>💴 <strong>美元/日圓 (USD/JPY)</strong>: <code>161.06</code> (套利平倉風險指標)</span>\n        </div>\n    </div>\n    "
+    "hot_money_summary_html": "\n    <div class=\"hot-money-card neutral\" style=\"padding: 14px 18px;\">\n        <h4 style=\"margin: 0 0 6px 0; color: var(--gold-accent); font-size: 1.05rem; display: flex; align-items: center; gap: 8px;\">\n            <span>🌐 國際熱錢動向與匯率趨勢解讀 (Hot Money Digest)</span>\n        </h4>\n        <p style=\"margin-bottom: 6px; font-size: 0.95rem; line-height: 1.6;\"><strong>⚖️ <span style=\"color: var(--gold-accent); font-weight: 700;\">台幣盤整觀望 (資金量能平穩)</span></strong></p>\n        <p style=\"font-size: 0.88rem; line-height: 1.65; color: var(--text-main); margin-bottom: 12px;\">美元/台幣移於 <span style=\"color: var(--gold-accent); font-weight: 700;\">33.01</span> 附近（變動微幅）。外資匯入匯出量大致均衡，觀望氛圍較濃。</p>\n        <div style=\"display: flex; gap: 20px; flex-wrap: wrap; font-size: 0.85rem; background: rgba(0,0,0,0.25); padding: 8px 12px; border-radius: 6px;\">\n            <span>💵 <strong>美元指數 (DXY)</strong>: <code>105.63</code> (全球資金吸鐵石)</span>\n            <span>💴 <strong>美元/日圓 (USD/JPY)</strong>: <code>161.06</code> (套利平倉風險指標)</span>\n        </div>\n    </div>\n    "
   },
   "night_institutional_trading": {
-    "tx_foreign_net_vol": -1610,
-    "tx_foreign_net_amt": -126.57,
-    "tx_dealer_net_vol": 219,
-    "tx_dealer_net_amt": 17.28,
-    "mini_foreign_net_vol": -834,
-    "micro_foreign_net_vol": 640,
-    "night_sentiment": "⚠️ 外資夜盤重手避險加空",
-    "night_summary_text": "💡 <strong>夜盤籌碼白話解讀</strong>：⚠️ 警訊！外資夜盤大台重手加空 -1,610 口（約 -126.57 億 TWD），防範開盤下探。",
+    "tx_foreign_net_vol": 1606,
+    "tx_foreign_net_amt": 123.73,
+    "tx_dealer_net_vol": 100,
+    "tx_dealer_net_amt": 7.75,
+    "mini_foreign_net_vol": 519,
+    "micro_foreign_net_vol": -7730,
+    "night_sentiment": "🔥 外資夜盤大幅回補追多",
+    "night_summary_text": "💡 <strong>夜盤籌碼白話解讀</strong>：外資夜盤大台大舉回補 +1,606 口（約 +123.73 億 TWD），多頭反攻避險賣壓消化。",
     "is_live": true
   },
   "retail_mini_ratio": -11.16,
@@ -22410,12 +15646,12 @@ window.GEX_EMBEDDED_DATA = {
       "long_oi": 22224,
       "short_oi": 25924,
       "net_oi": -3700,
-      "daily_change": 1920,
-      "total_oi": 33147,
-      "near_oi": 26726,
+      "daily_change": 0,
+      "total_oi": null,
+      "near_oi": null,
       "ratio": -11.16,
       "total_ratio": -11.16,
-      "prev_ratio": -15.75,
+      "prev_ratio": -11.16,
       "sentiment_tag": "🟢 散戶偏空看撐"
     },
     "micro_tmf": {
@@ -22423,54 +15659,54 @@ window.GEX_EMBEDDED_DATA = {
       "long_oi": 72527,
       "short_oi": 40636,
       "net_oi": 31891,
-      "daily_change": 370,
-      "total_oi": 91869,
-      "near_oi": 69115,
+      "daily_change": 0,
+      "total_oi": null,
+      "near_oi": null,
       "ratio": 34.71,
       "total_ratio": 34.71,
-      "prev_ratio": 34.41,
+      "prev_ratio": 34.71,
       "sentiment_tag": "🔴 散戶極度做多 (軋空看壓)"
     },
     "broker_snapshot": {
       "foreign_mtx_net": 3729,
-      "foreign_mtx_change": -1155,
+      "foreign_mtx_change": 0,
       "foreign_tx_net": -100001,
-      "foreign_tx_change": -2538,
+      "foreign_tx_change": 0,
       "foreign_call_net": 6.06,
-      "foreign_call_change": -0.020000000000000462,
+      "foreign_call_change": 0.0,
       "foreign_put_net": 0.28,
-      "foreign_put_change": 0.13000000000000003,
+      "foreign_put_change": 0.0,
       "vix_index": 40.57,
       "vix_change": -2.02,
       "market_turnover": null
     },
-    "sentiment_summary_html": "\n    <p style=\"margin-bottom: 6px;\">&#128161; <strong>散戶籌碼動向</strong>：小台散戶多空比為 <span style=\"color: var(--put-color); font-weight:700;\">-11.16%</span>（全月合計未沖銷契約數為基準，淨部位 -3,700 口／近月單一契約月基準 -13.84%），微台多空比為 <span style=\"color: var(--call-color); font-weight:700;\">+34.71%</span>（淨部位 +31,891 口／近月單一契約月基準 +46.14%）。小台：🟢 散戶偏空看撐；微台：🔴 散戶極度做多 (軋空看壓)。</p>\n    <p style=\"margin-bottom: 0;\">&#9878; <strong>外資與 VIX 波動度觀測</strong>：台指 VIX 波動率指數最新為 <span style=\"color: #ff5252; font-weight:700;\">40.57</span> (-2.02)，市場處於極度恐慌區（VIX 高於 22）。</p>\n    "
+    "sentiment_summary_html": "\n    <p style=\"margin-bottom: 6px;\">&#128161; <strong>散戶籌碼動向</strong>：小台散戶多空比為 <span style=\"color: var(--put-color); font-weight:700;\">-11.16%</span>（全月合計未沖銷契約數為基準，淨部位 -3,700 口／近月單一契約月基準 -11.16%），微台多空比為 <span style=\"color: var(--call-color); font-weight:700;\">+34.71%</span>（淨部位 +31,891 口／近月單一契約月基準 +34.71%）。小台：🟢 散戶偏空看撐；微台：🔴 散戶極度做多 (軋空看壓)。</p>\n    <p style=\"margin-bottom: 0;\">&#9878; <strong>外資與 VIX 波動度觀測</strong>：台指 VIX 波動率指數最新為 <span style=\"color: #ff5252; font-weight:700;\">40.57</span> (-2.02)，市場處於極度恐慌區（VIX 高於 22）。</p>\n    "
   },
   "specific_traders": {
-    "top5_specific_net": 31320,
-    "top10_specific_net": 14304,
-    "top5_large_net": 31320,
-    "top10_large_net": 16264,
-    "foreign_tx_net": -100001,
-    "divergence_tag": "🟡 避險套利分歧 (特法做多/勿盲目追空)",
-    "divergence_desc": "外資期貨淨留倉偏空 (-100,001口)，但前五大特法淨多單高達 +31,320口，顯示法人在現貨一籃子股票進行對沖套利，切勿盲目追空。",
-    "divergence_state": "HEDGING_ARBITRAGE"
+    "top5_specific_net": null,
+    "top10_specific_net": null,
+    "top5_large_net": null,
+    "top10_large_net": null,
+    "foreign_tx_net": null,
+    "divergence_tag": "⚪ 無即時數據",
+    "divergence_desc": "大額交易人特定法人部位或外資期貨未平倉數據暫時無法取得。",
+    "divergence_state": "UNAVAILABLE"
   },
-  "total_vex": 132.44,
-  "total_gex_val": 1598.15,
-  "total_gex_plus": 1730.59,
+  "total_vex": 114.77,
+  "total_gex_val": -1881.2,
+  "total_gex_plus": -1766.43,
   "sector_capital_rotation": {
     "title": "📊 8 大主題族群個股期貨資金輪動矩陣",
     "note": "占比＝族群個股期貨成交值（口數×近月收盤價×契約單位）占全部個股期貨成交值的比例，由期交所官方成交量估算；漲跌幅為族群內標準契約的簡單平均；主題分類為本專案自訂，不是證交所產業別。",
-    "last_updated": "2026-12-11 08:31",
+    "last_updated": "2026-12-11 09:26",
     "sectors": [
       {
         "name": "💻 半導體與晶圓代工",
         "code": "semicon_tech",
-        "share_pct": 40.8,
-        "change_pct": "-0.4%",
-        "status": "❄️ 賣壓顯著拉回",
-        "color": "var(--put-color)",
+        "share_pct": 41.2,
+        "change_pct": "+0.6%",
+        "status": "📈 買盤點火吸金",
+        "color": "var(--call-color)",
         "top_stocks": [
           "聯電期",
           "台積電期",
@@ -22580,12 +15816,12 @@ window.GEX_EMBEDDED_DATA = {
       "spot_price": 2110.0,
       "spot_volume": 28217,
       "spot_date": "2026-12-10",
-      "fut_price": 2045.0,
+      "fut_price": 2116.0,
       "fut_volume": 31688,
-      "basis": -65.0,
-      "basis_tag": "🟢 逆價差",
-      "change_pct": -3.36,
-      "point_contrib": -584.9,
+      "basis": 6.0,
+      "basis_tag": "🔴 正價差",
+      "change_pct": 0.0,
+      "point_contrib": 0.0,
       "volume": 31688,
       "ex_date": "09/18",
       "ex_dividend": 4.0,
@@ -22620,7 +15856,7 @@ window.GEX_EMBEDDED_DATA = {
       "intent_desc": "現貨賣出/借券 + 期貨大戶買進多單 (逆價差套利)",
       "is_top10_buy": false,
       "is_top10_sell": false,
-      "trend": "Bear"
+      "trend": "Bull"
     },
     {
       "code": "1802",
@@ -22682,12 +15918,12 @@ window.GEX_EMBEDDED_DATA = {
       "spot_price": 88.1,
       "spot_volume": 57114,
       "spot_date": "2026-12-10",
-      "fut_price": 86.2,
+      "fut_price": 88.2,
       "fut_volume": 16747,
-      "basis": -1.9,
-      "basis_tag": "🟢 逆價差",
-      "change_pct": -2.27,
-      "point_contrib": -1.7,
+      "basis": 0.1,
+      "basis_tag": "🔴 正價差",
+      "change_pct": 1.85,
+      "point_contrib": 1.4,
       "volume": 16747,
       "ex_date": "07/02",
       "ex_dividend": 3.0,
@@ -22722,7 +15958,7 @@ window.GEX_EMBEDDED_DATA = {
       "intent_desc": "現貨法人買進 + 期貨大戶放空避險 (鎖定獲利/除息保護)",
       "is_top10_buy": false,
       "is_top10_sell": false,
-      "trend": "Bear"
+      "trend": "Bull"
     },
     {
       "code": "3105F",
@@ -22886,12 +16122,12 @@ window.GEX_EMBEDDED_DATA = {
       "spot_price": 91.1,
       "spot_volume": 86152,
       "spot_date": "2026-12-10",
-      "fut_price": 88.3,
+      "fut_price": 91.3,
       "fut_volume": 12922,
-      "basis": -2.8,
-      "basis_tag": "🟢 逆價差",
-      "change_pct": -3.23,
-      "point_contrib": -4.4,
+      "basis": 0.2,
+      "basis_tag": "🔴 正價差",
+      "change_pct": 0.72,
+      "point_contrib": 1.0,
       "volume": 12922,
       "ex_date": "07/16",
       "ex_dividend": 1.0,
@@ -22926,7 +16162,7 @@ window.GEX_EMBEDDED_DATA = {
       "intent_desc": "現貨賣出/借券 + 期貨大戶買進多單 (逆價差套利)",
       "is_top10_buy": false,
       "is_top10_sell": false,
-      "trend": "Bear"
+      "trend": "Bull"
     },
     {
       "code": "2355",
@@ -22988,12 +16224,12 @@ window.GEX_EMBEDDED_DATA = {
       "spot_price": 2110.0,
       "spot_volume": 28217,
       "spot_date": "2026-12-10",
-      "fut_price": 2043.0,
+      "fut_price": 2116.0,
       "fut_volume": 12378,
-      "basis": -67.0,
-      "basis_tag": "🟢 逆價差",
-      "change_pct": -3.45,
-      "point_contrib": -600.6,
+      "basis": 6.0,
+      "basis_tag": "🔴 正價差",
+      "change_pct": 0.0,
+      "point_contrib": 0.0,
       "volume": 12378,
       "ex_date": "12/10",
       "ex_dividend": 7.00000137,
@@ -23028,7 +16264,7 @@ window.GEX_EMBEDDED_DATA = {
       "intent_desc": "現貨賣出/借券 + 期貨大戶買進多單 (逆價差套利)",
       "is_top10_buy": false,
       "is_top10_sell": false,
-      "trend": "Bear"
+      "trend": "Bull"
     },
     {
       "code": "8046F",
@@ -23600,12 +16836,12 @@ window.GEX_EMBEDDED_DATA = {
       "spot_price": 91.1,
       "spot_volume": 86152,
       "spot_date": "2026-12-10",
-      "fut_price": 88.2,
+      "fut_price": 91.2,
       "fut_volume": 7517,
-      "basis": -2.9,
-      "basis_tag": "🟢 逆價差",
-      "change_pct": -3.34,
-      "point_contrib": -4.6,
+      "basis": 0.1,
+      "basis_tag": "🔴 正價差",
+      "change_pct": 0.72,
+      "point_contrib": 1.0,
       "volume": 7517,
       "ex_date": "07/16",
       "ex_dividend": 1.0,
@@ -23640,7 +16876,7 @@ window.GEX_EMBEDDED_DATA = {
       "intent_desc": "現貨賣出/借券 + 期貨大戶買進多單 (逆價差套利)",
       "is_top10_buy": false,
       "is_top10_sell": false,
-      "trend": "Bear"
+      "trend": "Bull"
     },
     {
       "code": "2308F",
@@ -26150,11 +19386,11 @@ window.GEX_EMBEDDED_DATA = {
       "spot_price": 26.54,
       "spot_volume": 16238205,
       "spot_date": "2026-12-10",
-      "fut_price": 26.58,
+      "fut_price": 26.52,
       "fut_volume": 1646,
-      "basis": 0.04,
-      "basis_tag": "🔴 正價差",
-      "change_pct": 0.23,
+      "basis": -0.02,
+      "basis_tag": "🟢 逆價差",
+      "change_pct": 0.72,
       "point_contrib": 0.0,
       "volume": 1646,
       "ex_date": "08/18",
@@ -39201,7 +32437,7 @@ window.GEX_EMBEDDED_DATA = {
   "ai_ex_dividend_digest": {
     "title": "籌碼、價差與除權息事件量化焦點摘要（程式規則自動產生）",
     "compliance_note": "⚖️ 合規量化學理分析 (非個別證券建議)",
-    "bullet_1": "🎯 <strong>台指大盤 GEX 位階與動態判讀 (<span style=\"color: var(--gold-accent); font-weight:700;\">37,695.00 點</span>)</strong>：台指現價 <span style=\"color: var(--gold-accent); font-weight:700;\">37,695.00 點</span>，對照 Zero Gamma 轉折點 (<span style=\"color: var(--primary-accent); font-weight:700;\">37,850.3 點</span>)，總 GEX 處於 <span style=\"color: var(--put-color); font-weight:700;\">負 GEX 追殺賣盤區</span>。若持續守穩 <span style=\"color: var(--primary-accent); font-weight:700;\">37,000.0 點 Put Wall 支撐</span>，莊家對沖護盤力道將維繫常態盤整。",
+    "bullet_1": "🎯 <strong>台指大盤 GEX 位階與動態判讀 (<span style=\"color: var(--gold-accent); font-weight:700;\">37,085.00 點</span>)</strong>：台指現價 <span style=\"color: var(--gold-accent); font-weight:700;\">37,085.00 點</span>，對照 Zero Gamma 轉折點 (<span style=\"color: var(--primary-accent); font-weight:700;\">37,850.3 點</span>)，總 GEX 處於 <span style=\"color: var(--put-color); font-weight:700;\">負 GEX 追殺賣盤區</span>。若持續守穩 <span style=\"color: var(--primary-accent); font-weight:700;\">37,000.0 點 Put Wall 支撐</span>，莊家對沖護盤力道將維繫常態盤整。",
     "bullet_2": "🧱 <strong>週月選莊家牆與結算位階 (<span style=\"color: var(--gold-accent); font-weight:700;\">37,900.0 / 37,000.0</span>)</strong>：週月選主力天花板集中於 <span style=\"color: var(--gold-accent); font-weight:700;\">37,900.0 點</span> (Call Wall 週月選衝高壓力柱)；波段防守鐵板位於 <span style=\"color: var(--primary-accent); font-weight:700;\">37,000.0 點</span> (Put Wall 避險防守柱)；結算前夕宜注意轉折點 <span style=\"color: var(--gold-accent); font-weight:700;\">37,850.3 點</span> 之磁吸震盪點位。",
     "bullet_3": "🔥 <strong>Top 10 期交所真實成交量焦點標的</strong>：小型台積電期 (2330F) 與 台玻期 (1802) 為期交所個股期貨成交量前列標的，展現個股期貨交投熱度與動態資金趨勢。",
     "bullet_4": "📅 <strong>近期除權息扣點校正與價差防守</strong>：小型群聯期 (8299F) 12/15 除息 <span style=\"color: var(--gold-accent); font-weight:700;\">$60.47 元</span>，期價逆價差源自常態配息扣點而非看空避險；除息前夕宜對照 TWSE 官方扣點日程表防範價差誤判。"
@@ -39291,9 +32527,9 @@ window.GEX_EMBEDDED_DATA = {
       "summary": "台指VIX 40.6、美股VIX 26.2；DXY/US10Y/VIX 即時報價僅供總經氛圍參考，非量化交易訊號。",
       "dxy": {
         "name": "美元指數 (DXY)",
-        "price": 105.7,
-        "change_pct": 0.03,
-        "trend_label": "▲ 較昨日走升 (+0.03%)",
+        "price": 105.64,
+        "change_pct": -0.03,
+        "trend_label": "▼ 較昨日走弱 (-0.03%)",
         "unit": ""
       },
       "us10y": {
