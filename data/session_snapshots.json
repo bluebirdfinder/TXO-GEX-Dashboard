@@ -2676,17 +2676,17 @@
     "spot_price": 36814.39,
     "otc_price": 290.7,
     "txf_price": 36554.0,
-    "zero_gamma_level": 36404.0,
-    "gex_plus_flip": 36454.0,
-    "call_wall_strike": 37900.0,
+    "zero_gamma_level": 36301.6,
+    "gex_plus_flip": 36301.6,
+    "call_wall_strike": 36600.0,
     "put_wall_strike": 36000.0,
-    "max_pain_strike": 39000.0,
-    "pc_ratio": 967.34,
-    "taifex_vix": 40.57,
+    "max_pain_strike": 36700.0,
+    "pc_ratio": 55.75,
+    "taifex_vix": 42.69,
     "us_vix": 26.23,
     "margin_maint_market": null,
     "margin_maint_stock": null,
     "margin_balance_billion": null,
-    "written_at": "2026-12-11T14:29:08.255281+08:00"
+    "written_at": "2026-12-11T14:43:44.472700+08:00"
   }
 }
