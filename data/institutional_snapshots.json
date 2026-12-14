@@ -6594,11 +6594,11 @@
     "written_at": "2026-12-12T00:45:14.674868"
   },
   "2026-12-14_INST_RETAIL": {
-    "mtx_net_oi": -3820,
-    "mtx_ratio": -12.95,
-    "mtx_total_ratio": -12.95,
-    "mtx_long_oi": 19564,
-    "mtx_short_oi": 23384,
+    "mtx_net_oi": -3407,
+    "mtx_ratio": -9.94,
+    "mtx_total_ratio": -9.94,
+    "mtx_long_oi": 23057,
+    "mtx_short_oi": 26464,
     "tmf_net_oi": 33525,
     "tmf_ratio": 36.93,
     "tmf_total_ratio": 36.93,
@@ -6608,7 +6608,7 @@
     "foreign_call_net": 7.72,
     "foreign_put_net": -0.6,
     "foreign_mtx_net": 3021,
-    "written_at": "2026-12-14T09:28:10.123868"
+    "written_at": "2026-12-14T09:38:38.543839"
   },
   "2026-12-14_INST_NIGHT": {
     "foreign_tx": 2024,
