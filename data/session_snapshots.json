@@ -2749,9 +2749,9 @@
   "2026-12-15_DAY": {
     "date": "2026-12-15",
     "session": "DAY",
-    "spot_price": 36106.37,
-    "otc_price": 281.17,
-    "txf_price": 36123.0,
+    "spot_price": 36072.62,
+    "otc_price": 279.01,
+    "txf_price": 36007.0,
     "zero_gamma_level": 36350.2,
     "gex_plus_flip": 36350.2,
     "call_wall_strike": 36500.0,
@@ -2763,6 +2763,6 @@
     "margin_maint_market": null,
     "margin_maint_stock": null,
     "margin_balance_billion": null,
-    "written_at": "2026-12-15T11:57:59.361522+08:00"
+    "written_at": "2026-12-15T12:56:38.067780+08:00"
   }
 }
