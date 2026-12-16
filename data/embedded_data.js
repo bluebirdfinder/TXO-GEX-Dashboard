@@ -5,7 +5,7 @@ window.GEX_EMBEDDED_DATA = {
   "session_type": "NIGHT",
   "session_name": "🌙 夜盤動態/收盤校正",
   "session_shift": {
-    "txf_shift": 230.0,
+    "txf_shift": 162.0,
     "call_wall_shift": 0.0,
     "put_wall_shift": 0.0,
     "zero_gamma_shift": 0.0,
@@ -20,7 +20,7 @@ window.GEX_EMBEDDED_DATA = {
     "day_gex_plus_flip": 36049.7,
     "day_total_vex": -47.07
   },
-  "last_updated_time": "2026-12-16 15:33",
+  "last_updated_time": "2026-12-16 16:04",
   "spot_price": 36866.52,
   "spot_change": 764.46,
   "spot_change_pct": 2.12,
@@ -28,11 +28,11 @@ window.GEX_EMBEDDED_DATA = {
   "two_change": 10.15,
   "two_change_pct": 3.62,
   "day_txf_price": 36826.0,
-  "night_txf_price": 37056.0,
-  "gex_anchor_price": 37056.0,
+  "night_txf_price": 36988.0,
+  "gex_anchor_price": 36988.0,
   "gex_chain_stale": true,
-  "night_vs_day_close": 230.0,
-  "txf_price": 37056.0,
+  "night_vs_day_close": 162.0,
+  "txf_price": 36988.0,
   "zero_gamma_level": 36049.7,
   "zero_gamma_is_estimate": true,
   "gex_plus_flip": 36049.7,
@@ -47,28 +47,47 @@ window.GEX_EMBEDDED_DATA = {
   "max_pain_strike": 36500.0,
   "data_completeness": {
     "large_trader_futures": false,
-    "large_trader_options": false,
-    "options_matrix": false
+    "large_trader_options": true,
+    "options_matrix": true
   },
   "opt_large_trader": {
     "call": {
-      "week": null,
-      "total": null,
-      "top5_net": null,
-      "top10_net": null,
-      "top5_spec_net": null,
-      "top10_spec_net": null
+      "week": {
+        "top5_net": -8820,
+        "top10_net": -7881,
+        "top5_spec_net": -9895,
+        "top10_spec_net": -9730
+      },
+      "total": {
+        "top5_net": -13915,
+        "top10_net": -12900,
+        "top5_spec_net": -9208,
+        "top10_spec_net": -10130
+      },
+      "top5_net": -13915,
+      "top10_net": -12900,
+      "top5_spec_net": -9208,
+      "top10_spec_net": -10130
     },
     "put": {
-      "week": null,
-      "total": null,
-      "top5_net": null,
-      "top10_net": null,
-      "top5_spec_net": null,
-      "top10_spec_net": null
+      "week": {
+        "top5_net": 1289,
+        "top10_net": 1228,
+        "top5_spec_net": -323,
+        "top10_spec_net": -102
+      },
+      "total": {
+        "top5_net": 700,
+        "top10_net": 1425,
+        "top5_spec_net": 923,
+        "top10_spec_net": 862
+      },
+      "top5_net": 700,
+      "top10_net": 1425,
+      "top5_spec_net": 923,
+      "top10_spec_net": 862
     },
-    "is_live": false,
-    "not_published": true
+    "is_live": true
   },
   "pc_ratio": 33.66,
   "total_gex": [
@@ -1603,7 +1622,7 @@ window.GEX_EMBEDDED_DATA = {
       "margin_maint_published": false,
       "margin_maint_is_estimated": true,
       "margin_balance_billion": 4180.46,
-      "taifex_vix": 40.49,
+      "taifex_vix": 39.1,
       "us_vix": 25.4,
       "has_snapshot": true,
       "margin_bal_1d_chg_pct": null,
@@ -1619,9 +1638,9 @@ window.GEX_EMBEDDED_DATA = {
       "label": "🔥 夜盤 (Live 即時)",
       "date_display": "12/17 (四) 🌙",
       "full_name": "12/17 (四) 夜盤 (Live 即時動態)",
-      "spot_price": 37056.0,
+      "spot_price": 36988.0,
       "two_price": 290.92,
-      "txf_price": 37056.0,
+      "txf_price": 36988.0,
       "zero_gamma_level": 36049.7,
       "gex_plus_flip": 36049.7,
       "zero_gamma_is_estimate": true,
@@ -1629,14 +1648,14 @@ window.GEX_EMBEDDED_DATA = {
       "call_wall_strike": 38000.0,
       "put_wall_strike": 36000.0,
       "max_pain_strike": 36500.0,
-      "shift_vs_prev": 230.0,
+      "shift_vs_prev": 162.0,
       "pc_ratio": 33.66,
       "margin_maint_market": null,
       "margin_maint_stock": null,
       "margin_maint_published": false,
       "margin_maint_is_estimated": true,
       "margin_balance_billion": 4180.46,
-      "taifex_vix": 40.49,
+      "taifex_vix": 39.1,
       "us_vix": 25.4,
       "has_snapshot": true,
       "margin_bal_1d_chg_pct": null,
@@ -1779,7 +1798,7 @@ window.GEX_EMBEDDED_DATA = {
       "margin_maint_published": false,
       "margin_maint_is_estimated": true,
       "margin_balance_billion": 4180.46,
-      "taifex_vix": 40.49,
+      "taifex_vix": 39.1,
       "us_vix": 25.4,
       "has_snapshot": true,
       "margin_bal_1d_chg_pct": null,
@@ -1795,9 +1814,9 @@ window.GEX_EMBEDDED_DATA = {
       "label": "🔥 夜盤 (Live 即時)",
       "date_display": "12/17 (四) 🌙",
       "full_name": "12/17 (四) 夜盤 (Live 即時動態)",
-      "spot_price": 37056.0,
+      "spot_price": 36988.0,
       "two_price": 290.92,
-      "txf_price": 37056.0,
+      "txf_price": 36988.0,
       "zero_gamma_level": 36049.7,
       "gex_plus_flip": 36049.7,
       "zero_gamma_is_estimate": true,
@@ -1805,14 +1824,14 @@ window.GEX_EMBEDDED_DATA = {
       "call_wall_strike": 38000.0,
       "put_wall_strike": 36000.0,
       "max_pain_strike": 36500.0,
-      "shift_vs_prev": 230.0,
+      "shift_vs_prev": 162.0,
       "pc_ratio": 33.66,
       "margin_maint_market": null,
       "margin_maint_stock": null,
       "margin_maint_published": false,
       "margin_maint_is_estimated": true,
       "margin_balance_billion": 4180.46,
-      "taifex_vix": 40.49,
+      "taifex_vix": 39.1,
       "us_vix": 25.4,
       "has_snapshot": true,
       "margin_bal_1d_chg_pct": null,
@@ -1855,37 +1874,57 @@ window.GEX_EMBEDDED_DATA = {
         "top5_spec_net": null,
         "top10_spec_net": null
       },
-      "opt_lt_call_top5_net": null,
-      "opt_lt_call_top10_net": null,
-      "opt_lt_call_top5_spec_net": null,
-      "opt_lt_call_top10_spec_net": null,
-      "opt_lt_call_week": null,
-      "opt_lt_call_total": null,
-      "opt_lt_put_top5_net": null,
-      "opt_lt_put_top10_net": null,
-      "opt_lt_put_top5_spec_net": null,
-      "opt_lt_put_top10_spec_net": null,
-      "opt_lt_put_week": null,
-      "opt_lt_put_total": null,
-      "foreign_fut_net": -93429,
-      "trust_fut_net": 92265,
-      "itrust_fut_net": 92265,
-      "dealer_fut_net": 375,
+      "opt_lt_call_top5_net": -13915,
+      "opt_lt_call_top10_net": -12900,
+      "opt_lt_call_top5_spec_net": -9208,
+      "opt_lt_call_top10_spec_net": -10130,
+      "opt_lt_call_week": {
+        "top5_net": -8820,
+        "top10_net": -7881,
+        "top5_spec_net": -9895,
+        "top10_spec_net": -9730
+      },
+      "opt_lt_call_total": {
+        "top5_net": -13915,
+        "top10_net": -12900,
+        "top5_spec_net": -9208,
+        "top10_spec_net": -10130
+      },
+      "opt_lt_put_top5_net": 700,
+      "opt_lt_put_top10_net": 1425,
+      "opt_lt_put_top5_spec_net": 923,
+      "opt_lt_put_top10_spec_net": 862,
+      "opt_lt_put_week": {
+        "top5_net": 1289,
+        "top10_net": 1228,
+        "top5_spec_net": -323,
+        "top10_spec_net": -102
+      },
+      "opt_lt_put_total": {
+        "top5_net": 700,
+        "top10_net": 1425,
+        "top5_spec_net": 923,
+        "top10_spec_net": 862
+      },
+      "foreign_fut_net": -99571,
+      "trust_fut_net": 94826,
+      "itrust_fut_net": 94826,
+      "dealer_fut_net": 120,
       "foreign_stock_net": 0.56,
       "trust_stock_net": 9.25,
       "itrust_stock_net": 9.25,
       "dealer_stock_net": 33.74,
       "total_stock_net": 43.55,
-      "foreign_opt_net": null,
-      "trust_opt_net": null,
-      "itrust_opt_net": null,
-      "dealer_opt_net": null,
-      "foreign_opt_call_net": null,
-      "foreign_opt_put_net": null,
-      "trust_opt_call_net": null,
-      "trust_opt_put_net": null,
-      "dealer_opt_call_net": null,
-      "dealer_opt_put_net": null,
+      "foreign_opt_net": 4.5,
+      "trust_opt_net": -10.72,
+      "itrust_opt_net": -10.72,
+      "dealer_opt_net": 5.43,
+      "foreign_opt_call_net": 6.22,
+      "foreign_opt_put_net": -1.72,
+      "trust_opt_call_net": -10.74,
+      "trust_opt_put_net": 0.02,
+      "dealer_opt_call_net": 2.85,
+      "dealer_opt_put_net": 2.58,
       "pc_ratio": 33.66,
       "has_snapshot": false
     },
@@ -2211,7 +2250,7 @@ window.GEX_EMBEDDED_DATA = {
       "foreign_micro": 2987,
       "dealer_tx": -388,
       "dealer_tx_amt": -28.19,
-      "has_snapshot": false
+      "has_snapshot": true
     },
     {
       "foreign_tx": -199,
@@ -2255,42 +2294,114 @@ window.GEX_EMBEDDED_DATA = {
     }
   ],
   "institutional_sentiment": {
-    "tag": "⚖️ 中性觀望 / 微幅調整",
-    "foreign_net_oi": -93429,
-    "daily_change": 0,
-    "notional_billion": 0.0,
-    "description": "外資單日微幅變動 +0 口（約 +0.0 億 TWD），法人維持既有防守姿態。"
+    "tag": "⚠️ 暴增高檔避險 / 重手加空",
+    "foreign_net_oi": -99571,
+    "daily_change": -6142,
+    "notional_billion": 454.4,
+    "description": "外資單日重手加空 -6,142 口（約 -454.4 億 TWD 契約金額），高檔下檔避險風險飆升。"
   },
   "executive_digest": {
     "futures_summary": "📈 <strong>期貨籌碼動向 (Futures Audit)</strong>：大額交易人未平倉數據暫時無法取得。",
     "cash_summary": "💰 <strong>現貨買賣超動向 (Cash Market Audit)</strong>：三大法人現貨合計買賣超 <code>+43.55 億 TWD</code>！其中「外資 <code>+0.56 億</code>」、「投信 <code>+9.25 億</code>」與「自營商 <code>+33.74 億</code>」。",
-    "options_structure": "🎯 <strong>選擇權莊家結構 (Options Matrix)</strong>：法人選擇權買賣權未平倉數據暫時無法取得。",
+    "options_structure": "🎯 <strong>選擇權莊家結構 (Options Matrix)</strong>：外資 Call 買權 <code>+6.22 億</code> 與 Put 賣權 <code>-1.72 億</code>；投信買權 <code>-10.74 億</code>。全場 <strong>Call Wall 天花板</strong> 鎖在 <code>38,000.0 點</code>，<strong>Put Wall 地板</strong> 固守於 <code>36,000.0 點</code>。",
     "sentiment_audit": "📊 <strong>籌碼體質與散戶比率 (Sentiment Audit)</strong>：小台與微台散戶指標維繫避險運作。全市場 P/C Ratio 站在 <code>33.7%</code> (🟢 偏空看壓)，莊家下檔防守支撐力道尚存。",
-    "settlement_outlook": "🔮 <strong>結算展望與操作指南 (Trading Guide)</strong>：現價 (<code>37,056.0</code>)，目前找不到 Zero Gamma 轉折點，不判斷 Gamma 區域。請參考 <code>36,000.0 點</code> Put Wall 支撐、<code>38,000.0 點</code> Call Wall 壓力與 <code>36,500.0 點</code> Max Pain；失守支撐時嚴禁盲目承接。"
+    "settlement_outlook": "🔮 <strong>結算展望與操作指南 (Trading Guide)</strong>：現價 (<code>36,988.0</code>)，目前找不到 Zero Gamma 轉折點，不判斷 Gamma 區域。請參考 <code>36,000.0 點</code> Put Wall 支撐、<code>38,000.0 點</code> Call Wall 壓力與 <code>36,500.0 點</code> Max Pain；失守支撐時嚴禁盲目承接。"
   },
   "microstructure_summary": {
     "session_phase": "NIGHT_LIVE",
     "phase_label": "🔥 夜盤盤中 (Live 對沖校正)",
-    "active_price": 37056.0,
+    "active_price": 36988.0,
     "regime_label": "⚪ Gamma 區域無法判斷（找不到 Zero Gamma 轉折點）",
     "theme_color": "neutral",
-    "flip_dist": 1006.3,
-    "full_html": "\n        <p style=\"margin-bottom: 8px; line-height: 1.7; font-size: 0.88rem;\"><span style=\"color: var(--text-muted); font-weight: 600;\">⚪ 目前選擇權結構找不到 Zero Gamma 轉折點，不判斷正／負 Gamma 區域。</span>請改看 Call Wall、Put Wall 與 Max Pain。</p>\n        <p style=\"margin-bottom: 8px; line-height: 1.7; font-size: 0.88rem;\">📏 <strong>轉折距離位移</strong>：目前找不到 Gamma 轉折點，不計算距離。</p>\n        <p style=\"margin-bottom: 0; line-height: 1.7; font-size: 0.88rem;\">🛑 <strong>Call Wall 賣壓牆</strong>：天花板位於 <span style=\"color: var(--gold-accent); font-weight: 700;\">38,000.0 點</span> (距現價 944 點)。 &nbsp; 🛡️ <strong>Put Wall 支撐牆</strong>：地板位於 <span style=\"color: var(--primary-accent); font-weight: 700;\">36,000.0 點</span> (距現價 1056 點)。</p>\n        "
+    "flip_dist": 938.3,
+    "full_html": "\n        <p style=\"margin-bottom: 8px; line-height: 1.7; font-size: 0.88rem;\"><span style=\"color: var(--text-muted); font-weight: 600;\">⚪ 目前選擇權結構找不到 Zero Gamma 轉折點，不判斷正／負 Gamma 區域。</span>請改看 Call Wall、Put Wall 與 Max Pain。</p>\n        <p style=\"margin-bottom: 8px; line-height: 1.7; font-size: 0.88rem;\">📏 <strong>轉折距離位移</strong>：目前找不到 Gamma 轉折點，不計算距離。</p>\n        <p style=\"margin-bottom: 0; line-height: 1.7; font-size: 0.88rem;\">🛑 <strong>Call Wall 賣壓牆</strong>：天花板位於 <span style=\"color: var(--gold-accent); font-weight: 700;\">38,000.0 點</span> (距現價 1012 點)。 &nbsp; 🛡️ <strong>Put Wall 支撐牆</strong>：地板位於 <span style=\"color: var(--primary-accent); font-weight: 700;\">36,000.0 點</span> (距現價 988 點)。</p>\n        "
   },
   "hot_money_digest": {
     "current_fx": {
-      "usdtwd": null,
+      "usdtwd": {
+        "date": "12/16 (三)",
+        "price": 33.17,
+        "change": 0.05,
+        "pct": 0.15
+      },
       "dxy": {
         "date": "12/16 (三)",
-        "price": 106.0,
-        "change": 0.08,
-        "pct": 0.08
+        "price": 106.07,
+        "change": 0.15,
+        "pct": 0.14
       },
-      "usdjpy": null
+      "usdjpy": {
+        "date": "12/16 (三)",
+        "price": 162.03,
+        "change": 0.21,
+        "pct": 0.13
+      }
     },
     "fx_5day_history": {
-      "usdtwd": [],
-      "usdjpy": [],
+      "usdtwd": [
+        {
+          "date": "12/10 (四)",
+          "price": 33.01,
+          "change": -0.01,
+          "pct": -0.03
+        },
+        {
+          "date": "12/11 (五)",
+          "price": 33.1,
+          "change": 0.09,
+          "pct": 0.27
+        },
+        {
+          "date": "12/14 (一)",
+          "price": 33.04,
+          "change": -0.06,
+          "pct": -0.18
+        },
+        {
+          "date": "12/15 (二)",
+          "price": 33.12,
+          "change": 0.08,
+          "pct": 0.24
+        },
+        {
+          "date": "12/16 (三)",
+          "price": 33.17,
+          "change": 0.05,
+          "pct": 0.15
+        }
+      ],
+      "usdjpy": [
+        {
+          "date": "12/10 (四)",
+          "price": 161.06,
+          "change": -0.07,
+          "pct": -0.04
+        },
+        {
+          "date": "12/11 (五)",
+          "price": 161.19,
+          "change": 0.13,
+          "pct": 0.08
+        },
+        {
+          "date": "12/14 (一)",
+          "price": 161.69,
+          "change": 0.5,
+          "pct": 0.31
+        },
+        {
+          "date": "12/15 (二)",
+          "price": 161.82,
+          "change": 0.13,
+          "pct": 0.08
+        },
+        {
+          "date": "12/16 (三)",
+          "price": 162.03,
+          "change": 0.21,
+          "pct": 0.13
+        }
+      ],
       "dxy": [
         {
           "date": "12/09 (三)",
@@ -2318,13 +2429,13 @@ window.GEX_EMBEDDED_DATA = {
         },
         {
           "date": "12/16 (三)",
-          "price": 106.0,
-          "change": 0.08,
-          "pct": 0.08
+          "price": 106.07,
+          "change": 0.15,
+          "pct": 0.14
         }
       ]
     },
-    "hot_money_summary_html": "<div class=\"hot-money-card neutral\" style=\"padding: 14px 18px;\"><p style=\"margin:0;\">⚪ <strong>無即時數據</strong>：usdtwd、usdjpy 官方匯率暫時無法取得，不顯示舊資料或估計值。</p></div>"
+    "hot_money_summary_html": "\n    <div class=\"hot-money-card neutral\" style=\"padding: 14px 18px;\">\n        <h4 style=\"margin: 0 0 6px 0; color: var(--gold-accent); font-size: 1.05rem; display: flex; align-items: center; gap: 8px;\">\n            <span>🌐 國際熱錢動向與匯率趨勢解讀 (Hot Money Digest)</span>\n        </h4>\n        <p style=\"margin-bottom: 6px; font-size: 0.95rem; line-height: 1.6;\"><strong>⚖️ <span style=\"color: var(--gold-accent); font-weight: 700;\">台幣盤整觀望 (資金量能平穩)</span></strong></p>\n        <p style=\"font-size: 0.88rem; line-height: 1.65; color: var(--text-main); margin-bottom: 12px;\">美元/台幣移於 <span style=\"color: var(--gold-accent); font-weight: 700;\">33.17</span> 附近（變動微幅）。外資匯入匯出量大致均衡，觀望氛圍較濃。</p>\n        <div style=\"display: flex; gap: 20px; flex-wrap: wrap; font-size: 0.85rem; background: rgba(0,0,0,0.25); padding: 8px 12px; border-radius: 6px;\">\n            <span>💵 <strong>美元指數 (DXY)</strong>: <code>106.07</code> (全球資金吸鐵石)</span>\n            <span>💴 <strong>美元/日圓 (USD/JPY)</strong>: <code>162.03</code> (套利平倉風險指標)</span>\n        </div>\n    </div>\n    "
   },
   "night_institutional_trading": {
     "tx_foreign_net_vol": -106,
@@ -2333,53 +2444,53 @@ window.GEX_EMBEDDED_DATA = {
     "tx_dealer_net_amt": -28.19,
     "mini_foreign_net_vol": 1991,
     "micro_foreign_net_vol": 2987,
-    "night_sentiment": "⚪ 無即時數據",
-    "night_summary_text": "💡 <strong>夜盤籌碼白話解讀</strong>：夜盤法人數據暫時無法取得。",
-    "is_live": false
+    "night_sentiment": "⚖️ 外資夜盤中性觀望",
+    "night_summary_text": "💡 <strong>夜盤籌碼白話解讀</strong>：外資大台夜盤變動 -106 口（約 -8.21 億 TWD），且在小台與微台變動 4,978 口，籌碼結構維繫中性姿態。",
+    "is_live": true
   },
-  "retail_mini_ratio": -3.5,
-  "retail_micro_ratio": 47.34,
+  "retail_mini_ratio": 14.88,
+  "retail_micro_ratio": 20.5,
   "retail_sentiment_details": {
     "mini_mtx": {
       "title": "小台散戶籌碼 (MXF)",
-      "long_oi": 21695,
-      "short_oi": 22819,
-      "net_oi": -1124,
-      "daily_change": 0,
-      "total_oi": null,
-      "near_oi": null,
-      "ratio": -3.5,
-      "total_ratio": -3.5,
+      "long_oi": 23571,
+      "short_oi": 19407,
+      "net_oi": 4164,
+      "daily_change": 5288,
+      "total_oi": 27991,
+      "near_oi": 8188,
+      "ratio": 14.88,
+      "total_ratio": 14.88,
       "prev_ratio": -3.5,
-      "sentiment_tag": "⚖️ 散戶多空平衡"
+      "sentiment_tag": "🟠 散戶偏多看壓"
     },
     "micro_tmf": {
       "title": "微台散戶籌碼 (TMF)",
-      "long_oi": 82252,
-      "short_oi": 34471,
-      "net_oi": 47781,
-      "daily_change": 0,
-      "total_oi": null,
-      "near_oi": null,
-      "ratio": 47.34,
-      "total_ratio": 47.34,
+      "long_oi": 82946,
+      "short_oi": 65206,
+      "net_oi": 17740,
+      "daily_change": -30041,
+      "total_oi": 86532,
+      "near_oi": 30007,
+      "ratio": 20.5,
+      "total_ratio": 20.5,
       "prev_ratio": 47.34,
       "sentiment_tag": "🔴 散戶極度做多 (軋空看壓)"
     },
     "broker_snapshot": {
-      "foreign_mtx_net": 774,
-      "foreign_mtx_change": 0,
-      "foreign_tx_net": -93429,
-      "foreign_tx_change": 0,
-      "foreign_call_net": 0.0,
-      "foreign_call_change": -1.95,
-      "foreign_put_net": 0.0,
-      "foreign_put_change": 0.98,
-      "vix_index": 40.49,
-      "vix_change": 0.39,
+      "foreign_mtx_net": 141,
+      "foreign_mtx_change": -633,
+      "foreign_tx_net": -99571,
+      "foreign_tx_change": -6142,
+      "foreign_call_net": 6.22,
+      "foreign_call_change": 4.27,
+      "foreign_put_net": -1.72,
+      "foreign_put_change": -0.74,
+      "vix_index": 39.1,
+      "vix_change": -1.39,
       "market_turnover": null
     },
-    "sentiment_summary_html": "\n    <p style=\"margin-bottom: 6px;\">&#128161; <strong>散戶籌碼動向</strong>：小台散戶多空比為 <span style=\"color: var(--put-color); font-weight:700;\">-3.50%</span>（全月合計未沖銷契約數為基準，淨部位 -1,124 口／近月單一契約月基準 -3.50%），微台多空比為 <span style=\"color: var(--call-color); font-weight:700;\">+47.34%</span>（淨部位 +47,781 口／近月單一契約月基準 +47.34%）。小台：⚖️ 散戶多空平衡；微台：🔴 散戶極度做多 (軋空看壓)。</p>\n    <p style=\"margin-bottom: 0;\">&#9878; <strong>外資與 VIX 波動度觀測</strong>：台指 VIX 波動率指數最新為 <span style=\"color: #ff5252; font-weight:700;\">40.49</span> (+0.39)，市場處於極度恐慌區（VIX 高於 22）。</p>\n    "
+    "sentiment_summary_html": "\n    <p style=\"margin-bottom: 6px;\">&#128161; <strong>散戶籌碼動向</strong>：小台散戶多空比為 <span style=\"color: var(--call-color); font-weight:700;\">+14.88%</span>（全月合計未沖銷契約數為基準，淨部位 +4,164 口／近月單一契約月基準 +50.85%），微台多空比為 <span style=\"color: var(--call-color); font-weight:700;\">+20.50%</span>（淨部位 +17,740 口／近月單一契約月基準 +59.12%）。小台：🟠 散戶偏多看壓；微台：🔴 散戶極度做多 (軋空看壓)。</p>\n    <p style=\"margin-bottom: 0;\">&#9878; <strong>外資與 VIX 波動度觀測</strong>：台指 VIX 波動率指數最新為 <span style=\"color: #ff5252; font-weight:700;\">39.10</span> (-1.39)，市場處於極度恐慌區（VIX 高於 22）。</p>\n    "
   },
   "specific_traders": {
     "top5_specific_net": null,
@@ -2397,7 +2508,7 @@ window.GEX_EMBEDDED_DATA = {
   "sector_capital_rotation": {
     "title": "📊 8 大主題族群個股期貨資金輪動矩陣",
     "note": "占比＝族群個股期貨成交值（口數×近月收盤價×契約單位）占全部個股期貨成交值的比例，由期交所官方成交量估算；漲跌幅為族群內標準契約的簡單平均；主題分類為本專案自訂，不是證交所產業別。",
-    "last_updated": "2026-12-16 15:33",
+    "last_updated": "2026-12-16 16:04",
     "sectors": [
       {
         "name": "💻 半導體與晶圓代工",
@@ -2477,7 +2588,7 @@ window.GEX_EMBEDDED_DATA = {
   "ai_ex_dividend_digest": {
     "title": "籌碼、價差與除權息事件量化焦點摘要（程式規則自動產生）",
     "compliance_note": "⚖️ 合規量化學理分析 (非個別證券建議)",
-    "bullet_1": "🎯 <strong>台指大盤 GEX 位階與動態判讀 (<span style=\"color: var(--gold-accent); font-weight:700;\">37,056.00 點</span>)</strong>：台指現價 <span style=\"color: var(--gold-accent); font-weight:700;\">37,056.00 點</span>，對照 Zero Gamma 轉折點 (<span style=\"color: var(--primary-accent); font-weight:700;\">無（找不到轉折點）</span>)，總 GEX 處於 <span style=\"color: var(--text-muted); font-weight:700;\">GEX 區域無法判斷（找不到 Zero Gamma 轉折）</span>。若持續守穩 <span style=\"color: var(--primary-accent); font-weight:700;\">36,000.0 點 Put Wall 支撐</span>，莊家對沖護盤力道將維繫常態盤整。",
+    "bullet_1": "🎯 <strong>台指大盤 GEX 位階與動態判讀 (<span style=\"color: var(--gold-accent); font-weight:700;\">36,988.00 點</span>)</strong>：台指現價 <span style=\"color: var(--gold-accent); font-weight:700;\">36,988.00 點</span>，對照 Zero Gamma 轉折點 (<span style=\"color: var(--primary-accent); font-weight:700;\">無（找不到轉折點）</span>)，總 GEX 處於 <span style=\"color: var(--text-muted); font-weight:700;\">GEX 區域無法判斷（找不到 Zero Gamma 轉折）</span>。若持續守穩 <span style=\"color: var(--primary-accent); font-weight:700;\">36,000.0 點 Put Wall 支撐</span>，莊家對沖護盤力道將維繫常態盤整。",
     "bullet_2": "🧱 <strong>週月選莊家牆與結算位階 (<span style=\"color: var(--gold-accent); font-weight:700;\">38,000.0 / 36,000.0</span>)</strong>：週月選主力天花板集中於 <span style=\"color: var(--gold-accent); font-weight:700;\">38,000.0 點</span> (Call Wall 週月選衝高壓力柱)；波段防守鐵板位於 <span style=\"color: var(--primary-accent); font-weight:700;\">36,000.0 點</span> (Put Wall 避險防守柱)；結算前夕宜注意轉折點 <span style=\"color: var(--gold-accent); font-weight:700;\">無（找不到轉折點）</span> 之磁吸震盪點位。",
     "bullet_3": "🔥 <strong>Top 10 期交所真實成交量焦點標的</strong>：聯電期 (2303) 與 群創期 (3481) 為期交所個股期貨成交量前列標的，展現個股期貨交投熱度與動態資金趨勢。",
     "bullet_4": "📅 <strong>近期除權息扣點校正與價差防守</strong>：目前追蹤個股期貨標的近期無即將除權息事件，暫無扣點價差需特別留意。"
@@ -2564,12 +2675,12 @@ window.GEX_EMBEDDED_DATA = {
       }
     ],
     "macro_risk_dashboard": {
-      "summary": "台指VIX 40.5、美股VIX 25.4；DXY/US10Y/VIX 即時報價僅供總經氛圍參考，非量化交易訊號。",
+      "summary": "台指VIX 39.1、美股VIX 25.4；DXY/US10Y/VIX 即時報價僅供總經氛圍參考，非量化交易訊號。",
       "dxy": {
         "name": "美元指數 (DXY)",
-        "price": 106.0,
-        "change_pct": 0.26,
-        "trend_label": "▲ 較昨日走升 (+0.26%)",
+        "price": 106.14,
+        "change_pct": 0.39,
+        "trend_label": "▲ 較昨日走升 (+0.39%)",
         "unit": ""
       },
       "us10y": {
@@ -2645,9 +2756,9 @@ window.GEX_EMBEDDED_DATA = {
     ]
   },
   "vix_info": {
-    "taifex_vix": 40.49,
-    "taifex_vix_change": 0.39,
-    "taifex_vix_change_pct": 0.97,
+    "taifex_vix": 39.1,
+    "taifex_vix_change": -1.39,
+    "taifex_vix_change_pct": -3.43,
     "us_vix": 25.4,
     "us_vix_change": 0.79,
     "us_vix_change_pct": 3.21,
@@ -2658,15 +2769,15 @@ window.GEX_EMBEDDED_DATA = {
     "vvix_regime_color": "#ff9100",
     "vvix_safety_buffer": "🛡️ 氣墊: 350~500 點外",
     "vvix_desc": "機構大量買進 VIX Calls 避險！建議賣腳安全氣墊擴大至現價 350~500 點外，啟動 B 軌金字塔階梯伏擊網。",
-    "tail_risk_status": "VIX (40.49) 與 VVIX (105.82) 同步對齊，🟠 尾部黑天鵝避險潮",
+    "tail_risk_status": "VIX (39.10) 與 VVIX (105.82) 同步對齊，🟠 尾部黑天鵝避險潮",
     "regime_tag": "🔴 極度恐慌 (Extreme Panic)",
     "regime_color": "#ff5252",
     "regime_desc": "恐慌爆發，追跌避險賣壓沉重。觀望等待 VIX 轉折；回落時為機構級建倉爆賺期。",
     "strategy_advice": "恐慌達到頂峰，若 VIX 出現衝高回落且配合 GEX 護盤牆打腳，為深端建立正金字塔價差單之黃金爆賺時機。"
   },
   "gex_model": {
-    "sigma": 0.4049,
-    "sigma_source": "期交所臺指 VIX 40.49（當日官方）",
+    "sigma": 0.391,
+    "sigma_source": "期交所臺指 VIX 39.10（當日官方）",
     "risk_free_rate": 0.015
   },
   "fubon_weekly_focus": {
