@@ -7028,7 +7028,7 @@
     "foreign_micro": 368,
     "dealer_tx": -51,
     "dealer_tx_amt": -3.86,
-    "written_at": "2026-12-18T18:01:31.980540"
+    "written_at": "2026-12-18T18:16:11.311964"
   },
   "MARGIN_MAINT_EST_20261218": {
     "margin_maint_market": null,
@@ -7049,7 +7049,7 @@
     "foreign_call_net": 11.15,
     "foreign_put_net": -0.77,
     "foreign_mtx_net": 936,
-    "written_at": "2026-12-18T18:01:11.501822"
+    "written_at": "2026-12-18T18:15:56.773836"
   },
   "2026-12-18_INST_DAY": {
     "top5_net": 30846,
@@ -7126,6 +7126,6 @@
     "dealer_opt_call_net": 6.71,
     "dealer_opt_put_net": 2.63,
     "pc_ratio": 38.01,
-    "written_at": "2026-12-18T18:01:31.971272"
+    "written_at": "2026-12-18T18:16:11.306192"
   }
 }
