@@ -7049,7 +7049,7 @@
     "foreign_call_net": 11.15,
     "foreign_put_net": -0.77,
     "foreign_mtx_net": 936,
-    "written_at": "2026-12-18T21:04:20.400410"
+    "written_at": "2026-12-18T21:34:57.078798"
   },
   "2026-12-18_INST_DAY": {
     "top5_net": 30846,
@@ -7126,6 +7126,6 @@
     "dealer_opt_call_net": 6.71,
     "dealer_opt_put_net": 2.63,
     "pc_ratio": 38.01,
-    "written_at": "2026-12-18T21:04:42.286463"
+    "written_at": "2026-12-18T21:35:14.527728"
   }
 }
