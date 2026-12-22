@@ -7242,7 +7242,7 @@
     "foreign_micro": -5339,
     "dealer_tx": 63,
     "dealer_tx_amt": 5.04,
-    "written_at": "2026-12-22T07:04:26.505147"
+    "written_at": "2026-12-22T07:34:29.659337"
   },
   "MARGIN_MAINT_EST_20261222": {
     "margin_maint_market": null,
@@ -7263,6 +7263,83 @@
     "foreign_call_net": 10.55,
     "foreign_put_net": 0.45,
     "foreign_mtx_net": 1497,
-    "written_at": "2026-12-22T07:04:15.918135"
+    "written_at": "2026-12-22T07:34:18.785192"
+  },
+  "2026-12-22_INST_DAY": {
+    "top5_net": 29557,
+    "top10_net": 15033,
+    "top5_spec_net": 29557,
+    "top10_spec_net": 8872,
+    "lt_near": {
+      "top5_net": 29839,
+      "top10_net": 15410,
+      "top5_spec_net": 29839,
+      "top10_spec_net": 9250
+    },
+    "lt_far": {
+      "top5_net": -282,
+      "top10_net": -377,
+      "top5_spec_net": -282,
+      "top10_spec_net": -378
+    },
+    "lt_total": {
+      "top5_net": 29557,
+      "top10_net": 15033,
+      "top5_spec_net": 29557,
+      "top10_spec_net": 8872
+    },
+    "opt_lt_call_top5_net": -21115,
+    "opt_lt_call_top10_net": -21928,
+    "opt_lt_call_top5_spec_net": -10215,
+    "opt_lt_call_top10_spec_net": -9676,
+    "opt_lt_call_week": {
+      "top5_net": -19080,
+      "top10_net": -20036,
+      "top5_spec_net": -9885,
+      "top10_spec_net": -7971
+    },
+    "opt_lt_call_total": {
+      "top5_net": -21115,
+      "top10_net": -21928,
+      "top5_spec_net": -10215,
+      "top10_spec_net": -9676
+    },
+    "opt_lt_put_top5_net": 2935,
+    "opt_lt_put_top10_net": 4750,
+    "opt_lt_put_top5_spec_net": 613,
+    "opt_lt_put_top10_spec_net": 3071,
+    "opt_lt_put_week": {
+      "top5_net": 4694,
+      "top10_net": 5384,
+      "top5_spec_net": -345,
+      "top10_spec_net": 1583
+    },
+    "opt_lt_put_total": {
+      "top5_net": 2935,
+      "top10_net": 4750,
+      "top5_spec_net": 613,
+      "top10_spec_net": 3071
+    },
+    "foreign_fut_net": -105166,
+    "trust_fut_net": 100254,
+    "itrust_fut_net": 100254,
+    "dealer_fut_net": -3277,
+    "foreign_stock_net": -158.11,
+    "trust_stock_net": -33.28,
+    "itrust_stock_net": -33.28,
+    "dealer_stock_net": 0.12,
+    "total_stock_net": -191.27,
+    "foreign_opt_net": 11.0,
+    "trust_opt_net": -18.24,
+    "itrust_opt_net": -18.24,
+    "dealer_opt_net": 7.7,
+    "foreign_opt_call_net": 10.55,
+    "foreign_opt_put_net": 0.45,
+    "trust_opt_call_net": -18.25,
+    "trust_opt_put_net": 0.01,
+    "dealer_opt_call_net": 6.94,
+    "dealer_opt_put_net": 0.76,
+    "pc_ratio": 61.35,
+    "written_at": "2026-12-22T07:34:29.649662"
   }
 }
