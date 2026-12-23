@@ -864,19 +864,19 @@
   "sigma": 0.3744
  },
  "2026-12-23": {
-  "updated": "2026-12-23 10:03",
-  "session": "DAY",
+  "updated": "2026-12-23 15:04",
+  "session": "NIGHT",
   "engine": "v64.18",
-  "spot": 37845.37,
-  "txf_day": 37984.0,
-  "txf_night": 38592.0,
-  "zero_gamma_oi_boundary": 37651.4,
-  "gex_plus_flip": 37651.4,
-  "gamma_flip_standard": 38857.5,
-  "call_wall": 37900.0,
-  "put_wall": 37600.0,
-  "max_pain": 37900.0,
-  "taifex_vix": 37.44,
-  "sigma": 0.3744
+  "spot": 37271.13,
+  "txf_day": 37391.0,
+  "txf_night": 37456.0,
+  "zero_gamma_oi_boundary": 36636.2,
+  "gex_plus_flip": 36636.2,
+  "gamma_flip_standard": null,
+  "call_wall": 37700.0,
+  "put_wall": 37000.0,
+  "max_pain": 36900.0,
+  "taifex_vix": 39.16,
+  "sigma": 0.3916
  }
 }
