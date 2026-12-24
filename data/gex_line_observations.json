@@ -880,12 +880,12 @@
   "sigma": 0.3916
  },
  "2026-12-24": {
-  "updated": "2026-12-24 21:33",
+  "updated": "2026-12-24 22:04",
   "session": "NIGHT",
   "engine": "v64.18",
   "spot": 38040.02,
   "txf_day": 38306.0,
-  "txf_night": 38404.0,
+  "txf_night": 38361.0,
   "zero_gamma_oi_boundary": 37651.0,
   "gex_plus_flip": 37651.0,
   "gamma_flip_standard": null,
