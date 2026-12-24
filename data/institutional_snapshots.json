@@ -7448,5 +7448,18 @@
     "dealer_opt_put_net": 2.11,
     "pc_ratio": 45.46,
     "written_at": "2026-12-23T22:04:29.051685"
+  },
+  "2026-12-24_INST_NIGHT": {
+    "foreign_tx": 216,
+    "foreign_tx_amt": 15.98,
+    "foreign_mtx": -801,
+    "foreign_micro": 4115,
+    "dealer_tx": -82,
+    "dealer_tx_amt": -6.18,
+    "written_at": "2026-12-24T01:18:28.914050"
+  },
+  "MARGIN_MAINT_EST_20261224": {
+    "margin_maint_market": null,
+    "margin_maint_stock": null
   }
 }
