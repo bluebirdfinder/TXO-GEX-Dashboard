@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-24T08:07:54.892647",
+  "last_update": "2026-12-24T13:07:07.906243",
   "total_quotes": 6043,
   "quotes": {
     "TXF": {
@@ -24552,8 +24552,8 @@
       "close": 1285.0,
       "change": -60.0,
       "pct_change": -4.46,
-      "volume": 5146591,
-      "amount": 6649506610,
+      "volume": 5180591,
+      "amount": 6695236610,
       "date": "1151224",
       "is_real": true
     },
@@ -25557,8 +25557,8 @@
       "close": 795.0,
       "change": 36.0,
       "pct_change": 4.74,
-      "volume": 4872513,
-      "amount": 3855413060,
+      "volume": 4919513,
+      "amount": 3891086060,
       "date": "1151224",
       "is_real": true
     },
@@ -25737,8 +25737,8 @@
       "close": 248.5,
       "change": 8.5,
       "pct_change": 3.54,
-      "volume": 4953123,
-      "amount": 1226697989,
+      "volume": 5083123,
+      "amount": 1257897989,
       "date": "1151224",
       "is_real": true
     },
@@ -29232,8 +29232,8 @@
       "close": 9650.0,
       "change": -970.0,
       "pct_change": -9.13,
-      "volume": 865120,
-      "amount": 8551111205,
+      "volume": 869120,
+      "amount": 8593591205,
       "date": "1151224",
       "is_real": true
     },
