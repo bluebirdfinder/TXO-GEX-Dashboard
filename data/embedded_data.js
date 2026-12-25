@@ -20,7 +20,7 @@ window.GEX_EMBEDDED_DATA = {
     "day_gex_plus_flip": 37331.7,
     "day_total_vex": 44.8
   },
-  "last_updated_time": "2026-12-26 03:43",
+  "last_updated_time": "2026-12-26 05:04",
   "spot_price": 38040.02,
   "spot_change": 768.89,
   "spot_change_pct": 2.06,
@@ -2289,8 +2289,8 @@ window.GEX_EMBEDDED_DATA = {
     "settlement_outlook": "🔮 <strong>結算展望與操作指南 (Trading Guide)</strong>：現價 (<code>37,988.0</code>)，目前找不到 Zero Gamma 轉折點，不判斷 Gamma 區域。請參考 <code>37,500.0 點</code> Put Wall 支撐、<code>38,000.0 點</code> Call Wall 壓力與 <code>37,100.0 點</code> Max Pain；失守支撐時嚴禁盲目承接。"
   },
   "microstructure_summary": {
-    "session_phase": "NIGHT_LIVE",
-    "phase_label": "🔥 夜盤盤中 (Live 對沖校正)",
+    "session_phase": "NIGHT_SETTLED",
+    "phase_label": "🌙 夜盤 05:00 定案 (週末休市)",
     "active_price": 37988.0,
     "regime_label": "⚪ Gamma 區域無法判斷（找不到 Zero Gamma 轉折點）",
     "theme_color": "neutral",
@@ -2417,7 +2417,7 @@ window.GEX_EMBEDDED_DATA = {
   "sector_capital_rotation": {
     "title": "📊 8 大主題族群個股期貨資金輪動矩陣",
     "note": "占比＝族群個股期貨成交值（口數×近月收盤價×契約單位）占全部個股期貨成交值的比例，由期交所官方成交量估算；漲跌幅為族群內標準契約的簡單平均；主題分類為本專案自訂，不是證交所產業別。",
-    "last_updated": "2026-12-26 03:43",
+    "last_updated": "2026-12-26 05:04",
     "sectors": [
       {
         "name": "💻 半導體與晶圓代工",
