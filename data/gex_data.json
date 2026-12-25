@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "chip_base_date": "2026-12-24",
   "engine_version": "v64.18",
   "session_type": "NIGHT",
@@ -20,7 +20,7 @@
     "day_gex_plus_flip": 37331.7,
     "day_total_vex": 44.8
   },
-  "last_updated_time": "2026-12-25 23:38",
+  "last_updated_time": "2026-12-26 03:15",
   "spot_price": 38040.02,
   "spot_change": 768.89,
   "spot_change_pct": 2.06,
@@ -1616,9 +1616,9 @@
     },
     {
       "id": "t0_night",
-      "label": "🔥 夜盤 (Live 即時)",
+      "label": "🌙 夜盤 (05:00 定案)",
       "date_display": "12/28 (一) 🌙",
-      "full_name": "12/28 (一) 夜盤 (Live 即時動態)",
+      "full_name": "12/28 (一) 夜盤 (05:00 定案版)",
       "spot_price": 37988.0,
       "two_price": 290.22,
       "txf_price": 37988.0,
@@ -1792,9 +1792,9 @@
     },
     {
       "id": "t0_night",
-      "label": "🔥 夜盤 (Live 即時)",
+      "label": "🌙 夜盤 (05:00 定案)",
       "date_display": "12/28 (一) 🌙",
-      "full_name": "12/28 (一) 夜盤 (Live 即時動態)",
+      "full_name": "12/28 (一) 夜盤 (05:00 定案版)",
       "spot_price": 37988.0,
       "two_price": 290.22,
       "txf_price": 37988.0,
@@ -2417,7 +2417,7 @@
   "sector_capital_rotation": {
     "title": "📊 8 大主題族群個股期貨資金輪動矩陣",
     "note": "占比＝族群個股期貨成交值（口數×近月收盤價×契約單位）占全部個股期貨成交值的比例，由期交所官方成交量估算；漲跌幅為族群內標準契約的簡單平均；主題分類為本專案自訂，不是證交所產業別。",
-    "last_updated": "2026-12-25 23:38",
+    "last_updated": "2026-12-26 03:15",
     "sectors": [
       {
         "name": "💻 半導體與晶圓代工",
@@ -2692,31 +2692,31 @@
   "fubon_weekly_focus": {
     "title": "本週市場日曆（期交所結算日／休市日／FOMC）",
     "source": "期交所契約規格、證交所休市日、聯準會官方日曆、美國勞工統計局官方日程（CPI／非農，data/us_macro_calendar.json）；不含 ADP 與個別公司財報（沒有官方來源）",
-    "date_range": "2026.12.21 – 12.25",
+    "date_range": "2026.12.28 – 01.01",
     "theme": "",
     "schedule": [
       {
-        "date": "12/21 (週一)",
+        "date": "12/28 (週一)",
         "event": "無官方結算日或重大排程",
         "categories": []
       },
       {
-        "date": "12/22 (週二)",
+        "date": "12/29 (週二)",
         "event": "無官方結算日或重大排程",
         "categories": []
       },
       {
-        "date": "12/23 (週三)",
+        "date": "12/30 (週三)",
         "event": "台指週三選擇權結算（13:30）",
         "categories": []
       },
       {
-        "date": "12/24 (週四)",
+        "date": "12/31 (週四)",
         "event": "無官方結算日或重大排程",
         "categories": []
       },
       {
-        "date": "12/25 (週五)",
+        "date": "01/01 (週五)",
         "event": "休市（臺灣證交所休市日／週末）",
         "categories": []
       }
