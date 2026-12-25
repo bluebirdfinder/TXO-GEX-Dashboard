@@ -20,7 +20,7 @@ window.GEX_EMBEDDED_DATA = {
     "day_gex_plus_flip": 37331.7,
     "day_total_vex": 44.8
   },
-  "last_updated_time": "2026-12-25 22:37",
+  "last_updated_time": "2026-12-25 23:01",
   "spot_price": 38040.02,
   "spot_change": 768.89,
   "spot_change_pct": 2.06,
@@ -2417,7 +2417,7 @@ window.GEX_EMBEDDED_DATA = {
   "sector_capital_rotation": {
     "title": "📊 8 大主題族群個股期貨資金輪動矩陣",
     "note": "占比＝族群個股期貨成交值（口數×近月收盤價×契約單位）占全部個股期貨成交值的比例，由期交所官方成交量估算；漲跌幅為族群內標準契約的簡單平均；主題分類為本專案自訂，不是證交所產業別。",
-    "last_updated": "2026-12-25 22:37",
+    "last_updated": "2026-12-25 23:01",
     "sectors": [
       {
         "name": "💻 半導體與晶圓代工",
@@ -2672,8 +2672,8 @@ window.GEX_EMBEDDED_DATA = {
     "us_vix_change": 0.0,
     "us_vix_change_pct": 0.0,
     "us_vvix": 79.12,
-    "us_vvix_change": -8.23,
-    "us_vvix_change_pct": -9.42,
+    "us_vvix_change": -2.41,
+    "us_vvix_change_pct": -2.96,
     "vvix_regime_tag": "🟢 風穩常態",
     "vvix_regime_color": "#00e676",
     "vvix_safety_buffer": "🛡️ 氣墊: 250~350 點",
