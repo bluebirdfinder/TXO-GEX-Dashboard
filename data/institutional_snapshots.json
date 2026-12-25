@@ -7463,21 +7463,21 @@
     "margin_maint_stock": null
   },
   "2026-12-24_INST_RETAIL": {
-    "mtx_net_oi": 5099,
-    "mtx_ratio": 20.96,
-    "mtx_total_ratio": 20.96,
-    "mtx_long_oi": 19736,
-    "mtx_short_oi": 14637,
-    "tmf_net_oi": 15694,
-    "tmf_ratio": 19.16,
-    "tmf_total_ratio": 19.16,
-    "tmf_long_oi": 64559,
-    "tmf_short_oi": 48865,
+    "mtx_net_oi": 3096,
+    "mtx_ratio": 11.69,
+    "mtx_total_ratio": 11.69,
+    "mtx_long_oi": 21227,
+    "mtx_short_oi": 18131,
+    "tmf_net_oi": 26074,
+    "tmf_ratio": 31.62,
+    "tmf_total_ratio": 31.62,
+    "tmf_long_oi": 74576,
+    "tmf_short_oi": 48502,
     "foreign_tx_net": -99484,
     "foreign_call_net": 6.87,
     "foreign_put_net": 0.13,
-    "foreign_mtx_net": 1387,
-    "written_at": "2026-12-24T22:04:11.694401"
+    "foreign_mtx_net": 2103,
+    "written_at": "2026-12-25T01:12:32.514570"
   },
   "2026-12-24_INST_DAY": {
     "top5_net": 28508,
