@@ -3038,7 +3038,7 @@
     "otc_price": 290.22,
     "txf_price": 37988.0,
     "zero_gamma_level": 37329.9,
-    "gex_plus_flip": 37329.9,
+    "gex_plus_flip": 37329.8,
     "call_wall_strike": 38000.0,
     "put_wall_strike": 37500.0,
     "max_pain_strike": 37100.0,
@@ -3048,6 +3048,6 @@
     "margin_maint_market": null,
     "margin_maint_stock": null,
     "margin_balance_billion": null,
-    "written_at": "2026-12-28T05:34:06.408900+08:00"
+    "written_at": "2026-12-28T06:04:08.669807+08:00"
   }
 }
