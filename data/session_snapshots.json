@@ -3074,10 +3074,10 @@
     "session": "NIGHT",
     "spot_price": 37870.34,
     "otc_price": 288.87,
-    "txf_price": 38026.0,
-    "zero_gamma_level": 37150.0,
-    "gex_plus_flip": 37150.0,
-    "call_wall_strike": 39000.0,
+    "txf_price": 37735.0,
+    "zero_gamma_level": 36849.8,
+    "gex_plus_flip": 36849.8,
+    "call_wall_strike": 38000.0,
     "put_wall_strike": 37000.0,
     "max_pain_strike": 37100.0,
     "pc_ratio": 44.2,
@@ -3086,6 +3086,6 @@
     "margin_maint_market": null,
     "margin_maint_stock": null,
     "margin_balance_billion": null,
-    "written_at": "2026-12-28T15:04:06.176697+08:00"
+    "written_at": "2026-12-28T15:34:13.186398+08:00"
   }
 }
