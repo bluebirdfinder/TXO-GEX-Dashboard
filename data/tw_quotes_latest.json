@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-29T08:07:46.648695",
+  "last_update": "2026-12-29T13:07:22.564805",
   "total_quotes": 7018,
   "quotes": {
     "TXF": {
@@ -24672,8 +24672,8 @@
       "close": 1390.0,
       "change": 70.0,
       "pct_change": 5.3,
-      "volume": 5631441,
-      "amount": 7600721775,
+      "volume": 5657441,
+      "amount": 7635041775,
       "date": "1151229",
       "is_real": true
     },
@@ -25857,8 +25857,8 @@
       "close": 266.0,
       "change": 24.0,
       "pct_change": 9.92,
-      "volume": 5409805,
-      "amount": 1418266554,
+      "volume": 5524805,
+      "amount": 1446096554,
       "date": "1151229",
       "is_real": true
     },
@@ -29337,8 +29337,8 @@
       "close": 9995.0,
       "change": 390.0,
       "pct_change": 4.06,
-      "volume": 387881,
-      "amount": 3839723550,
+      "volume": 392881,
+      "amount": 3887748550,
       "date": "1151229",
       "is_real": true
     },
