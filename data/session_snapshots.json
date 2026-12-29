@@ -3091,11 +3091,11 @@
   "2026-12-29_DAY": {
     "date": "2026-12-29",
     "session": "DAY",
-    "spot_price": 38665.35,
+    "spot_price": 38662.5,
     "otc_price": 299.42,
-    "txf_price": 38941.0,
-    "zero_gamma_level": 38791.0,
-    "gex_plus_flip": 38841.0,
+    "txf_price": 38887.0,
+    "zero_gamma_level": 38737.0,
+    "gex_plus_flip": 38787.0,
     "call_wall_strike": 39000.0,
     "put_wall_strike": 38000.0,
     "max_pain_strike": 37100.0,
@@ -3105,6 +3105,6 @@
     "margin_maint_market": null,
     "margin_maint_stock": null,
     "margin_balance_billion": null,
-    "written_at": "2026-12-29T11:54:24.447137+08:00"
+    "written_at": "2026-12-29T12:10:41.090824+08:00"
   }
 }
