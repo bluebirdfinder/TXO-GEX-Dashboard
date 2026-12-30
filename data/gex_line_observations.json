@@ -928,17 +928,17 @@
   "sigma": 0.3876
  },
  "2026-12-30": {
-  "updated": "2026-12-30 23:58",
+  "updated": "2026-12-31 04:08",
   "session": "NIGHT",
   "engine": "v64.18",
   "spot": 39075.91,
   "txf_day": 39205.0,
-  "txf_night": 38630.0,
-  "zero_gamma_oi_boundary": 37850.2,
-  "gex_plus_flip": 37850.2,
+  "txf_night": 38260.0,
+  "zero_gamma_oi_boundary": 37450.4,
+  "gex_plus_flip": 37450.4,
   "gamma_flip_standard": null,
-  "call_wall": 40000.0,
-  "put_wall": 38000.0,
+  "call_wall": 38500.0,
+  "put_wall": 37000.0,
   "max_pain": 37500.0,
   "taifex_vix": 38.08,
   "sigma": 0.3808
