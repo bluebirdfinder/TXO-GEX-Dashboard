@@ -944,15 +944,15 @@
   "sigma": 0.3808
  },
  "2026-12-31": {
-  "updated": "2026-12-31 23:09",
+  "updated": "2026-12-31 23:37",
   "session": "NIGHT",
   "engine": "v64.18",
   "spot": 38835.27,
   "txf_day": 38870.0,
-  "txf_night": 38729.0,
+  "txf_night": 38524.0,
   "zero_gamma_oi_boundary": 37850.9,
   "gex_plus_flip": 37850.9,
-  "gamma_flip_standard": null,
+  "gamma_flip_standard": 36651.9,
   "call_wall": 40000.0,
   "put_wall": 38000.0,
   "max_pain": 37900.0,
