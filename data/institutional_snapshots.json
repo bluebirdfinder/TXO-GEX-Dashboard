@@ -198,29 +198,29 @@
     "written_at": "2026-09-15T22:16:02.826930"
   },
   "FUT_INST_OI_LAST_REAL": {
-    "dealer": -3416,
-    "trust": 100671,
-    "foreign": -104552,
+    "dealer": -3574,
+    "trust": 100317,
+    "foreign": -102910,
     "is_live": true
   },
   "OPT_MATRIX_LAST_REAL": {
     "dealer": {
-      "call_net_amt": 6.42,
-      "call_net_vol": 6578,
-      "put_net_amt": 1.5,
-      "put_net_vol": 1178
+      "call_net_amt": 4.96,
+      "call_net_vol": 6340,
+      "put_net_amt": 1.26,
+      "put_net_vol": 294
     },
     "trust": {
-      "call_net_amt": -16.24,
-      "call_net_vol": -22873,
+      "call_net_amt": -12.19,
+      "call_net_vol": -22868,
       "put_net_amt": 0.0,
       "put_net_vol": 174
     },
     "foreign": {
-      "call_net_amt": 8.83,
-      "call_net_vol": 13396,
-      "put_net_amt": 0.64,
-      "put_net_vol": 447
+      "call_net_amt": 6.35,
+      "call_net_vol": 11709,
+      "put_net_amt": 0.81,
+      "put_net_vol": 430
     },
     "is_live": true
   },
@@ -7884,10 +7884,27 @@
     "foreign_micro": -9859,
     "dealer_tx": 48,
     "dealer_tx_amt": 3.73,
-    "written_at": "2026-12-31T02:22:22.176190"
+    "written_at": "2026-12-31T07:04:37.561807"
   },
   "MARGIN_MAINT_EST_20261231": {
     "margin_maint_market": null,
     "margin_maint_stock": null
+  },
+  "2026-12-31_INST_RETAIL": {
+    "mtx_net_oi": 7617,
+    "mtx_ratio": 27.79,
+    "mtx_total_ratio": 27.79,
+    "mtx_long_oi": 21726,
+    "mtx_short_oi": 14109,
+    "tmf_net_oi": 17756,
+    "tmf_ratio": 24.71,
+    "tmf_total_ratio": 24.71,
+    "tmf_long_oi": 62686,
+    "tmf_short_oi": 44930,
+    "foreign_tx_net": -102910,
+    "foreign_call_net": 6.35,
+    "foreign_put_net": 0.81,
+    "foreign_mtx_net": -78,
+    "written_at": "2026-12-31T07:04:31.205530"
   }
 }
