@@ -944,8 +944,8 @@
   "sigma": 0.3808
  },
  "2026-12-31": {
-  "updated": "2027-01-01 06:04",
-  "session": "NIGHT",
+  "updated": "2027-01-01 09:51",
+  "session": "DAY",
   "engine": "v64.18",
   "spot": 38835.27,
   "txf_day": 38870.0,
