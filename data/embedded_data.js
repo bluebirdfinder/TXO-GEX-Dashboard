@@ -2,8 +2,8 @@ window.GEX_EMBEDDED_DATA = {
   "date": "2027-01-01",
   "chip_base_date": "2026-12-31",
   "engine_version": "v64.18",
-  "session_type": "DAY",
-  "session_name": "☀️ 日盤即時動態/結算籌碼",
+  "session_type": "NIGHT",
+  "session_name": "🌙 夜盤動態/收盤校正",
   "session_shift": {
     "txf_shift": -504.0,
     "call_wall_shift": 0.0,
@@ -20,7 +20,7 @@ window.GEX_EMBEDDED_DATA = {
     "day_gex_plus_flip": 37548.3,
     "day_total_vex": -44.8
   },
-  "last_updated_time": "2027-01-01 10:34",
+  "last_updated_time": "2027-01-01 15:04",
   "spot_price": 38835.27,
   "spot_change": -240.64,
   "spot_change_pct": -0.62,
@@ -29,10 +29,10 @@ window.GEX_EMBEDDED_DATA = {
   "two_change_pct": 0.75,
   "day_txf_price": 38870.0,
   "night_txf_price": 38366.0,
-  "gex_anchor_price": 38835.27,
+  "gex_anchor_price": 38366.0,
   "gex_chain_stale": true,
   "night_vs_day_close": -504.0,
-  "txf_price": 38870.0,
+  "txf_price": 38366.0,
   "zero_gamma_level": 37548.3,
   "zero_gamma_is_estimate": true,
   "gex_plus_flip": 37548.3,
@@ -1583,9 +1583,9 @@ window.GEX_EMBEDDED_DATA = {
     },
     {
       "id": "t0_day",
-      "label": "🔥 T日盤 (Live)",
+      "label": "☀️ T日盤 (定案)",
       "date_display": "12/31 (四) ☀️",
-      "full_name": "12/31 (四) T日盤 (Live 即時動態)",
+      "full_name": "12/31 (四) T日盤 (定案版)",
       "spot_price": 38835.27,
       "two_price": 302.22,
       "txf_price": 38870.0,
@@ -1616,9 +1616,9 @@ window.GEX_EMBEDDED_DATA = {
     },
     {
       "id": "t0_night",
-      "label": "🌙 夜盤 (05:00 定案)",
+      "label": "🔥 夜盤 (Live 即時)",
       "date_display": "1/4 (一) 🌙",
-      "full_name": "1/4 (一) 夜盤 (05:00 定案版)",
+      "full_name": "1/4 (一) 夜盤 (Live 即時動態)",
       "spot_price": 38366.0,
       "two_price": 302.22,
       "txf_price": 38366.0,
@@ -1759,9 +1759,9 @@ window.GEX_EMBEDDED_DATA = {
     },
     {
       "id": "t0_day",
-      "label": "🔥 T日盤 (Live)",
+      "label": "☀️ T日盤 (定案)",
       "date_display": "12/31 (四) ☀️",
-      "full_name": "12/31 (四) T日盤 (Live 即時動態)",
+      "full_name": "12/31 (四) T日盤 (定案版)",
       "spot_price": 38835.27,
       "two_price": 302.22,
       "txf_price": 38870.0,
@@ -1792,9 +1792,9 @@ window.GEX_EMBEDDED_DATA = {
     },
     {
       "id": "t0_night",
-      "label": "🌙 夜盤 (05:00 定案)",
+      "label": "🔥 夜盤 (Live 即時)",
       "date_display": "1/4 (一) 🌙",
-      "full_name": "1/4 (一) 夜盤 (05:00 定案版)",
+      "full_name": "1/4 (一) 夜盤 (Live 即時動態)",
       "spot_price": 38366.0,
       "two_price": 302.22,
       "txf_price": 38366.0,
@@ -1827,7 +1827,7 @@ window.GEX_EMBEDDED_DATA = {
   "dte_dates": {
     "w1": "01/06(三)結算",
     "w2": "01/13(三)結算",
-    "fri": "01/01(五)結算",
+    "fri": "01/08(五)結算",
     "m1": "01/20(三)結算"
   },
   "institutional_5day_history": [
@@ -2278,33 +2278,33 @@ window.GEX_EMBEDDED_DATA = {
     "tag": "⚖️ 中性觀望 / 微幅調整",
     "foreign_net_oi": -102910,
     "daily_change": 1642,
-    "notional_billion": 127.6,
-    "description": "外資單日微幅變動 +1,642 口（約 +127.6 億 TWD），法人維持既有防守姿態。"
+    "notional_billion": 126.0,
+    "description": "外資單日微幅變動 +1,642 口（約 +126.0 億 TWD），法人維持既有防守姿態。"
   },
   "executive_digest": {
     "futures_summary": "📈 <strong>期貨籌碼動向 (Futures Audit)</strong>：大額交易人未平倉數據暫時無法取得。",
     "cash_summary": "💰 <strong>現貨買賣超動向 (Cash Market Audit)</strong>：三大法人現貨買賣超數據暫時無法取得。",
     "options_structure": "🎯 <strong>選擇權莊家結構 (Options Matrix)</strong>：法人選擇權買賣權未平倉數據暫時無法取得。",
     "sentiment_audit": "📊 <strong>籌碼體質與散戶比率 (Sentiment Audit)</strong>：小台與微台散戶指標維繫避險運作。全市場 P/C Ratio 站在 <code>54.1%</code> (🟢 偏空看壓)，莊家下檔防守支撐力道尚存。",
-    "settlement_outlook": "🔮 <strong>結算展望與操作指南 (Trading Guide)</strong>：現價 (<code>38,870.0</code>)，目前找不到 Zero Gamma 轉折點，不判斷 Gamma 區域。請參考 <code>38,000.0 點</code> Put Wall 支撐、<code>38,500.0 點</code> Call Wall 壓力與 <code>37,900.0 點</code> Max Pain；失守支撐時嚴禁盲目承接。"
+    "settlement_outlook": "🔮 <strong>結算展望與操作指南 (Trading Guide)</strong>：現價 (<code>38,366.0</code>)，目前找不到 Zero Gamma 轉折點，不判斷 Gamma 區域。請參考 <code>38,000.0 點</code> Put Wall 支撐、<code>38,500.0 點</code> Call Wall 壓力與 <code>37,900.0 點</code> Max Pain；失守支撐時嚴禁盲目承接。"
   },
   "microstructure_summary": {
-    "session_phase": "DAY_LIVE",
-    "phase_label": "🔥 日盤盤中 (Live)",
-    "active_price": 38870.0,
+    "session_phase": "NIGHT_LIVE",
+    "phase_label": "🔥 夜盤盤中 (Live 對沖校正)",
+    "active_price": 38366.0,
     "regime_label": "⚪ Gamma 區域無法判斷（找不到 Zero Gamma 轉折點）",
     "theme_color": "neutral",
-    "flip_dist": 1321.7,
-    "full_html": "\n        <p style=\"margin-bottom: 8px; line-height: 1.7; font-size: 0.88rem;\"><span style=\"color: var(--text-muted); font-weight: 600;\">⚪ 目前選擇權結構找不到 Zero Gamma 轉折點，不判斷正／負 Gamma 區域。</span>請改看 Call Wall、Put Wall 與 Max Pain。</p>\n        <p style=\"margin-bottom: 8px; line-height: 1.7; font-size: 0.88rem;\">📏 <strong>轉折距離位移</strong>：目前找不到 Gamma 轉折點，不計算距離。</p>\n        <p style=\"margin-bottom: 0; line-height: 1.7; font-size: 0.88rem;\">🚀 <strong>Call Wall 已突破</strong>：現價 (<span style=\"color: var(--call-color); font-weight:700;\">38,870.0</span>) 已突破天花板 <span style=\"color: var(--gold-accent); font-weight:700;\">38,500.0 點</span>，引爆伽瑪擠壓 (Gamma Squeeze) 強勢軋空！ &nbsp; 🛡️ <strong>Put Wall 支撐牆</strong>：地板位於 <span style=\"color: var(--primary-accent); font-weight: 700;\">38,000.0 點</span> (距現價 870 點)。</p>\n        "
+    "flip_dist": 817.7,
+    "full_html": "\n        <p style=\"margin-bottom: 8px; line-height: 1.7; font-size: 0.88rem;\"><span style=\"color: var(--text-muted); font-weight: 600;\">⚪ 目前選擇權結構找不到 Zero Gamma 轉折點，不判斷正／負 Gamma 區域。</span>請改看 Call Wall、Put Wall 與 Max Pain。</p>\n        <p style=\"margin-bottom: 8px; line-height: 1.7; font-size: 0.88rem;\">📏 <strong>轉折距離位移</strong>：目前找不到 Gamma 轉折點，不計算距離。</p>\n        <p style=\"margin-bottom: 0; line-height: 1.7; font-size: 0.88rem;\">🛑 <strong>Call Wall 賣壓牆</strong>：天花板位於 <span style=\"color: var(--gold-accent); font-weight: 700;\">38,500.0 點</span> (距現價 134 點)。 &nbsp; 🛡️ <strong>Put Wall 支撐牆</strong>：地板位於 <span style=\"color: var(--primary-accent); font-weight: 700;\">38,000.0 點</span> (距現價 366 點)。</p>\n        "
   },
   "hot_money_digest": {
     "current_fx": {
       "usdtwd": null,
       "dxy": {
         "date": "12/31 (四)",
-        "price": 107.45,
-        "change": 0.45,
-        "pct": 0.42
+        "price": 107.44,
+        "change": 0.44,
+        "pct": 0.41
       },
       "usdjpy": null
     },
@@ -2338,9 +2338,9 @@ window.GEX_EMBEDDED_DATA = {
         },
         {
           "date": "12/31 (四)",
-          "price": 107.45,
-          "change": 0.45,
-          "pct": 0.42
+          "price": 107.44,
+          "change": 0.44,
+          "pct": 0.41
         }
       ]
     },
@@ -2417,7 +2417,7 @@ window.GEX_EMBEDDED_DATA = {
   "sector_capital_rotation": {
     "title": "📊 8 大主題族群個股期貨資金輪動矩陣",
     "note": "占比＝族群個股期貨成交值（口數×近月收盤價×契約單位）占全部個股期貨成交值的比例，由期交所官方成交量估算；漲跌幅為族群內標準契約的簡單平均；主題分類為本專案自訂，不是證交所產業別。",
-    "last_updated": "2027-01-01 10:34",
+    "last_updated": "2027-01-01 15:04",
     "sectors": [
       {
         "name": "💻 半導體與晶圓代工",
@@ -2497,7 +2497,7 @@ window.GEX_EMBEDDED_DATA = {
   "ai_ex_dividend_digest": {
     "title": "籌碼、價差與除權息事件量化焦點摘要（程式規則自動產生）",
     "compliance_note": "⚖️ 合規量化學理分析 (非個別證券建議)",
-    "bullet_1": "🎯 <strong>台指大盤 GEX 位階與動態判讀 (<span style=\"color: var(--gold-accent); font-weight:700;\">38,870.00 點</span>)</strong>：台指現價 <span style=\"color: var(--gold-accent); font-weight:700;\">38,870.00 點</span>，對照 Zero Gamma 轉折點 (<span style=\"color: var(--primary-accent); font-weight:700;\">無（找不到轉折點）</span>)，總 GEX 處於 <span style=\"color: var(--text-muted); font-weight:700;\">GEX 區域無法判斷（找不到 Zero Gamma 轉折）</span>。若持續守穩 <span style=\"color: var(--primary-accent); font-weight:700;\">38,000.0 點 Put Wall 支撐</span>，莊家對沖護盤力道將維繫常態盤整。",
+    "bullet_1": "🎯 <strong>台指大盤 GEX 位階與動態判讀 (<span style=\"color: var(--gold-accent); font-weight:700;\">38,366.00 點</span>)</strong>：台指現價 <span style=\"color: var(--gold-accent); font-weight:700;\">38,366.00 點</span>，對照 Zero Gamma 轉折點 (<span style=\"color: var(--primary-accent); font-weight:700;\">無（找不到轉折點）</span>)，總 GEX 處於 <span style=\"color: var(--text-muted); font-weight:700;\">GEX 區域無法判斷（找不到 Zero Gamma 轉折）</span>。若持續守穩 <span style=\"color: var(--primary-accent); font-weight:700;\">38,000.0 點 Put Wall 支撐</span>，莊家對沖護盤力道將維繫常態盤整。",
     "bullet_2": "🧱 <strong>週月選莊家牆與結算位階 (<span style=\"color: var(--gold-accent); font-weight:700;\">38,500.0 / 38,000.0</span>)</strong>：週月選主力天花板集中於 <span style=\"color: var(--gold-accent); font-weight:700;\">38,500.0 點</span> (Call Wall 週月選衝高壓力柱)；波段防守鐵板位於 <span style=\"color: var(--primary-accent); font-weight:700;\">38,000.0 點</span> (Put Wall 避險防守柱)；結算前夕宜注意轉折點 <span style=\"color: var(--gold-accent); font-weight:700;\">無（找不到轉折點）</span> 之磁吸震盪點位。",
     "bullet_3": "🔥 <strong>Top 10 期交所真實成交量焦點標的</strong>：聯電期 (2303) 與 群創期 (3481) 為期交所個股期貨成交量前列標的，展現個股期貨交投熱度與動態資金趨勢。",
     "bullet_4": "📅 <strong>近期除權息扣點校正與價差防守</strong>：目前追蹤個股期貨標的近期無即將除權息事件，暫無扣點價差需特別留意。"
